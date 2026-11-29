@@ -6,7 +6,7 @@ keywords: ["saffron milk cap", "Lactarius deliciosus", "saffron milk cap identif
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-08-20
-updatedDate: 2026-10-21
+updatedDate: 2026-11-30
 revisionSummary: "Added a host-confidence transect, matched latex timing controls, and evidence boundaries for introduced pine landscapes."
 draft: false
 featured: false
@@ -181,6 +181,18 @@ Introduced-pine landscapes add a biogeographic question. Record whether the site
 Select two fresh fruit bodies of different ages from the same lawful collection. Make the same cut across three gills on each, photograph the first latex within seconds, then repeat at one, five, and fifteen minutes in stable light. Record air temperature, recent rain, and latex abundance. On a separate area, apply one standardized pressure mark and photograph green change without confusing it with the cut-latex sequence.
 
 This paired design reveals age and moisture effects that a single cut hides. If the older specimen produces little latex, do not replace the missing result with cap color. If the two specimens behave differently, report the variation and widen the comparison. Do not taste latex or pool observations from nearby milkcap species.
+
+## Separate latex oxidation from bruising and camera color
+
+Photograph an intact gill edge, make one controlled cut, and capture the latex at zero, one, five, and fifteen minutes under unchanged daylight. In a second labelled area, press without cutting. This separates liquid color change from tissue bruising. Include a neutral grey reference because automatic white balance can turn subdued orange and olive stains into saturated red or green.
+
+Write the result as two timelines: latex emerging and changing, and damaged tissue changing. Do not merge them into “it stained green.” Regional orange milkcaps overlap in cap zoning and may differ in host and latex behavior, so the timed record supports a key but does not replace microscopy or local taxonomy.
+
+## Audit a mixed pine patch specimen by specimen
+
+Map each fruit body to the nearest verified pine and retain separate field numbers. Mixed ectomycorrhizal species can fruit within the same patch, and loose caps placed in one basket erase the evidence needed to detect them. Record cap zoning, pits on the stem, gill attachment, initial latex color, delayed stain, and odor without tasting for every collected individual.
+
+If any mushroom lacks the expected orange latex or shows a contradictory host context, exclude it from a food batch and the voucher series. The [mushroom gill guide](/identification/mushroom-gill-types/) helps document decurrent attachment, while the [mushroom habitat guide](/identification/mushroom-habitat-identification/) keeps visible pine proximity separate from a proven root partner.
 
 ## References
 

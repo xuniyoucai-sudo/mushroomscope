@@ -169,6 +169,8 @@ The image remains illustrative. It cannot prove pore density, hair dimensions, m
 7. Link microscopy or sequence data to retained tissue and wood.
 8. Separate decomposition evidence from any tree-risk conclusion.
 
+Compare the thick, soft, cinnamon shelves in the [resinous polypore guide](/mushrooms/resinous-polypore-fungus-guide/) with this species' thinner pale bracket and coarse persistent hairs.
+
 ## References
 
 - [NCBI Taxonomy Browser: *Trametes hirsuta*](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Trametes+hirsuta) — taxonomy and sequence-linked context.

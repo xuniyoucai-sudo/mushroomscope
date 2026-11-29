@@ -225,6 +225,8 @@ If the context and pore surface are orange rather than smoky gray, compare the m
 
 For a pale pore surface paired with coarse gray-white cap hairs, use the [hairy bracket fungus guide](/mushrooms/hairy-bracket-fungus-guide/) instead of treating every weathered gray shelf as smoky bracket.
 
+The [blueing bracket guide](/mushrooms/blueing-bracket-fungus-guide/) separates soft, thicker, blue-grey-staining conifer brackets from this species' thin shelves and smoky pore layer.
+
 ## References
 
 - [GBIF species search: *Bjerkandera adusta*](https://www.gbif.org/species/search?q=Bjerkandera%20adusta) — occurrence records and taxonomic source links.

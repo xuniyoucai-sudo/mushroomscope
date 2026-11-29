@@ -6,7 +6,7 @@ keywords: ["chaga", "Inonotus obliquus", "chaga identification"]
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-08-18
-updatedDate: 2026-10-18
+updatedDate: 2026-11-30
 revisionSummary: "Added a host-certificate workflow, conk-to-fruit-body lifecycle record, harvest-impact accounting, and product-lot evidence boundary."
 draft: false
 featured: false
@@ -185,6 +185,18 @@ For an ecological record, note the number of colonized trees, number and approxi
 For a purchased tea, powder, or extract, document manufacturer, country of origin, lot number, ingredient form, extraction ratio if stated, testing claims, and expiry date. “Chaga” on a label does not establish species, host, sterile-conk content, purity, or dose. Marketing photographs cannot replace lot-specific authentication and contaminant testing.
 
 Keep product questions on a different evidence track from field taxonomy. Food-style preparations, concentrated extracts, and mixed supplements are not interchangeable exposures. People who are pregnant, use anticoagulant or glucose-lowering medicines, have kidney disease, or face surgery should seek qualified clinical advice rather than treating a species guide as dosing guidance.
+
+## Use a bark-to-interior section ledger to exclude plant tissue
+
+A black birch growth should be photographed as a continuous section from intact bark through the attachment and into the orange-brown interior. Mark the cut face into exterior crust, transition zone, fungal interior, and host wood; measure each zone at three points. Chaga’s sterile mass is not a cap-and-pore fruit body, while a burl preserves recognizable woody grain and buds and a fire scar follows injured bark. Recording those boundaries prevents a dramatic black surface from carrying the entire identification.
+
+Repeat the section comparison on only one legally collected fragment and retain the remaining conk on the tree. Note whether the orange tissue is continuous, crumbly, fibrous, wet, or contaminated by bark. A seller’s powder cannot supply these attachment characters, so product identity must be handled as a separate chain-of-custody question rather than inferred from color.
+
+## Reconcile host health with non-destructive monitoring
+
+Map the conk’s height, compass side, wound context, crown condition, and trunk circumference, then revisit from fixed photo points. Crown thinning or branch death may coexist with chaga but cannot be attributed from a single observation. Drought, root injury, other decay fungi, and site disturbance require assessment by a qualified local arborist.
+
+For repeated study, measure photographs rather than enlarging the wound or harvesting successive pieces. This preserves the host, distinguishes new surface cracking from camera-angle changes, and creates a dated ecological record. The [birch polypore guide](/mushrooms/birch-polypore-mushroom-guide/) covers an annual bracket on birch and helps prevent the host tree from becoming the only identification clue.
 
 ## References
 

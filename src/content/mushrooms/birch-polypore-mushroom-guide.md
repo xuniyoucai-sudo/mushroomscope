@@ -6,7 +6,7 @@ keywords: ["birch polypore", "Fomitopsis betulina", "birch polypore identificati
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-08-18
-updatedDate: 2026-11-08
+updatedDate: 2026-11-30
 revisionSummary: "Replaced generic templates with verified birch-host evidence, annual tube-layer measurements, brown-rot interpretation, bracket-development geometry, and a clear arboricultural boundary."
 draft: false
 featured: false
@@ -185,6 +185,18 @@ Pair pore measurements with bracket thickness, margin profile, surface color, fi
 Birch polypore uses birch wood, but a fruit body alone does not quantify the probability or timing of trunk failure. Map whether brackets emerge from a standing trunk, broken stem, stump, or fallen log; note cavities, cracks, crown condition, root disturbance, lean, recent storms, and the public-use zone. A fungus record and a tree-risk assessment answer different questions.
 
 For trees near paths, buildings, or play areas, preserve photographs and refer the structural question to a qualified local arborist. Do not prescribe removal from an article. On fallen birch, follow the bracket through decomposition and note whether successive fruiting occurs from the same mapped sectors. That adds ecological value without claiming that the fungus caused every observed fracture.
+
+## Compare attachment load across standing and fallen birch
+
+Record whether each bracket projects from an upright trunk, suspended limb, underside of a fallen log, or soil-contacting surface. Measure projection, attachment width, and the angle between bracket and gravity. A fruit body can reorient its pore surface during growth; a log that falls later may leave an older bracket tilted while new margins turn downward. That geometry explains odd forms without inventing a different species.
+
+Pair the measurements with bark retention, log diameter, moisture, and distance from soil. Do not translate a bracket count into decay severity: numerous small annual fruit bodies and one large fruit body are not equivalent measures of remaining wood strength. Tree-risk decisions need structural inspection beyond fungal naming.
+
+## Build an annual tube-layer verification
+
+Cut one naturally detached or legally sampled bracket from cap to pores and photograph the clean profile beside a millimeter scale. Birch polypore should show one current tube layer rather than the stacked annual layers of a perennial hoof. Measure tube depth in three places and note insect channels, staining, and compressed margins separately so damage is not mistaken for growth layering.
+
+Archive the section with a verified birch record and fresh underside photograph. The [tinder fungus guide](/mushrooms/tinder-fungus-mushroom-guide/) provides the contrasting hard perennial hoof construction; the [resinous polypore guide](/mushrooms/resinous-polypore-fungus-guide/) covers a softer brown annual hardwood bracket whose active margin and exudate create a different field intent.
 
 ## References
 

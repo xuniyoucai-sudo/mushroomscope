@@ -185,6 +185,8 @@ The pale pore surface is famous for accepting marks, but a useful observation co
 
 Record whether each zone was fresh white, cream, weathered, or already stained. A rapid brown line on young pores supports the field concept, while an old dirty underside may respond weakly. The test does not identify a regional *Ganoderma* by itself, measure decay inside the tree, or establish medicinal value.
 
+The [resinous polypore guide](/mushrooms/resinous-polypore-fungus-guide/) covers a softer annual hardwood shelf with velvet, a swollen pale margin, and transient resin droplets rather than a hard perennial layered conk.
+
 ## References
 
 For a thick annual bracket concentrated at an oak root flare, often with an ochre active margin and amber droplets, compare the [oak bracket field guide](/mushrooms/oak-bracket-fungus-guide/). A fungus name still cannot quantify tree stability.

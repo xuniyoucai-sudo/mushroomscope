@@ -243,6 +243,8 @@ For an equally zoned hardwood fungus that lacks a pore layer, compare the [hairy
 
 The [hairy bracket fungus guide](/mushrooms/hairy-bracket-fungus-guide/) separates thicker, coarsely hairy gray shelves from the thinner and more sharply multizoned turkey-tail profile.
 
+For another small pale wood bracket, compare the [blueing bracket guide](/mushrooms/blueing-bracket-fungus-guide/), which emphasizes soft flesh, conifer substrate, and a timed blue-grey stain rather than concentric zones.
+
 ## References
 
 Compare the pale round-pored underside here with the [violet-toothed polypore guide](/mushrooms/violet-toothed-polypore-guide/), where fresh violet pores tear into teeth as brackets age.
