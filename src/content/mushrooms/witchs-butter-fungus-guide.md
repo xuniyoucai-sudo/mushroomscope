@@ -240,6 +240,8 @@ For brown, thin, overlapping gelatinous lobes rather than vivid yellow-orange co
 
 Pale or nearly colorless jelly bodies with opaque internal cores belong in a different comparison path; the [crystal brain fungus guide](/mushrooms/crystal-brain-fungus-guide/) documents that evidence without merging it into this yellow *Tremella* account.
 
+For millimeter-scale amber cushions without the large folded form, compare the [common jellyspot guide](/mushrooms/common-jellyspot-fungus-guide/). It emphasizes true macro scale, decorticated wood, wet–dry change, and microscopy.
+
 ## References
 
 1. [GBIF — *Tremella mesenterica*](https://www.gbif.org/species/11945016)

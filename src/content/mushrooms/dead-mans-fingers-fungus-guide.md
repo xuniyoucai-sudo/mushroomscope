@@ -255,6 +255,8 @@ The time series also improves decay interpretation. Photograph bark retention, w
 
 For a related carbonaceous ascomycete that spreads as a cracked black root-flare crust rather than projecting fingers, compare the [brittle cinder fungus guide](/mushrooms/brittle-cinder-fungus-guide/). Its young pale margins and tree-risk context require a different record.
 
+For rounded carbonaceous stromata rather than blunt fingers, use the [cramp balls field guide](/mushrooms/cramp-balls-fungus-guide/). Its wood attachment and banded radial section define a separate evidence path.
+
 ## References
 
 1. Global Biodiversity Information Facility. [*Xylaria polymorpha* species record](https://www.gbif.org/species/8956209). Accepted-name and occurrence context.

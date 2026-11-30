@@ -171,6 +171,8 @@ No. Photograph first. If collection is lawful and scientifically justified, take
 
 The [scarlet caterpillarclub guide](/mushrooms/scarlet-caterpillarclub-guide/) provides the substrate-first contrast for an orange, unbranched stroma connected to a buried insect pupa. Candlesnuff remains a wood-decay record with dark-tipped branching stromata, not an insect-host record.
 
+For hard rounded black stromata rather than branched antlers, use the [cramp balls guide](/mushrooms/cramp-balls-fungus-guide/). It emphasizes concentric internal zones instead of powdery white conidial tips.
+
 ## References
 
 1. [GBIF — *Xylaria hypoxylon*](https://www.gbif.org/species/2576247). Taxonomic backbone and occurrence context.

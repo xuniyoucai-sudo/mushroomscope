@@ -6,8 +6,8 @@ keywords: ["snowy waxcap", "Cuphophyllus virgineus", "white waxcap identificatio
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-11-25
-updatedDate: 2026-11-25
-revisionSummary: "Initial publication with cap and gill development, grassland survey methods, pale lookalikes, taxonomy limits, and conservation-safe records."
+updatedDate: 2026-12-01
+revisionSummary: "Added species-specific measured field protocols that separate morphology, hydration, microscopy, and habitat evidence from visual impressions."
 draft: false
 featured: false
 coverImage: "../../assets/species/snowy-waxcap-editorial.png"
@@ -186,8 +186,19 @@ No. “Waxy” is a human texture description shared by unrelated fungi. Gill ar
 
 There is no responsible generic pot recipe in this guide. Its grassland association involves ecological conditions that a bag of ordinary substrate does not reproduce.
 
-## References
+## Quantify gill thickness across the cap
 
+Select three mature caps and photograph a radial half in profile beside a millimeter scale. At the stem, mid-radius, and margin, record gill depth, thickness, spacing, and the number of shorter gills entering each interval. Thick waxy blades should be demonstrated as geometry, not inferred from the common name. Pair the measurements with cap hydration because saturated tissue can swell and a drying margin can curl.
+
+Repeat the same transect on the pale comparison collected under the same permit and weather conditions. The result can separate robust descending waxcap gills from crowded thin funnel gills without relying on ivory color. Preserve the complete base and make a spore deposit before destructive sectioning.
+
+## Build a management-linked grassland plot
+
+Mark one fruiting plot and one matched non-fruiting plot with the same slope and vegetation height. Record sward height, litter depth, moss cover, compaction, recent mowing or grazing, fertilizer history when known, and fruit-body counts by developmental stage. Revisit after comparable rainfall rather than treating a single flush as proof of habitat quality.
+
+The comparison documents local association, not causation or grassland age. It becomes useful when repeated across seasons with the wider waxcap, earthtongue, club, coral, and pinkgill assemblage. Keep management claims bounded to the recorded site and avoid disturbing scarce fruit bodies.
+
+## References
 1. Global Biodiversity Information Facility. [*Cuphophyllus virgineus* taxon record](https://www.gbif.org/taxon/32FLW). Nomenclature, classification, and occurrence context.
 2. Crous et al. [Fungal Planet description sheets 1614–1696](https://pmc.ncbi.nlm.nih.gov/articles/PMC11320056/). Peer-reviewed comparative morphology and phylogenetic context including *C. virgineus*.
 3. Plantlife. [Grassland fungi conservation resources](https://www.plantlife.org.uk/). Habitat-management and assemblage context.

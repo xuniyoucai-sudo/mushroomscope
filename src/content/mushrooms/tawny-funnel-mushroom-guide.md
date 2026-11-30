@@ -6,6 +6,8 @@ keywords: ["tawny funnel mushroom", "Paralepista flaccida", "Lepista flaccida", 
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-11-23
+updatedDate: 2026-12-01
+revisionSummary: "Added species-specific measured field protocols that separate morphology, hydration, microscopy, and habitat evidence from visual impressions."
 draft: false
 featured: false
 coverImage: "../../assets/species/tawny-funnel-editorial.png"
@@ -155,8 +157,19 @@ The image is deliberately illustrative. It cannot establish exact gill branching
 7. Compare common funnel, false chanterelle, clouded agaric, and local alternatives.
 8. State uncertainty and keep any food decision outside the web record.
 
-## References
+## Measure gill descent as an angle and distance
 
+Cut three numbered mature caps vertically through the stem and photograph the fresh sections square-on. Measure the distance that intact gill tissue runs down the stem and the angle between the cap plane and the first descending segment. Record gill density at mid-radius, fork frequency, cap-center depth, and stem width on the same specimens.
+
+Compare those ratios with a local common funnel and false chanterelle only when each specimen is mature and similarly hydrated. The method turns “strongly decurrent” into reviewable evidence, but it does not identify damaged material or replace spores and microscopy. Preserve one whole cap for a controlled deposit.
+
+## Track litter depth against arc position
+
+Lay narrow non-destructive transects across the inside, fruiting edge, and outside of an arc. At fixed points record litter depth, dominant leaf type, buried woody fragments, soil moisture, compaction, and the number of young, mature, and collapsing bodies. Repeat after comparable rainfall from the same endpoints.
+
+A fruiting edge may coincide with a moisture or substrate boundary without proving that the measured variable caused it. Report gaps created by paths, roots, or disturbance and resist drawing a complete fairy ring where evidence is missing. The plot is a local colony record, not a universal ecological model.
+
+## References
 - [NCBI Taxonomy Browser: *Paralepista flaccida*](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Paralepista+flaccida) — taxonomy and sequence-linked context.
 - [First Nature: *Paralepista flaccida*](https://www.first-nature.com/fungi/lepista-flaccida.php) — morphology, season, habitat, and naming context.
 - [GBIF species search: *Paralepista flaccida*](https://www.gbif.org/species/search?q=Paralepista%20flaccida) — occurrence leads requiring record-level verification.

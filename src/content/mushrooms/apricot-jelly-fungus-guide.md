@@ -170,6 +170,8 @@ Not reliably. Dehydration changes color, translucency, thickness, and shape, so 
 
 This page makes no food recommendation. Regional identity, substrate exposure, condition, and lookalike risk cannot be resolved from a web comparison.
 
+The [common jellyspot field guide](/mushrooms/common-jellyspot-fungus-guide/) covers minute amber cushions on wood. Measure them in millimeters before comparing them with larger fan-, spoon-, or tongue-shaped apricot jelly bodies.
+
 ## References
 
 1. [GBIF — Guepinia helvelloides](https://www.gbif.org/taxon/6L5F9)

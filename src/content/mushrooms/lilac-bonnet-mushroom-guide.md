@@ -6,6 +6,8 @@ keywords: ["lilac bonnet mushroom", "Mycena pura", "lilac mycena", "purple woodl
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-11-24
+updatedDate: 2026-12-01
+revisionSummary: "Added species-specific measured field protocols that separate morphology, hydration, microscopy, and habitat evidence from visual impressions."
 draft: false
 featured: false
 coverImage: "../../assets/species/lilac-bonnet-editorial.png"
@@ -156,8 +158,19 @@ For the mature cap, start a labeled spore deposit while retaining a younger body
 
 The 1536 × 1024 cover is an original AI-assisted editorial image. It was opened beside the site's Scarlet Waxcap and Verdigris Agaric references and checked for thin translucent-striate caps, pale attached gills, slender ringless stems, complete litter-level bases, realistic size cues, diffuse woodland light, restrained lilac color, natural leaf and moss texture, clean crop, and absence of text, logo, watermark, collage seams, or obvious malformed anatomy. It is an editorial illustration, not a voucher photograph or identification test.
 
-## References
+## Separate pigment loss from tissue aging
 
+Number four caps spanning lilac, pinkish, pale, and brown-faded states in one patch. Photograph them under the same neutral light immediately, after a measured sheltered drying interval, and after rehydrating only a small retained fragment for microscopy. Record cap mass when lawful, humidity, margin translucence, gill color, and whether fading moves evenly or begins at the center.
+
+This paired series tests whether apparent color categories follow water loss, developmental stage, or different fruit bodies. It cannot prove that all caps belong to one species. Keep attachment, odor record, spore deposit, and voucher-linked microscopy separate for every numbered specimen.
+
+## Audit cystidia without cherry-picking
+
+Prepare gill-edge mounts from two mature specimens and preserve an unmounted voucher. Photograph the first fields encountered under a stated scanning pattern, then measure a declared count of intact structures rather than selecting unusually decorative cells. Record mount medium, calibration, shape range, contents, and whether the gill edge is sterile or mixed.
+
+Compare the result with a current regional *Mycena* key and state every unresolved character. A white spore deposit plus lilac color cannot compensate for incompatible cystidia or cap-surface anatomy. If sections disagree, retain a group-level name and seek specialist review.
+
+## References
 - [NCBI Taxonomy Browser: *Mycena pura*](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Mycena+pura) — current taxonomic record and linked molecular resources.
 - [First Nature: *Mycena pura*](https://www.first-nature.com/fungi/mycena-pura.php) — field characters, habitat, season, and comparison context.
 - [GBIF species search: *Mycena pura*](https://www.gbif.org/species/search?q=Mycena%20pura) — occurrence data interpreted with regional identification limits.
