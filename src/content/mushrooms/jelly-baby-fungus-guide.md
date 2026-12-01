@@ -6,6 +6,8 @@ keywords: ["jelly baby fungus", "Leotia lubrica", "jelly baby mushroom", "Leotia
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-10-27
+updatedDate: 2026-12-02
+revisionSummary: "Added a cap-to-stem proportion series, hydration-controlled translucence test, and microscopy handoff for separating Leotia from jelly lookalikes."
 draft: false
 featured: false
 coverImage: "../../assets/species/jelly-baby-fungus-editorial.png"
@@ -155,6 +157,24 @@ Map each fruit body on a simple grid and preserve the map with the voucher. If m
 For minute turquoise cups arising from blue-green stained hardwood, use the [green elfcup guide](/mushrooms/green-elfcup-fungus-guide/). Its exposed apothecial disc and persistent wood pigment differ from the gelatinous head-and-stem construction documented here.
 
 An upright orange club with a granular fertile tip and a connection to a buried insect host belongs in the [scarlet caterpillarclub guide](/mushrooms/scarlet-caterpillarclub-guide/), not in this gelatinous head-and-stem comparison.
+
+## Track cap-to-stem proportion through development
+
+Number six fruit bodies from the same small plot, including young, mature, and collapsing examples. Measure total height, stem length, maximum head width, and the depth of any folds or central depression. Photograph each in profile and from above without rearranging it. A young jelly baby may have a compact nearly spherical head, while an older one can flatten, wrinkle, or spread irregularly.
+
+Plotting head width against stem length prevents one unusually swollen specimen from defining the species. It also tests whether apparently different shapes form a plausible developmental series. If a body has a sharply edged cup, branched tip, or woody attachment, keep it outside the series until microscopy supports inclusion.
+
+## Compare translucence under controlled hydration
+
+Photograph one numbered specimen fresh, after a measured shaded-air interval, and after a small drop of clean water is placed beside rather than onto it. Use the same diffuse backlight, exposure, and neutral background. Record surface gloss, transmitted light, wrinkles, and stem color without squeezing the soft tissue.
+
+This protocol documents how the gelatinous head loses luster and changes shape during handling. It does not prove identity or justify soaking a voucher back to an artificial form. Keep the untreated specimen for microscopy and disclose every manipulation in the image caption.
+
+## Hand off field evidence to microscopy without mixing heads
+
+Place one mature fruit body per packet and keep the head attached to its stem until the field number, measurements, and images are complete. Sample the fertile outer head surface separately from stem tissue. Record asci, paraphyses, spore dimensions, septation if present, mount medium, calibration, and measurement count under the regional key being used.
+
+Loose woodland debris often carries unrelated spores. A slide scraped from several anonymous heads cannot resolve whether the patch was mixed. Preserve an intact dried voucher and publish a genus-level result when the microscopic series conflicts with the field hypothesis.
 
 ## References
 

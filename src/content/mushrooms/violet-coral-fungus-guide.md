@@ -177,6 +177,8 @@ Before treating a pale irregular club as a coral, use the [wrinkled club fungus 
 
 ## References
 
+For dense yellow clubs that remain mostly unbranched, compare the [golden spindles field guide](/mushrooms/golden-spindles-fungus-guide/). Its fused fascicled bases and grassland plot record follow a different evidence path from this repeatedly branched violet coral.
+
 Before leaving a site, make one final context frame that includes the colony, scale, substrate transition, surrounding vegetation, and a north or slope reference. Write the observation number in the field notes rather than placing text into the habitat. This wider record can later reveal mowing, foot traffic, drainage, or canopy context missed by macro photographs. It also lets a reviewer distinguish a single compact colony from scattered fruit bodies that only appeared continuous in a close crop. When submitting the record, retain coordinates at the privacy level required for sensitive fungi and land access.
 
 1. [GBIF — *Clavaria zollingeri*](https://www.gbif.org/species/2530856). Taxonomic backbone and occurrence-record context.

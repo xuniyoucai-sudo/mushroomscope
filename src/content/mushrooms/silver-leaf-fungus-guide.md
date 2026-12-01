@@ -183,6 +183,8 @@ The useful conclusion is not “purple fungus equals silver leaf disease.” It 
 
 ## References
 
+For millimeter-scale coral-pink cushions and red perithecia on dead twigs, use the [coral spot fungus guide](/mushrooms/coral-spot-fungus-guide/). It separates colonized branch tissue from whole-tree causation and does not share silver leaf's violet crust and foliar symptom pathway.
+
 - [GBIF species search: *Chondrostereum purpureum*](https://www.gbif.org/species/search?q=Chondrostereum%20purpureum) — occurrence, specimen, and nomenclatural leads requiring record-level review.
 - [NCBI Taxonomy Browser: *Chondrostereum purpureum*](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Chondrostereum+purpureum) — taxonomy and sequence-linked context.
 - [Royal Horticultural Society: silver leaf](https://www.rhs.org.uk/disease/silver-leaf) — host symptoms, disease cycle, prevention, and UK management context.

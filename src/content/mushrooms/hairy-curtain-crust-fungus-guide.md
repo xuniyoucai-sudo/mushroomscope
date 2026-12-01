@@ -169,6 +169,8 @@ The durable identification lesson is structural: a hairy zoned top is shared, wh
 
 ## References
 
+Tiny pink and cinnabar dots without leathery fan margins belong in the [coral spot fungus guide](/mushrooms/coral-spot-fungus-guide/). That page emphasizes reproductive states and branch-tissue provenance rather than the hairy zoned brackets documented here.
+
 - [GBIF species search: *Stereum hirsutum*](https://www.gbif.org/species/search?q=Stereum%20hirsutum) — occurrence, voucher, and name leads requiring record review.
 - [NCBI Taxonomy Browser: *Stereum hirsutum*](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Stereum+hirsutum) — taxonomy and sequence-linked context.
 - [First Nature: *Stereum hirsutum*](https://www.first-nature.com/fungi/stereum-hirsutum.php) — European morphology, hardwood ecology, and comparison notes.

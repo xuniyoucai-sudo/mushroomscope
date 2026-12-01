@@ -6,6 +6,8 @@ keywords: ["earthfan fungus", "Thelephora terrestris", "earth fan mushroom", "Th
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-10-27
+updatedDate: 2026-12-02
+revisionSummary: "Added a nursery-rootball provenance test, litter-occlusion geometry, and evidence grading for soil versus buried-wood attachment."
 draft: false
 featured: false
 coverImage: "../../assets/species/earthfan-fungus-editorial.png"
@@ -168,3 +170,20 @@ The [giant club fungus guide](/mushrooms/giant-club-fungus-guide/) covers anothe
 4. North American Mycological Association. [Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Conservative response context.
 
 *Editorial status: reviewed by the MushroomScope editorial team on October 27, 2026; no named mycologist, forest pathologist, nursery specialist, or clinician reviewed this page.*
+## Audit nursery rootballs without confusing transport and local fruiting
+
+When earthfan appears around a planted conifer, draw a plan of the original rootball edge, planting pit, surrounding native soil, irrigation emitters, and every fruiting cluster. Measure the distance from each rosette to the trunk and rootball boundary. Photograph exposed container media, burlap, ties, mulch, and roots only where routine maintenance already reveals them; do not excavate a living tree for identification.
+
+A cluster confined to imported media supports a nursery-provenance hypothesis, while fruiting across the boundary may reflect later spread or a pre-existing local association. Neither pattern identifies the fungus by itself, and neither proves that a nursery introduced it. Retain planting date, supplier information when available, tree identity confidence, and the first observed fruiting date so future surveys can test the hypothesis.
+
+## Measure how litter hides the rosette architecture
+
+Select three intact rosettes with light, medium, and heavy needle cover. Before moving anything, photograph each vertically with a scale and trace the visible margins on a copy of the image. Then, where permitted, lift only loose unattached litter with forceps and repeat the photograph without rearranging the fungus. Record newly visible fan count, radius, fusion points, and attachment zones.
+
+This paired method shows how a flat terrestrial rosette can look like separate brown scraps or a wood bracket when its center is buried. It also prevents a clean studio-like specimen from replacing the field evidence. Return loose litter gently after documentation and keep the disturbed image labeled; removal can alter moisture and should not be presented as the original scene.
+
+## Grade attachment evidence before assigning ecology
+
+Use three explicit levels: observed soil contact only; traced connection to fine roots or root-associated soil; or direct attachment to buried woody debris. A shallow scrape that reveals dark material is not enough to call it wood, and proximity to pine is not direct proof of a particular mycorrhizal partner. Photograph the transition and preserve a small lawful sample only when the question justifies disturbance.
+
+This grading makes records comparable across forest, heath, and nursery settings. It keeps fruit-body identification, substrate, and ecological interpretation as separate conclusions, each with its own uncertainty.

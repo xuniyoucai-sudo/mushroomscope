@@ -6,6 +6,8 @@ keywords: ["charcoal burner mushroom", "Russula cyanoxantha", "charcoal burner i
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-10-28
+updatedDate: 2026-12-02
+revisionSummary: "Added flexible-gill force mapping, cap-pigment zone tracking, and a mixed-collection control for separating Russula cyanoxantha from nearby brittlegills."
 draft: false
 featured: false
 coverImage: "../../assets/species/charcoal-burner-editorial.png"
@@ -157,6 +159,24 @@ If symptoms follow a wild-mushroom exposure, contact local emergency or poison-c
 This page has editorial review only and no named mycologist, toxicologist, clinician, or food-safety expert reviewer. GBIF and NCBI support taxonomic and occurrence context; First Nature provides a field-description cross-check; NAMA supports conservative poisoning response. None can identify a reader's specimen from this article.
 
 The cover is an original AI editorial image, not a field photograph. It was accepted after comparison with natural-light Chanterelle and Scarlet Waxcap site baselines for restrained color, visible complete bases, plausible gill attachment, woodland texture, and absence of text, watermark, or obvious fused anatomy. It must not be used as identification evidence.
+
+## Map flexible-gill behavior without turning it into a stunt
+
+On each numbered fresh specimen, select three small gill sectors at the cap edge, mid-radius, and near the stem. With clean gloved hands, apply the same gentle sideways pressure once and record whether the gills bend, spring back, split, smear, or were already insect-damaged. Do not repeatedly knead the underside or compare a soaked cap with a dry brittle one.
+
+The charcoal burner is known for relatively flexible, non-brittle gills compared with many *Russula*, but handling state matters. A single surviving gill is not a pass/fail test. Preserve untreated sectors for microscopy and photograph the underside before and after the controlled check.
+
+## Track cap pigment as zones rather than one color name
+
+Draw four radial sectors on a photograph and record the center, mid-cap, margin, and any peeled cuticle separately under neutral light. Purple, violet, green, olive, gray, and brown can coexist on one cap, while rain, sun, age, and camera processing alter their balance. Include an unedited file and a neutral reference.
+
+Measure cuticle peel distance in a consistent direction only where a lawful voucher is already being examined. The resulting zone map is more useful than calling the whole cap “blue-green.” It also exposes a mixed basket in which one mushroom has a different surface texture, margin, or gill response.
+
+## Use a mixed-collection control around oak and beech
+
+Assign every fruit body its own number before picking. Mark its exact position, nearest verified trees, cap pattern, gill mechanics, stem staining, odor, and spore-deposit result. Keep one visually similar neighboring brittlegill as a separate comparison rather than combining it with the presumed charcoal burners.
+
+If the control yields a different deposit shade, spore ornamentation, or reaction profile, revisit the entire group. Shared woodland and overlapping cap colors do not make a single species. This control turns variation into testable evidence and prevents the most distinctive specimen from lending its characters to every mushroom in the basket.
 
 ## References
 
