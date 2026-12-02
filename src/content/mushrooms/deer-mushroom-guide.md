@@ -6,6 +6,7 @@ keywords: ["deer mushroom", "Pluteus cervinus", "deer mushroom identification", 
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-10-09
+updatedDate: 2026-12-03
 coverImage: "../../assets/species/deer-mushroom-editorial-v2.png"
 coverAlt: "Original AI editorial image of three ringless deer mushrooms with fawn caps and free pinkish mature gills growing separately from a decaying hardwood log"
 imageCredit: "Original MushroomScope AI editorial image"
@@ -167,6 +168,14 @@ Field guides vary in how they describe the edibility of *Pluteus cervinus*, and 
 Do not treat pink spores as an edible-group signal. They occur across mushrooms with different risk profiles. A local expert must evaluate the intact specimen, and the separate questions of identity, freshness, site contamination, legality, and individual reaction must all be answered.
 
 If symptoms follow mushroom exposure, contact emergency services or Poison Control promptly. Preserve specimens, cooked leftovers, photographs, collection location, and a timeline. Online discussion should not delay medical advice.
+
+## Run a substrate-to-spore exclusion sequence
+
+For a brown ringless mushroom that seems to rise from soil, test three linked propositions in order. First, open a narrow window beside the base and determine whether the stem joins sound soil, leaf litter, or concealed wood. Second, photograph an untouched gill-stem junction and then a clean axial section to determine whether the gills are truly free. Third, collect a mature deposit on transparent and white media. Keep all three records under one specimen number.
+
+This sequence distinguishes deer mushroom from lookalikes more reliably than cap resemblance. The new [common cavalier guide](/mushrooms/common-cavalier-mushroom-guide/) documents a soil- and litter-fruiting gray-brown mushroom with crowded pale attached gills and a white deposit. A hidden stick can make the cavalier appear wood-attached, while immature deer-mushroom gills may remain pale. Only the connected evidence resolves those misleading stages.
+
+Record contradictions instead of averaging them away. A specimen with a pink deposit but attached gills, or a white deposit with a clearly free junction, may be mixed, contaminated, damaged, or outside both hypotheses. Recheck labels and preserve the collection for microscopy rather than choosing whichever common name looks closest.
 
 ## Identification checklist
 

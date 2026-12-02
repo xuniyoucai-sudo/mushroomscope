@@ -161,6 +161,8 @@ Cooking does not repair a wrong name or remove every hazard. If illness follows 
 
 This workflow prevents the cap of one mushroom, droplets of another, and spores of a third from becoming an imaginary specimen. A careful “consistent with *Lacrymaria*” record can be more valuable than an unsupported species claim.
 
+In nutrient-rich grass, a bright translucent yellow cap belongs on a different comparison path. The [yellow fieldcap guide](/mushrooms/yellow-fieldcap-mushroom-guide/) follows rapid fading, free pale-to-cinnamon gills, a ringless slender stem, and a rusty-brown deposit; those characters differ from the fibrous brown cap, veil remnants, dark gill droplets, and much darker deposit documented here.
+
 ## Frequently asked questions in context
 
 ### Are the gill droplets actually tears?

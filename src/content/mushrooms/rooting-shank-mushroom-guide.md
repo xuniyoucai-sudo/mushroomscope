@@ -6,6 +6,7 @@ keywords: ["rooting shank mushroom", "Hymenopellis radicata", "rooting shank ide
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-10-11
+updatedDate: 2026-12-03
 coverImage: "../../assets/species/rooting-shank-mushroom-editorial.png"
 coverAlt: "Original AI editorial image of two ringless rooting shank mushrooms with wrinkled tan caps and pale gills beside exposed beech roots"
 imageCredit: "Original MushroomScope AI editorial image"
@@ -213,6 +214,14 @@ No. Respect land rules and living roots. One careful excavation where permitted,
 ## Separate a pink netted wood mushroom
 
 Do not confuse the rooting shank's brownish wrinkled cap and long buried stem with the pink raised network of a wood-attached [wrinkled peach mushroom](/mushrooms/wrinkled-peach-mushroom-guide/). Showing the complete base and attachment resolves more than cap texture alone.
+
+## Measure the buried axis as a depth profile
+
+Treat the visible stem, soil line, buried extension, and woody endpoint as separate zones. Before excavation, place a scale beside the fruit body and mark the original soil line with a loose thread. Loosen one side in shallow increments, photographing the axis and recording depth, diameter, color, surface fibers, curvature, attached soil, and any branching at each interval. Stop if living roots, protected habitat, or land rules would be disturbed.
+
+This profile distinguishes a genuine pseudorhiza from an ordinary stem set deeply in loose litter. The [common cavalier guide](/mushrooms/common-cavalier-mushroom-guide/) covers a gray-brown ringless litter mushroom whose base may be hidden but does not acquire rooting-shank identity merely through burial. Compare the endpoint as well as length: rooting-shank evidence should connect the tapered extension toward buried woody material, while a snapped or simply soil-covered base remains unresolved.
+
+Repeat measurements on more than one abundant fruit body only where collection is lawful. Depth reflects the buried substrate and cannot be converted into a universal species measurement. A complete short axis can be better evidence than a long broken stem reconstructed from expectation.
 
 ## References
 

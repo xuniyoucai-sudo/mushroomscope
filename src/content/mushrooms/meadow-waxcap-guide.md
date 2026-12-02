@@ -158,6 +158,8 @@ For a pointed yellow-to-red waxcap that develops pervasive gray-black tissue cha
 
 Compare the robust buff-apricot build here with the [butter waxcap guide](/mushrooms/butter-waxcap-mushroom-guide/), which documents a much smaller bright-yellow waxcap through measured scale, gill spacing, hydration, and grassland history.
 
+For a paper-thin lemon-yellow lawn mushroom that expands and fades within hours, compare the [yellow fieldcap guide](/mushrooms/yellow-fieldcap-mushroom-guide/). Its free pale-to-cinnamon gills and rusty-brown spores separate that rapid *Bolbitius* development from the thicker waxy gills and pale deposit expected here.
+
 ## References
 
 1. Global Biodiversity Information Facility. [*Cuphophyllus pratensis* species record](https://www.gbif.org/species/3291564). Taxonomic backbone and mapped occurrence context.

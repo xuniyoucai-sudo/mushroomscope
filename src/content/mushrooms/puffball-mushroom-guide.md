@@ -6,7 +6,7 @@ keywords: ["giant puffball", "Calvatia gigantea", "puffball identification", "pu
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-08-23
-updatedDate: 2026-08-24
+updatedDate: 2026-12-03
 draft: false
 featured: false
 coverImage: "../../assets/species/puffball-mushroom-editorial-v2.png"
@@ -165,6 +165,26 @@ A stinkhorn egg is another reason the cut must pass through the entire structure
 Very small nest-like cups with loose disk-shaped contents are not miniature puffballs. Document those structures in place and compare the [fluted bird's nest fungus guide](/mushrooms/fluted-birds-nest-fungus-guide/), which explains peridioles, fluted cup walls, and rain-splash dispersal on woody debris.
 
 For a smaller woodland species with detachable conical spines, netlike scars, and a narrowed sterile base, use the [common puffball guide](/mushrooms/common-puffball-mushroom-guide/) rather than extending the general puffball pattern to a species name.
+
+## Map interior change as a three-axis section record
+
+A single photograph labeled “white inside” loses useful information. Cut the numbered specimen exactly through its top, center, and basal attachment, then divide the exposed face into vertical, radial, and attachment axes. Under neutral light, record color, firmness, moisture, odor, inclusions, and texture at fixed points along each axis. Include a scale and color reference in the same plane before oxidation or drying alters the surface.
+
+Uniformity must extend through the complete body. A pale outer zone cannot cancel a yellowing center, and an apparently solid top cannot clear a basal outline of a developing cap or stem. If the interior contains layered tissue, gelatinous zones, a folded column, chambers, a distinct sterile base unlike the expected profile, or any colored spore mass, report the structure and close the food question. Do not trim away the contradictory region and reassess the remainder.
+
+Photograph the matching exterior before and after sectioning. This preserves surface-to-interior correspondence and prevents halves from different round fungi being combined. Where multiple bodies occur, use separate knives or clean between specimens so a dark mature gleba is not transferred onto a young white section.
+
+## Separate maturity from damage with a timed control
+
+Select one intact specimen only where collection is lawful and record the fresh section immediately, then again after five, fifteen, and thirty minutes under stated temperature and light. Normal drying or bruising at the cut face differs from a pre-existing yellow, olive, brown, or powdery interior. Keep an uncut neighboring fruit body as a visual field control rather than assuming every change was present before cutting.
+
+This timed record is documentation, not an edibility experiment. A uniformly white starting section does not resolve species, site contamination, storage history, or individual risk. It does, however, prevent delayed surface discoloration from being misreported as the original internal condition.
+
+## Preserve attachment evidence in very large specimens
+
+Large puffballs are often photographed after being detached, which removes the best evidence about substrate and basal structure. Before lifting, photograph the footprint from four directions, record whether the body is seated on mineral soil, turf, litter, or decayed wood, and measure the narrowed attachment without forcing it. After sectioning, align the cut through that attachment and retain a labeled basal slice when lawful.
+
+The attachment record helps separate a uniformly gasteroid body from buried developmental stages of other fungi. Size does not create certainty: a large round exterior can still be old, internally discolored, contaminated, or incorrectly associated with a species name.
 
 ## References
 
