@@ -6,7 +6,7 @@ keywords: ["golden oyster mushroom", "Pleurotus citrinopileatus", "golden oyster
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-08-29
-updatedDate: 2026-09-28
+updatedDate: 2026-12-04
 revisionSummary: "Added establishment-front ecology, cluster architecture, field documentation for escaped populations, and cultivation variables specific to golden oyster color and form."
 draft: false
 featured: false
@@ -157,6 +157,18 @@ For a cultivated batch, replace the location entry with culture supplier, lot, s
 Golden oyster fruit bodies are food, but nutrient composition changes with strain, substrate, maturity, water content, storage, and cooking. A 2024 cultivation study found differences among tested substrates in yield and measured composition. That supports a substrate-effect hypothesis within that experiment; it does not supply a universal nutrient label for every retail cluster.
 
 Cell, enzyme, extract, or animal studies do not establish that eating golden oysters prevents or treats disease. This page makes no therapeutic claim. Product marketing that cites an isolated compound should identify the tested material, dose, model, and outcome before implying relevance to a cooked serving. People with mushroom allergy or a prior reaction should seek individual medical advice rather than testing tolerance from a web guide.
+
+## Measure cluster architecture before assigning a species name
+
+Golden oyster observations are more useful when a cluster is treated as a three-dimensional structure rather than a yellow patch. Photograph the attachment from the side and above, then count stems that share one basal junction, stems that arise separately from the same wood unit, and caps that merely overlap. Measure cap width, stem offset, vertical tier spacing, and the angle at which each stem leaves the substrate. Repeat those measurements on a young and mature cluster without rearranging it.
+
+This geometry helps separate development from crowding. A cap compressed between neighbors may become fan-shaped even when an uncrowded cap is rounder, while a long lateral stem may reflect a shaded attachment rather than a stable species character. Record bark condition, wood diameter, decay softness, and whether the attachment crosses a cut face or intact bark. Do not infer the host from leaves lying nearby; photograph connected bark, buds, or wood anatomy and state uncertainty when the substrate cannot be resolved.
+
+## Audit color loss along a fixed cap transect
+
+Select three intact caps from different tiers and mark a non-destructive photographic transect from attachment-side margin through disc to the outer margin. Under the same diffuse light, record color, gloss, cracking, bruising, insect damage, and margin thickness after rain and again during drying. Golden pigment can fade unevenly, and a shaded lower cap may retain saturation longer than an exposed upper cap.
+
+The result should be reported as a within-cluster series, not a universal fading timetable. Camera profiles and wet surfaces can exaggerate yellow; keep a neutral target in frame and preserve raw files. Pair the color series with white-spore evidence, decurrent gills, clustered wood attachment, and microscopy when regional lookalikes remain plausible.
 
 ## References
 

@@ -6,7 +6,7 @@ keywords: ["yellowfoot chanterelle", "Craterellus tubaeformis", "winter chantere
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-08-28
-updatedDate: 2026-09-28
+updatedDate: 2026-12-04
 revisionSummary: "Added measured hollow-stem and fold records, wet-forest microhabitat boundaries, regional yellowfoot-complex cautions, and thin-flesh cooking controls."
 draft: false
 featured: false
@@ -185,6 +185,18 @@ Dried yellowfoot becomes light and brittle and can trap grit in the funnel. Stor
 This article uses Kew and GBIF for nomenclature and occurrence context, a specialist description for macroscopic comparison, NAMA for poison-response guidance, and FDA material for general handling. These sources answer different questions. No named mycologist, clinician, or dietitian reviewed this page; its status is editorial.
 
 If illness follows a wild mushroom meal, do not wait for an online reply. Contact emergency services or a poison center, especially for persistent vomiting or diarrhea, confusion, breathing difficulty, jaundice, or delayed symptoms. Keep uncooked specimens, trimmings, photographs, packaging, and meal timing for investigation. Cooking cannot turn a poisonous lookalike into safe food.
+
+## Map fold branching from margin to stem
+
+Yellowfoot identification is stronger when the fertile underside is measured as a fold network. Photograph one fresh cap flat to the camera and trace five primary folds from the margin toward the stem. Record where each fold branches, reconnects, fades, or crosses a neighbor, then measure the depth of the same folds in side light. True blunt ridges form a different architecture from thin blade-like gills even when both appear gray in a low-resolution image.
+
+Repeat the map on a young and mature specimen from the same colony. Crowding can compress the underside, and collapsed wet tissue can make ridges look sharper than they were. Do not detach and flatten every cap: preserve most of the patch and use one lawful specimen for section views. Pair the network with the hollow yellow stem, cap texture, boggy or moss-rich setting, and current regional treatment.
+
+## Record stem color and cavity continuity by height
+
+Section a complete stem lengthwise and divide it into upper, middle, and basal thirds. At each level, record outer color, wall thickness, cavity width, compression, translucence, and any brown or gray gradient. Photograph the fresh section immediately and after a fixed interval. This prevents “hollow yellow stem” from hiding meaningful variation or damage.
+
+A cavity interrupted by insect feeding is not the same as a continuous natural lumen, and a mud-darkened base should not be described as innate pigment. Compare several numbered stems before generalizing. These measurements also sharpen separation from small funnel mushrooms with solid fibrous stems and from other chanterelles whose folds, stem colors, and habitats differ.
 
 ## References
 

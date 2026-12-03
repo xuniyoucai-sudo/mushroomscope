@@ -165,6 +165,8 @@ No. Use traceable commercial culture, clean food-appropriate materials, and a su
 
 Contact local emergency services or a poison center promptly. Preserve leftovers, uncooked material, trimmings, photographs, and the time and amount eaten. Do not wait for an online identification.
 
+The [stubble rosegill guide](/mushrooms/stubble-rosegill-mushroom-guide/) covers a pale gray-white *Volvopluteus* of disturbed fields and compost-rich ground. Both concepts can have a volva, free pink-maturing gills, and plant-rich substrate, so climate, cap color, volva structure, measurements, microscopy, and verified regional records must remain connected.
+
 ## References
 
 1. Global Biodiversity Information Facility. [*Volvariella volvacea* species record](https://www.gbif.org/species/5241445). Taxonomic backbone and occurrence context.

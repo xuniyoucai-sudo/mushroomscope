@@ -215,6 +215,8 @@ The [rooting shank guide](/mushrooms/rooting-shank-mushroom-guide/) covers anoth
 
 The [Common bonnet guide](/mushrooms/common-bonnet-mushroom-guide/) adds a second wood-decayer comparison: its attached pale gills, white deposit and clustered slender stems differ from the free gills and pink deposit expected in mature deer mushrooms.
 
+For a soil-fruiting pink-spored comparison, see the [stubble rosegill guide](/mushrooms/stubble-rosegill-mushroom-guide/). It combines free pink-maturing gills with a loose basal volva and disturbed-field habitat, while deer mushroom should connect directly to wood and lacks a volva. A broken base or buried wood can erase that distinction unless both are excavated carefully.
+
 ## References
 
 The cited databases and professional safety resources support taxonomic searching, placement, wood-decay context, and conservative response to exposure. Species-level interpretation should use a current regional *Pluteus* treatment and, where necessary, microscopy or DNA evidence.

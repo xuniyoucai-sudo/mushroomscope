@@ -184,6 +184,8 @@ The image matches the site’s natural-light field style but is not a field phot
 6. Revisit through one moisture cycle without staging the specimens.
 7. State uncertainty and keep all food conclusions closed.
 
+Enriched grass can also hold fungi that are not fieldcaps. The [dung roundhead guide](/mushrooms/dung-roundhead-mushroom-guide/) separates a more durable hemispherical cap, direct dung attachment, veil evidence, and a purple-brown deposit from this species' fragile striate development and rusty-brown spores.
+
 ## References
 
 1. Global Biodiversity Information Facility. [*Bolbitius titubans* search](https://www.gbif.org/species/search?q=Bolbitius%20titubans). Taxonomic and occurrence records requiring source-level review.

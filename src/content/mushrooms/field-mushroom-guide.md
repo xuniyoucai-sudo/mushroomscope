@@ -227,6 +227,8 @@ For a poisonous pale Agaricus comparison, the [yellow stainer guide](/mushrooms/
 
 Spring grassland can also produce the pale, white-spored [St George's mushroom](/mushrooms/st-georges-mushroom-guide/). Its crowded pale gills and white deposit contrast with the pink-to-chocolate gill development and dark brown spores expected from an *Agaricus* field mushroom.
 
+Pasture records should also distinguish soil-fruiting *Agaricus* from small dung specialists. The [dung roundhead guide](/mushrooms/dung-roundhead-mushroom-guide/) documents direct herbivore-dung attachment, a yellow viscid hemispherical cap, a fragile ring zone, and purple-brown mature gills and spores rather than the field mushroom's free pink-to-chocolate gills and soil-based base.
+
 ## References
 
 If a lawn collection consists of small buff caps with relatively spaced pale gills and wiry ringless stems, the [fairy ring champignon guide](/mushrooms/fairy-ring-champignon-guide/) defines that separate grassland hypothesis; it should not be folded into an *Agaricus* identification from habitat alone.

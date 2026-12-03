@@ -6,7 +6,7 @@ keywords: ["porcini mushrooms", "Boletus edulis", "porcini identification", "por
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-09-20
-updatedDate: 2026-09-28
+updatedDate: 2026-12-04
 revisionSummary: "Added host-evidence ranking, regional porcini-complex boundaries, measurable pore and stem records, and market-form checks for dried and frozen products."
 coverImage: "../../assets/species/porcini-mushroom-editorial-v2.png"
 coverAlt: "AI editorial image of two brown porcini with pale pore surfaces and thick reticulate stems on a moist woodland floor"
@@ -195,6 +195,18 @@ Reject packages with moisture intrusion, insects, abnormal odor, damaged seals, 
 This page cannot confirm that a wild mushroom is edible. If illness follows consumption, contact local emergency services or a poison center promptly. Preserve uncooked pieces, trimmings, photographs, packaging, and meal timing. Do not wait for a webpage comparison.
 
 The cover is an original AI editorial image, not a field observation or voucher. This draft received editorial review only; no named mycologist or clinician reviewed it.
+
+## Quantify the pore layer instead of relying on a white-to-olive impression
+
+Section one mature permitted specimen through the cap and photograph the tube layer perpendicular to the cut. Measure tube depth at the disc, midpoint, and margin, then record pore density within a fixed square at those same zones. Repeat on a younger specimen from the same site. The sequence distinguishes normal maturation from damage: pores can move from pale toward yellow or olive while tubes lengthen, but bruising, mold, and insect galleries create local changes that should not be folded into the developmental description.
+
+Keep every measurement tied to cap width and specimen number. A thick tube layer on a large old bolete is not directly comparable with a thin layer on a newly expanded cap. Photograph any blueing at fixed intervals rather than writing “does not stain” after one hurried glance; weak or delayed reactions can be missed, while dirty fingers can create misleading dark patches.
+
+## Build a host-linked plot rather than naming the nearest tree
+
+Map each fruit body within a measured plot and record the distance to trunks, canopy projection, roots exposed at the surface, litter type, soil moisture, slope, and competing ectomycorrhizal hosts. Porcini concepts occur with different trees across regions, and the nearest visible trunk may not be the relevant partner. Where several potential hosts overlap, report the habitat as mixed rather than assigning a relationship by proximity.
+
+Revisit the same plot after comparable rainfall and retain fixed camera positions. A repeated association can strengthen an ecological record but does not prove an individual mycorrhizal connection without root-level evidence. This boundary matters when comparing regional *Boletus edulis* complex members whose macroscopic forms overlap.
 
 ## References
 
