@@ -110,6 +110,8 @@ Phoenix oyster is a practical crop when spawn identity and strain instructions a
 
 Phoenix oyster refers here to authenticated *Pleurotus pulmonarius*, a warm-season member of the oyster group. The broader [oyster species guide](/mushrooms/oyster-mushroom-guide/) treats *P. ostreatus*, while the [oyster hub](/hubs/oyster-mushroom-guide/) routes among species, cultivation, recipes, and lookalike safety. Pale color and summer fruiting can suggest a direction, but neither proves the species. Preserve the culture-label name for cultivated material and the region, substrate, photographs, and voucher for a lawful wild collection.
 
+Do not transfer this warm-season shelf-cluster intent to the [elm oyster mushroom](/mushrooms/elm-oyster-mushroom-guide/), a *Hypsizygus* species with a more substantial stem and frequent wound or cavity attachment on broadleaf trees.
+
 ## Read attachment before cap color
 
 Start where the cluster meets wood. Phoenix oysters usually attach laterally or through short eccentric stems, and pale gills descend those attachments. Photograph the intact cluster, its side profile, the lower gill surface, and several ages. Young caps are compact with inrolled margins; mature caps expand into fans and may flatten. Heat, light, humidity, crowding, and age alter color and stem length, so a detached cap removes critical context.

@@ -6,7 +6,7 @@ keywords: ["jelly tooth fungus", "Pseudohydnum gelatinosum", "jelly tooth fungus
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-09-16
-updatedDate: 2026-11-13
+updatedDate: 2026-12-06
 revisionSummary: "Added a lobe-to-attachment continuity map, matched freeze-thaw controls, and a fresh-versus-dried microscopy sampling plan for gelatinous tissue."
 draft: false
 featured: false
@@ -244,6 +244,18 @@ Do not freeze a food sample or claim that laboratory tolerance follows from one 
 Before drying, remove tiny labelled samples from the cap surface, tooth tips, tooth bases, and attachment. Photograph the sampling points. Examine a fresh mount when possible, then compare a dried-and-rehydrated mount using the same reagent, calibration, and measurement rules. Gelatinous tissue can collapse or swell, so the preparation state belongs beside every dimension.
 
 Count spores and basidia from defined locations instead of pooling scrapings from the container. Retain unsampled voucher material with the field number. This design allows a reviewer to ask whether an apparent size difference reflects anatomy, maturity, reagent, or preparation rather than assuming that every measurement is directly comparable.
+
+## Quantify the toothed underside before texture collapses
+
+Choose three undamaged underside zones at the outer lobe, middle, and near the attachment. With the camera perpendicular to the surface, count teeth inside a 10 × 10 millimeter frame and measure ten tooth lengths per zone. Repeat after a fixed two-hour indoor interval only if a voucher has already been collected lawfully. Record temperature, airflow, and mass loss, because gelatinous tissue can shrink rapidly.
+
+The gradient matters more than one maximum. A naturally exposed outer zone may carry longer, more separated teeth while compressed folds hide shorter ones. Frost, rain, and handling can flatten the surface. These measurements distinguish an actual fertile tooth field from torn gelatinous edges or debris without claiming that density alone resolves every *Pseudohydnum* concept.
+
+## Verify conifer wood with more than nearby needles
+
+Advanced decay can remove bark and obscure the host. Photograph end grain, remaining bark, resin pockets, branching pattern, and the connection between the fruit body and wood. Keep a wide frame showing surrounding trees, but do not treat fallen pine needles as proof: wind and mixed canopies move litter across hardwood logs.
+
+Where a voucher project permits a wood sliver, retain it separately and use a regional wood key or qualified recorder. “Well-rotted conifer, provisionally identified” is stronger than a confident pine name based on color. The [habitat-identification workflow](/identification/mushroom-habitat-identification/) provides a consistent record for decay stage, moisture, canopy, and substrate continuity.
 
 ## References
 

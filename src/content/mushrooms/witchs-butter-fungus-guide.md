@@ -144,7 +144,7 @@ The shared gelatinous texture is an adaptation and field clue, not evidence that
 
 ## Distinguish it from jelly tooth fungi
 
-Jelly tooth fungi carry distinct downward teeth on a translucent fruit body, often on conifer wood. Witch’s butter has folded lobes without a toothed underside. This comparison shows why a close underside photograph matters even in soft gelatinous fungi: a translucent top view can conceal an entire field of projections.
+The [jelly tooth fungus guide](/mushrooms/jelly-tooth-mushroom-guide/) documents distinct downward teeth on a translucent fruit body, often on conifer wood. Witch’s butter has folded lobes without a toothed underside. This comparison shows why a close underside photograph matters even in soft gelatinous fungi: a translucent top view can conceal an entire field of projections.
 
 Check for teeth before handling; backlighting can make small projections clearer.
 

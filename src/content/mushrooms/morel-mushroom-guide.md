@@ -113,6 +113,8 @@ Do not reduce the comparison to “hollow equals safe.” A lengthwise section i
 
 The site’s dedicated [false morel vs. morel comparison](/identification/false-morel-vs-morel/) explains the visual boundaries in more detail. Use it to formulate questions, not to overrule a contradiction in a real specimen. If the cap looks folded rather than pitted, if the cap hangs freely, if the cut surface is not plainly hollow, or if the habitat record is missing, keep the collection separate and seek local expertise.
 
+For a species-focused record of folded reddish *Gyromitra*, use the [false morel mushroom guide](/mushrooms/false-morel-mushroom-guide/). It maps cap lobes, complete sections, regional taxonomy, and exposure response without offering preparation advice.
+
 ## Keep food context conservative
 
 True morels have a long culinary reputation, but that reputation belongs to correctly identified, properly handled material; it does not transfer to a mushroom merely because it resembles a morel online. The FDA’s 2023 investigation of illnesses associated with morels describes gastrointestinal illness after raw or lightly cooked morels in a restaurant setting. The investigation does not justify a universal rule about every morel meal, but it is a practical reminder that identity, portion, preparation, storage, and individual tolerance all matter.

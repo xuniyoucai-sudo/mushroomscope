@@ -5,7 +5,7 @@ keywords: ["Hericium erinaceus","lion's mane","mushroom identification","mushroo
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-07-31
-updatedDate: 2026-11-20
+updatedDate: 2026-12-06
 revisionSummary: "Added a tooth-length transect, attachment-volume record, and host-cavity moisture comparison to distinguish compact Hericium development from lookalikes."
 draft: false
 featured: false
@@ -202,6 +202,18 @@ Long sparse branches with poorly developed teeth often align with inadequate fre
 For food use, freshness, complete cooking, storage time, and individual tolerance are the relevant decisions. For extracts or supplements, identity testing, fruit-body versus mycelium content, extraction method, dose, contaminants, and study population become separate evidence fields. Research on isolated erinacines, hericenones, cells, or animals cannot be presented as proof that a culinary serving prevents or treats neurological disease.
 
 Readers looking specifically at human evidence should use the [lion’s mane benefits review](/health/lion-s-mane-benefits-evidence/) rather than treating this species page as a clinical recommendation. The pages have distinct jobs: this one documents biology, identification, ecology, cultivation, and food handling; the health review evaluates the limits of intervention evidence.
+
+## Use a tooth-growth series to separate age from damage
+
+A single photograph cannot show whether short teeth belong to a young fruit body, a dry one, or a different taxon. Mark three non-contact points across the same cluster and photograph them from a fixed tripod position every 24 hours while conditions remain suitable. Measure ten unobstructed teeth in each zone, record rainfall and temperature, and keep exposure and white balance fixed. The resulting distribution is more useful than reporting only the longest tooth.
+
+Add an untouched neighboring cluster as a control where possible. Browning that begins at exposed tips during a dry interval differs from a stain that follows compression or from generalized decay near the attachment. This temporal record strengthens the species account without pretending that growth rate alone identifies *Hericium erinaceus*.
+
+## Map cavity moisture without diagnosing the tree
+
+For fruit bodies emerging from a wound or hollow, divide the attachment area into upper rim, inner cavity, and lower runoff zone. Record surface moisture with the same method, note recent rain, and photograph water tracks, exposed wood, and fruit-body density. Repeat after a dry interval. This shows how a cavity buffers moisture and helps explain repeated fruiting at one point.
+
+The map does not measure remaining structural wood. A Lion's Mane record and a tree-risk assessment answer different questions; a qualified local arborist should evaluate a tree that could strike people or property. Removing the fruit body neither removes internal decay nor supplies evidence for a failure date.
 
 ## Frequently asked questions
 

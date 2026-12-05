@@ -88,6 +88,8 @@ This is a species account, not a remote identification or medical consultation. 
 
 For the thick-stemmed cultivated form sold as king trumpet, use the separate [king oyster mushroom guide](/mushrooms/king-oyster-mushroom-guide/); it explains why that crop phenotype and its host-linked species complex should not be folded into this *P. ostreatus* account.
 
+The [elm oyster guide](/mushrooms/elm-oyster-mushroom-guide/) covers *Hypsizygus ulmarius*: typically fewer robust caps, a distinct central to eccentric stem, and gills that do not run as far down the attachment. That is a separate genus and tree-wound intent, not another color form of *P. ostreatus*.
+
 A high-confidence record starts with provenance. For a cultivated mushroom, note the producer, strain or culture name if available, substrate, harvest date, and storage history. For a wild observation, record precise habitat without publicly exposing a sensitive population, photograph the attachment and underside, note nearby trees, and make a spore print when appropriate. The [habitat identification guide](/identification/mushroom-habitat-identification/) shows how to record wood and host evidence without guessing from the nearest tree. Do not taste an unidentified mushroom.
 
 ## Read decurrent gills, attachment, and wood together

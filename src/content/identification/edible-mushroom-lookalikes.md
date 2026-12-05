@@ -71,6 +71,8 @@ A true morel hypothesis should be tested with a full longitudinal section. Cap a
 
 Toxicity within false-morel groups is not resolved by a history of local consumption or by parboiling advice found online. Chemistry can vary by species, specimen, preparation, and region, and cooking fumes can matter for some toxins. Do not use this guide to authorize eating a morel-like collection. Preserve an intact specimen and cross-section for a local expert who knows the regional taxa.
 
+The [false morel species guide](/mushrooms/false-morel-mushroom-guide/) provides a dedicated *Gyromitra esculenta* evidence record and poison-response boundary; it does not turn an image match into a food decision.
+
 ## Agaricus versus Amanita and other pale gilled fungi
 
 Market buttons can make a white, gilled wild mushroom feel familiar, but the genus *Agaricus* contains both edible and problematic species, and pale mushrooms occur in dangerous groups. Mature *Agaricus* gills generally progress toward chocolate brown and its spore deposit is brown. An *Amanita* can retain white gills and a pale spore deposit, with universal-veil evidence at the stem base. Cutting the stem above ground can remove the most important distinction.
