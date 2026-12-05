@@ -6,7 +6,7 @@ keywords: ["scarlet waxcap", "Hygrocybe coccinea", "scarlet waxcap identificatio
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-10-14
-updatedDate: 2026-11-04
+updatedDate: 2026-12-05
 coverImage: "../../assets/species/scarlet-waxcap-editorial-v2.png"
 coverAlt: "Original AI editorial image of scarlet waxcaps in mossy grassland, including smooth red caps and one view of thick orange-red gills"
 imageCredit: "Original MushroomScope AI editorial image"
@@ -179,6 +179,18 @@ Photograph one young, one expanding, and one mature cap from the same population
 Pair those measurements with gill thickness, spacing, cap profile, stem texture, and the timed bruise series. This developmental matrix adds more value than another red-cap description and leaves a later reviewer enough evidence to revisit the name when regional waxcap taxonomy changes.
 
 For a smaller yellow grassland species, the [butter waxcap guide](/mushrooms/butter-waxcap-mushroom-guide/) shows how cap hydration, thick gill spacing, measured stature, and low-nutrient turf context separate evidence from a color match.
+
+## Map red pigment separately from green or black change
+
+Photograph the cap center, middle zone, margin, upper stem, and gills under the same diffuse light with a neutral color target. Repeat after a fixed drying interval. Scarlet waxcap should be documented through its own red-to-orange tissue distribution rather than by the generic label “bright waxcap.” Record whether color loss follows drying, age, or abrasion and whether the gills remain yellow to orange.
+
+The [parrot waxcap guide](/mushrooms/parrot-waxcap-mushroom-guide/) follows a different developmental signal: fresh green or olive slime often weathers toward yellow. The [blackening waxcap guide](/mushrooms/blackening-waxcap-guide/) follows progressive gray-to-soot discoloration. A timed, zone-by-zone series prevents a green cap, a red cap with a dark bruise, and a truly blackening cone from being grouped solely because all are colorful grassland fungi.
+
+## Use gill thickness as a controlled comparison
+
+Take a perpendicular underside photograph and measure gill thickness and the gap between adjacent full-length gills at a fixed radius. Scarlet waxcap has waxy blades, but their attachment and spacing must be observed rather than inferred from cap color. Keep the underside linked to the complete stem and base.
+
+For a pale comparison, the [ivory waxcap guide](/mushrooms/ivory-waxcap-mushroom-guide/) documents broad, distant gills that commonly run conspicuously down the stem. If a supposed scarlet specimen is bleached, weathered, or overexposed, the attachment geometry and the remaining pigment distribution are more reliable than digitally restored saturation.
 
 ## References
 

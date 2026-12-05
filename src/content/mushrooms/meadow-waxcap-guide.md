@@ -6,7 +6,7 @@ keywords: ["meadow waxcap", "Cuphophyllus pratensis", "meadow waxcap identificat
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-11-02
-updatedDate: 2026-11-02
+updatedDate: 2026-12-05
 draft: false
 featured: false
 coverImage: "../../assets/species/meadow-waxcap-editorial.png"
@@ -159,6 +159,18 @@ For a pointed yellow-to-red waxcap that develops pervasive gray-black tissue cha
 Compare the robust buff-apricot build here with the [butter waxcap guide](/mushrooms/butter-waxcap-mushroom-guide/), which documents a much smaller bright-yellow waxcap through measured scale, gill spacing, hydration, and grassland history.
 
 For a paper-thin lemon-yellow lawn mushroom that expands and fades within hours, compare the [yellow fieldcap guide](/mushrooms/yellow-fieldcap-mushroom-guide/). Its free pale-to-cinnamon gills and rusty-brown spores separate that rapid *Bolbitius* development from the thicker waxy gills and pale deposit expected here.
+
+## Quantify the robust Cuphophyllus build
+
+Meadow waxcap is often described as robust, but that word should be made measurable. In a single patch, record cap width, stem length, stem width at the midpoint, and cap-flesh thickness for at least five mature fruit bodies. Photograph each specimen from the side and underside before measuring. Report the range and median rather than selecting the largest example.
+
+Compare those proportions with the smaller pale fruit bodies in the [ivory waxcap guide](/mushrooms/ivory-waxcap-mushroom-guide/). Both can have thick, broadly spaced, decurrent gills, so color alone is not enough. A patch dominated by ivory caps and slender stems should not be forced into meadow waxcap merely because one specimen has picked up a warm buff cast from age, soil, or warm camera white balance.
+
+## Separate pigment from hydration and exposure
+
+Divide the cap into disc, middle zone, and margin, then photograph those zones with a neutral color reference in diffuse light. Repeat after a fixed drying interval. Meadow waxcap commonly retains apricot, tawny, ochre, or buff tissue rather than moving through the green-to-yellow sequence described for [parrot waxcap](/mushrooms/parrot-waxcap-mushroom-guide/). It is also usually drier and less glutinous.
+
+Record recent rain and natural surface reflection before touching the cap. A water-coated buff cap and an intrinsically gelatinous green cap can both look glossy in a phone photograph. Controlled hydration notes preserve a genuine biological distinction instead of turning every wet grassland mushroom into the same visual template.
 
 ## References
 

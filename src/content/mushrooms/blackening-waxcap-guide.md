@@ -6,7 +6,7 @@ keywords: ["blackening waxcap", "Hygrocybe conica", "witch's hat mushroom", "bla
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-11-04
-updatedDate: 2026-11-21
+updatedDate: 2026-12-05
 draft: false
 featured: false
 coverImage: "../../assets/species/blackening-waxcap-editorial.png"
@@ -182,6 +182,18 @@ Use the same exposure and neutral reference in every frame. A phone's automatic 
 Waxcap habitat is more than “grass.” Record turf height, moss cover, bare soil, slope, aspect, drainage, shade, livestock or mowing regime, fertilizer history if known, and visible soil disturbance within a fixed plot. Photograph neighboring waxcaps and grassland fungi without assuming they share one mycelium. Revisit after mowing and after rain to separate persistent habitat structure from a single flush.
 
 This ecological ledger helps reviewers interpret a record and can support conservation monitoring, but one blackening waxcap does not by itself prove an ancient or unimproved grassland. Avoid trampling a colony to obtain every angle. Where a site is sensitive, limit collection, obscure public coordinates appropriately, and coordinate voucher work with the relevant land manager or recording group.
+
+## Build a tissue-specific blackening matrix
+
+Instead of reporting that a mushroom “turned black,” mark separate test points on the cap margin, cap disc, gill edge, upper stem, and lower stem. Photograph at zero, five, fifteen, thirty, and sixty minutes beside an untouched control. Record the first gray change, its direction of spread, and whether the final tissue becomes soot black or merely water-darkened.
+
+This matrix distinguishes a biological reaction from mud, shadow, decay, or camera exposure. The [parrot waxcap guide](/mushrooms/parrot-waxcap-mushroom-guide/) documents green pigment that can fade toward yellow without the same progressive black transformation. Never classify a naturally dark green wet cap as blackening unless the timed tissue sequence supports it.
+
+## Control pale and red waxcap comparisons
+
+Blackening waxcaps may begin yellow, orange, or red, so the starting color does not settle the name. Compare matched-age specimens and keep handling pressure constant. The [scarlet waxcap guide](/mushrooms/scarlet-waxcap-mushroom-guide/) covers saturated red material without the defining whole-tissue darkening trajectory; the distinction is a process, not a paint swatch.
+
+Very pale or weathered material also deserves a complete base and gill record. The [ivory waxcap guide](/mushrooms/ivory-waxcap-mushroom-guide/) follows broad decurrent pale gills in a non-blackening *Cuphophyllus* concept. If age or frost has already darkened a collection before observation, preserve uncertainty rather than reconstructing an unseen reaction.
 
 ## References
 
