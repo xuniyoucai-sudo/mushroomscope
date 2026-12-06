@@ -15,8 +15,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     env:
-      CANDIDATE_SHA: 2f501314fbdf43884e38ae2ce524ac8139e81201
-      BASELINE_SHA: c86b9f9f9fdc3c59e3dfdef1773076b91c109c5e
+      CANDIDATE_SHA: 23e5ff3a9ed74a9e0dc96bfb84383cc442862093
+      BASELINE_SHA: 2f501314fbdf43884e38ae2ce524ac8139e81201
     steps:
       - uses: actions/checkout@v4
         with:
@@ -38,7 +38,8 @@ jobs:
           evidence="$RUNNER_TEMP/ms-evidence"
           test "$(git rev-parse HEAD)" = "$CANDIDATE_SHA"
           test "$(git show -s --format=%P HEAD)" = "$BASELINE_SHA"
-          test "$(git diff --name-only HEAD^ HEAD)" = src/content/mushrooms/enoki-mushroom-guide.md
+          test "$(git diff --name-only HEAD^ HEAD)" = "$(printf '%s\n' src/assets/species/enoki-chris73-commons.jpg src/content/mushrooms/enoki-mushroom-guide.md)"
+          sha256sum -c <<< "f565c9fd54ecf18c6d8a90c8de00de60e77c798bafbf01bd20e4d2ccaff032a3  src/assets/species/enoki-chris73-commons.jpg"
           test "$(node -v)" = v22.13.0
           test "$(pnpm -v)" = 11.9.0
           git show --no-patch --format='%H %P' HEAD > "$evidence/source.txt"
@@ -96,15 +97,84 @@ jobs:
               assert marker in html, marker
           assert "A safe cultivation workflow" not in html
           assert f'href="{soup}"' in html and (dist/soup.strip("/")/"index.html").is_file()
-          assert re.search(r'/\_astro/[^"]*enoki-mushroom[^"]*\.webp',html)
+          assert re.search(r'/\_astro/[^"]*enoki-chris73-commons[^"]*\.webp',html)
           for source in (soup, "/growing/mushroom-growing-temperature/", "/mushrooms/velvet-shank-mushroom-guide/"):
               assert f'href="{path}"'.encode() in live(source), source
+          for marker in ["Two clusters of cultivated enoki", "Retail cultivated enoki", "Chris 73 / Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:EnokitakeJapaneseMushroom.jpg", "https://creativecommons.org/licenses/by-sa/3.0/", "resized WebP versions"]:
+              assert marker in html, marker
+          variants = re.findall(r'(/_astro/enoki-chris73-commons[^"\s,<>]*\.webp)', html)
+          assert variants and all((dist / v.lstrip("/")).stat().st_size > 0 for v in set(variants))
+          print(f"{len(set(variants))} linked WebP cover files present")
           assert not (dist/"tools/mushroom-nutrition-preview").exists()
           print("303 self-canonical indexable pages, unchanged title; three live inbound links; sources, safety and recipe link verified.")
           PYTHON
+      - name: Inspect Enoki cover in desktop and mobile Chrome
+        shell: bash
+        run: |
+          set -euo pipefail
+          evidence="$RUNNER_TEMP/ms-evidence"
+          python3 -m http.server 38736 --bind 127.0.0.1 --directory dist >/dev/null 2>&1 &
+          server=$!
+          profile=$(mktemp -d)
+          google-chrome --headless --no-sandbox --disable-gpu --remote-debugging-port=0 --user-data-dir="$profile" about:blank >/dev/null 2>&1 &
+          chrome=$!
+          trap 'kill "$server" "$chrome" 2>/dev/null || true' EXIT
+          for n in {1..30}; do test -s "$profile/DevToolsActivePort" && curl -fsS http://127.0.0.1:38736/mushrooms/enoki-mushroom-guide/ -o /dev/null && break; sleep 1; done
+          export DEBUG_PORT=$(head -1 "$profile/DevToolsActivePort") EVIDENCE="$evidence"
+          node --input-type=module <<'JS' | tee "$evidence/layout.log"
+          import assert from 'node:assert/strict';
+          import {writeFile} from 'node:fs/promises';
+          const [page] = await (await fetch('http://127.0.0.1:'+process.env.DEBUG_PORT+'/json/list')).json();
+          const socket = new WebSocket(page.webSocketDebuggerUrl);
+          await new Promise(resolve=>socket.addEventListener('open',resolve,{once:true}));
+          const pending=new Map(); let id=0;
+          socket.addEventListener('message', ({data})=>{
+            const event=JSON.parse(data);
+            if(pending.has(event.id)){pending.get(event.id)(event);pending.delete(event.id);}
+          });
+          async function send(method,params={}){
+            const request=++id;
+            const response=new Promise(resolve=>pending.set(request,resolve));
+            socket.send(JSON.stringify({id:request,method,params}));
+            const msg=await response;
+            if(msg.error) throw Error(JSON.stringify(msg.error));
+            return msg.result;
+          }
+          await send('Page.enable');
+          for(const width of [390,1440,1920]){
+            await send('Emulation.setDeviceMetricsOverride',{width,height:1200,mobile:width<500,deviceScaleFactor:1});
+            const loaded=new Promise(resolve=>{
+              function listener({data}){
+                if(JSON.parse(data).method==='Page.loadEventFired'){socket.removeEventListener('message',listener);resolve();}
+              }
+              socket.addEventListener('message',listener);
+            });
+            await send('Page.navigate',{url:'http://127.0.0.1:38736/mushrooms/enoki-mushroom-guide/'});
+            await loaded;
+            const {result}=await send('Runtime.evaluate',{returnByValue:true,awaitPromise:true,expression:`(async ()=>{
+              const img=document.querySelector('figure img[alt^="Two clusters of cultivated enoki"]');
+              await img.decode();
+              const box=img.getBoundingClientRect(),css=getComputedStyle(img);
+              const caption=img.closest('figure').querySelector('figcaption').textContent;
+              return {viewport:innerWidth,scrollWidth:document.documentElement.scrollWidth,
+                rendered:[box.width,box.height],source:[img.naturalWidth,img.naturalHeight],url:img.currentSrc,
+                crop:css.objectFit,caption,complete:img.complete};
+            })()`});
+            const data=result.value;
+            console.log(JSON.stringify(data));
+            assert.equal(data.viewport,width);
+            assert(data.scrollWidth<=width && data.rendered[0]>0 && data.complete && data.source[0]>0);
+            assert(Math.abs(data.rendered[0]/data.rendered[1]-1.5)<0.02);
+            assert.match(data.caption,/Chris 73.*Retail cultivated enoki/);
+            assert.match(data.url,/enoki-chris73-commons.*webp/);
+            const shot=await send('Page.captureScreenshot',{format:'jpeg',quality:80});
+            await writeFile(process.env.EVIDENCE+'/layout-'+width+'.jpg',Buffer.from(shot.data,'base64'));
+          }
+          socket.close();
+          JS
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: enoki-fixed-candidate-evidence
+          name: enoki-commons-image-evidence
           path: ${{ runner.temp }}/ms-evidence
           retention-days: 7
