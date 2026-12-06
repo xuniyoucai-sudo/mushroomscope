@@ -15,7 +15,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     env:
-      CANDIDATE_SHA: e8888a9bc44e0a6f23b5ddb856f43e3d1905916d
+      CANDIDATE_SHA: 82d58251a21ecc2124ccc72f1a6c74d2cc653417
       BASELINE_SHA: c86b9f9f9fdc3c59e3dfdef1773076b91c109c5e
     steps:
       - uses: actions/checkout@v4
@@ -152,6 +152,7 @@ jobs:
             assert.match(data.negative,/valid amount/);
             assert.match(data.empty,/valid amount/);
             assert.match(data.zero,/UNKNOWN.*0 g.*0 g/);
+            assert.equal(await evaluate("document.querySelectorAll('main').length"),1);
             assert(data.labels && data.described && data.live==='polite' && data.robots.includes('noindex'),JSON.stringify(data));
             console.log(JSON.stringify(data));
           }
