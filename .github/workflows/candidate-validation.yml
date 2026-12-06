@@ -15,7 +15,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     env:
-      CANDIDATE_SHA: b0115d4164391990d2009670215fea06a08d9392
+      CANDIDATE_SHA: e93617188a6fc6759cb4fd12dd1f86d28027dcd4
       BASELINE_SHA: c86b9f9f9fdc3c59e3dfdef1773076b91c109c5e
     steps:
       - uses: actions/checkout@v4
@@ -137,9 +137,9 @@ jobs:
               const described=amount.getAttribute('aria-describedby').split(' ').every(id=>document.getElementById(id));
               const labels=[food,unit,amount].every(control=>control.labels.length>0);
               return {width:innerWidth, scroll:document.documentElement.scrollWidth, initial,initialSource,portobello,portSource,cooked,cookedSource,portion,high,negative,empty,zero,
-                described,labels,live:output.getAttribute('aria-live'),robots:document.querySelector('meta[name="robots"]').content};
+                client:document.documentElement.clientWidth,wide:[...document.querySelectorAll('body *')].filter(e=>e.getBoundingClientRect().right>document.documentElement.clientWidth+1).slice(0,10).map(e=>[e.tagName,e.id,e.getBoundingClientRect().right]),described,labels,live:output.getAttribute('aria-live'),robots:document.querySelector('meta[name="robots"]').content};
             })()`);
-            assert.equal(data.width,width);
+            assert.equal(data.width,width,JSON.stringify(data));
             assert(data.scroll<=width,JSON.stringify(data));
             assert.match(data.initial,/22 kcal.*1 g.*3.09 g/);
             assert.match(data.initialSource,/169251/);
