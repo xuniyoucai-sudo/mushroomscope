@@ -64,27 +64,83 @@ const range = (endOffset, length = 28) => {
 
 async function getGsc(headers) {
   const endpoint = `https://www.googleapis.com/webmasters/v3/sites/${encodeURIComponent(gscProperty)}/searchAnalytics/query`;
-  const query = async (period) => fetchJson(endpoint, {
-      method: "POST",
-      headers: { ...headers, "content-type": "application/json" },
-      body: JSON.stringify({
-        ...period,
-        dimensions: ["query", "page"],
-        rowLimit: 250,
-        dataState: "all",
-      }),
-    });
-  const recentPeriod = range(3);
-  const previousPeriod = range(31);
+  const reports = {
+    site: [],
+    page: ["page"],
+    query: ["query"],
+    queryPage: ["query", "page"],
+    device: ["device"],
+    country: ["country"],
+    opportunity: ["query", "page", "country", "device"],
+  };
+  const query = async (period, dimensions, type) => {
+    const rowLimit = 25000;
+    const rows = [];
+    let responseAggregationType;
+    for (let startRow = 0; ; startRow += rowLimit) {
+      const result = await fetchJson(endpoint, {
+        method: "POST",
+        headers: { ...headers, "content-type": "application/json" },
+        body: JSON.stringify({
+          ...period, dimensions, type, rowLimit, startRow,
+          aggregationType: dimensions.includes("page") ? "byPage" : "byProperty",
+          dataState: "final",
+        }),
+      });
+      responseAggregationType = result.responseAggregationType;
+      const batch = result.rows ?? [];
+      rows.push(...batch);
+      if (batch.length < rowLimit) break;
+    }
+    return { rows, responseAggregationType, paginated: rows.length >= rowLimit };
+  };
+  const collect = async (period) => {
+    const results = Object.fromEntries(await Promise.all(
+      Object.entries(reports).map(async ([name, dimensions]) =>
+        [name, await query(period, dimensions, "web")]),
+    ));
+    const image = await query(period, ["page"], "image");
+    return {
+      period, ...results, image, rows: results.queryPage.rows,
+      integrity: {
+        emptySite: results.site.rows.length === 0,
+        paginatedReports: Object.keys(results).filter((key) => results[key].paginated),
+        queryCoverageIsPartial: true,
+      },
+    };
+  };
+  const days = Number(process.env.SEO_WINDOW_DAYS || 28);
+  if (![7, 28, 90].includes(days)) throw new Error("SEO_WINDOW_DAYS must be 7, 28, or 90");
+  const recentPeriod = range(3, days);
+  const previousPeriod = range(3 + days, days);
   const [recent, previous] = await Promise.all([
-    query(recentPeriod),
-    query(previousPeriod),
+    collect(recentPeriod),
+    collect(previousPeriod),
   ]);
+  const priorRows = new Map(previous.opportunity.rows.map((row) => [JSON.stringify(row.keys), row]));
+  const opportunities = recent.opportunity.rows.flatMap((row) => {
+    const [query, url, country, device] = row.keys;
+    const before = priorRows.get(JSON.stringify(row.keys));
+    const flags = [];
+    if (row.impressions >= 30 && row.clicks === 0) flags.push("zero-click");
+    if (row.impressions >= 30 && row.position <= 10 && row.ctr < 0.02) flags.push("low-ctr");
+    if (row.impressions >= 20 && row.position >= 4 && row.position <= 20) flags.push(row.position <= 10 ? "rank-4-10" : "rank-11-20");
+    if (before?.impressions >= 20 && row.impressions >= 20 &&
+        row.position >= before.position + 3 && row.clicks < before.clicks) flags.push("decline");
+    if (!flags.length) return [];
+    return [{
+      url, query, country, device, impressions: row.impressions, clicks: row.clicks,
+      ctr: row.ctr, position: row.position, previous: before ?? null, flags,
+      suggestion: "Review the search result and match the existing page to this query before editing.",
+      risk: "low for investigation; editorial changes require review",
+    }];
+  }).sort((a, b) => b.impressions - a.impressions);
   return {
     status: "connected",
     property: gscProperty,
-    recent: { period: recentPeriod, rows: recent.rows || [] },
-    previous: { period: previousPeriod, rows: previous.rows || [] },
+    recent,
+    previous,
+    opportunities,
   };
 }
 

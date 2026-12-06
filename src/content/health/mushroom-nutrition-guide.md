@@ -5,8 +5,8 @@ keywords: ["mushroom nutrition: calories, protein, fiber, and vitamins", "mushro
 category: health
 author: "MushroomScope Editorial Team"
 publishDate: 2026-07-31
-updatedDate: 2026-11-26
-revisionSummary: "Added a label-to-database reconciliation method and a meal-level fiber/protein comparison while preserving the food-versus-supplement evidence boundary."
+updatedDate: 2026-12-06
+revisionSummary: "Added a USDA white-mushroom reference serving and a per-100-gram comparison for readers checking fiber, protein and calories."
 draft: false
 featured: false
 relatedEntries: ["health/cooked-vs-raw-mushrooms", "health/mushrooms-vitamin-d", "health/mushroom-supplements-guide", "health/mushrooms-gut-health"]
@@ -18,8 +18,8 @@ coverAlt: "Assorted cultivated mushrooms arranged for a nutrition overview"
 imageCredit: "Original MushroomScope AI-generated editorial illustration"
 imageNote: "Original AI-generated editorial illustration; visual context only and not evidence of a medical benefit."
 sources:
-  - title: "USDA FoodData Central"
-    url: "https://fdc.nal.usda.gov/"
+  - title: "USDA FoodData Central — Mushrooms, white, raw (169251)"
+    url: "https://fdc.nal.usda.gov/food-details/169251/nutrients"
   - title: "FDA — Dietary Supplements"
     url: "https://www.fda.gov/food/dietary-supplements"
   - title: "NIH Office of Dietary Supplements — Vitamin D"
@@ -44,6 +44,15 @@ medicalDisclaimer: "Educational information only. This page does not diagnose, t
 ## Key takeaways
 
 **Direct answer:** Mushrooms contain both dietary fiber and protein, but an ordinary fresh serving is not usually interchangeable with a high-fiber staple or a concentrated protein food. Fresh mushrooms contain substantial water, so the useful comparison is the product's stated serving against the same form—raw with raw, cooked with cooked, or dried with dried. Check the label or a matching USDA FoodData Central entry rather than assigning one number to every mushroom.
+
+### Calories, fiber, and protein in white button mushrooms
+
+| Raw white mushrooms | Calories | Dietary fiber | Protein |
+| --- | ---: | ---: | ---: |
+| 100 g | 22 kcal | 1.0 g | 3.09 g |
+| 1 cup, pieces or slices (70 g) | about 15 kcal | 0.7 g | about 2.2 g |
+
+Source: [USDA FoodData Central, SR Legacy record 169251](https://fdc.nal.usda.gov/food-details/169251/nutrients). The cup row scales the 100 g values by 0.70 before rounding. The 70 g household measure applies to raw pieces or slices. For cooked mushrooms, weigh the cooked portion and use a matching cooked-food entry. Added oil, sauces, and other ingredients contribute their own nutrients.
 
 For readers comparing mushrooms with health claims, start with ordinary food use first. Pair this nutrition overview with [cooked vs. raw mushrooms](/health/cooked-vs-raw-mushrooms/), [mushrooms and gut health](/health/mushrooms-gut-health/), and [mushrooms and heart health](/health/mushrooms-heart-health/) before treating any single nutrient as a medical claim.
 
