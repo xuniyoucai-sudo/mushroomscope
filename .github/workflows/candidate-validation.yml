@@ -15,7 +15,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     env:
-      CANDIDATE_SHA: a92f53f85bf46393eb63ecf5c0064fa08557954f
+      CANDIDATE_SHA: 2f501314fbdf43884e38ae2ce524ac8139e81201
       BASELINE_SHA: c86b9f9f9fdc3c59e3dfdef1773076b91c109c5e
     steps:
       - uses: actions/checkout@v4
@@ -92,7 +92,7 @@ jobs:
           html = (dist/path.strip("/")/"index.html").read_text()
           old = live(path).decode()
           assert re.search(r"<title>.*?</title>",html).group() == re.search(r"<title>.*?</title>",old).group()
-          for marker in ["10.1007/s11557-018-1409-2", "id=2060913", "Compare cluster shape in authenticated enoki kits", "isolate and discard the block", "wash hands and utensils", "cook thoroughly", "deadly Galerina", "archive.cdc.gov", "prompt cooling"]:
+          for marker in ["10.1007/s11557-018-1409-2", "id=2060913", "Compare cluster shape in authenticated enoki kits", "isolate and discard the block", "wash hands and utensils", "cook thoroughly", "deadly Galerina", "archive.cdc.gov", "pressure-treated", "Wash your hands", "FDA handling and cleaning recommendations"]:
               assert marker in html, marker
           assert "A safe cultivation workflow" not in html
           assert f'href="{soup}"' in html and (dist/soup.strip("/")/"index.html").is_file()
