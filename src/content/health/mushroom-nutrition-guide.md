@@ -56,7 +56,11 @@ medicalDisclaimer: "Educational information only. This page does not diagnose, t
 | Portobello, 100 g | 22 kcal | 1.3 g | 2.11 g |
 | Portobello, 1 whole piece (84 g) | about 18 kcal | about 1.1 g | about 1.8 g |
 
-Sources: [USDA white mushroom record 169251](https://fdc.nal.usda.gov/food-details/169251/nutrients) and [USDA portobello reference data and household weights](https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg11.pdf#page=1018). Portion rows scale the 100 g values by portion weight before rounding. Weigh the actual piece for a more precise estimate. Cooked values are unavailable in this table. Use a matching cooked-food record, and count added oil or sauces separately. See the [portobello species guide](/mushrooms/portobello-mushroom-guide/) for how retail names relate to maturity.
+Sources: [USDA white mushroom record 169251](https://fdc.nal.usda.gov/food-details/169251/nutrients) and [USDA portobello reference data and household weights](https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg11.pdf#page=1018). Portion rows scale the 100 g values by portion weight before rounding. Weigh the actual piece for a more precise estimate. See the [portobello species guide](/mushrooms/portobello-mushroom-guide/) for how retail names relate to maturity.
+
+### Fiber and protein in boiled white mushrooms
+
+USDA SR28 record 11261 reports 2.2 g of fiber and 2.17 g of protein per 100 g of white mushrooms boiled, drained and prepared without salt. A 156 g cup of pieces supplies about 3.4 g of each. This is a separate cooked-food reference. Comparing a raw cup with a cooked cup also changes the serving weight. Use the record matching your preparation and count added oil or sauces separately. Cooked portobello values are unavailable in this comparison. [USDA nutrient data](https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg11.pdf#page=1040) and [USDA household measure](https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg11.pdf#page=1042).
 
 For readers comparing mushrooms with health claims, start with ordinary food use first. Pair this nutrition overview with [cooked vs. raw mushrooms](/health/cooked-vs-raw-mushrooms/), [mushrooms and gut health](/health/mushrooms-gut-health/), and [mushrooms and heart health](/health/mushrooms-heart-health/) before treating any single nutrient as a medical claim.
 

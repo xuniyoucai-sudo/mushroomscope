@@ -2,9 +2,10 @@
 
 import { createSign } from "node:crypto";
 import { execFileSync } from "node:child_process";
-import { mkdir, readFile, rename, writeFile } from "node:fs/promises";
+import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { paginateGsc } from "./gsc-pagination.mjs";
+import { aggregateGscRows, gscErrorCategory, reconcileGscArchive } from "./gsc-integrity.mjs";
 
 const keyFile = process.env.GOOGLE_SERVICE_ACCOUNT_FILE
   || "/Users/asuka/.config/suangeshui/google-service-account.json";
@@ -50,7 +51,9 @@ async function fetchJson(url, options = {}) {
   const body = await response.json().catch(() => ({}));
   if (!response.ok) {
     const message = body?.error?.message || body?.Message || `HTTP ${response.status}`;
-    throw new Error(message);
+    const error = new Error(message);
+    error.category = gscErrorCategory(response.status, JSON.stringify(body?.error ?? {}));
+    throw error;
   }
   return body;
 }
@@ -121,33 +124,27 @@ async function getGsc(headers) {
       const canonical = canonicalUrls.has(withoutFragment) ? withoutFragment : null;
       return { originalUrl, canonical, method: canonical ? "production-sitemap" : "unresolved" };
     });
+    const mapped = new Map(canonicalMapping.map(({ originalUrl, canonical }) => [originalUrl, canonical]));
+    const canonicalPages = aggregateGscRows(results.page.rows, ({ keys }) => mapped.get(keys[0]) ?? keys[0]);
     return {
       period, ...results, bySearchType, image: bySearchType.image.page, rows: results.queryPage.rows,
       canonicalMapping,
+      canonicalPages,
       integrity: {
         emptySite: results.site.rows.length === 0,
         paginatedReports: Object.keys(results).filter((key) => results[key].paginated),
         possibleTruncation: Object.keys(results).filter((key) => results[key].possibleTruncation),
         queryCoverageIsPartial: true,
         canonicalStatus,
+        unresolvedUrls: canonicalMapping.filter(({ canonical }) => !canonical).length,
       },
     };
   };
   let dailyArchive;
   if (process.env.SEO_DAILY_ARCHIVE_DIR) {
     const directory = join(process.env.SEO_DAILY_ARCHIVE_DIR, encodeURIComponent(gscProperty));
-    const period = range(3, 1);
-    const daily = await collect(period);
-    if (daily.integrity.emptySite) {
-      dailyArchive = { date: period.endDate, status: "missing-or-no-traffic" };
-    } else {
-      await mkdir(directory, { recursive: true });
-      const destination = join(directory, `${period.endDate}.json`);
-      const temporary = `${destination}.${process.pid}.tmp`;
-      await writeFile(temporary, JSON.stringify(daily), { mode: 0o600 });
-      await rename(temporary, destination);
-      dailyArchive = { date: period.endDate, status: "saved" };
-    }
+    const dates = Array.from({ length: 7 }, (_, index) => range(9 - index, 1).endDate);
+    dailyArchive = await reconcileGscArchive(directory, dates, collect);
   }
   const days = Number(process.env.SEO_WINDOW_DAYS || 28);
   if (![7, 28, 90].includes(days)) throw new Error("SEO_WINDOW_DAYS must be 7, 28, or 90");

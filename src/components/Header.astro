@@ -7,8 +7,8 @@ const currentPath = Astro.url.pathname;
 const isCurrent = (href: string) => href === '/' ? currentPath === '/' : currentPath.startsWith(href);
 ---
 <header class="border-b border-beige-300/70 bg-beige-50/95">
-  <div class="shell flex min-h-18 items-center justify-between gap-6">
-    <a href="/" class="flex items-center gap-3 text-xl font-bold no-underline" aria-label="MushroomScope home">
+  <div class="shell flex min-h-18 items-center justify-between gap-2 sm:gap-6">
+    <a href="/" class="flex items-center gap-2 text-lg font-bold no-underline sm:gap-3 sm:text-xl" aria-label="MushroomScope home">
       <span class="grid size-10 place-items-center rounded-full bg-forest-800 text-xl text-white" aria-hidden="true">◒</span>
       MushroomScope
     </a>
