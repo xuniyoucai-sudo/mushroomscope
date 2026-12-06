@@ -5,8 +5,8 @@ keywords: ["Flammulina filiformis","enoki","mushroom identification","mushroom g
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-07-31
-updatedDate: 2026-10-18
-revisionSummary: "Added a package-to-pan cold-chain audit, cluster-level spoilage rules, farm-condition interpretation, and a controlled cooking-yield comparison."
+updatedDate: 2026-12-06
+revisionSummary: "Linked the primary species delimitation study and clarified how to compare authenticated enoki kit batches and made substrate and handling boundaries explicit."
 draft: false
 featured: false
 coverImage: "../../assets/species/enoki-mushroom.jpg"
@@ -16,7 +16,9 @@ imageNote: "Visual context only; not evidence for identifying a wild specimen."
 relatedEntries: ["growing/mushroom-fruiting-conditions", "growing/mushroom-contamination-guide", "health/mushroom-nutrition-guide", "recipes/shiitake-noodle-stir-fry"]
 sources:
   - title: "NCBI Taxonomy Browser"
-    url: "https://www.ncbi.nlm.nih.gov/taxonomy"
+    url: "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=2060913"
+  - title: "Wang et al. — Flammulina phylogeny and species delimitation"
+    url: "https://doi.org/10.1007/s11557-018-1409-2"
   - title: "USDA FoodData Central"
     url: "https://fdc.nal.usda.gov/"
   - title: "Penn State Extension — Mushroom Food Safety"
@@ -121,7 +123,7 @@ The comparison list is not exhaustive. Geographic checklists and local keys matt
 | Genus | *Flammulina* |
 | Species | *Flammulina filiformis* |
 
-Taxonomy is a working scientific framework, not a permanent label. DNA studies can reveal that an old name covered several lineages or that market material was identified under a name used in a broad historical sense. Database records should therefore preserve the scientific name used by a cited paper and its date, rather than silently updating a study organism to a newer name.
+In a study of 81 collections from East Asia, Europe and North America, [Wang and colleagues](https://doi.org/10.1007/s11557-018-1409-2) combined multiple genetic markers with other evidence to distinguish East Asian *F. filiformis* from European *F. velutipes*. The cultivated East Asian strains examined included material previously labelled *F. velutipes*. When reading an older growing paper, record the name as published and look for the strain, accession or provenance before applying its findings to enoki. The study's reclassification of examined strains does not identify an untested commercial culture or wild collection.
 
 ### Market enoki and wild velvet shank are not visual equivalents
 
@@ -143,16 +145,11 @@ Responsible observation means requesting permission, following collection limits
 
 Home production is possible with a verified kit, but reproducing uniform commercial clusters is demanding. Sterile substrate preparation, bottle geometry, cooling, humidity, light restriction, and carbon-dioxide control all influence form. Do not seal an improvised container without filtered gas exchange. Harvest cleanly and cool the crop promptly. If green, black, pink, or foul-smelling contamination appears, isolate and discard the block according to supplier advice.
 
-### A safe cultivation workflow
+### Compare cluster shape in authenticated enoki kits
 
-1. **Choose verified material.** Buy spawn or a fruiting block from a specialist supplier that identifies the culture and provides strain-specific parameters.
-2. **Match the substrate.** Use sterilized sawdust-based mixtures or hardwood and buried wood in nature only through a proven recipe. Moisture and heat treatment must suit the method.
-3. **Separate clean and dirty work.** Clean tools and surfaces, wash hands, label every batch, and keep finished fruiting areas away from substrate preparation waste.
-4. **Monitor colonization.** Healthy appearance depends on the species and culture. Do not assume every white growth is the intended fungus; odor and unexpected pigments are warning signs.
-5. **Initiate fruiting deliberately.** Temperature, humidity, light, oxygen, and carbon dioxide interact. Follow the culture supplier rather than copying one universal number.
-6. **Harvest and cool promptly.** Use clean tools, avoid saturating fruit bodies, refrigerate culinary crops, and document yield and abnormalities.
+Use the same strain and kit format when comparing batches. At the same harvest stage, record cluster height, typical cap width and the spread of stem lengths across the cluster. Log container or sleeve type and the light and air-exchange settings recommended by the supplier. A change in stem length is easier to interpret if the strain, harvest stage and container are held constant. Changing several conditions at once makes the result difficult to attribute.
 
-Home cultivation is not a substitute for food-safety controls. Heat treatment reduces competing organisms but does not make poor handling harmless. Never use chemically treated wood, unknown agricultural waste, or visibly contaminated substrate for food production. If a block produces an unexpected mushroom, do not eat it based on resemblance to the intended crop.
+These measurements describe crop shape. They do not authenticate a culture, screen for pathogens or establish shelf life. For food production, use substrate supplied with an authenticated kit or a substrate recommended by its supplier. Keep pressure-treated, painted, reclaimed wood of unknown history, and sawdust from those sources out of the substrate. Outdoor hardwood and buried wood describe habitat, not a kit recipe. Wash your hands before handling a kit or harvest. Keep substrate preparation and contaminated blocks away from harvest tools and clean surfaces. Clean equipment between batches, cool harvested mushrooms promptly, and isolate and discard kits with unexplained growth or contamination. The [enoki and tofu soup recipe](/recipes/enoki-mushroom-tofu-soup/) describes using packaged cultivated enoki in cooking.
 
 ### Record variables instead of copying one universal recipe
 
@@ -182,7 +179,7 @@ Supplements introduce additional uncertainty. “Fruiting body,” “mycelium,�
 
 ## Safety
 
-Public-health agencies have investigated multistate Listeria outbreaks linked to enoki mushrooms. Keep packages refrigerated, observe recalls, avoid cross-contamination, and cook enoki thoroughly rather than serving it raw. Pregnant people, older adults, newborns, and immunocompromised people face higher risk from invasive listeriosis and should follow local public-health advice. Never forage “wild enoki” without expert verification because deadly Galerina can share wood habitat and cool-season timing.
+Public-health agencies have investigated multistate Listeria outbreaks linked to enoki mushrooms. Keep packages refrigerated, observe recalls, avoid cross-contamination, and cook enoki thoroughly rather than serving it raw. Pregnant people, older adults, newborns, and immunocompromised people face higher risk from invasive listeriosis and should follow local public-health advice. Never forage “wild enoki” without expert verification because deadly Galerina can share wood habitat and cool-season timing. See the [CDC outbreak summary](https://www.cdc.gov/listeria/outbreaks/enoki-11-22/index.html) and the [FDA handling and cleaning recommendations](https://www.fda.gov/food/outbreaks-foodborne-illness/outbreak-investigation-listeria-monocytogenes-enoki-mushrooms-november-2022).
 
 General food practice still applies: source cultivated mushrooms from reputable producers, transport them cool, wash hands and utensils, prevent contact with raw animal foods, and cook with clean equipment. Cooking can reduce microbial risk and improve digestibility, but it cannot make a poisonous species safe and may not destroy every toxin or environmental contaminant.
 
@@ -231,10 +228,11 @@ Report yield as cooked mass divided by raw prepared mass. This denominator makes
 
 ## References
 
-1. National Center for Biotechnology Information. [NCBI Taxonomy Browser](https://www.ncbi.nlm.nih.gov/taxonomy). Used for a current lineage check; NCBI notes that nomenclature should also be assessed against specialist literature.
+1. National Center for Biotechnology Information. [NCBI Taxonomy record for Flammulina filiformis](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=2060913). Used for a current lineage check; NCBI notes that nomenclature should also be assessed against specialist literature.
 2. U.S. Department of Agriculture. [FoodData Central](https://fdc.nal.usda.gov/). Food-composition reference; values vary by sample and preparation.
 3. Penn State Extension. [Mushroom Food Safety](https://extension.psu.edu/forage-and-food-crops/mushrooms/food-safety). Production hygiene and preventive-control context.
 4. Schoch CL, et al. [NCBI Taxonomy: a comprehensive update on curation, resources and tools](https://pubmed.ncbi.nlm.nih.gov/32761142/). *Database (Oxford).* 2020.
 5. U.S. Centers for Disease Control and Prevention. [Listeria Outbreak Linked to Enoki Mushrooms](https://archive.cdc.gov/www_cdc_gov/listeria/outbreaks/enoki-mushrooms-03-20/index.html). Archived outbreak investigation.
+6. Wang PM, et al. [Phylogeny and species delimitation of Flammulina](https://doi.org/10.1007/s11557-018-1409-2). *Mycological Progress*. 2018. Primary evidence for separating cultivated East Asian enoki strains from European winter mushroom.
 
 *Last editorial review: August 28, 2026. Scientific names, recall advice, and public-health recommendations should be rechecked at every substantive update. No named clinician or mycologist reviewed this article; review status is editorial.*
