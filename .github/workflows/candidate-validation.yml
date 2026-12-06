@@ -1,0 +1,166 @@
+# Review-only workflow proposal. This file is outside .github/workflows.
+name: MushroomScope candidate build
+on:
+  push:
+    branches: [ci/candidate-validation]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: mushroomscope-candidate-build
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: shiitake
+            sha: 9532ba61c394a97ac99df75bfce5295f0063c35e
+            file: src/content/mushrooms/shiitake-mushroom-guide.md
+          - name: recipe-hub
+            sha: 439c7c1db50dd9a4e55db52bcfce18a2c6257331
+            file: src/pages/hubs/[hub].astro
+    env:
+      CANDIDATE_SHA: ${{ matrix.sha }}
+      CANDIDATE_NAME: ${{ matrix.name }}
+      CANDIDATE_FILE: ${{ matrix.file }}
+      BASELINE_SHA: 38b72c078fcd45e49724df0c368d514555856493
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ env.CANDIDATE_SHA }}
+          fetch-depth: 2
+          persist-credentials: false
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 11.9.0
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+      - name: Verify isolated source and build
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/ms-evidence"
+          evidence="$RUNNER_TEMP/ms-evidence"
+          test "$(git rev-parse HEAD)" = "$CANDIDATE_SHA"
+          test "$(git rev-parse HEAD^)" = "$BASELINE_SHA"
+          test "$(git diff --name-only HEAD^ HEAD)" = "$CANDIDATE_FILE"
+          git show --no-patch --format='%H %P' HEAD > "$evidence/source.txt"
+          printf 'workflow_sha=%s\nrun_id=%s\n' "$GITHUB_SHA" "$GITHUB_RUN_ID" >> "$evidence/source.txt"
+          cat "$evidence/source.txt"
+          (while true; do date -u +%FT%TZ; df -Pk .; sleep 1; done) > "$evidence/disk.log" &
+          sampler=$!
+          trap 'kill "$sampler" 2>/dev/null || true' EXIT
+          pnpm install --frozen-lockfile 2>&1 | tee "$evidence/install.log"
+          node --test scripts/gsc-*.test.mjs scripts/mushroom-nutrition.test.mjs 2>&1 | tee "$evidence/tests.log"
+          pnpm build 2>&1 | tee "$evidence/build.log"
+          grep -F '345 page(s) built' "$evidence/build.log"
+      - name: Verify sitemap and canonical URLs
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY' | tee "$RUNNER_TEMP/ms-evidence/canonical.log"
+          import json
+          import os
+          import re
+          import subprocess
+          import xml.etree.ElementTree as ET
+          from html.parser import HTMLParser
+          from pathlib import Path
+          from urllib.parse import urlsplit
+
+          def urls(xml):
+              return [element.text for element in ET.fromstring(xml).findall(".//{*}loc")]
+
+          class Page(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.canonicals = []
+                  self.noindex = False
+
+              def handle_starttag(self, tag, attrs):
+                  attrs = dict(attrs)
+                  if tag == "link" and attrs.get("rel") == "canonical":
+                      self.canonicals.append(attrs.get("href"))
+                  if tag == "meta" and attrs.get("name") == "robots":
+                      self.noindex |= "noindex" in attrs.get("content", "").lower()
+
+          dist = Path("dist")
+          candidate = urls((dist / "sitemap.xml").read_bytes())
+          reference = urls(subprocess.check_output(["curl", "-fsS", "--max-time", "20", "https://mushroomscope.com/sitemap.xml"]))
+          assert len(candidate) == len(set(candidate)) == 303 and set(candidate) == set(reference)
+          for url in candidate:
+              parsed = urlsplit(url)
+              assert (parsed.scheme, parsed.netloc) == ("https", "mushroomscope.com")
+              page = Page()
+              page.feed((dist / parsed.path.lstrip("/") / "index.html").read_text())
+              assert page.canonicals == [url] and not page.noindex, url
+          assert not (dist / "tools/mushroom-nutrition-preview").exists()
+          if os.environ["CANDIDATE_NAME"] == "recipe-hub":
+              hub = (dist / "hubs/easy-mushroom-recipes/index.html").read_text()
+              live = subprocess.check_output(["curl", "-fsS", "--max-time", "20", "https://mushroomscope.com/hubs/easy-mushroom-recipes/"]).decode()
+              recipe = "recipes/sauteed-mushrooms-recipe/"
+              assert re.search(r'<header\b.*?href="/' + recipe + r'"[^>]*>Start with garlic-and-herb sautéed mushrooms</a>.*?</header>', hub, re.S)
+              assert (dist / recipe / "index.html").is_file()
+              assert re.search(r"<title>.*?</title>", hub).group() == re.search(r"<title>.*?</title>", live).group()
+              schema = lambda text: [json.loads(item) for item in re.findall(r'<script[^>]+type="application/ld\+json"[^>]*>(.*?)</script>', text, re.S)]
+              assert schema(hub) and schema(hub) == schema(live)
+              links = lambda text: set(re.findall(r'href="(/recipes/[^"]+/)"', text))
+              assert links(hub) == links(live) and len(links(hub)) >= 9
+              print("303 self-canonicals; matching title, schema and recipe list; header link passes.")
+              raise SystemExit
+          shiitake = (dist / "mushrooms/shiitake-mushroom-guide/index.html").read_text()
+          assert "Compare shiitake log harvests by strain and inoculation year" in shiitake
+          assert 'href="/growing/mushroom-yield-biological-efficiency/"' in shiitake
+          assert (dist / "growing/mushroom-yield-biological-efficiency/index.html").is_file()
+
+          class Images(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.paths = []
+
+              def handle_starttag(self, tag, attrs):
+                  attrs = dict(attrs)
+                  if tag == "img" and attrs.get("src", "").startswith("/_astro/") and "shiitake" in attrs["src"]:
+                      self.paths.append(attrs["src"])
+
+          images = Images()
+          images.feed(shiitake)
+          assert images.paths and all((dist / path.lstrip("/")).stat().st_size > 0 for path in images.paths)
+          print("303 indexable self-canonicals; sitemap, Shiitake body link and image resources verified.")
+          PY
+      - name: Verify the recipe hub in desktop and mobile Chrome
+        if: matrix.name == 'recipe-hub'
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          from pathlib import Path
+          page = Path("dist/hubs/easy-mushroom-recipes/index.html")
+          test = """<script>addEventListener('load',()=>{const a=document.querySelector('header a[href="/recipes/sauteed-mushrooms-recipe/"]');if(a&&a.getBoundingClientRect().width>0&&a.getBoundingClientRect().bottom<=innerHeight&&document.documentElement.scrollWidth<=document.documentElement.clientWidth)document.documentElement.dataset.layout='pass'})</script>"""
+          page.with_name("browser-check.html").write_text(page.read_text().replace("</body>",test+"</body>"))
+          PY
+          python3 -m http.server 8765 --bind 127.0.0.1 --directory dist > /dev/null 2>&1 &
+          server=$!
+          trap 'kill "$server" 2>/dev/null || true' EXIT
+          url=http://127.0.0.1:8765/hubs/easy-mushroom-recipes/browser-check.html
+          for attempt in {1..10}; do curl -fsS "$url" -o /dev/null && break; sleep 1; done
+          google-chrome --version
+          for width in 390 1440; do
+            google-chrome --headless --no-sandbox --disable-gpu --window-size="$width,900" --virtual-time-budget=3000 --dump-dom "$url" 2>/dev/null > "$RUNNER_TEMP/ms-evidence/layout-$width.html"
+            grep -q 'data-layout="pass"' "$RUNNER_TEMP/ms-evidence/layout-$width.html"
+            echo "Chrome ${width}px: visible top recipe link; no horizontal overflow"
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ${{ matrix.name }}-candidate-evidence
+          path: ${{ runner.temp }}/ms-evidence
+          retention-days: 7
