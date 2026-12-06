@@ -6,8 +6,8 @@ keywords: ["Lentinula edodes","shiitake","mushroom identification","mushroom gro
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-07-31
-updatedDate: 2026-11-07
-revisionSummary: "Added block-browning release criteria, log-force controls, and a dermatitis case-record protocol while preserving species, food, and extract boundaries."
+updatedDate: 2026-12-06
+revisionSummary: "Replaced generic cultivation steps with a log-cohort harvest record and an explicit comparison with sawdust blocks."
 draft: false
 featured: false
 coverImage: "../../assets/species/shiitake-mushroom.jpg"
@@ -160,14 +160,11 @@ Supplemented sawdust is a different production system rather than a faster versi
 
 Wild observations require the same discipline. A mushroom emerging beside a tree may be attached to buried wood from a different species. Expose only enough of the base to document the connection, then restore the site. Do not infer a host from the nearest canopy tree, and do not use a cultivated hardwood preference as proof of a wild association.
 
-### A safe cultivation workflow
+### Compare shiitake log harvests by strain and inoculation year
 
-1. **Choose verified material.** Buy spawn or a fruiting block from a specialist supplier that identifies the culture and provides strain-specific parameters.
-2. **Match the substrate.** Use oak and other suitable hardwood logs or sterilized hardwood sawdust blocks only through a proven recipe. Moisture and heat treatment must suit the method.
-3. **Separate clean and dirty work.** Clean tools and surfaces, wash hands, label every batch, and keep finished fruiting areas away from substrate preparation waste.
-4. **Monitor colonization.** Healthy appearance depends on the species and culture. Do not assume every white growth is the intended fungus; odor and unexpected pigments are warning signs.
-5. **Initiate fruiting deliberately.** Temperature, humidity, light, oxygen, and carbon dioxide interact. Follow the culture supplier rather than copying one universal number.
-6. **Harvest and cool promptly.** Use clean tools, avoid saturating fruit bodies, refrigerate culinary crops, and document yield and abnormalities.
+Keep each strain and inoculation year identifiable through stacking and fruiting. For each cohort record the number of logs available at the start of the period, the number forced, the number that fruited, and the total fresh harvest weight. Keep logs that produced nothing in the denominator when comparing productivity per forced log. Record spontaneous flushes separately. [Cornell Small Farms' shiitake forcing guidance](https://smallfarms.cornell.edu/resources/methods-of-commercial-mushroom-cultivation-in-the-northeastern-united-states/5-forcing-bolts/) describes growers tracking harvest by year and strain to assess productivity and log longevity.
+
+Reuse the same harvest denominator across log cohorts. For supplemented blocks, compare against initial dry substrate mass and record the browning stage before fruiting. Reporting fresh weight per log next to fresh weight per block without those denominators hides both log size and treatment differences. The [yield and biological efficiency guide](/growing/mushroom-yield-biological-efficiency/) explains the dry-weight calculation for blocks. Keep clean handling and cold storage in both systems.
 
 Shiitake log and supplemented-sawdust systems should not share one generic schedule. Log diameter, bark integrity, tree species, felling and inoculation interval, spawn type, stacking, moisture, strain, and seasonal forcing govern a log cycle; particle size, supplementation, bag geometry, sterilization, browning, block temperature, and fruiting-room exposure govern a block. Record the system explicitly and reject any unit with an unexpected fruit body or unresolved contamination.
 
