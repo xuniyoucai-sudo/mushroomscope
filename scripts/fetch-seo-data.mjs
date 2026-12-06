@@ -2,7 +2,9 @@
 
 import { createSign } from "node:crypto";
 import { execFileSync } from "node:child_process";
-import { readFile } from "node:fs/promises";
+import { mkdir, readFile, rename, writeFile } from "node:fs/promises";
+import { join } from "node:path";
+import { paginateGsc } from "./gsc-pagination.mjs";
 
 const keyFile = process.env.GOOGLE_SERVICE_ACCOUNT_FILE
   || "/Users/asuka/.config/suangeshui/google-service-account.json";
@@ -64,6 +66,19 @@ const range = (endOffset, length = 28) => {
 
 async function getGsc(headers) {
   const endpoint = `https://www.googleapis.com/webmasters/v3/sites/${encodeURIComponent(gscProperty)}/searchAnalytics/query`;
+  const canonicalUrls = new Set();
+  let canonicalStatus = "unavailable";
+  try {
+    const response = await fetch("https://mushroomscope.com/sitemap.xml", { signal: AbortSignal.timeout(15000) });
+    if (response.ok) {
+      for (const match of (await response.text()).matchAll(/<loc>([^<]+)<\/loc>/g)) {
+        canonicalUrls.add(match[1].replaceAll("&amp;", "&"));
+      }
+      if (canonicalUrls.size) canonicalStatus = "production-sitemap";
+    }
+  } catch {
+    // The analytics reports remain valid if the canonical lookup is unavailable.
+  }
   const reports = {
     site: [],
     page: ["page"],
@@ -73,42 +88,67 @@ async function getGsc(headers) {
     country: ["country"],
     opportunity: ["query", "page", "country", "device"],
   };
-  const query = async (period, dimensions, type) => {
-    const rowLimit = 25000;
-    const rows = [];
-    let responseAggregationType;
-    for (let startRow = 0; ; startRow += rowLimit) {
-      const result = await fetchJson(endpoint, {
+  const query = (period, dimensions, type) =>
+    paginateGsc((startRow, rowLimit) => fetchJson(endpoint, {
         method: "POST",
         headers: { ...headers, "content-type": "application/json" },
         body: JSON.stringify({
           ...period, dimensions, type, rowLimit, startRow,
-          aggregationType: dimensions.includes("page") ? "byPage" : "byProperty",
+          aggregationType: dimensions.includes("page") || type === "discover" || type === "googleNews" ? "byPage" : "byProperty",
           dataState: "final",
         }),
-      });
-      responseAggregationType = result.responseAggregationType;
-      const batch = result.rows ?? [];
-      rows.push(...batch);
-      if (batch.length < rowLimit) break;
-    }
-    return { rows, responseAggregationType, paginated: rows.length >= rowLimit };
-  };
+    }));
   const collect = async (period) => {
     const results = Object.fromEntries(await Promise.all(
       Object.entries(reports).map(async ([name, dimensions]) =>
         [name, await query(period, dimensions, "web")]),
     ));
-    const image = await query(period, ["page"], "image");
+    const searchTypes = ["image", "video", "news", "discover", "googleNews"];
+    const bySearchType = Object.fromEntries(await Promise.all(searchTypes.map(async (type) => {
+      try {
+        const [site, page] = await Promise.all([query(period, [], type), query(period, ["page"], type)]);
+        return [type, { status: "connected", site, page }];
+      } catch {
+        return [type, { status: "unavailable" }];
+      }
+    })));
+    const reportedUrls = new Set([
+      ...results.page.rows.map((row) => row.keys[0]),
+      ...results.queryPage.rows.map((row) => row.keys[1]),
+    ]);
+    const canonicalMapping = [...reportedUrls].map((originalUrl) => {
+      const withoutFragment = originalUrl.split("#", 1)[0];
+      const canonical = canonicalUrls.has(withoutFragment) ? withoutFragment : null;
+      return { originalUrl, canonical, method: canonical ? "production-sitemap" : "unresolved" };
+    });
     return {
-      period, ...results, image, rows: results.queryPage.rows,
+      period, ...results, bySearchType, image: bySearchType.image.page, rows: results.queryPage.rows,
+      canonicalMapping,
       integrity: {
         emptySite: results.site.rows.length === 0,
         paginatedReports: Object.keys(results).filter((key) => results[key].paginated),
+        possibleTruncation: Object.keys(results).filter((key) => results[key].possibleTruncation),
         queryCoverageIsPartial: true,
+        canonicalStatus,
       },
     };
   };
+  let dailyArchive;
+  if (process.env.SEO_DAILY_ARCHIVE_DIR) {
+    const directory = join(process.env.SEO_DAILY_ARCHIVE_DIR, encodeURIComponent(gscProperty));
+    const period = range(3, 1);
+    const daily = await collect(period);
+    if (daily.integrity.emptySite) {
+      dailyArchive = { date: period.endDate, status: "missing-or-no-traffic" };
+    } else {
+      await mkdir(directory, { recursive: true });
+      const destination = join(directory, `${period.endDate}.json`);
+      const temporary = `${destination}.${process.pid}.tmp`;
+      await writeFile(temporary, JSON.stringify(daily), { mode: 0o600 });
+      await rename(temporary, destination);
+      dailyArchive = { date: period.endDate, status: "saved" };
+    }
+  }
   const days = Number(process.env.SEO_WINDOW_DAYS || 28);
   if (![7, 28, 90].includes(days)) throw new Error("SEO_WINDOW_DAYS must be 7, 28, or 90");
   const recentPeriod = range(3, days);
@@ -141,6 +181,7 @@ async function getGsc(headers) {
     recent,
     previous,
     opportunities,
+    dailyArchive,
   };
 }
 

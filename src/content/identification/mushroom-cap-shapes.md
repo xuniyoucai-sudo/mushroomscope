@@ -5,8 +5,8 @@ keywords: ["mushroom cap shapes: a practical identification guide", "mushroom id
 category: identification
 author: "MushroomScope Editorial Team"
 publishDate: 2026-07-31
-updatedDate: 2026-08-23
-revisionSummary: "Expanded the guide with precise cap-profile vocabulary, age sequences, measurement and photography methods, margin and surface characters, and interpretation limits."
+updatedDate: 2026-12-06
+revisionSummary: "Added nine downloadable cap-profile diagrams with links to the corresponding field descriptions."
 draft: false
 featured: false
 relatedEntries: ["identification/mushroom-gill-types", "identification/mushroom-stem-features", "identification/how-to-identify-mushrooms"]
@@ -15,6 +15,8 @@ coverAlt: "Educational arrangement showing several common mushroom cap profiles"
 imageCredit: "Original MushroomScope editorial illustration"
 imageNote: "Visual context only; not evidence for identifying or eating a wild specimen."
 sources:
+  - title: "Queensland Herbarium — Collecting and Preserving Fungi Specimens"
+    url: "https://www.qld.gov.au/__data/assets/pdf_file/0032/67478/fungi-coll-manual.pdf#page=28"
   - title: "NCBI Taxonomy Browser"
     url: "https://www.ncbi.nlm.nih.gov/taxonomy"
   - title: "Global Biodiversity Information Facility — Species Search"
@@ -22,7 +24,7 @@ sources:
   - title: "Mushroom Observer"
     url: "https://mushroomobserver.org/"
 faq:
-  - question: "Can mushroom cap shapes: a practical identification guide confirm that a mushroom is edible?"
+  - question: "Can cap shape tell me whether a mushroom is safe to eat?"
     answer: "No. This guide organizes observations only. Never eat a wild mushroom unless a qualified local expert has examined the complete specimen in person."
   - question: "Is one photograph enough for identification?"
     answer: "No. Photograph the cap, fertile surface, intact stem base, habitat, substrate, and several developmental stages, and record location and date."

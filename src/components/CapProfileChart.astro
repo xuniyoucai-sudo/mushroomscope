@@ -1,0 +1,18 @@
+---
+import { capProfiles } from '../lib/cap-profiles';
+---
+<section class="mt-10" aria-labelledby="cap-profile-chart">
+  <h2 id="cap-profile-chart" class="font-serif text-3xl">Mushroom cap shapes at a glance</h2>
+  <p class="mt-2">Original MushroomScope diagrams show simplified side profiles. Use them to describe shape. Cap shape cannot establish species identity or edibility.</p>
+  <ul class="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+    {capProfiles.map((profile) => {
+      const file = `/images/cap-profiles/${profile.key}.svg`;
+      return <li class="rounded-xl border border-sage-100 p-4">
+        <img src={file} width="120" height="100" alt={`${profile.name} cap profile. ${profile.description}`} loading="lazy" />
+        <h3 class="font-bold"><a href={`#${profile.section}`}>{profile.name}</a></h3>
+        <p class="mt-1 text-sm">{profile.description}</p>
+        <a class="mt-2 inline-block text-sm underline" href={file} download aria-label={`Download ${profile.name} diagram as SVG`}>Download SVG</a>
+      </li>;
+    })}
+  </ul>
+</section>
