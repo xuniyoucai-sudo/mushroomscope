@@ -15,7 +15,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     env:
-      CANDIDATE_SHA: e93617188a6fc6759cb4fd12dd1f86d28027dcd4
+      CANDIDATE_SHA: e8888a9bc44e0a6f23b5ddb856f43e3d1905916d
       BASELINE_SHA: c86b9f9f9fdc3c59e3dfdef1773076b91c109c5e
     steps:
       - uses: actions/checkout@v4
