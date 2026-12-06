@@ -1,0 +1,78 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { mushroomFoods } from '../../lib/mushroom-nutrition.mjs';
+---
+<BaseLayout title="Mushroom Nutrition Calculator Preview" description="Estimate calories, fiber, and protein for a documented mushroom and serving weight." noindex>
+  <section class="shell py-10" aria-labelledby="mushroom-calculator-title">
+    <h1 id="mushroom-calculator-title" class="font-serif text-4xl">Mushroom Nutrition Calculator</h1>
+    <p class="mt-3">Estimates use USDA reference foods and edible portion weight.</p>
+    <form id="mushroom-calculator" class="mt-6 grid min-w-0 max-w-xl grid-cols-1 gap-4">
+      <label class="grid min-w-0 gap-1">Mushroom and preparation
+        <select name="food" class="w-full min-w-0 rounded border p-2">
+          {mushroomFoods.map((food) => <option value={food.id}>{food.name}</option>)}
+        </select>
+      </label>
+      <label class="grid min-w-0 gap-1">Amount
+        <input name="amount" type="number" min="0" step="any" value="100" required aria-describedby="mushroom-amount-help mushroom-portion" class="w-full min-w-0 rounded border p-2" />
+      </label>
+      <label class="grid min-w-0 gap-1">Unit
+        <select name="unit" class="w-full min-w-0 rounded border p-2">
+          <option value="g">Grams</option>
+          <option value="servings">Reference portions</option>
+        </select>
+      </label>
+      <p id="mushroom-portion"></p>
+      <p id="mushroom-amount-help">Enter an amount equivalent to 0–10,000 grams.</p>
+      <button type="submit" class="rounded bg-forest-800 p-2 text-white">Calculate</button>
+      <output id="mushroom-result" aria-live="polite"></output>
+      <noscript><p>Enable JavaScript to calculate nutrient estimates.</p></noscript>
+      <a id="mushroom-source" href={mushroomFoods[0].source}>USDA source record</a>
+    </form>
+  </section>
+</BaseLayout>
+<script>
+  import { mushroomFoods, mushroomNutrients } from '../../lib/mushroom-nutrition.mjs';
+
+  const form = document.querySelector<HTMLFormElement>('#mushroom-calculator');
+  const amount = form?.querySelector<HTMLInputElement>('[name="amount"]');
+  const portion = document.querySelector('#mushroom-portion');
+  const result = document.querySelector<HTMLOutputElement>('#mushroom-result');
+  const source = document.querySelector<HTMLAnchorElement>('#mushroom-source');
+  if (form && amount && portion && result && source) {
+    const update = () => {
+      const data = new FormData(form);
+      const food = mushroomFoods.find(({ id }) => id === data.get('food'));
+      if (!food) return;
+      portion.textContent = `Reference portion: ${food.portion}, ${food.portionGrams} g.`;
+      source.href = food.source;
+      if (!amount.validity.valid) {
+        result.value = 'Enter a valid amount to calculate nutrients.';
+        return;
+      }
+      try {
+        const values = mushroomNutrients(food, Number(data.get('amount')), data.get('unit'));
+        const display = (value: number | null, unit: string) =>
+          value === null ? 'UNKNOWN' : `${new Intl.NumberFormat('en', { maximumFractionDigits: 2 }).format(value)} ${unit}`;
+        result.value = `Calories: ${display(values.kcal, 'kcal')} · Fiber: ${display(values.fiber, 'g')} · Protein: ${display(values.protein, 'g')}`;
+      } catch (error) {
+        result.value = error instanceof Error ? error.message : 'Unable to calculate.';
+      }
+    };
+    form.addEventListener('input', update);
+    form.addEventListener('submit', (event) => { event.preventDefault(); update(); });
+    update();
+  }
+</script>
+
+<style is:global>
+  @media (max-width: 360px) {
+    body:has(#mushroom-calculator) > header > .shell {
+      padding-inline: 0.75rem;
+      gap: 0.25rem;
+    }
+
+    body:has(#mushroom-calculator) > header summary {
+      padding-inline: 0.5rem;
+    }
+  }
+</style>
