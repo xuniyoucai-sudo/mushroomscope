@@ -5,7 +5,7 @@ import { execFileSync } from "node:child_process";
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { paginateGsc } from "./gsc-pagination.mjs";
-import { aggregateGscRows, gscErrorCategory, reconcileGscArchive } from "./gsc-integrity.mjs";
+import { aggregateGscRows, gscErrorCategory, mapGscUrl, reconcileGscArchive } from "./gsc-integrity.mjs";
 
 const keyFile = process.env.GOOGLE_SERVICE_ACCOUNT_FILE
   || "/Users/asuka/.config/suangeshui/google-service-account.json";
@@ -101,6 +101,21 @@ async function getGsc(headers) {
           dataState: "final",
         }),
     }));
+  const dateProbe = (dataState) => fetchJson(endpoint, {
+    method: "POST",
+    headers: { ...headers, "content-type": "application/json" },
+    body: JSON.stringify({ ...range(0, 14), dimensions: ["date"], type: "web", dataState, aggregationType: "byProperty" }),
+  });
+  let freshness;
+  try {
+    const [final, all] = await Promise.all([dateProbe("final"), dateProbe("all")]);
+    freshness = {
+      latestFinalWithTraffic: (final.rows ?? []).map(({ keys }) => keys[0]).sort().at(-1) ?? null,
+      firstIncompleteDate: all.metadata?.first_incomplete_date ?? null,
+    };
+  } catch (error) {
+    freshness = { error: error.category ?? "request-failed" };
+  }
   const collect = async (period) => {
     const results = Object.fromEntries(await Promise.all(
       Object.entries(reports).map(async ([name, dimensions]) =>
@@ -119,11 +134,7 @@ async function getGsc(headers) {
       ...results.page.rows.map((row) => row.keys[0]),
       ...results.queryPage.rows.map((row) => row.keys[1]),
     ]);
-    const canonicalMapping = [...reportedUrls].map((originalUrl) => {
-      const withoutFragment = originalUrl.split("#", 1)[0];
-      const canonical = canonicalUrls.has(withoutFragment) ? withoutFragment : null;
-      return { originalUrl, canonical, method: canonical ? "production-sitemap" : "unresolved" };
-    });
+    const canonicalMapping = [...reportedUrls].map((url) => mapGscUrl(url, canonicalUrls, "https://mushroomscope.com"));
     const mapped = new Map(canonicalMapping.map(({ originalUrl, canonical }) => [originalUrl, canonical]));
     const canonicalPages = aggregateGscRows(results.page.rows, ({ keys }) => mapped.get(keys[0]) ?? keys[0]);
     return {
@@ -136,7 +147,8 @@ async function getGsc(headers) {
         possibleTruncation: Object.keys(results).filter((key) => results[key].possibleTruncation),
         queryCoverageIsPartial: true,
         canonicalStatus,
-        unresolvedUrls: canonicalMapping.filter(({ canonical }) => !canonical).length,
+        unresolvedUrls: canonicalMapping.filter(({ method }) => method === "unresolved").length,
+        nonArticleUrls: canonicalMapping.filter(({ method }) => method === "non-article").length,
       },
     };
   };
@@ -144,7 +156,7 @@ async function getGsc(headers) {
   if (process.env.SEO_DAILY_ARCHIVE_DIR) {
     const directory = join(process.env.SEO_DAILY_ARCHIVE_DIR, encodeURIComponent(gscProperty));
     const dates = Array.from({ length: 7 }, (_, index) => range(9 - index, 1).endDate);
-    dailyArchive = await reconcileGscArchive(directory, dates, collect);
+    dailyArchive = await reconcileGscArchive(directory, dates, collect, freshness);
   }
   const days = Number(process.env.SEO_WINDOW_DAYS || 28);
   if (![7, 28, 90].includes(days)) throw new Error("SEO_WINDOW_DAYS must be 7, 28, or 90");
@@ -179,6 +191,7 @@ async function getGsc(headers) {
     previous,
     opportunities,
     dailyArchive,
+    freshness,
   };
 }
 

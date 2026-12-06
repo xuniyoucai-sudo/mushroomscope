@@ -3,7 +3,30 @@ import { mkdtemp, rename } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import test from "node:test";
-import { aggregateGscRows, gscErrorCategory, reconcileGscArchive } from "./gsc-integrity.mjs";
+import { aggregateGscRows, classifyGscDate, gscErrorCategory, mapGscUrl, reconcileGscArchive } from "./gsc-integrity.mjs";
+
+test("folds verified fragments and keeps non-article and unknown URLs distinct", () => {
+  const origin = "https://mushroomscope.com";
+  const canonical = `${origin}/mushrooms/example/`;
+  const urls = new Set([canonical]);
+  assert.equal(mapGscUrl(`${canonical}#facts`, urls, origin).canonical, canonical);
+  for (const path of ["/search/", "/llms.txt", "/_astro/example.webp"]) {
+    const url = `${origin}${path}`;
+    const result = mapGscUrl(url, urls, origin);
+    assert.equal(result.originalUrl, url);
+    assert.equal(result.method, "non-article");
+    assert.equal(result.canonical, null);
+  }
+  assert.equal(mapGscUrl(`${origin}/unknown/`, urls, origin).method, "unresolved");
+});
+
+test("distinguishes incomplete dates from zero-traffic gaps and unconfirmed dates", () => {
+  const freshness = { firstIncompleteDate: "2026-12-04", latestFinalWithTraffic: "2026-12-03" };
+  assert.equal(classifyGscDate("2026-12-02", freshness, false), "zero-traffic");
+  assert.equal(classifyGscDate("2026-12-04", freshness, true), "delayed");
+  assert.equal(classifyGscDate("2026-12-03", freshness, false), "missing");
+  assert.equal(classifyGscDate("2026-12-03", freshness, true), "final");
+});
 
 test("backfills a missing day and leaves the other six intact", async () => {
   const directory = await mkdtemp(join(tmpdir(), "gsc-integrity-"));

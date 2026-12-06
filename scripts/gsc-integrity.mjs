@@ -2,6 +2,25 @@ import { mkdir, readFile, rename, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import { randomUUID } from "node:crypto";
 
+export function mapGscUrl(originalUrl, canonicalUrls, origin) {
+  const withoutFragment = originalUrl.split("#", 1)[0];
+  if (canonicalUrls.has(withoutFragment)) {
+    return { originalUrl, canonical: withoutFragment, method: "production-sitemap" };
+  }
+  const url = new URL(originalUrl);
+  const reason = url.origin !== origin ? null
+    : url.pathname === "/search/" ? "internal-search"
+    : url.pathname === "/llms.txt" ? "text-resource"
+    : /^\/_astro\/.*\.(webp|avif|png|jpe?g|svg)$/i.test(url.pathname) ? "image-resource"
+    : null;
+  return {
+    originalUrl,
+    canonical: null,
+    method: reason ? "non-article" : "unresolved",
+    reason: reason ?? (canonicalUrls.size ? "not-in-production-sitemap" : "sitemap-unavailable"),
+  };
+}
+
 export function aggregateGscRows(rows, keyFor) {
   const totals = new Map();
   for (const row of rows) {
@@ -19,7 +38,14 @@ export function aggregateGscRows(rows, keyFor) {
   }));
 }
 
-export async function reconcileGscArchive(directory, dates, collect) {
+export function classifyGscDate(date, freshness, hasTraffic) {
+  if (freshness.firstIncompleteDate && date >= freshness.firstIncompleteDate) return "delayed";
+  if (hasTraffic) return "final";
+  if (freshness.latestFinalWithTraffic && date < freshness.latestFinalWithTraffic) return "zero-traffic";
+  return "missing";
+}
+
+export async function reconcileGscArchive(directory, dates, collect, freshness = {}) {
   await mkdir(directory, { recursive: true, mode: 0o700 });
   const results = [];
   for (const date of dates) {
@@ -39,14 +65,16 @@ export async function reconcileGscArchive(directory, dates, collect) {
     }
     try {
       const daily = await collect({ startDate: date, endDate: date });
-      if (!daily.site?.rows?.length) {
-        results.push({ date, status: "unavailable-or-no-traffic" });
+      const status = classifyGscDate(date, freshness, daily.site?.rows?.length);
+      if (status === "delayed" || status === "missing") {
+        results.push({ date, status });
         continue;
       }
+      if (status === "zero-traffic") daily.site.rows = [{ clicks: 0, impressions: 0, position: 0 }];
       const temporary = `${destination}.${randomUUID()}.tmp`;
       await writeFile(temporary, JSON.stringify(daily), { mode: 0o600, flag: "wx" });
       await rename(temporary, destination);
-      results.push({ date, status: "saved", rows: daily.site.rows });
+      results.push({ date, status: status === "zero-traffic" ? status : "saved", rows: daily.site.rows });
     } catch (error) {
       results.push({ date, status: "failed", reason: error.category ?? "collection-or-storage" });
     }
