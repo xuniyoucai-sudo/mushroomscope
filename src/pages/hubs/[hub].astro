@@ -14,6 +14,9 @@ const published = await getPublishedEntries();
 type PublishedEntry = (typeof published)[number];
 const isPublishedEntry = (entry: PublishedEntry | undefined): entry is PublishedEntry => Boolean(entry);
 const articleByKey = new Map(published.map((entry) => [`${entry.data.category}/${entry.id}`, entry]));
+const quickRecipe = Astro.params.hub === 'easy-mushroom-recipes'
+  ? articleByKey.get('recipes/sauteed-mushrooms-recipe')
+  : undefined;
 const primaryArticles = hub.primary.map((key) => articleByKey.get(key)).filter(isPublishedEntry);
 const fallbackArticles = published
   .filter((entry) => hub.categories.includes(entry.data.category as never))
@@ -55,6 +58,7 @@ const schema = [
     <p class="eyebrow">{hub.eyebrow}</p>
     <h1 class="mt-4 max-w-4xl font-serif text-5xl sm:text-6xl">{hub.title}</h1>
     <p class="mt-6 max-w-3xl text-xl leading-8 text-slate-600">{hub.intro}</p>
+    {quickRecipe && <p class="mt-5"><a href={entryPath(quickRecipe)} class="font-semibold text-forest-800 underline underline-offset-4">Start with garlic-and-herb sautéed mushrooms</a></p>}
   </header>
   <section class="shell pb-12" aria-labelledby="hub-questions">
     <div class="grid gap-5 lg:grid-cols-3">
