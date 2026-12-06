@@ -9,10 +9,10 @@ updatedDate: 2026-12-06
 revisionSummary: "Linked the primary species delimitation study and clarified how to compare authenticated enoki kit batches and made substrate and handling boundaries explicit."
 draft: false
 featured: false
-coverImage: "../../assets/species/enoki-mushroom.jpg"
-coverAlt: "Cultivated enoki mushrooms with slender white stems and small pale caps"
-imageCredit: "Original MushroomScope editorial illustration"
-imageNote: "Visual context only; not evidence for identifying a wild specimen."
+coverImage: "../../assets/species/enoki-chris73-commons.jpg"
+coverAlt: "Two clusters of cultivated enoki with long white stems and small pale caps on a wooden surface."
+imageCredit: "Chris 73 / Wikimedia Commons"
+imageNote: "Retail cultivated enoki showing the typical long stems and small caps. This photograph does not establish the species of a wild collection."
 relatedEntries: ["growing/mushroom-fruiting-conditions", "growing/mushroom-contamination-guide", "health/mushroom-nutrition-guide", "recipes/shiitake-noodle-stir-fry"]
 sources:
   - title: "NCBI Taxonomy Browser"
@@ -80,6 +80,8 @@ similarSpecies:
   - name: "Other small wood-growing mushrooms"
     differences: "Many overlap in cap color and season and require full expert identification."
 ---
+
+*Cover photo: [Chris 73 / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:EnokitakeJapaneseMushroom.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). The site serves resized WebP versions and crops the display to fit. Adaptations of the photo are shared under CC BY-SA 3.0.*
 
 ## Introduction
 
