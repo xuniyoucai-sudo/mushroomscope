@@ -6,7 +6,8 @@ keywords: ["bolete identification", "bolete pores", "blue staining bolete", "bol
 category: identification
 author: "MushroomScope Editorial Team"
 publishDate: 2026-08-14
-updatedDate: 2026-08-24
+updatedDate: 2026-12-09
+revisionSummary: "Added a collection-number audit and split-collection handoff protocol so fresh bolete photographs, timed reactions, dried material, and later determinations remain traceable."
 draft: false
 featured: false
 relatedEntries: ["identification/how-to-identify-mushrooms", "identification/mushroom-photo-checklist", "identification/mushroom-spore-colors"]
@@ -124,6 +125,16 @@ Montana State University's submission guidance emphasizes complete material and 
 Keep photographs linked to a specimen code. Include collection date, general locality, substrate, nearby trees, measurements, odor recorded without tasting, staining sequence, and collector contact information. Do not seal fresh mushrooms in plastic for an extended period unless the receiving expert specifically instructs it; deterioration can erase useful characters and create a handling problem.
 
 An expert identification is not automatically permission to eat. The reviewer may be assessing taxonomy only, and edibility guidance can depend on local species concepts, condition, preparation, individual sensitivity, and legal or institutional policy. Ask what level of determination was reached and preserve uncertainty in any public record.
+
+## Audit a bolete collection before handoff
+
+Assign the collection number in the field, not after several similar boletes reach the same table. Put that number in the habitat photograph, underside sequence, cap-to-base section series, timed stain images, print record, temporary container, and notebook. When several ages appear to be one taxon at one site, state why they were grouped. Separate material from another tree association, substrate, date, or visibly conflicting character under a different number.
+
+Before drying, reconcile four evidence groups: the intact fresh specimen; the pore and tube-layer views; the timed cut reaction; and the habitat plus associated-tree record. Write “not recorded” for a missing view rather than interpreting it as an absent feature. A specialist can work with an explicit gap, while a silently reconstructed feature may push the determination toward the wrong regional candidate.
+
+If a receiving specialist requests dried material, follow that person's preparation and shipping instructions. Record which half or fragment was dried, whether another portion was retained, and which original images show that individual. A loose tube layer, stem base, and cap section are useful only when their common collection number remains unambiguous. The [mushroom voucher specimen guide](/identification/mushroom-voucher-specimen-guide/) provides a copyable label and handoff audit.
+
+When a later name is supplied, append the determiner, date, confidence, and method to the record. Do not erase the field label or imply that a morphology-only review included microscopy or sequencing. A determination history keeps a changing bolete name connected to the same physical evidence without pretending every review reached species level.
 
 ## Consumption and poisoning safety
 

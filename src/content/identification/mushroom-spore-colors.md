@@ -5,8 +5,8 @@ keywords: ["mushroom spore print colors and how to record them", "mushroom ident
 category: identification
 author: "MushroomScope Editorial Team"
 publishDate: 2026-07-31
-updatedDate: 2026-08-23
-revisionSummary: "Expanded the guide with controlled print preparation, broad color-group interpretation, troubleshooting, photography, storage, microscopy boundaries, and safety limits."
+updatedDate: 2026-12-09
+revisionSummary: "Added a print-to-voucher chain-of-custody protocol, split-print controls, and an audit for keeping deposits, microscopy samples, images, and dried material attached to one collection."
 draft: false
 featured: false
 relatedEntries: ["identification/mushroom-gill-types", "identification/how-to-identify-mushrooms", "identification/mushroom-stem-features"]
@@ -150,6 +150,16 @@ For a teaching record, photograph before preservation. A print on foil can be fo
 Label the print with a unique collection number linked to field photographs, substrate, date, location, measurements, and voucher. An unlabeled print quickly becomes scientifically meaningless.
 
 Avoid mailing unknown biological material across borders or into jurisdictions with restrictions. Consult applicable rules and the receiving expert first.
+
+## Keep a print linked to the voucher
+
+Treat the print as a derived sample, not as a second collection. Write the parent collection number on the printing surface before placing the cap, and include the same number in the first untouched-deposit photograph. If you divide a print for color documentation and microscopy, label the portions as splits of that parent, for example `AB-0042 print A` and `AB-0042 print B`. Do not assign them unrelated field numbers.
+
+Record which cap produced the print when a collection contains several fruit bodies. A mature cap can release a dense deposit while a younger cap from the same group releases none; combining those outcomes without specimen-level notes hides useful maturity evidence. If caps from different locations or substrates were printed together, the result is mixed and should not be retroactively assigned to either voucher.
+
+Before moving or folding a deposit, photograph it across the light and dark backgrounds with a neutral reference and the label visible. Record the written color observation, light source, start and end times, cap condition, and whether condensation or tissue pigment touched the surface. Then link the filenames and any retained print packet in the voucher catalogue. The [mushroom voucher specimen guide](/identification/mushroom-voucher-specimen-guide/) supplies the parent label and handoff fields.
+
+A recipient may want the dried fruit body but not a household print, or may require a particular preparation for microscopy. Ask before sending either. Keep any rejected or discarded split in the audit so its absence is not mistaken for evidence that no print was made. Provenance cannot improve a weak deposit, but it prevents a strong deposit from becoming detached from the mushroom that produced it.
 
 ## When microscopy becomes necessary
 
