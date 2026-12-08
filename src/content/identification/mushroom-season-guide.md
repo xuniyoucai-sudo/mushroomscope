@@ -6,7 +6,8 @@ keywords: ["mushroom season guide", "when do mushrooms grow", "mushroom fruiting
 category: identification
 author: "MushroomScope Editorial Team"
 publishDate: 2026-08-04
-updatedDate: 2026-08-24
+updatedDate: 2026-12-08
+revisionSummary: "Added a rule for bracketing first detection and testing whether earlier searches can support the lower bound."
 draft: false
 featured: false
 relatedEntries: ["identification/mushroom-habitat-identification", "identification/mushroom-photo-checklist", "identification/how-to-identify-mushrooms"]
@@ -109,6 +110,12 @@ Photograph the wider site from a consistent direction when practical. This can r
 Absence is harder to document than presence. “No mushrooms grew here” is usually too strong; you can accurately write that none were observed along a defined route during a stated search period. Small, underground, short-lived, damaged, or visually concealed fruiting bodies may have been missed. This distinction makes year-to-year comparisons more honest.
 
 When comparing online occurrence records, check whether each record was independently verified, photographed with diagnostic features, and located in a comparable habitat. Public observations can suggest when to look, but they inherit identification errors, uneven search effort, and geographic bias. Use them to form a field question, never to authenticate the specimen in front of you.
+
+## Bound the first documented appearance
+
+Suppose a marked log was searched on September 12 and the first cluster was photographed on September 19. Record the two dates and the portion of the log checked on each visit. If the cluster was on a surface that was visible and searched on both dates, the visits bracket a change in what the observer could detect. If leaves covered that spot on September 12, keep September 19 as the first documented detection and leave the earlier end open.
+
+Use the same logic when comparing years. A first sighting on September 19 after several completed visits is different evidence from a first sighting on September 19 on your first visit. Preserve both dates and the coverage notes before comparing seasonal timing. The [mushroom survey field log](/identification/mushroom-survey-field-log/) gives you a worksheet for recording partial visits and carrying those limits into your summary.
 
 ## Adjust the calendar to climate and elevation
 
