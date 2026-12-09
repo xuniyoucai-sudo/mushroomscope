@@ -6,11 +6,12 @@ keywords: ["mushroom voucher specimen", "fungi specimen label", "dry mushroom sp
 category: identification
 publishDate: 2026-12-09
 draft: false
-coverImage: "../../assets/identification/mushroom-seasons-field-notes.png"
-coverAlt: "Illustrated field notebook and mushroom observations arranged by season"
+coverImage: "../../assets/identification/mushroom-voucher-specimen-editorial.png"
+coverAlt: "Dried mushroom in an open paper packet beside a numbered packet, notebook, and scale"
 imageCredit: "Original MushroomScope editorial illustration generated with OpenAI image tools"
-imageNote: "Existing editorial field-notes illustration reused for recordkeeping context; it is not a photograph of a preserved voucher or evidence of species identity."
-relatedEntries: ["identification/mushroom-survey-field-log", "identification/mushroom-photo-checklist", "identification/how-to-identify-mushrooms"]
+imageSource: "MushroomScope editorial production, generated from a text prompt"
+imageNote: "AI-generated editorial scene with a fictional collection number. It does not document a real voucher or establish species identity or edibility."
+relatedEntries: ["identification/bolete-identification-guide", "identification/mushroom-spore-colors", "identification/mushroom-photo-checklist"]
 cap: { shape: ["photograph and describe before drying"], color: ["record fresh color in neutral light"], surface: ["record moisture and texture before preservation"], size: "Measure the fresh specimen and keep the measurement with its collection number." }
 stem: { shape: ["retain the complete base where lawful"], color: ["record fresh color zones"], surface: ["record ornamentation before drying"], ring: "Record position and condition before handling.", volva: "Document the intact base; do not infer an absent structure from a broken stem." }
 gills: { attachment: ["record before drying"], spacing: ["record before drying"], color: ["record young and mature material"], notes: "Describe pores, teeth, folds, or smooth fertile surfaces separately from true gills." }
@@ -109,7 +110,9 @@ Before delivery, confirm that every packet has a unique number, every number app
 
 If the collection declines the material, do not redirect it to another institution without asking. Follow the recipient's or local authority's disposal guidance. Keep the non-physical observation only at the confidence supported by its photographs and notes.
 
-The related [mushroom survey field log](/identification/mushroom-survey-field-log/) separates search effort from observations, while the [mushroom photo checklist](/identification/mushroom-photo-checklist/) covers a repeatable image sequence. A voucher improves reviewability; it does not turn uncertain evidence into a species name and never authorizes consumption.
+For example, suppose collection `AB-0042` has a fresh photo series, one dried packet, and a spore print from its second cap. Write `AB-0042, cap 2` on the print record and keep the packet under the parent number. When the repository assigns an accession, add it beside `AB-0042` in the catalogue so either identifier leads back to the photographs and the original notes. If the print was discarded, mark that in the catalogue so the recipient knows which evidence is available.
+
+Use the [bolete identification guide](/identification/bolete-identification-guide/) to check which fresh features to record for pore-bearing specimens, and the [spore print color guide](/identification/mushroom-spore-colors/) to document any deposit you retain. For the full image sequence, see the [mushroom photo checklist](/identification/mushroom-photo-checklist/). Keep an uncertain determination provisional and seek qualified local, in-person confirmation before consuming any wild mushroom.
 
 ## References
 
