@@ -5,7 +5,8 @@ keywords: ["using habitat to identify mushrooms", "mushroom identification", "fi
 category: identification
 author: "MushroomScope Editorial Team"
 publishDate: 2026-07-31
-updatedDate: 2026-09-27
+updatedDate: 2026-12-11
+revisionSummary: "Added a substrate-confidence audit and a repeat-visit change log that separate direct evidence from inferred host relationships."
 draft: false
 featured: false
 relatedEntries: ["identification/how-to-identify-mushrooms", "identification/mushroom-photo-checklist", "mushrooms/turkey-tail-mushroom-guide"]
@@ -70,6 +71,14 @@ For wood, record standing tree, stump, fallen trunk, branch, manufactured chips,
 
 Dung, compost, mulch, lawns, greenhouses, and garden beds are distinct substrates with different possible species and contamination concerns. Record irrigation, imported soil or chips, recent landscaping, animal access, and chemical treatment when known. Never use an apparently clean habitat as proof that a mushroom is safe to eat.
 
+## Audit substrate confidence before comparing candidates
+
+Give every substrate statement one of five evidence labels: directly attached, exposed by careful tracing, strongly indicated by attached material, surrounding context only, or unknown. Apply the label before opening a field guide. This prevents an expected species name from upgrading `near an oak` into `on oak roots` or `among chips` into `growing from hardwood`.
+
+Run the audit from the original photographs rather than a cleaned specimen. Confirm that the undisturbed emergence point, complete base, support material, and wider site can all be connected to the same collection number. If two visually similar mushrooms emerged from different logs or from soil and wood, separate them even if they appeared in one camera frame. The dedicated [substrate record protocol](/identification/mushroom-substrate-record-guide/) provides the evidence ladder and a copyable field table.
+
+Record what would change the label. A hidden connection that cannot be exposed without damage should remain unknown; an attached bark fragment may support `wood indicated` but not a tree species; visible continuity into a fallen branch supports direct attachment. This makes uncertainty actionable without encouraging unnecessary excavation.
+
 ## Map nearby trees without assuming partnership
 
 Many mushrooms form mycorrhizal associations with living trees, but the nearest trunk is not automatically the partner. Stand at the collection and photograph a full circle of the canopy and ground. List plausible trees within a measured distance, including young plants and roots extending from beyond the frame. Record whether the site is a pure stand, mixed woodland, edge, park, plantation, or disturbed landscape.
@@ -99,6 +108,14 @@ Photograph whether fruit bodies are solitary, scattered, gregarious, clustered f
 Separate collections when mushrooms occur on different logs, soil patches, or substrate types. Similar caps in one photograph can belong to different species. Assign each collection a field number and link its cap, underside, base, substrate, and habitat images. The [photo checklist](/identification/mushroom-photo-checklist/) gives a repeatable capture order.
 
 Return visits can show whether fruiting recurs on the same log, migrates along a root zone, follows irrigation, or appears only after a seasonal trigger. Repeated location is supporting evidence, not proof that every later fruit body is the same species.
+
+## Keep a repeat-visit habitat change log
+
+Use the same site code but a new visit identifier each time. Record route coverage, search duration, rainfall interval, canopy or ground disturbance, irrigation, mowing, moved branches, replenished mulch, and whether the substrate connection was still visible. Rephotograph a fixed landmark before making close-ups. A missing fruit body after a partial visit is not evidence of disappearance.
+
+Compare like with like. A log rolled from shade into sun, a branch lost bark, or chips were replaced with a new delivery can change fruiting conditions and the apparent substrate. Preserve those events alongside detections and completed no-detection visits. Report visible fruiting, not the size, age, or survival of the unseen mycelium.
+
+When a later specimen appears at the same point, do not inherit the earlier identification automatically. Give it a new collection number and repeat the cap, fertile surface, base, substrate, and stage record. The history strengthens the ecological description while keeping each identification independently reviewable.
 
 ## Combine habitat with morphology in a candidate table
 
