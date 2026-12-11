@@ -6,6 +6,8 @@ keywords: ["hairy bracket fungus", "Trametes hirsuta", "hairy bracket identifica
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-11-18
+updatedDate: 2026-12-12
+revisionSummary: "Added a blinded repeat-count protocol for cap hairs and pores, with explicit rules for unusable image zones."
 draft: false
 featured: false
 coverImage: "../../assets/species/hairy-bracket-fungus-editorial.png"
@@ -133,6 +135,16 @@ For a tree near people or property, record exact fruiting position, dead and liv
 Choose fresh, mid-aged, and weathered brackets from one connected colony. On each, photograph a fixed cap area near the base and margin under identical raking light, then photograph a fixed underside area with the same scale. Count visible hair bundles and pores only inside marked frames; record obscured areas rather than estimating through algae or damage.
 
 This paired record tests how the two surfaces change with age. It can show that hairs abrade while pores enlarge or erode, preventing an old specimen from being compared uncritically with a fresh key illustration. It cannot prove all shelves are genetically identical; retain separate vouchers when morphology diverges.
+
+### Audit the counts without choosing the clearest squares
+
+Before counting, divide each scaled image into numbered equal-area squares and have a second pass select the square numbers from a fixed sequence. Mark a square unusable only for a stated reason such as glare, loss of focus, algae covering the surface, torn pores, or a scale outside the focal plane. Do not replace a dense or sparse square simply because it disagrees with the first count.
+
+Count hair bundles and pore openings in separate copies of the image so annotations do not guide the second measurement. Repeat a subset without viewing the first total and report the two values. If the difference is large, preserve both counts and inspect the rule: adjoining hairs may have been treated as one bundle, or elongated pores may have been split inconsistently at cross-walls.
+
+This audit estimates repeatability for the photographed areas. It does not convert hair density into a species threshold, correct an uncalibrated image, or show that every bracket on the log belongs to one organism. Retain the colony map, specimen numbers, and raw images with the count table.
+
+For shelves whose growing edge changes direction, splits, or retains fibers, the [mushroom cap margin guide](/identification/mushroom-cap-margin-guide/) provides a separate edge record so pore and hair scores are not mixed with margin condition.
 
 ## Map protected and exposed margins
 
