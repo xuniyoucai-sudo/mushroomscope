@@ -6,8 +6,8 @@ keywords: ["grow oyster mushrooms at home", "oyster mushroom fruiting block", "o
 category: growing
 author: "MushroomScope Editorial Team"
 publishDate: 2026-07-31
-updatedDate: 2026-08-24
-revisionSummary: "Expanded the first-block workflow with oyster-specific cluster observations, placement and airflow tradeoffs, a daily log, harvest preparation, later-flush decisions, and clearer respiratory and contamination boundaries."
+updatedDate: 2026-12-13
+revisionSummary: "Added a matched two-zone airflow trial with fixed observation points, blinded photo review, stop rules, and a failure-inclusive harvest comparison."
 draft: false
 featured: false
 relatedEntries: ["mushrooms/oyster-mushroom-guide", "growing/mushroom-fruiting-conditions", "growing/when-to-harvest-mushrooms", "growing/store-homegrown-mushrooms", "growing/mushroom-grain-spawn-guide"]
@@ -157,6 +157,16 @@ Dispose of a normal spent block according to supplier and local waste or compost
 Treat unexpected growth, slime, insects, leaking packaging, persistent foul odor, or missing culture identity as a boundary, not as a cosmetic defect. Keep the block away from healthy cultures and food areas, record the issue, and contact the supplier. Do not trim, rinse, cook, or taste material from an uncertain block.
 
 For broader contamination containment and recordkeeping, see the [mushroom contamination guide](/growing/mushroom-contamination-guide/). If you decide to move beyond a supplied fruiting block, begin with a documented system in the [mushroom substrate guide](/growing/mushroom-substrate-guide/) rather than combining advice from unrelated methods.
+
+## Run a matched two-zone airflow observation
+
+When two authenticated blocks of the same culture, supplier lot, substrate, size, and readiness stage are available, use them to test a placement question without changing the supplier's required range. Label the blocks A and B at random. Put them in two documented chamber positions, keep their opening method, light schedule, water routine, and observation times the same, and change only the supported airflow placement being examined. This is a household comparison, not a universal cultivation prescription.
+
+Before fruiting, photograph each block, record mass if the supplier permits non-destructive weighing, and mark the fruiting face in the image rather than on living tissue. Fix front and side camera positions. At the same local time each day, record pins, largest cluster width, cap-edge position, stem length for three preselected fruit bodies, visible surface drying, room temperature, relative-humidity trend, and any supplier-directed action. The [gill-spacing measurement guide](/identification/mushroom-gill-spacing-guide/) provides a separate repeatable method if underside development is being documented; gill appearance is never a food-safety clearance.
+
+Hide the block label on duplicate photo sets and ask a second reviewer to score the predeclared visual fields. Keep the first scores and disagreements. Do not increase misting in one zone to compensate for a suspected airflow effect, because that creates a second difference. Stop normal observation and isolate a block if it develops unexpected growth, slime, persistent foul odor, pests, leakage, or unclear identity; never keep a questionable crop in the comparison merely to complete the table.
+
+At harvest, follow each block's supplier cue and record fresh mass only for normal, accepted clusters. Use the original number of blocks as the denominator: excluded or failed blocks remain in the result with their reason rather than disappearing from the comparison. Report first-flush mass, days to first pins, days to accepted harvest, the planned observations, and every deviation. A one-pair result can improve the next setup, but it cannot establish a general optimum for oyster mushrooms.
 
 ## References
 

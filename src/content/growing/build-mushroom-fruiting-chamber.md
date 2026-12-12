@@ -6,8 +6,8 @@ keywords: ["mushroom fruiting chamber", "simple fruiting chamber", "home mushroo
 category: growing
 author: "MushroomScope Editorial Team"
 publishDate: 2026-08-15
-updatedDate: 2026-09-28
-revisionSummary: "Added a chamber-volume and evaporation audit, passive-versus-powered design choices, electrical and household-moisture safeguards, and a seven-day commissioning record."
+updatedDate: 2026-12-13
+revisionSummary: "Added a nine-point empty-chamber mapping protocol, sensor swap test, recovery timing, acceptance bands, and documented crop-placement decision."
 draft: false
 featured: false
 relatedEntries: ["growing/mushroom-fruiting-conditions", "growing/grow-oyster-mushrooms-home", "growing/mushroom-growing-troubleshooting"]
@@ -178,6 +178,18 @@ It is useful as a trend tool, not as a guarantee. Record where the sensor sits a
 ## Plan shutdown and cleaning before the first crop
 
 Design the chamber so trays, humidification parts, sensors, and fans can be removed without spreading water or spores through the room. Document power isolation, drainage, cleaning product, contact time, drying, and filter replacement. If standing water, electrical damage, persistent mold, or unsafe household humidity develops, stop the chamber and correct the system before adding another block.
+
+## Map the empty chamber before adding a block
+
+Commission the clean, empty chamber with water trays or humidification components in their intended positions but without a crop. Define nine observation points: upper, middle, and lower heights at the air inlet side, center, and opposite side. Mark those locations on a sketch. Use one calibrated sensor moved through the points after conditions stabilize, or use several sensors only after a side-by-side comparison shows their offsets. Record room conditions at the same time.
+
+At each point, allow the sensor reading to settle according to its documented response time. Record temperature and relative-humidity trend, visible condensation, direct draft, and standing water. Repeat the map at the same local times for at least three cycles that represent the intended operating pattern. A single peak reading does not describe the chamber, and condensation on one cold wall does not establish suitable moisture at the future fruiting face.
+
+If multiple sensors are used, swap their positions for one complete cycle. A high reading that follows the sensor indicates instrument offset; a high reading that remains at the location suggests a chamber gradient. Preserve raw values and the swap order. Do not average away a persistent hot, cold, wet, or drying zone that could affect a block.
+
+Measure recovery after one standardized door opening: record the stable pre-opening value, opening duration, lowest or highest excursion, and time to return to the predeclared acceptance band. Repeat without changing fan, vent, or water settings. Long or inconsistent recovery is a reason to revise the routine before adding living material, not a reason to make several simultaneous adjustments.
+
+Choose the block position from the map and supplier requirements, then document why that zone was accepted. Keep electrical connections outside wet areas, avoid household dampness, and stop if water reaches powered equipment. Once an authenticated block is introduced, follow the supplier's guidance and change one supported variable at a time. The [home oyster block guide](/growing/grow-oyster-mushrooms-home/) shows how to compare two documented positions without turning crop appearance into a remote diagnosis.
 
 ## References
 
