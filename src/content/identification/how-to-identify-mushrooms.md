@@ -5,11 +5,11 @@ keywords: ["how to identify mushrooms: a beginner's field guide", "mushroom iden
 category: identification
 author: "MushroomScope Editorial Team"
 publishDate: 2026-07-31
-updatedDate: 2026-08-24
-revisionSummary: "Rebuilt the guide around an evidence record, an exclusion-first workflow, and clearer safety escalation guidance."
+updatedDate: 2026-12-14
+revisionSummary: "Added a blinded candidate-review exercise, contradiction scoring, and a specimen-linked cross-section checkpoint."
 draft: false
 featured: false
-relatedEntries: ["identification/mushroom-photo-checklist", "identification/mushroom-spore-colors", "identification/mushroom-stem-features"]
+relatedEntries: ["identification/mushroom-photo-checklist", "identification/mushroom-spore-colors", "identification/mushroom-stem-features", "identification/mushroom-cross-section-guide"]
 coverImage: "../../assets/identification/how-to-identify-mushrooms.jpg"
 coverAlt: "Mushroom specimen documented with cap, gills, stem base, habitat notes, and spore print"
 imageCredit: "Original MushroomScope editorial illustration"
@@ -104,6 +104,16 @@ Use a current regional key to generate a short list. For each candidate, compare
 One decisive contradiction outweighs several generic matches. “Brown cap in woods” supports hundreds of possibilities; a white spore deposit cannot support a brown-spored candidate. Do not explain away a missing volva, wrong host, or incompatible pore surface because an image-search result resembles the cap.
 
 Common names can cover several species, and taxonomy changes. Record the scientific name and reference concept used, date of determination, identifier, and confidence. Preserve earlier names so later reviewers can understand the change.
+
+## Run a blinded contradiction review
+
+Before settling on a favored name, duplicate the evidence sheet and replace candidate names with random codes. Give a second reviewer the original photographs, measurements, habitat record, and the written character requirements from the same regional key. Ask them to mark each character observed, conflicting, missing, or not applicable without seeing app suggestions or the first reviewer's conclusion.
+
+Compare the two sheets character by character. Do not award points for generic similarities such as “brown cap” while treating a wrong spore color, fertile surface, complete-base structure, or substrate as a small deduction. A decisive contradiction stops that candidate. Missing evidence lowers confidence and may stop the workflow even when nothing visibly conflicts.
+
+Write a disagreement note before revealing the candidate names: which image or measurement caused it, whether the rule was ambiguous, and what new evidence could resolve it. Preserve both first-pass sheets. This makes confirmation bias visible and prevents a consensus label from erasing genuine uncertainty.
+
+When a current key needs internal structure or a controlled color reaction, keep the intact photo series first and use a separately labeled specimen for the cut when possible. The [mushroom cross-section guide](/identification/mushroom-cross-section-guide/) explains cutting planes, timed images, damage controls, and how to keep section evidence tied to one fruit body.
 
 ## Use apps and communities as hypothesis tools
 
