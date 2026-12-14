@@ -5,8 +5,8 @@ keywords: ["mushroom gill types: attachment, spacing, and color", "mushroom iden
 category: identification
 author: "MushroomScope Editorial Team"
 publishDate: 2026-07-31
-updatedDate: 2026-09-27
-revisionSummary: "Expanded the attachment glossary, added a field-recording and photo workflow, clarified non-gill lookalike surfaces, and replaced broad reference links with identification and poison-safety sources."
+updatedDate: 2026-12-15
+revisionSummary: "Added a junction-quality gate, explicit attachment measurements, and a blinded repeat-review handoff to the dedicated attachment protocol."
 draft: false
 featured: false
 relatedEntries: ["mushrooms/oyster-mushroom-guide", "identification/mushroom-stem-features", "identification/mushroom-photo-checklist", "identification/mushroom-spore-colors"]
@@ -69,6 +69,12 @@ Gill attachment describes the relationship between the blade and the stem at the
 | **Adnate** | The gills meet the stem along a broad, straight attachment. | Stem shape and shrinkage can change the apparent width. |
 | **Notched / sinuate** | A shallow notch or inward curve appears just before the gill meets the stem. | Photograph the actual junction; do not infer a notch from cap shape. |
 | **Decurrent** | The gills continue visibly down the stem. | Record how far they run; this one trait does not settle identity. |
+
+Before accepting any label, grade the junction itself as **readable, damaged, or obscured**. A readable junction shows continuous cap, gill, and stem tissue in at least two side views. A damaged junction retains a visible tear, insect channel, or compression mark. An obscured junction is hidden by angle, debris, overlapping tissue, or insufficient focus. Only the first category supports a measured attachment record; the others should remain unresolved rather than being repaired in software or inferred from a guide image.
+
+When a key makes attachment decisive, continue with the [mushroom gill-attachment measurement guide](/identification/mushroom-gill-attachment-guide/). It records the free gap, contact height, or descent distance in millimeters across two sectors, then checks the label against a central section and a blinded repeat review. That workflow separates short gills, which never reach the stem, from full-length blades that actually answer the attachment question.
+
+A compact handoff should state the denominator: “Five numbered fruit bodies examined; four junctions readable; three broadly attached over 2–3 mm and one shallowly notched; one excluded for stem tear.” This is more useful than selecting one ideal specimen and reporting “adnate.” Preserve the first-pass labels from both reviewers so disagreement remains visible.
 
 University of Florida's oyster mushroom material uses “decurrent” for gills that run down the stem. That concrete definition is helpful when describing a specimen, but it is not a shortcut from feature to species. An oyster-like fruit body also needs habitat, growth form, stem position, surface, spore information where relevant, and a locally appropriate comparison. See the [oyster mushroom guide](/mushrooms/oyster-mushroom-guide/) for species context, not an eating decision based on a gill word.
 

@@ -5,9 +5,10 @@ keywords: ["how to make a mushroom spore print", "how to read a mushroom spore p
 category: identification
 author: "MushroomScope Editorial Team"
 publishDate: 2026-08-03
-updatedDate: 2026-08-24
+updatedDate: 2026-12-15
 draft: false
 featured: false
+revisionSummary: "Added a print-to-specimen chain-of-custody check, negative-control interpretation, and a blinded color handoff for identification workflows."
 relatedEntries: ["identification/mushroom-spore-colors", "identification/how-to-identify-mushrooms", "identification/mushroom-photo-checklist"]
 coverImage: "../../assets/identification/how-to-make-spore-print.png"
 coverAlt: "A mushroom cap under a clear bowl on adjoining white and black cards, with a pale spore deposit forming beneath it"
@@ -97,6 +98,18 @@ First save photographs of the fresh deposit on both backgrounds with the specime
 If retaining the physical paper is useful, let it remain undisturbed in a protected, dry area and follow the receiving herbarium's or identifier's instructions. Do not spray it with craft fixative, hair spray, or adhesive unless a qualified recipient specifically requests a defined method. A coating can change color, obscure microscopic material, introduce chemicals, and prevent later examination.
 
 Link the print to habitat photographs, the intact specimen images, the removed stem and base record, and any preserved material. State whether the deposit was dense, faint, patchy, contaminated, or absent and how long the cap rested. A “failed” print with an intact evidence trail is more useful than a dramatic deposit whose specimen identity was lost.
+
+## Add a chain-of-custody and negative control
+
+Before placing the cap, photograph the labeled blank backgrounds and cover. Leave a third labeled piece of the same light and dark material outside the cap footprint but under the same cover. This negative control records dust, colored moisture, marks already on the paper, and material transferred by the cover. It does not prove that every mark beneath the cap is a spore, but it makes an environmental mark easier to detect.
+
+Use one specimen number through the sequence: intact mushroom, removed stem and base, cap placement, blank control, final deposit, and any retained material. Record start and finish times and who moved the cap. If two caps share a cover or their papers touch, mark the result mixed and do not use it as a clean species-level record.
+
+After lifting the cap, photograph the deposit before moving the backgrounds. Then compare the cap footprint with the negative-control area. Condensation without an organized deposit, loose soil, tissue fragments, or similar marks in the control weaken the color observation. Record them instead of cleaning the image.
+
+For a color handoff, copy the deposit images under random filenames that conceal the proposed identification. Ask two reviewers to classify only broad mass color, density, contamination, and whether the result is readable. Compare their first-pass labels against the physical note made in neutral light. A disagreement such as “cream” versus “pale pink” should remain a range until a denser repeat from another numbered specimen resolves it.
+
+When the print is paired with an attachment question, link it to the same specimen's [gill-attachment measurement record](/identification/mushroom-gill-attachment-guide/). The deposit cannot repair a torn junction, and a clear junction cannot supply a missing deposit. Keeping the two observations independent prevents a favored name from filling gaps in either record.
 
 ## Common mistakes that weaken a print
 
