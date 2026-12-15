@@ -5,8 +5,8 @@ keywords: ["turkey tail lookalikes","Trametes versicolor identification"]
 category: identification
 author: "MushroomScope Editorial Team"
 publishDate: 2026-07-31
-updatedDate: 2026-11-07
-revisionSummary: "Added smoky-bracket, hairy-Trametes, and crust-to-pore decision gates with measured fresh-margin comparisons and mixed-colony controls."
+updatedDate: 2026-12-16
+revisionSummary: "Added a blinded underside visibility gate, replicated pore-density transects, failed-image denominator, and smooth-surface negative control."
 draft: false
 featured: false
 relatedEntries: ["mushrooms/turkey-tail-mushroom-guide", "identification/mushroom-pore-surface-guide", "identification/mushroom-photo-checklist", "mushrooms/artists-conk-mushroom-guide"]
@@ -156,6 +156,16 @@ Use matched fresh shelves from one wood unit. Measure radius, projection, total 
 One log can carry *Stereum*, *Trametes*, *Bjerkandera*, crust fungi, and old sterile shelves at the same time. Assign a field number to each visually continuous colony and photograph boundaries before sampling. Never combine several caps for one spore deposit or microscopy slide because attractive zones from one fungus and pores from another can create a convincing false record.
 
 Build a colony matrix with upper texture, fertile-surface type, pore color, pore density, section thickness, margin state, and attachment. If two rows differ, keep them separate until a current key or specialist resolves them. This control is more important than accumulating additional color photographs.
+
+## Audit the underside before calling it poroid
+
+Assign random codes to underside close-ups before showing them to a reviewer. Include at least one known smooth or wrinkled surface from the same field session as a negative control, but do not reveal which image it is. The reviewer first grades each image readable, partly readable, or rejected for blur, oblique angle, debris, compression, glare, or missing scale. Only then should they classify visible structure as pores, smooth tissue, ridges, teeth, or unresolved.
+
+For readable pore images, follow the [pore-density measurement guide](/identification/mushroom-pore-density-guide/). Preselect margin, middle, and older interior zones and make three measured line counts in each. Retain raw openings per line length, the endpoint rule, torn-wall exclusions, and the range across replicates. Do not average a fine fresh margin with coarse eroded tissue and present the result as one uniform underside.
+
+Report the denominator for the complete set: for example, “six of nine planned transects readable; two partly readable; one rejected for abrasion.” If only the most photogenic patch survives, the density is provisional. A smooth negative-control surface should produce no legitimate tube openings; false pore counts on that image expose shadows, cracks, or sharpening artifacts in the method.
+
+Finally, match every coded underside to its upper surface, side profile, attachment, and colony map. If the pore image belongs to a neighboring shelf rather than the zoned cap being discussed, keep the records separate. This handoff gate prevents a mixed log from supplying turkey-tail colors from one fungus and pore evidence from another.
 
 ## References
 

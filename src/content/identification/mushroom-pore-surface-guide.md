@@ -6,6 +6,8 @@ keywords: ["mushroom pores", "bolete pores", "polypore underside", "mushroom por
 category: identification
 author: "MushroomScope Editorial Team"
 publishDate: 2026-09-29
+updatedDate: 2026-12-16
+revisionSummary: "Added a preregistered multi-zone pore-count protocol with raw denominators, endpoint rules, readability gates, and independent recounts."
 draft: false
 featured: false
 relatedEntries: ["identification/bolete-identification-guide", "identification/mushroom-gill-types", "mushrooms/artists-conk-mushroom-guide", "mushrooms/birch-polypore-mushroom-guide"]
@@ -61,6 +63,8 @@ Do not force a binary label from a weathered specimen. Pores may split into teet
 
 ## Measure pore shape and density
 
+For a fully specified count sheet, use the [pore-density measurement guide](/identification/mushroom-pore-density-guide/). It separates margin, middle, and attachment zones and keeps failed transects in the denominator so one clean close-up cannot hide an unreadable surface.
+
 ### Put a scale in the same plane
 
 Place a millimeter rule beside the fertile surface without pressing it. Photograph at a right angle so the ruler and pores share a focal plane. Count pores along several 5 mm spans and convert to pores per millimeter if the key requests that unit. Avoid choosing only the largest, cleanest patch. Report a range and note where it was measured: margin, middle, or near the stem.
@@ -72,6 +76,14 @@ Pore density often changes as a fruit body expands. Young marginal tissue may be
 Round pores have curved, separate openings. Angular pores form polygonal cells. Radially elongated pores stretch away from a stem or attachment. Daedaloid pores create a maze. Irpicoid surfaces break into flattened teeth. Describe the dominant form and exceptions instead of selecting the most dramatic word.
 
 Record whether walls are thick, thin, entire, torn, or glistening. A hand lens helps, but aggressive digital sharpening can invent edges. Save an uncropped original and write down the lens or magnification used.
+
+### Predeclare the count and visibility rules
+
+Before looking for the finest patch, define margin, middle, and attachment zones with three line transects per zone. Count openings intersected by a measured line, include the opening touching the left endpoint, and exclude one touching only the right endpoint. Preserve raw totals such as 12 openings across 5 mm beside the normalized 2.4 pores/mm value.
+
+Grade each planned transect readable, partly readable, or rejected before calculating a summary. Give rejected transects a reason—blur, oblique scale, debris, torn walls, compression, or mixed fruit bodies—and report the usable denominator. A result based on four of nine planned lines must say so.
+
+For dense surfaces, give a randomly coded duplicate image and the written rule to a second counter. Keep both first-pass annotations, reconcile individual disagreements, and report a range if walls remain ambiguous. This control tests whether the number survives review rather than merely looking precise.
 
 ## Record color before and after handling
 
