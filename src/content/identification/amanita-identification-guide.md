@@ -6,7 +6,7 @@ keywords: ["Amanita identification", "Amanita volva", "Amanita veil", "death cap
 category: identification
 author: "MushroomScope Editorial Team"
 publishDate: 2026-09-10
-updatedDate: 2026-10-14
+updatedDate: 2026-12-17
 coverImage: "../../assets/identification/amanita-identification-editorial-v2.png"
 coverAlt: "AI editorial illustration of varied Amanita-like mushrooms showing white gills, a skirt ring, cap patches, and two forms of basal veil remnants"
 imageCredit: "Original AI editorial illustration created for MushroomScope"
@@ -127,6 +127,16 @@ CDC's 2025–2026 Northern California report described 39 suspected amatoxin cas
 Buttons may resemble edible puffballs or young gilled mushrooms because gills and stem remain enclosed. Cutting a button lengthwise can reveal an internal cap-and-stem outline, but this is a warning screen, not permission to eat any solid white interior.
 
 Older mushrooms may lose rings, cap patches, and basal material. Documenting several ages in one patch connects the unopened form to the mature structures and reduces the temptation to invent separate names.
+
+### Run a complete-base recovery audit
+
+Treat every proposed developmental series as a denominator, not a gallery. Before naming specimens, count how many selected fruit bodies produced a readable cap, gill junction, ring zone, and intact base. Report results such as “6 selected; 4 complete bases recovered; 1 base broken; 1 collection prohibited.” Do not calculate the frequency of a sac, collar, or basal bands from only the successful excavations.
+
+Assign each specimen a letter before lifting it and carry that letter into the habitat frame, soil-on base, gently cleaned base, longitudinal section, spore deposit, and any retained voucher. Photograph a fixed millimeter scale beside the bulb and measure maximum bulb width, volval height, and the distance from the lowest ring remnant to the cap. These measurements do not identify *Amanita*, but they prevent the cleanest specimen from silently standing in for the whole emergence.
+
+Use three explicit outcomes: **universal-veil tissue observed**, **relevant base readable but tissue not observed**, and **base unreadable or missing**. The third outcome cannot be converted to absence. Have a reviewer inspect coded base images without the cap view, then reconcile the base call with cap patches, ring structure, gill maturity, spore evidence, ecology, and region. A contradiction should keep the specimen unresolved or split it from the series. The [mushroom developmental series guide](/identification/mushroom-developmental-series-guide/) supplies the matched-view and blinded-order workflow.
+
+Retain damaged specimens in the audit. A rain-washed cap, grazed ring, or sheared bulb documents how decisive evidence disappears in real conditions. Pair it with an intact control where possible, and never reconstruct missing anatomy from a neighboring fruit body.
 
 ## Death caps and destroying angels
 
