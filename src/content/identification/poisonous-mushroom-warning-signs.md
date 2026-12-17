@@ -6,8 +6,8 @@ keywords: ["poisonous mushroom warning signs", "mushroom poisoning safety", "wil
 category: identification
 author: "MushroomScope Editorial Team"
 publishDate: 2026-08-15
-updatedDate: 2026-08-16
-revisionSummary: "Expanded the poisonous-mushroom safety guide to 1500+ words with stronger myth correction, household prevention, emergency documentation, and decision boundaries."
+updatedDate: 2026-12-18
+revisionSummary: "Added an evidence quarantine and a microscopy stop rule that prevents technical-looking results from becoming meal clearance."
 draft: false
 featured: false
 relatedEntries: ["identification/mushroom-identification-safety-checklist", "identification/how-to-identify-mushrooms", "identification/false-morel-vs-morel"]
@@ -94,6 +94,14 @@ A fourth error is cooking first and asking later. Once mushrooms are chopped, mi
 Use three categories instead of two: identified for study, identified for eating, and unresolved. Many mushrooms can be interesting enough to photograph and compare while still remaining unresolved for food. Moving from study to eating requires local expertise, complete specimens, and a current regional reference, not just confidence from one feature.
 
 For beginners, the best default is to separate field curiosity from meal planning. Bring food from known suppliers and study wild mushrooms as observations. This keeps learning enjoyable while removing pressure to make a risky decision at the end of a walk.
+
+## Quarantine evidence before it reaches a kitchen
+
+Create the safety boundary at collection time. Give every unknown collection a unique code and place it in a closed, labeled study container that never shares a basket, knife, cutting board, refrigerator shelf, or preparation surface with food. Photograph the label beside the intact specimen and record who collected it, where, when, and whether any part may be missing. Count fruit bodies before and after handling when children, pets, or several participants are present.
+
+If a collection is divided for a spore print, microscopy, expert review, or drying, record each split under the same parent code. Never use an unlabeled fragment to complete another specimen's missing base, gills, or print. If labels detach, specimens mix, or a piece cannot be accounted for, the batch becomes unresolved and cannot return to any food decision. Clean tools and surfaces after the study session and document disposal or retention.
+
+Microscopy can test a key character, but a calibrated measurement is not edibility clearance. It cannot repair a lost base, uncertain host, mixed collection, degraded specimen, or incomplete regional lookalike comparison. The [mushroom microscopy basics guide](/identification/mushroom-microscopy-basics/) explains why raw measurements, sampling location, calibration, and voucher linkage are required even for a study identification. If any link fails, stop rather than treating technical language as increased safety.
 
 ## Children, pets, and yard mushrooms
 
