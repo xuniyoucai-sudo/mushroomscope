@@ -72,6 +72,12 @@ Water mounts may suit initial shape and size observations. Reagents and stains c
 
 Clean tools and the stage between collections. Include a blank mount or clean-field check when contamination would alter the conclusion. If two distinct spore populations appear, stop and investigate a mixed collection, dirty tool, airborne deposit, or multiple organisms rather than averaging them together.
 
+### Audit the preparation as a denominator
+
+Number every attempted preparation before viewing it and keep failures in the record. A batch described as “three slides examined” is ambiguous if seven other mounts were discarded for thickness, drying, contamination, or an uncertain sampling location. Report the total attempted, the number readable for the predefined character, and the reason each excluded mount failed.
+
+Make at least one independent repeat from a second mapped fragment when the distinction matters. Extra photographs from the same slide do not test preparation repeatability. The [microscope slide preparation guide](/identification/mushroom-microscope-slide-preparation/) provides a tissue map, blank-control workflow, and stop rule for deciding when another mount can add evidence and when the collection should remain unresolved.
+
 ## Find mature spores without cherry-picking
 
 Scan the slide systematically from a randomly chosen starting field. Move in a predefined path and measure every eligible spore until the planned count is reached. Do not search for the largest, smallest, sharpest, or most textbook-shaped examples. Save representative field images, including ordinary and excluded objects, so the selection rule can be reviewed.

@@ -5,6 +5,8 @@ description: "Build a reviewable mushroom voucher record with a unique collectio
 keywords: ["mushroom voucher specimen", "fungi specimen label", "dry mushroom specimen for identification"]
 category: identification
 publishDate: 2026-12-09
+updatedDate: 2026-12-19
+revisionSummary: "Added a destructive-sampling ledger that keeps slide preparations, failed mounts, retained fragments, and handoff material reconciled to the parent voucher."
 draft: false
 coverImage: "../../assets/identification/mushroom-voucher-specimen-editorial.png"
 coverAlt: "Dried mushroom in an open paper packet beside a numbered packet, notebook, and scale"
@@ -103,6 +105,14 @@ After the material has cooled and equilibrated according to the receiving instru
 Include the agreed catalogue, photographs, notes, and preparation record. Preserve earlier tentative names rather than overwriting history. A later specialist determination should be added with the determiner, date, evidence level, and repository accession. That audit trail lets future reviewers understand whether a name came from a field guess, morphology, microscopy, or another method.
 
 Do not mail biological material until the recipient confirms the destination, packaging, carrier, and legal requirements. Rules can apply within a country as well as across borders. Kew's public guidance is a useful reminder that a scientifically interesting specimen is not automatically lawful or suitable to acquire.
+
+## Keep a destructive-sampling ledger
+
+Microscopy and other tests remove material from the voucher, so record them as withdrawals rather than allowing fragments to disappear. For every sample, log the parent collection number, fruit-body suffix, tissue and mapped location, date, person, purpose, approximate amount, preparation code, and disposition. A line such as `AB-0042-C2, gill edge, GE-01, water mount, unreadable-thick, discarded` preserves both the use of material and the failed result.
+
+Reconcile the ledger before handoff. The physical packet, retained print, prepared slides, discarded preparations, photographs, and any approved subsample should add up to the documented collection history. Never imply that the receiving institution holds material that was consumed by testing, and never reuse a failed slide number for a cleaner replacement. If a destructive sample exhausts a rare structure, state that future reviewers cannot repeat that test.
+
+When a recipient requests microscopy, ask whether it wants intact tissue, prepared slides, images, or only raw measurements. Slide media may dry, crystallize, leak, or be unsuitable for a collection, and unsolicited glass can create handling risks. The [microscope slide preparation guide](/identification/mushroom-microscope-slide-preparation/) shows how preparation codes and tissue maps connect each mount to this ledger without confusing a slide with the voucher itself.
 
 ## Audit the handoff
 
