@@ -5,8 +5,8 @@ keywords: ["mushroom identification safety checklist", "mushroom identification"
 category: identification
 author: "MushroomScope Editorial Team"
 publishDate: 2026-07-31
-updatedDate: 2026-08-23
-revisionSummary: "Rebuilt the checklist into a staged field, documentation, verification, food-decision, and poisoning-response protocol."
+updatedDate: 2026-12-20
+revisionSummary: "Added a taxonomy-claim safety gate with rank, source date, synonym history, and evidence-basis checks."
 draft: false
 featured: false
 relatedEntries: ["identification/how-to-identify-mushrooms", "identification/mushroom-photo-checklist", "identification/mushroom-habitat-identification"]
@@ -135,6 +135,14 @@ Stop the food decision when the base is missing, the underside was not documente
 Also stop when the identification depends on a single character, a common name, a seller's statement, a family tradition applied to a new region, or a preparation method intended to “remove” unknown toxins. Cooking does not make a misidentified mushroom safe.
 
 Use confidence labels honestly: family candidate, genus candidate, species hypothesis, or verified specimen. “Probably” is not a food category.
+
+## Apply a taxonomy-claim safety gate
+
+Before sharing a scientific name, verify that the stated rank is supported by specimen evidence rather than autocomplete or image similarity. Record the exact name, identifier, determination date, evidence basis, regional reference, nomenclatural source, lookup date, confidence, and conflicts. A family label such as Agaricaceae is a broad placement, not a species identification or consumption decision.
+
+Keep four states distinct: `observed`, `not observed`, `not assessed`, and `conflicting`. A missing base photograph is not evidence that a volva was absent. An unmade deposit is not a negative spore-color result. If a key requires microscopy, chemistry, or a developmental stage that was not recorded, stop at the broader supported rank.
+
+Preserve earlier names when taxonomy changes. Append a determination with the reason—such as a new combination, synonym reconciliation, fresh microscopy, or a mixed collection discovered—without rewriting raw measurements. The [taxonomy and scientific-name record guide](/identification/mushroom-taxonomy-name-record-guide/) explains the audit trail; that name history helps reviewers detect evidence inflation and does not authorize eating.
 
 ## If ingestion or poisoning is suspected
 

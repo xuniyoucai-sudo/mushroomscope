@@ -5,8 +5,8 @@ keywords: ["how to identify mushrooms: a beginner's field guide", "mushroom iden
 category: identification
 author: "MushroomScope Editorial Team"
 publishDate: 2026-07-31
-updatedDate: 2026-12-14
-revisionSummary: "Added a blinded candidate-review exercise, contradiction scoring, and a specimen-linked cross-section checkpoint."
+updatedDate: 2026-12-20
+revisionSummary: "Added a versioned determination ledger that separates specimen evidence from taxonomy and preserves synonym history."
 draft: false
 featured: false
 relatedEntries: ["identification/mushroom-photo-checklist", "identification/mushroom-spore-colors", "identification/mushroom-stem-features", "identification/mushroom-cross-section-guide"]
@@ -104,6 +104,14 @@ Use a current regional key to generate a short list. For each candidate, compare
 One decisive contradiction outweighs several generic matches. “Brown cap in woods” supports hundreds of possibilities; a white spore deposit cannot support a brown-spored candidate. Do not explain away a missing volva, wrong host, or incompatible pore surface because an image-search result resembles the cap.
 
 Common names can cover several species, and taxonomy changes. Record the scientific name and reference concept used, date of determination, identifier, and confidence. Preserve earlier names so later reviewers can understand the change.
+
+### Keep a versioned determination ledger
+
+For each proposed name, record the collection ID, exact name and rank, identifier, determination date, evidence examined, regional reference, confidence, and unresolved conflicts. Add a separate nomenclature lookup field with the database, stable identifier when available, and lookup date. This prevents a current-name search from being mistaken for a new examination of the specimen.
+
+When a genus changes or an older synonym is reconciled, append a new event instead of replacing the old one. Keep the spelling used in the original note, then link it to the later accepted name under a cited source. If databases disagree, preserve both results and dates. The [mushroom taxonomy record guide](/identification/mushroom-taxonomy-name-record-guide/) provides a copyable ledger and stop rules for family-, genus-, and species-level assertions.
+
+Audit rank against evidence. A family candidate can be useful, but it should not become a genus or species because a database supplies narrower names. Mark decisive characters as observed, not observed, not assessed, or conflicting. Missing photographs and unperformed microscopy belong under `not assessed`, not as absent characters.
 
 ## Run a blinded contradiction review
 
