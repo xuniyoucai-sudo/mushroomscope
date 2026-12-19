@@ -5,19 +5,21 @@ import time
 import urllib.error
 import urllib.request
 from pathlib import Path
-from urllib.parse import unquote, urljoin, urlsplit
+from urllib.parse import unquote, urlencode, urljoin, urlsplit
 from xml.etree import ElementTree
 from html.parser import HTMLParser
 
 ROOT = 'https://mushroomscope.com'
 
-def fetch(path):
-    request = urllib.request.Request(ROOT + path, headers={'User-Agent': 'MushroomScope-release-health/1.0', 'Cache-Control': 'no-cache'})
+def fetch(path, fresh=True):
     for attempt in range(3):
+        suffix = ('?' + urlencode({'ms-release-check': time.time_ns()})) if fresh else ''
+        request = urllib.request.Request(ROOT + path + suffix, headers={'User-Agent': 'MushroomScope-release-health/1.0', 'Cache-Control': 'no-cache', 'Pragma': 'no-cache'})
         try:
             with urllib.request.urlopen(request, timeout=25) as response:
                 return response.read().decode()
-        except (urllib.error.URLError, TimeoutError):
+        except (urllib.error.URLError, TimeoutError) as error:
+            print(f'Health request failed: {path}: {error} (attempt {attempt + 1}/3)', flush=True)
             if attempt == 2:
                 raise
             time.sleep(2 ** attempt)
@@ -109,6 +111,11 @@ def main():
             page = Page()
             page.feed(html)
             assert page.description and not page.noindex, url
+        if len(sys.argv) > 4:
+            baseline = urls(Path(sys.argv[4]).read_text())
+            for url in sorted(candidate - baseline):
+                check_html(fetch(urlsplit(url).path, fresh=False), url)
+            print(f'Confirmed {len(candidate - baseline)} new canonical URLs without query parameters')
         print(f'Verified {len(candidate)} production URLs')
 
 if __name__ == '__main__':
