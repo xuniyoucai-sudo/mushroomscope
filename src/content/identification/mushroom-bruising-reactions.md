@@ -5,7 +5,7 @@ keywords: ["mushroom bruising","mushroom color change"]
 category: identification
 author: "MushroomScope Editorial Team"
 publishDate: 2026-09-23
-updatedDate: 2026-12-10
+updatedDate: 2026-10-14
 draft: false
 featured: false
 coverImage: "../../assets/identification/mushroom-bruising-reactions-editorial-v2.png"
@@ -126,16 +126,6 @@ For a variable collection, divide one fresh specimen into four labeled test zone
 This matrix preserves location-dependent reactions that “turned blue” loses. It can separate rapid basal yellowing from slow cap browning or a pore reaction from unchanged flesh. Compare only specimens from the same numbered collection; combining neighboring mushrooms creates a fictional character set.
 
 Use results to test a regional key, never to reverse-engineer edibility. If a predicted reaction fails, revisit age, exposure, timing, and alternative taxa. Preserve negative results because an absent reaction under documented conditions can be useful, while an undocumented absence is weak evidence.
-
-## Quantify a reaction without inventing precision
-
-Color names alone are difficult to compare, but a phone's sampled RGB value is not a laboratory measurement. Build a defensible field record by keeping the camera, exposure, white balance, light source, distance, and neutral reference unchanged across the sequence. Place the reference and scale in the same plane as the tested tissue, retain the original files, and state any later crop or global color correction.
-
-Divide the visible change into practical observations: time to first detectable change, affected tissue, direction of spread, approximate fraction of the defined test zone, maximum observed intensity, and whether it fades or changes again. For example, `pores: first blue at 20 s; about half of 10 mm test zone by 2 min; gray-brown by 15 min` preserves more evidence than a saturated close-up labeled “instant blue.” The fraction remains an estimate and should be reported as such.
-
-Repeat the same injury on a comparable part of a second fruit body from the numbered collection only when lawful and justified. Keep the first specimen or an untouched zone as the control. If reaction speed differs, preserve both raw sequences and note age, moisture, temperature, and damage rather than averaging the discrepancy away.
-
-Record dimensions before destructive testing. The [field measurement guide](/identification/mushroom-field-measurement-guide/) defines endpoints for cap, stem, fertile surface, and complete base and shows how to keep raw values tied to one collection number. This prevents a reaction photographed on one mushroom from being silently combined with dimensions taken from another.
 
 ## Frequently asked questions
 

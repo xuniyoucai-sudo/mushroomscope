@@ -5,7 +5,7 @@ keywords: ["mushroom odor identification", "mushroom smell field notes", "mushro
 category: identification
 author: "MushroomScope Editorial Team"
 publishDate: 2026-08-08
-updatedDate: 2026-12-10
+updatedDate: 2026-09-21
 draft: false
 featured: false
 relatedEntries: ["identification/mushroom-photo-checklist", "identification/mushroom-stem-features", "identification/how-to-make-spore-print"]
@@ -146,16 +146,6 @@ The [common stinkhorn guide](/mushrooms/common-stinkhorn-guide/) applies this od
 Odor records become more comparable when the observer notes where the sample was smelled, whether tissue was intact or freshly cut, the elapsed time after cutting, ambient temperature, and whether the specimen was wet, chilled, old, or stored in plastic. Smell the intact cap and stem first, then expose a small fresh surface outdoors or in a well-ventilated place. Do not inhale deeply, place tissue in the nose, taste an unknown mushroom, or deliberately smell a decomposed specimen. Write the first neutral description before reading a field-guide phrase; expectations can turn a faint general odor into an imagined “almond” or “anise” match.
 
 Use shared reference materials only as calibration aids. A fresh anise seed, phenolic product label, flour, cucumber peel, or radish can help two observers explain what they mean, but a household comparison does not prove the mushroom produces the same compound. If observers disagree, preserve both descriptions and prioritize the structural, ecological, spore, microscopic, or molecular characters that actually separate the candidate taxa.
-
-## Run a blind duplicate odor check
-
-When odor is important to a candidate key, use a small repeatability check instead of negotiating one memorable adjective. Assign the collection number first and place two labeled, ventilated containers apart from food and living areas. Put comparable fresh tissue from the same collection in each, leaving a third empty container as an environmental control. A second observer should record each container independently without seeing the first observer's words or the proposed identification.
-
-For every observation, record whether tissue was intact or freshly exposed, the anatomical source, time since collection, time since cutting, temperature, moisture, and container material. Open the container at arm's length in a ventilated place and approach only enough to notice an odor; do not inhale deeply. Stop if the material is moldy, decomposing, irritating, or otherwise unsafe to handle.
-
-Compare the records at the level they actually support. Agreement on “faint, earthy, only after cutting” is more defensible than forcing both notes into a key's “meal-like” phrase. Disagreement is data: retain both descriptions and downgrade the weight of odor. The empty control can reveal soap, paper, vehicle, refrigerator, or container odors that would otherwise be attributed to the mushroom.
-
-Link the check to a measurement record rather than a species claim. The [field measurement guide](/identification/mushroom-field-measurement-guide/) provides a collection-number template for specimen condition, elapsed time, and independent anatomical evidence. Odor may help test a hypothesis, but it cannot rescue missing measurements, an incomplete base, unknown substrate, or a contradictory spore deposit.
 
 1. [Iowa State University Extension — Tips for Collecting and Identifying Mushrooms](https://yardandgarden.extension.iastate.edu/how-to/tips-collecting-and-identifying-mushrooms)
 2. [University of Florida IFAS Extension — Stinkhorn Mushrooms](https://ask.ifas.ufl.edu/publication/PP345)

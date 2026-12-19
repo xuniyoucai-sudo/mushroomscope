@@ -5,8 +5,8 @@ keywords: ["mushroom photography checklist for identification", "mushroom identi
 category: identification
 author: "MushroomScope Editorial Team"
 publishDate: 2026-07-31
-updatedDate: 2026-12-08
-revisionSummary: "Added paired relocation and detail frames for repeat visits, with a rule for retaining uncertain matches."
+updatedDate: 2026-09-28
+revisionSummary: "Added a shot manifest, focus and color-control checks, file-preservation workflow, and diagnostic sequence that separates observation quality from identification confidence."
 draft: false
 featured: false
 relatedEntries: ["identification/how-to-identify-mushrooms", "identification/mushroom-habitat-identification", "identification/mushroom-identification-safety-checklist"]
@@ -132,12 +132,6 @@ Include the habitat frame, group habit, cap top, side profile, complete undersid
 Avoid a collage that shrinks every surface until it cannot be enlarged. Upload individual full-resolution files when the platform allows, then add a labeled overview. Do not replace backgrounds with generated scenery or use AI enhancement that invents gills, pores, or texture. Cropping and exposure correction should preserve the original feature.
 
 Ask a bounded question: “Does this collection fit genus X, and which feature separates it from Y?” is more productive than “Can I eat this?” Remote identification should never be used as permission to consume a wild mushroom.
-
-## Pair a relocation frame with each repeat detail series
-
-On a return visit, start with a frame that connects the fruit body to a fixed landmark, such as the fork in its log. Make the second frame close enough to show the same attachment point with scale. A close-up alone can hide the fact that a different bracket occupies the neighboring seam. Store the two frames under the current visit ID and keep the earlier originals under theirs.
-
-If the log rolled, the attachment detached, or the landmark cannot be found, make a fresh photographic record and label the proposed match uncertain. Note the reason alongside the image filenames so a reviewer can reconstruct the choice. Use the [mushroom survey field log](/identification/mushroom-survey-field-log/) to link visits while keeping the specimen-level photographs separate.
 
 ## Interpretation limits
 

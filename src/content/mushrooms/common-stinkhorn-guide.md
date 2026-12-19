@@ -6,8 +6,7 @@ keywords: ["common stinkhorn", "Phallus impudicus", "stinkhorn egg", "stinkhorn 
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-11-01
-updatedDate: 2026-12-12
-revisionSummary: "Added a timed fly-contact and gleba-loss record that separates observed removal from assumed spore transport."
+updatedDate: 2026-11-19
 draft: false
 featured: false
 coverImage: "../../assets/species/common-stinkhorn-editorial.png"
@@ -115,16 +114,6 @@ Common stinkhorn is saprotrophic and occurs in humus-rich woodland ground, garde
 Do not infer a partnership with the nearest living tree merely because the fungus stands inside its canopy. A substrate core is rarely justified for a public observation. Instead, document what is visible and label buried material as inferred. The [habitat guide](/identification/mushroom-habitat-identification/) provides an observation hierarchy that keeps “on soil,” “in wood-rich mulch,” and “on a named host” from collapsing into one claim.
 
 Garden occurrence does not establish that a purchased mulch bag carried the organism, nor does it imply garden harm. If removal is desired because of odor, lift mature structures and eggs with ordinary hygiene, avoid spreading gleba indoors, and address excess buried woody material only if it conflicts with site management. Fungicide use is not an identification method.
-
-## Separate fly contact from measured gleba loss
-
-Choose one intact mature cap that can be watched without touching it. Photograph four fixed cap sectors with a scale, then estimate visible gleba coverage inside each sector. During equal observation windows, record the local start time, temperature, wind, rain, and the number of insect contacts. Separate a brief landing from visible feeding or walking across the gleba, and leave insects unidentified unless the photographs support a narrower name.
-
-Repeat the same views after each interval. A reduction in covered area is an observed surface change. It is not, by itself, a count of spores transported: rain, slugs, contact between fruit bodies, and ordinary collapse can remove or redistribute gleba. Keep an unwatched interval in the timeline rather than attributing every change to the visitors you happened to see.
-
-End the record when the cap is heavily disturbed or the camera position can no longer be reproduced. Report sector coverage and insect contacts separately. This preserves the useful ecological observation while preventing a time-lapse from being described as a direct dispersal measurement.
-
-The outer edge can also change as the cap expands and loses gleba. Use the [mushroom cap margin guide](/identification/mushroom-cap-margin-guide/) to keep edge direction, surface loss, and physical damage as separate fields.
 
 ## Compare common stinkhorn with close forms
 

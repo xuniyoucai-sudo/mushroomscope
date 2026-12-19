@@ -6,8 +6,8 @@ keywords: ["oyster mushroom lookalikes", "oyster mushroom identification", "mush
 category: identification
 author: "MushroomScope Editorial Team"
 publishDate: 2026-08-15
-updatedDate: 2026-12-18
-revisionSummary: "Added a coded microscopy handoff with host-blinded review, contamination controls, raw measurements, and explicit stop rules."
+updatedDate: 2026-10-11
+revisionSummary: "Added a specimen-level Pleurotus comparison matrix, angel-wing and jack-o'-lantern separation, mixed-cluster controls, and host-plus-season evidence boundaries."
 draft: false
 featured: false
 relatedEntries: ["mushrooms/oyster-mushroom-guide", "identification/how-to-identify-mushrooms", "identification/mushroom-gill-types"]
@@ -177,14 +177,6 @@ Record the host independently of the mushroom. Photograph bark, end grain, buds,
 Season helps distinguish locally plausible species and explains texture. Cold-tolerant oysters can fruit late in the year, while warm-season *Pleurotus* and lookalikes shift the regional comparison set. Frost, drought, and repeated wetting change color, margin shape, and odor. Date and weather support anatomy; they do not override a contradictory spore deposit or substrate.
 
 For repeated sites, map each flush on the log. A later fruiting several meters along the same fallen trunk may be a separate organism. Repetition is useful ecological evidence, but it should not turn yesterday's confirmed cluster into automatic clearance for today's mushrooms.
-
-## Audit a microscopy handoff without leaking the favored name
-
-When macroscopic evidence leaves two plausible wood-growing candidates, assign the collection and each sampled fruit body a code before sending material to a microscopist. Provide the complete voucher record, host evidence and sampling location, but keep the app suggestion or favored species name on a separate first-pass sheet. Ask the reviewer to record the structures required by the regional key, exact tissue sampled, mount, calibration, count, raw spore measurements, inclusion rules, and any cystidia or hyphal characters actually observed.
-
-Prepare a clean-field control and keep caps from separate clusters on separate printing surfaces. If dark and pale spores, incompatible shapes, or two size populations occur, stop and check for a mixed cluster, contaminated tools, airborne deposits, or sampling from the wrong fruit body. Do not average two populations into a result that happens to fit *Pleurotus*.
-
-After the first pass, reveal the candidate list and compare every predicted character with the coded record. A pale deposit plus overlapping spore dimensions is support, not confirmation; host, growth form, cap surface, gill edge, attachment, flesh, odor recorded cautiously, and regional range must still agree. If calibration is missing, the sampled tissue is uncertain, or decisive structures cannot be resolved, retain the collection as unresolved. The [mushroom microscopy basics guide](/identification/mushroom-microscopy-basics/) provides a reusable calibration and measurement record.
 
 ## References
 

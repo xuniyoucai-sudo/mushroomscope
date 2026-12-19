@@ -6,7 +6,6 @@ keywords: ["mushroom veil", "mushroom ring identification", "partial veil", "uni
 category: identification
 author: "MushroomScope Editorial Team"
 publishDate: 2026-09-29
-updatedDate: 2026-12-17
 draft: false
 featured: false
 relatedEntries: ["identification/mushroom-stem-features", "identification/mushroom-cap-shapes", "identification/amanita-identification-guide", "identification/mushroom-photo-checklist"]
@@ -63,14 +62,6 @@ Some mushrooms have both veil systems. Document each separately. Calling every w
 The [verdigris agaric guide](/mushrooms/verdigris-agaric-mushroom-guide/) shows a fragile partial veil distributed between white cap-margin scales and a stem ring, while the related [blue roundhead](/mushrooms/blue-roundhead-mushroom-guide/) often retains fewer cap flecks and only a weak zone. Comparing several ages prevents rain-washed adults from being treated as naturally veil-free.
 
 ## Photograph the veil before it breaks
-
-### Pre-register a stage-matching test
-
-Before choosing the most convincing photographs, define what qualifies as closed, newly ruptured, open, and weathered. Give every fruit body a code and require the same profile, underside, junction, and complete-base views at each stage. Keep unreadable frames in the record. A sequence that contains four polished examples out of nine attempted specimens should report the five failures rather than silently shrinking its denominator.
-
-Blind the first review by hiding the proposed stage names and species hypothesis. Have the reviewer order specimens from the written criteria, then compare that order with the field assignment. A conflict in gill attachment, mature spore color, substrate, or base structure should split the proposed series even if cap size makes a smooth visual progression. The dedicated [mushroom developmental series guide](/identification/mushroom-developmental-series-guide/) provides the labeling, damage controls, measurements, and handoff table for this test.
-
-Record three alternative explanations for every apparent loss of veil tissue: normal rupture, weather or grazing, and a mixed-species series. Photograph an undisturbed control before touching the veil and retain a matched specimen after rain when possible. Describe absence only when the relevant cap edge, stem zone, and complete base are readable; otherwise use “not observed.”
 
 ### Build a developmental sequence
 

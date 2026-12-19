@@ -6,8 +6,8 @@ keywords: ["mushroom latex", "milkcap identification", "Lactarius latex", "Lacti
 category: identification
 author: "MushroomScope Editorial Team"
 publishDate: 2026-09-30
-updatedDate: 2026-12-11
-revisionSummary: "Added a substrate-transfer control and a blinded image-review worksheet for separating latex change from debris and tissue staining."
+updatedDate: 2026-11-12
+revisionSummary: "Added a three-zone latex-yield protocol, substrate-contamination controls, and specimen-linked chemical and microscopy records."
 coverImage: "../../assets/identification/mushroom-latex-field-guide-editorial-v2.png"
 coverAlt: "Original AI-assisted editorial image of milkcap-like mushrooms with cut gills showing white latex and a timed yellow color change"
 imageCredit: "Original MushroomScope AI-assisted editorial image"
@@ -156,22 +156,6 @@ Measure the cut length and keep camera exposure fixed. “Copious” latex from 
 Wet weather can dilute white latex until it looks watery, while soil pigments or bruised tissue can make a clear droplet appear brown. Before cutting, photograph an untouched surface and place a drop of clean water on a separate nondiagnostic tissue edge as a visual control. Record rainfall, surface wetness, and elapsed time after collection. Never rinse the diagnostic surface before the initial series.
 
 If color changes, image the droplet against white and neutral-gray backgrounds without transferring material between specimens. Report the sequence—white to yellow, clear to gray, or unchanged—not merely the final color. A stain already present before cutting belongs to tissue condition, not automatically to latex chemistry.
-
-## Run a substrate-transfer control
-
-Before sectioning, photograph the intact base and record the direct support using the [substrate record protocol](/identification/mushroom-substrate-record-guide/). Then place a small sample of loose surface debris from beside—not from inside—the specimen on a separate white card. Photograph it under the same light used for the latex series. This control shows whether red clay, dark humus, bark dust, ash, or mulch pigment could create the color seen where liquid touches the gills.
-
-Do not rub debris into diagnostic tissue and do not move liquid between fruit bodies. If a droplet reaches a dirty cap, touches a blade carrying residue, or runs across a bruised gill, label that observation contaminated and repeat on a fresh zone with a cleaned tool when lawful material remains. Preserve the failed trial; it explains why a later image differs.
-
-Substrate does not predict latex color. Its role here is procedural: it identifies likely contaminants and keeps the ecological record attached to the tested fruit body. A milkcap beneath pine can still require a different regional interpretation from a visually similar collection beneath birch, but neither tree name rescues an ambiguous color series.
-
-## Review the timed series without seeing the proposed name
-
-Export the 0-, 15-, 60-, and 180-second frames with collection number, tissue zone, and time only. Ask a second observer to record visible liquid color, tissue color, droplet amount, glare, focus, and contamination before revealing the proposed identification. Randomize the frame sets when comparing multiple collections so expectations about an orange, yellowing, or white-latex group do not guide the description.
-
-Use a worksheet with separate fields for `liquid changed`, `tissue changed`, `both`, `neither`, and `cannot judge`. Agreement means the visible sequence was described repeatably; it does not validate a species. When observers disagree, retain both readings and repeat under controlled neutral light instead of averaging them into a confident color term.
-
-Keep the original files and camera settings. White balance, exposure, compression, and a wet reflective surface can shift pale cream toward yellow or remove a weak gray change. Any publication derivative should be linked to the originals, and a color statement should never be more precise than the capture method supports.
 
 ## Link chemistry and microscopy to the exact voucher
 

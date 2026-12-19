@@ -5,11 +5,10 @@ keywords: ["mushroom stem features: rings, volvas, texture, and base", "mushroom
 category: identification
 author: "MushroomScope Editorial Team"
 publishDate: 2026-07-31
-updatedDate: 2026-12-14
-revisionSummary: "Added a paired longitudinal-section protocol for distinguishing natural stem interiors from damage while preserving complete-base evidence."
+updatedDate: 2026-09-27
 draft: false
 featured: false
-relatedEntries: ["identification/mushroom-cap-shapes", "identification/mushroom-gill-types", "identification/how-to-identify-mushrooms", "identification/mushroom-cross-section-guide"]
+relatedEntries: ["identification/mushroom-cap-shapes", "identification/mushroom-gill-types", "identification/how-to-identify-mushrooms"]
 coverImage: "../../assets/identification/mushroom-stem-features.jpg"
 coverAlt: "Educational mushroom stem comparison showing rings, bases, texture, and shape"
 imageCredit: "Original MushroomScope editorial illustration"
@@ -124,16 +123,6 @@ The [photo checklist](/identification/mushroom-photo-checklist/) provides the vi
 Remote reviewers need the unglamorous stem views: the soil-coated base, ring underside, stem apex beside the gills, longitudinal section, and timed stain. A cap-only upload cannot establish that a volva was absent or that a stem was naturally hollow. If microscopy or sequencing is pursued, retain a dried voucher linked to those views; a sequence name is only as trustworthy as the specimen and reference data behind it.
 
 If an unknown mushroom has been eaten, do not spend treatment time reconstructing a missing stem base online. Contact emergency services or a poison center promptly. Preserve complete uncooked specimens, trimmings, leftovers, photographs, collection location, and meal timing when safe; professional identifiers may need the very basal and veil characters that were omitted from a food photograph.
-
-## Pair the intact stem with a controlled longitudinal section
-
-Use two labeled specimens from the same collection when lawful and sufficiently abundant: keep specimen A intact and section specimen B. First photograph both bases with adhering substrate and the same scale. Measure stem length, width at apex/midpoint/base, bulb width, and the position of any ring or veil zone. Only then cut B vertically through the cap center, stem axis, and complete base.
-
-Photograph both matching faces immediately and at stated later times under fixed diffuse light. At the apex, midpoint, lower stem, and base, record whether the interior is solid, fibrous, pithy, cottony-stuffed, chambered, or hollow. Measure cavities rather than describing them as large. Map larval tunnels, rot, frost injury, and blade tears separately so damage is not mistaken for natural anatomy.
-
-Repeat the section on specimen C when a result is decisive and material permits. A natural chamber pattern should recur in a comparable position; an irregular channel containing frass or collapsed tissue is evidence of damage. If the blade missed the axis or the base broke, label the section incomplete rather than inferring the missing structure.
-
-Carry the specimen letter into every filename and comparison row. Do not attach B's hollow interior to A's volva or C's spore deposit without explicitly recording that they are different fruit bodies. The [mushroom cross-section guide](/identification/mushroom-cross-section-guide/) provides the full cutting-plane, timed-reaction, and blinded-review workflow.
 
 ## Connect stem evidence with underside and habitat
 
