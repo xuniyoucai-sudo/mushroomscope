@@ -1,23 +1,79 @@
 import json
 import re
 import sys
+import time
+import urllib.error
 import urllib.request
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import unquote, urljoin, urlsplit
 from xml.etree import ElementTree
+from html.parser import HTMLParser
 
 ROOT = 'https://mushroomscope.com'
 
 def fetch(path):
     request = urllib.request.Request(ROOT + path, headers={'User-Agent': 'MushroomScope-release-health/1.0', 'Cache-Control': 'no-cache'})
-    with urllib.request.urlopen(request, timeout=25) as response:
-        return response.read().decode()
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(request, timeout=25) as response:
+                return response.read().decode()
+        except (urllib.error.URLError, TimeoutError):
+            if attempt == 2:
+                raise
+            time.sleep(2 ** attempt)
 
 def urls(xml):
     return {node.text for node in ElementTree.fromstring(xml).findall('.//{*}loc')}
 
 def check_html(html, url):
     assert '<title>' in html and re.search(r'<link\b[^>]*rel="canonical"[^>]*href="' + re.escape(url) + r'"', html), url
+
+class Page(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.links = []
+        self.description = False
+        self.noindex = False
+        self.jsonld = False
+        self.json_text = ''
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag == 'meta':
+            if attrs.get('name') == 'description':
+                self.description = bool(attrs.get('content', '').strip())
+            if attrs.get('name') in ('robots', 'googlebot'):
+                self.noindex |= 'noindex' in attrs.get('content', '').lower()
+        if tag == 'script' and attrs.get('type') == 'application/ld+json':
+            self.jsonld = True
+            self.json_text = ''
+        if tag == 'img':
+            assert 'alt' in attrs, 'image missing alt'
+        for attr in ('href', 'src'):
+            if attrs.get(attr) and tag in ('a', 'img', 'script', 'link', 'source'):
+                self.links.append(attrs[attr])
+
+    def handle_data(self, data):
+        if self.jsonld:
+            self.json_text += data
+
+    def handle_endtag(self, tag):
+        if tag == 'script' and self.jsonld:
+            json.loads(self.json_text)
+            self.jsonld = False
+
+def check_local_page(html, url, dist):
+    page = Page()
+    page.feed(html)
+    assert page.description and not page.noindex, url
+    for link in page.links:
+        if link.startswith('#'):
+            continue
+        target = urlsplit(urljoin(url, link))
+        if target.scheme not in ('http', 'https') or target.netloc != 'mushroomscope.com':
+            continue
+        file = dist / unquote(target.path).lstrip('/')
+        assert file.is_file() or (file / 'index.html').is_file(), (url, link)
 
 def main():
     mode = sys.argv[1]
@@ -29,7 +85,9 @@ def main():
         for url in candidate:
             path = urlsplit(url)
             assert path.scheme == 'https' and path.netloc == 'mushroomscope.com', url
-            check_html((expected.parent / path.path.strip('/') / 'index.html').read_text(), url)
+            html = (expected.parent / path.path.strip('/') / 'index.html').read_text()
+            check_html(html, url)
+            check_local_page(html, url, expected.parent)
         print(f'Validated {len(candidate)} canonical pages; retained {len(current)} production URLs')
     else:
         if len(sys.argv) > 3:
@@ -39,8 +97,18 @@ def main():
         assert candidate == actual, (len(candidate), len(actual))
         for path in ('/', '/robots.txt', '/search-index.json', '/rss.xml', '/ads.txt'):
             assert fetch(path).strip(), path
+        try:
+            fetch('/__mushroomscope_release_check_missing__/')
+        except urllib.error.HTTPError as error:
+            assert error.code == 404, error.code
+        else:
+            raise AssertionError('missing route did not return 404')
         for url in sorted(candidate):
-            check_html(fetch(urlsplit(url).path), url)
+            html = fetch(urlsplit(url).path)
+            check_html(html, url)
+            page = Page()
+            page.feed(html)
+            assert page.description and not page.noindex, url
         print(f'Verified {len(candidate)} production URLs')
 
 if __name__ == '__main__':

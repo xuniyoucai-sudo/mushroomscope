@@ -1,0 +1,29 @@
+name: MushroomScope production health
+on:
+  schedule:
+    - cron: '30 18 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: mushroomscope-production-health
+  cancel-in-progress: false
+
+jobs:
+  health:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          set -euo pipefail
+          curl -fsS --retry 3 https://mushroomscope.com/sitemap.xml -o live-sitemap.xml
+          python3 scripts/release-health.py live live-sitemap.xml "$GITHUB_SHA"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: production-health-sitemap
+          path: live-sitemap.xml
+          if-no-files-found: warn
