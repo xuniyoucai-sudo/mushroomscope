@@ -6,6 +6,8 @@ keywords: ["mushroom measurements", "mushroom field notes", "measure mushroom ca
 category: identification
 author: "MushroomScope Editorial Team"
 publishDate: 2026-12-10
+updatedDate: 2026-12-21
+revisionSummary: "Added a station-level calibration audit for repeat surveys and a stop rule for incomparable measurements."
 draft: false
 featured: false
 relatedEntries: ["identification/mushroom-photo-checklist", "identification/mushroom-bruising-reactions", "identification/mushroom-voucher-specimen-guide"]
@@ -128,6 +130,14 @@ For a public observation, consider reducing location precision for sensitive sit
 Before leaving the site or closing the session, confirm that every number points to one collection, every photograph has the right tag, units are stated, endpoints are defined, and raw values are preserved. Check that habitat, attachment, complete base, fertile surface, developmental stage, and specimen condition were documented alongside size.
 
 Ask whether another observer could repeat the measurement from the notes. If not, add the endpoint or method while the specimen is still available. Uncertainty written plainly is better evidence than a precise-looking value reconstructed later.
+
+## Audit measurements across repeat survey stations
+
+When measurements feed a repeat route or transect, treat each station as a separate acquisition session. At the first measurable detection in every station, photograph the ruler or caliper reference in the specimen plane, record the observer and tool, and repeat one non-destructive dimension independently. Compare the two raw readings before proceeding. If they differ beyond the project's predefined tolerance, pause and resolve the endpoint, tool pressure, parallax, or transcription problem; do not average incompatible methods.
+
+Carry a calibration check forward only for the stated tool and session. A phone change, dropped caliper, wet scale, observer change, or new photographic distance starts a new check. Preserve failed checks in the route record so an apparently unusual size distribution is not mistaken for a biological difference.
+
+Use an explicit comparability field for each station: `same method`, `documented method change`, or `not comparable`. A changed cap endpoint, fresh-versus-dried condition, estimated distant size, or broken base can be useful descriptive evidence, but it must not enter a cross-station numeric summary as though it were collected identically. The [transect survey protocol](/identification/mushroom-transect-survey-guide/) links those station decisions to search effort, detections, and completed negative visits.
 
 ## References
 

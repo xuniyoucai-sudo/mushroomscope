@@ -5,8 +5,8 @@ keywords: ["using habitat to identify mushrooms", "mushroom identification", "fi
 category: identification
 author: "MushroomScope Editorial Team"
 publishDate: 2026-07-31
-updatedDate: 2026-12-11
-revisionSummary: "Added a substrate-confidence audit and a repeat-visit change log that separate direct evidence from inferred host relationships."
+updatedDate: 2026-12-21
+revisionSummary: "Added a fixed-station habitat coverage matrix and explicit rules for route deviations and negative visits."
 draft: false
 featured: false
 relatedEntries: ["identification/how-to-identify-mushrooms", "identification/mushroom-photo-checklist", "mushrooms/turkey-tail-mushroom-guide"]
@@ -152,6 +152,14 @@ After a suspected poisoning, habitat can help a professional reconstruct the can
 Use the [species encyclopedia](/mushrooms/) only after the substrate and host observations have narrowed the local alternatives. The [identification guides](/identification/) supply the complementary anatomy, spore, and photography methods needed when several fungi share the same woodland or landscaped habitat.
 
 Pair habitat notes with the [complete identification workflow](/identification/how-to-identify-mushrooms/) and preserve both matching and conflicting evidence. “Unknown substrate” is a valid result; it is safer and scientifically more useful than a fabricated host association.
+
+## Build a habitat coverage matrix for repeat routes
+
+For a repeat survey, divide the fixed route into predefined stations before looking at the detections. Give every station a row for route length completed, search width, canopy or exposure class, ground layer, dominant support materials, visible disturbance, access restriction, and detectability. Complete the row even when no fruit body is found. This prevents mushroom-rich stations from receiving detailed habitat descriptions while completed negative stations disappear from the record.
+
+Record route deviations as geometry changes, not informal notes. A detour around flooding, windthrow, nesting wildlife, or unsafe ground changes the habitat sampled. Preserve the planned station, the completed segment, the reason, and whether the visit remains comparable. Never replace a blocked wet hollow with a convenient dry slope and then report the result as the same route.
+
+Use `no target fruit bodies detected under stated effort` for a completed negative station. Use `not searched` for missed ground and `incomplete` when a stop rule ended the visit. None of these states proves biological absence. The [mushroom transect survey guide](/identification/mushroom-transect-survey-guide/) provides the matching route, effort, detection-code, and audit template.
 
 ## Preserve uncertainty in shared occurrence data
 
