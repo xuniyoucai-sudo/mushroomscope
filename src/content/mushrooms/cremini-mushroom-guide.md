@@ -20,6 +20,12 @@ imageNote: "USDA caption identifies the retail display as crimini; no cultivatio
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:20161028-AMS-LSC-0500_%2830202109333%29.jpg"
 imageLicenseUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
 sources:
+  - title: "FDA — Selecting and Serving Produce Safely"
+    url: "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
+  - title: "NAMA — Mushroom Poisoning Syndromes"
+    url: "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
+  - title: "MushroomExpert — Agaricus bisporus cultivated specimens"
+    url: "https://www.mushroomexpert.com/agaricus_bisporus.html"
   - title: "USDA SR28 — Vegetables and Vegetable Products, NDB 11266 and related mushroom entries"
     url: "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg11.pdf"
   - title: "NCBI Taxonomy Browser"
@@ -120,7 +126,7 @@ A young cultivated fruit body begins as a compact button with the cap margin tuc
 - **Flesh:** White and firm, sometimes bruising pale pink or brown; mild mushroom aroma.
 - **Spore print:** Dark chocolate brown.
 
-In a production tray, adjacent buttons can show several stages at once: sealed veil, stretched veil, first tear, and fully exposed gills. That series is more informative than a single idealized specimen because it shows which traits change with age. USDA caption identifies the retail display as crimini; no cultivation conditions, nutritional measurements or wild identification are shown.
+The USDA photo caption identifies the retail display as crimini. The photograph shows product appearance, and provides no cultivation conditions or nutritional measurements.
 
 ### Why a wild lawn mushroom is a different problem
 
@@ -142,7 +148,7 @@ The comparison list is deliberately incomplete. In many regions, yellow-staining
 | Genus | *Agaricus* |
 | Species | *Agaricus bisporus* |
 
-The species epithet *bisporus* refers to the common two-spored basidia of cultivated material, although reproductive biology is more variable than a retail guide can show. NCBI is useful for checking the current lineage, while a paper's own strain name and voucher information should remain attached to any research claim. “Button mushroom” is too broad to prove that a study used the same strain, maturity, or preparation as a shopper's product.
+The grocery-specimen account of [Agaricus bisporus](https://www.mushroomexpert.com/agaricus_bisporus.html) describes predominantly two-spored basidia and provides the cap, gill and spore characters used here. NCBI is useful for checking the current lineage, while a paper's own strain name and voucher information should remain attached to any research claim. “Button mushroom” is too broad to prove that a study used the same strain, maturity, or preparation as a shopper's product.
 
 ## Compost ecology rather than wood decay
 
@@ -190,7 +196,7 @@ Buy cultivated mushrooms cold and intact, refrigerate them promptly, and discard
 
 People can have an allergy or intolerance even to an established food species. Stop eating and seek appropriate care for significant symptoms. Cooking is useful for texture and routine food handling, but it does not neutralize every wild-mushroom toxin. Never apply supermarket expectations to a lawn specimen or taste an unknown mushroom as a test.
 
-For severe vomiting, persistent diarrhea, confusion, jaundice, breathing difficulty, or symptoms after an unidentified wild mushroom, contact emergency services or a poison center immediately. Preserve uncooked material, cooked leftovers, packaging and clear photographs if this can be done safely; those records may help professionals, but online comments must not delay care.
+For suspected ingestion of an unidentified wild mushroom, contact a poison center or emergency services immediately, even before symptoms. Severe symptoms such as breathing difficulty or confusion require emergency medical attention. Preserve uncooked material, cooked leftovers, packaging and clear photographs if this can be done safely; those records may help professionals, but online comments must not delay care.
 
 ## Kitchen behavior by market stage
 
@@ -201,8 +207,6 @@ For a useful button-versus-cremini-versus-portobello test, trim equal raw weight
 Portobello gills can darken a sauce and retain small particles; removing them changes color, texture, and usable yield, not toxicity. If gills are removed, weigh the trimmed cap so the comparison does not credit one batch with discarded material. For nutrition, match the measured food form to a suitable package label or FoodData Central entry. A dry cooked serving and a raw 100-gram entry are different denominators, not contradictory facts.
 
 Cremini slices brown best when their surface moisture can evaporate before the pan is crowded. Salt timing matters less than giving released water somewhere to go. Portobello caps contain broad internal spaces and exposed gills; dry them well, score only if a recipe needs faster heat penetration, and allow enough time for water to leave before adding a wet filling or sauce.
-
-The dark gills are edible on a verified cultivated portobello. Scraping them is a visual or textural choice, not detoxification. Leaving them in produces a darker liquid; removing them sacrifices some mass. Closed buttons are convenient where a pale sauce matters. For a controlled comparison, cook equal trimmed weights at the same thickness rather than comparing one whole portobello with several small buttons.
 
 The new [mushroom omelet method](/recipes/mushroom-omelet/) uses cremini as a separate browned filling so mushroom water does not interfere with tender eggs. [Stuffed portobellos](/recipes/stuffed-portobello-mushrooms/) instead use the mature cap as a vessel. These pages answer cooking-format questions; neither is an identification guide for foraged material.
 
@@ -256,9 +260,9 @@ Store half the lot as directed and measure it again after a fixed interval. Keep
 
 For a cooking comparison, cut equal edible raw masses into the same geometry. Use one pan, heat setting, oil mass, salt mass, loading density, and endpoint. Record released liquid, time to its evaporation, final cooked mass, and surface color. Repeat with a second package before making a general claim. The result separates lot moisture and slice geometry from the popular assumption that a darker label automatically means stronger nutrition or flavor.
 
-This audit also protects search intent. The [nutrition guide](/health/mushroom-nutrition-guide/) answers fiber-versus-protein and food-composition questions using defined database entries. The [portobello guide](/mushrooms/portobello-mushroom-guide/) focuses on the mature open-cap form. This page owns the cultivated cremini market stage and its practical comparison with button and portobello, not wild *Agaricus* identification.
+Use the [nutrition guide](/health/mushroom-nutrition-guide/) for portion-based food-composition calculations and the [portobello guide](/mushrooms/portobello-mushroom-guide/) for open-cap cooking methods.
 
-## Source-linked evidence
+## Compare raw nutrient records
 
 USDA Standard Reference 28 provides separate raw food-composition records. Values below are per 100 g edible raw product.
 
@@ -268,7 +272,7 @@ USDA Standard Reference 28 provides separate raw food-composition records. Value
 | Cremini (11266) | 22 | 2.50 | 0.6 |
 | Portabella (11265) | 22 | 2.11 | 1.3 |
 
-These are separate sampled food entries, rather than a controlled experiment following one crop through maturity. Differences cannot establish that cap opening causes a nutrient change. Cooked products and recipes require separate records.
+These are separate sampled food entries. The USDA tables do not follow a single crop through maturity. Differences cannot establish that cap opening causes a nutrient change. Cooked products and recipes require separate records.
 
 [Source: USDA SR28 — Vegetables and Vegetable Products, NDB 11266 and related mushroom entries](https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg11.pdf)
 

@@ -18,6 +18,10 @@ imageNote: "The photograph shows caps and wood attachment; it does not show a la
 imageSourceUrl: "https://www.inaturalist.org/observations/29552998"
 imageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
 sources:
+  - title: "MushroomExpert — Mycena galericulata and M. inclinata comparison"
+    url: "https://mushroomexpert.com/mycena_galericulata.html"
+  - title: "Gary Emberger — Mycena haematopus and bleeding-bonnet comparison"
+    url: "https://mushroomexpert.com/fungionwood/gilled%20fungi/species%20pages/Mycena%20haematopus.htm"
   - title: "MushroomExpert — Mycena haematopus"
     url: "https://www.mushroomexpert.com/mycena_haematopus.html"
   - title: "GBIF species search — Mycena haematopus"
@@ -128,13 +132,13 @@ Use the [habitat identification guide](/identification/mushroom-habitat-identifi
 
 ## Separate the bleeding bonnet from Mycena sanguinolenta
 
-*Mycena sanguinolenta* can also release reddish latex. It is commonly smaller and associated with moss, soil or litter rather than a dense cluster attached to substantial hardwood. Those tendencies are not absolute, so substrate documentation and microscopy matter.
+*Mycena sanguinolenta* can also release reddish latex. The field descriptions place it among litter or moss on the ground, with reddish gill margins. The wood-attached Mycena haematopus account describes usually pale gill edges, with regional variation. Those tendencies are not absolute, so substrate documentation and microscopy matter.
 
 Create a matrix with cap size, wood attachment, cluster form, stem color, latex amount and color, spore measurements, cheilocystidia and pileipellis. Do not let the dramatic reaction erase contradictory ecology.
 
 ## Compare clustered and common bonnets
 
-The [clustered bonnet guide](/mushrooms/clustered-bonnet-mushroom-guide/) covers another hardwood species that can form dense tufts. It tends toward gray-brown caps, two-toned stems and a different odor rather than wine-red latex. The [common bonnet guide](/mushrooms/common-bonnet-mushroom-guide/) shows a larger gray-brown wood bonnet, sometimes with cross-veined mature gills.
+The [clustered bonnet guide](/mushrooms/clustered-bonnet-mushroom-guide/) describes another hardwood bonnet that can form dense tufts. The comparison account reports yellowish tones near the upper stem and a reddish-brown lower stem in Mycena inclinata. The [common bonnet guide](/mushrooms/common-bonnet-mushroom-guide/) shows a larger gray-brown wood bonnet, sometimes with cross-veined mature gills.
 
 Compare numbered specimens at equivalent maturity. Cap color alone is unreliable after rain, and old clustered bonnets can acquire reddish or brown tones. Latex, stem anatomy, odor, gill details, substrate and microscopy should agree.
 
@@ -154,7 +158,7 @@ First Nature provides a European account of the cap, latex and hardwood habitat.
 
 This page does not recommend bleeding fairy helmet for food. Tiny bonnets are difficult to identify, mixed collections are easy to create, and little culinary value could justify that uncertainty. Latex color is not a safety test.
 
-If illness follows wild mushroom ingestion, contact local emergency services or a poison center promptly. Keep uncooked material, leftovers, photographs, location and timing. Do not delay care while seeking an online name.
+For suspected ingestion of an unidentified wild mushroom, contact a poison center or emergency services promptly, even before symptoms. Keep uncooked material, leftovers, photographs, location and timing. Do not delay care while seeking an online name.
 
 Take only the material needed for a proportionate voucher where collection is permitted. Photograph the rest in place, and avoid stripping a whole log merely to repeat a latex test.
 

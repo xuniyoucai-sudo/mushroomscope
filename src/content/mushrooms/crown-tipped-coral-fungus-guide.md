@@ -18,6 +18,8 @@ imageNote: "The older colony shows repeated branching tips; its color is not a s
 imageSourceUrl: "https://www.inaturalist.org/observations/320412171"
 imageLicenseUrl: "https://creativecommons.org/licenses/by/4.0/"
 sources:
+  - title: "Indiana Mushrooms — Artomyces and Ramaria stricta comparison"
+    url: "https://www.mushroomexpert.com/indianamushrooms/artomyces_pyxidatus.html"
   - title: "MushroomExpert — Artomyces pyxidatus"
     url: "https://www.mushroomexpert.com/artomyces_pyxidatus.html"
   - title: "GBIF species search — Artomyces pyxidatus"
@@ -86,7 +88,7 @@ This guide is for documenting that evidence, not for approving food use from a p
 
 Photograph the fruit bodies before moving litter. Follow one base down to its attachment and record whether the substrate is a log, branch, stump, root, or buried processed wood. Include bark, exposed end grain, diameter, decay stage, and any features that support a hardwood identification. Do not name the tree from one loose leaf resting nearby.
 
-The wood connection separates this hypothesis from many terrestrial *Ramaria* and *Clavulina* corals. It is not absolute proof, because other coral-like wood decomposers exist and a branch may be deeply buried. The [habitat documentation guide](/identification/mushroom-habitat-identification/) provides a repeatable way to distinguish the fruiting substrate from the surrounding scenery.
+Many coral fungi occur on the ground. Some Ramaria also fruit on wood, and a branch may be deeply buried. The [wood-associated coral account](https://www.mushroomexpert.com/indianamushrooms/artomyces_pyxidatus.html) identifies Ramaria stricta as a comparison; examine the terminal structure as well as attachment. The [habitat documentation guide](/identification/mushroom-habitat-identification/) provides a repeatable way to distinguish the fruiting substrate from the surrounding scenery.
 
 Map separate clusters on the same log. A long trunk can host more than one fungus, and overlapping bases should not be merged into a single observation without evidence. Note whether the wood is suspended, soil-contacting, waterlogged, sun-exposed, or shaded because moisture and temperature shape the fruit body's color and persistence.
 
@@ -116,7 +118,7 @@ The [coral tooth guide](/mushrooms/coral-tooth-mushroom-guide/) offers a useful 
 
 ## Separate terrestrial coral-fungus lookalikes
 
-Many *Ramaria* species develop substantial branched fruit bodies in soil, litter, or duff near trees. Their tips may fork repeatedly, and some change color or bruise. Several require microscopic characters and specialist regional literature; some have histories of gastrointestinal effects. A cream coral with pointed forks is not automatically crown-tipped coral fungus.
+Many *Ramaria* species develop substantial branched fruit bodies in soil, litter, or duff near trees. Their tips may fork repeatedly, and some change color or bruise. Species separation often requires regional literature and microscopic evidence. A cream coral with pointed forks is not automatically crown-tipped coral fungus.
 
 *Clavulina* species can be pale, gray, or whitish and often have crested or irregular tips. They commonly arise from soil and litter as mycorrhizal fungi rather than decomposing a hardwood log. Substrate, branch form, spores, and hyphal characters matter more than a broad resemblance.
 
@@ -142,7 +144,7 @@ Leave most of the colony intact. The fruit body is a reproductive structure and 
 
 The sources used here do not establish reliable food safety for this species. Do not eat a wild coral fungus on the basis of this guide.
 
-Do not use taste as an identification test. Avoid old, insect-damaged, waterlogged, polluted, or roadside material, and do not assume cooking fixes an identification error. If illness follows mushroom ingestion, contact local emergency or poison-control services promptly and retain uncooked material, meal remnants, photographs, timing, and collection details.
+Do not use taste as an identification test. Avoid old, insect-damaged, waterlogged, polluted, or roadside material, and do not assume cooking fixes an identification error. If an unidentified mushroom has been eaten, contact local emergency or poison-control services promptly even before symptoms and retain uncooked material, meal remnants, photographs, timing, and collection details.
 
 ## Build a reviewable field record
 
@@ -163,7 +165,7 @@ The older colony shows repeated branching tips; its color is not a standard for 
 
 ## Source-linked evidence
 
-The species account describes wood-attached colonies with cup-shaped ends bordered by several points, typically on hardwood. Fresh color varies and the account does not establish food safety.
+The species account describes wood-attached colonies with cup-shaped ends bordered by 3–6 points, typically on hardwood. It reports a white spore print and amyloid spores. Fresh color varies and the account does not establish food safety.
 
 [Source: MushroomExpert — Artomyces pyxidatus](https://www.mushroomexpert.com/artomyces_pyxidatus.html)
 

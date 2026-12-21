@@ -20,6 +20,8 @@ imageNote: "Raised cap relief is visible. Gill attachment and microscopic charac
 imageSourceUrl: "https://www.inaturalist.org/observations/98215665"
 imageLicenseUrl: "https://creativecommons.org/licenses/by/4.0/"
 sources:
+  - title: "Gary Emberger — Rhodotus palmatus on wood"
+    url: "https://mushroomexpert.com/fungionwood/gilled%20fungi/species%20pages/Rhodotus%20palmatus.htm"
   - title: "MushroomExpert — Rhodotus palmatus"
     url: "https://www.mushroomexpert.com/rhodotus_palmatus.html"
   - title: "GBIF — Rhodotus palmatus"
@@ -96,11 +98,11 @@ The species is frequently associated with elm in literature and records, but “
 
 Turn one intact mature fruit body without detaching the cap from its stem. The gills are crowded and typically pale pinkish, cream-pink, or salmon tinted. Record their attachment at the stem and whether apparent decurrence is genuine or caused by a tilted, short stem. Include a close view of the gill edges and note bruising, droplets, insect grazing, and age-related discoloration.
 
-The stem can be central on a horizontal log and strongly off-center on a vertical face. That plasticity is an expected response to growth orientation, not automatically evidence of two species. Measure stem length and width, photograph its surface, and retain the basal connection. A short stem hidden behind the cap should not be reported as absent.
+The species descriptions report an often eccentric or nearly lateral stem. Record its position alongside the actual wood face; the angle of attachment alone cannot establish the cause of its shape. Measure stem length and width, photograph its surface, and retain the basal connection. A short stem hidden behind the cap should not be reported as absent.
 
 ## Use a developmental series instead of one ideal cap
 
-Number three to five fruit bodies spanning button, expanding, and mature stages. Measure cap width, ridge prominence, stem position, and gill color for each. Young caps may be more domed and smooth; expanding caps can develop the strongest network; weathered caps may lose relief or split. A table exposes that progression more honestly than selecting only the most photogenic specimen.
+Number three to five fruit bodies spanning button, expanding, and mature stages. Measure cap width, ridge prominence, stem position, and gill color for each. Published specimens vary from strongly netted to relatively smooth. Record which of the sampled caps actually have relief; the sequence cannot be assumed from a single photograph. A table exposes that progression more honestly than selecting only the most photogenic specimen.
 
 Return after rain if the site can be revisited without damage. Photograph the same numbered cap from the same angle and note precipitation, air temperature, and hours since rainfall. The purpose is not to derive a universal moisture formula. It is to separate reversible hydration changes from growth, decay, slug damage, or camera processing.
 
@@ -120,7 +122,7 @@ Map shade, slope, ground contact, nearby water, and airflow. A log suspended abo
 
 Occurrence portals combine preserved specimens, photographs, literature records, and datasets with different verification. Filter by basis of record, institution, date, coordinate quality, and whether a voucher or image can be checked. A nearby point raises plausibility; it cannot name a new collection. An empty map area may reflect limited collecting or data sharing rather than genuine absence.
 
-Rhodotus has attracted conservation attention in parts of its range because suitable mature decayed hardwood and humid woodland conditions can be patchy. Do not convert a regional status into a global claim. Check current local red lists and collecting rules before removing material, and prefer photographs plus a minimal voucher only when a legitimate scientific purpose and permission justify it.
+The species is described as uncommon in many localities in the wood-fungi account. Local conservation status and collection restrictions vary. Check current local red lists and collecting rules before removing material, and prefer photographs plus a minimal voucher only when a legitimate scientific purpose and permission justify it.
 
 ## Collect spores without manufacturing certainty
 
