@@ -7,19 +7,17 @@ category: health
 author: "MushroomScope Editorial Team"
 publishDate: 2026-09-25
 updatedDate: 2026-12-21
-revisionSummary: "Replaced the repeated introduction with the actual satiety and substitution trial contexts and limits."
+revisionSummary: "Consolidated generic evidence checklists, qualified short-term scale variation and added an original study-context chart."
 draft: false
 featured: false
 evidenceLevel: preliminary
 reviewStatus: editorial
 reviewDate: 2026-09-25
-coverImage: "../../assets/health/mushrooms-weight-management-editorial-v2.png"
-coverAlt: "Original evidence-review editorial image for mushrooms for weight management: satiety, substitution, and evidence"
-imageCredit: "Original MushroomScope AI-assisted editorial image"
-imageSource: "MushroomScope editorial production"
-imageLicense: "Original work; all rights reserved"
-imageNote: "Editorial context only; the image is not evidence of a health benefit or product endorsement."
-relatedEntries: ["health/mushroom-nutrition-guide","health/cooked-vs-raw-mushrooms","health/mushroom-nutrition-guide"]
+coverImage: "../../assets/health/mushrooms-weight-management-evidence-chart.png"
+coverAlt: "Comparison of a ten-day crossover study and a one-year dietary substitution study with interpretation limits"
+imageCredit: "Original MushroomScope data and explanatory diagram"
+imageNote: "Original MushroomScope study-context chart. The cited trials examined specific dietary interventions; no weight-loss prediction or treatment recommendation."
+relatedEntries: ["health/mushroom-nutrition-guide","health/cooked-vs-raw-mushrooms"]
 sources:
   - title: "USDA FoodData Central"
     url: "https://fdc.nal.usda.gov/"
@@ -76,14 +74,6 @@ A brief feeding study can measure hunger ratings or intake at the next meal, not
 
 Mushrooms contain both fiber and protein, yet their high water content means ordinary fresh servings deliver modest absolute amounts. They should not be described as nutritionally interchangeable with meat merely because they supply umami and a chewy texture. The [mushroom nutrition guide](/health/mushroom-nutrition-guide/) gives matched food values and avoids a false either-protein-or-fiber choice.
 
-### Questions to ask before accepting the claim
-
-- For weight claims, was the outcome measured in people, animals, cells, or a chemical assay?
-- Does the tested species, fungal part, preparation, and dose match the food or product?
-- Was the outcome prespecified, clinically meaningful, and measured long enough?
-- Were adverse events, withdrawals, funding, and conflicts reported?
-- Has an independent group replicated the result?
-
 ## Cooking can reverse the calorie advantage
 
 Sautéing can be useful, but mushrooms readily take up cooking fat as moisture leaves. Measure oil rather than assuming all remains in the pan, and account for sauces and toppings. Raw-versus-cooked comparisons must use consistent denominators because water loss concentrates values per 100 grams. See the [cooked-versus-raw comparison](/health/cooked-vs-raw-mushrooms/) for this interpretation.
@@ -96,11 +86,9 @@ A sustainable pattern uses mushrooms where their flavor and structure genuinely 
 
 Unintentional weight loss, eating-disorder symptoms, pregnancy, childhood growth, frailty, cancer treatment, kidney or liver disease, diabetes medication, and substantial weight change warrant individualized guidance. Weight is not a complete measure of health. The [nutrition evidence hub](/health/mushroom-nutrition-guide/) focuses on evidence quality and avoids promising that one food produces a particular body size.
 
-## A reader's evidence worksheet
-
 ## Interpret the scale without turning normal variation into failure
 
-Body weight changes with hydration, sodium, glycogen, digestive contents, menstrual cycles, and measurement conditions. Daily movement does not reveal how much body fat changed. Research protocols standardize clothing, timing, equipment, and repeated measurements; home tracking should likewise focus on a useful trend rather than reacting to every fluctuation. An apparent overnight response to a mushroom meal is water and contents, not evidence that the ingredient burned fat.
+Body weight changes with hydration, sodium, glycogen, digestive contents, menstrual cycles, and measurement conditions. Daily movement does not reveal how much body fat changed. Research protocols standardize clothing, timing, equipment, and repeated measurements; home tracking should likewise focus on a useful trend rather than reacting to every fluctuation. An overnight change after a mushroom meal may reflect fluid balance or digestive contents. It cannot establish a change in body fat or an ingredient-specific effect. The [NIDDK guide to safe weight-management programs](https://www.niddk.nih.gov/health-information/weight-management/choosing-a-safe-successful-weight-loss-program) recommends tracking longer-term progress and seeking individualized advice.
 
 Weight-focused studies should report what happened to participants who withdrew, because demanding diets can selectively lose the people who find them least workable. Intention-to-treat analysis, adherence information, and confidence intervals help readers judge the average estimate. Even then, group means do not promise an individual result. Maintenance after the intervention is a separate outcome and often more relevant than the largest short-term reduction.
 
@@ -109,12 +97,6 @@ Satiety ratings are subjective but valuable when collected systematically. Study
 Protein adequacy deserves attention when mushrooms displace meat. Their culinary texture makes partial substitution appealing, but the replacement meal may need beans, lentils, soy foods, eggs, dairy, fish, poultry, or another suitable source depending on preferences and needs. Iron, vitamin B12, zinc, and total energy can also change. A nutritionally planned substitution is different from simply removing a protein-rich ingredient.
 
 Finally, health improvement need not be defined by a narrow appearance goal. Blood pressure, mobility, sleep, dietary quality, glucose, strength, symptoms, and relationship with food may matter, with priorities differing by person. Products that attach mushroom extracts to rapid weight-loss promises bypass this complexity and add supplement risks without establishing durable benefit. Ordinary mushrooms are best discussed as adaptable food, not a body-transformation product.
-
-Weight-management evidence audit: write the claim in one sentence without words such as supports, boosts, detoxifies, or wellness. Name the exact outcome and time frame. Then record the study design, participant number, comparison group, attrition, preparation, dose, funding, and absolute result. Separate statistical significance from clinical importance. If the paper studies a concentrated ingredient while the claim concerns cooked food, mark that as an indirect comparison. If it studies a surrogate marker while advertising promises disease prevention, mark that as an outcome mismatch. Uncertainty should remain visible rather than being converted into a recommendation.
-
-Weight-product matching: photograph the full label and retain its lot number. Compare every ingredient with the paper rather than matching only the mushroom name. Ask what the control received and whether participants could guess their assignment. Look for preregistration and whether the reported primary outcome matches the registered one. A single study can inform a decision, but reliability grows through consistent results, appropriate methods, clinically meaningful endpoints, and independent replication.
-
-## Frequently asked questions
 
 ## Practical substitutions and their tradeoffs
 
@@ -125,6 +107,8 @@ Whole roasted clusters can replace a larger center-of-plate item for texture, bu
 Cost and access determine sustainability. Fresh specialty mushrooms may be expensive or spoil quickly; common cultivated mushrooms, frozen options, or other vegetables may serve the same volume-building purpose. A weight-management plan that depends on one premium food is less transferable than a flexible cooking principle. Enjoyment and cultural fit also influence whether a change persists after a trial ends.
 
 If monitoring weight increases anxiety, compulsive restriction, bingeing, or avoidance of social eating, stop treating the scale as the primary feedback tool and seek appropriate support. A mushroom-centered meal does not justify ignoring eating-disorder risk. Safe nutrition advice must leave room for adequate intake, flexibility, and mental health as well as numerical outcomes.
+
+## Frequently asked questions
 
 ### Do mushrooms burn fat?
 

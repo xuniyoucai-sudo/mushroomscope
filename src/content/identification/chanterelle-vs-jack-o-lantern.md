@@ -9,19 +9,19 @@ updatedDate: 2026-12-21
 draft: false
 featured: false
 relatedEntries: ["identification/how-to-identify-mushrooms", "identification/mushroom-gill-types", "identification/mushroom-identification-safety-checklist"]
-coverImage: "../../assets/identification/chanterelle-vs-jack-o-lantern-v2.png"
-coverAlt: "Chanterelles growing separately from forest soil beside a dense jack-o'-lantern cluster attached to a decaying stump"
-imageCredit: "Original MushroomScope AI-generated editorial image"
-imageNote: "AI-generated educational comparison showing habitat and underside differences; it is not a field record or evidence for identifying or eating a wild specimen."
-imageSource: "MushroomScope editorial production"
-imageLicense: "Original work; all rights reserved"
+coverImage: "../../assets/identification/chanterelle-safety-evidence-chart.png"
+coverAlt: "Orange mushroom lookalike evidence chart: record fertile surface and substrate, seek professional help after exposure"
+imageCredit: "Original MushroomScope conceptual safety diagram"
+imageNote: "Original text and geometric diagram of an observation workflow. It contains no specimen image and provides no identification or eating clearance."
 sources:
-  - title: "NCBI Taxonomy Browser"
-    url: "https://www.ncbi.nlm.nih.gov/taxonomy"
-  - title: "Global Biodiversity Information Facility — Species Search"
-    url: "https://www.gbif.org/species/search"
-  - title: "Mushroom Observer"
-    url: "https://mushroomobserver.org/"
+  - title: "MushroomExpert: Omphalotus illudens"
+    url: "https://www.mushroomexpert.com/omphalotus_illudens.html"
+  - title: "MushroomExpert: Chanterelles and trumpets"
+    url: "https://www.mushroomexpert.com/cantharellaceae.html"
+  - title: "NAMA: Mushroom Poisoning Syndromes"
+    url: "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
+  - title: "National Capital Poison Center: Wild Mushroom Warning"
+    url: "https://www.poison.org/articles/wild-mushroom-warning"
 faq:
   - question: "Can chanterelle vs. jack-o-lantern mushrooms: key differences confirm that a mushroom is edible?"
     answer: "No. This guide organizes observations only. Never eat a wild mushroom unless a qualified local expert has examined the complete specimen in person."
@@ -51,7 +51,7 @@ Start by preserving the relationship between every orange fruit body and its sub
 - **interior flesh color:** If a lawful section is made, record interior color separately from cap pigment.
 - **local expert confirmation:** Keep identity unresolved if the complete base or underside is missing; obtain local expert review.
 
-Treat orange color as low-weight evidence. Diffuse daylight, rain, fading, phone white balance, and exposure can make both groups appear yellower or redder. Give more weight to the underside: blunt, branching folds continuous with cap flesh support a chanterelle hypothesis, while numerous thin, sharp, separable blades support *Omphalotus*. If substrate, underside, or the cut interior contradicts the color impression, keep the record unresolved and use a current regional key.
+Treat orange color as low-weight evidence. Diffuse daylight, rain, fading, phone white balance, and exposure can make both groups appear yellower or redder. The [chanterelle family treatment](https://www.mushroomexpert.com/cantharellaceae.html) describes a continuum from smooth to prominently folded undersides, so ambiguous specimens remain unresolved. Give more weight to the underside: blunt, branching folds continuous with cap flesh support a chanterelle hypothesis, while numerous thin, sharp, separable blades support *Omphalotus*. If substrate, underside, or the cut interior contradicts the color impression, keep the record unresolved and use a current regional key.
 
 ## A repeatable field method
 
@@ -114,7 +114,7 @@ Similarly, “chanterelle” covers multiple genera and species concepts. Some t
 
 ## Apply conservative food-safety boundaries
 
-Jack-o'-lantern mushrooms are associated with significant gastrointestinal poisoning. Cooking, soaking, freezing, or mixing a small amount into a meal does not make a mistaken identification safe. If a collection is densely clustered from wood or has true orange gills, do not eat it and seek qualified local help.
+[NAMA’s Omphalotus poisoning summary](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/) documents nausea, vomiting and abdominal pain after jack-o'-lantern ingestion. Cooking, soaking, freezing, or mixing a small amount into a meal does not make a mistaken identification safe. If a collection is densely clustered from wood or has true orange gills, do not eat it and seek qualified local help.
 
 Even a true chanterelle identification does not answer freshness, pollution, individual tolerance, or legal-harvest questions. Avoid degraded, slimy, moldy, heavily insect-damaged, roadside, or chemically exposed specimens. Keep every collection separate through expert review and kitchen preparation so one uncertain mushroom cannot contaminate the batch.
 
@@ -144,6 +144,7 @@ Summarize substrate and growth pattern first, then underside structure, flesh co
 
 ## References
 
-1. [NCBI Taxonomy Browser](https://www.ncbi.nlm.nih.gov/taxonomy)
-2. [Global Biodiversity Information Facility — Species Search](https://www.gbif.org/species/search)
-3. [Mushroom Observer](https://mushroomobserver.org/)
+1. [MushroomExpert: Omphalotus illudens](https://www.mushroomexpert.com/omphalotus_illudens.html)
+2. [MushroomExpert: Chanterelles and trumpets](https://www.mushroomexpert.com/cantharellaceae.html)
+3. [NAMA: Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/)
+4. [National Capital Poison Center: Wild Mushroom Warning](https://www.poison.org/articles/wild-mushroom-warning)

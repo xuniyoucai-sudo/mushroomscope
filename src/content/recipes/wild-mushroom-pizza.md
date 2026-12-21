@@ -18,6 +18,8 @@ relatedEntries: ["recipes/sauteed-mushrooms-recipe", "mushrooms/oyster-mushroom-
 sources:
   - title: "FDA — Investigation of Illnesses: Morel Mushrooms"
     url: "https://www.fda.gov/food/outbreaks-foodborne-illness/investigation-illnesses-morel-mushrooms-may-2023"
+  - title: "CDC MMWR: Outbreak linked to morel exposure, Montana, 2023"
+    url: "https://www.cdc.gov/mmwr/volumes/73/wr/mm7310a1.htm"
   - title: "FDA — Selecting and Serving Produce Safely"
     url: "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
   - title: "USDA FSIS — Leftovers and Food Safety"
@@ -28,7 +30,7 @@ faq:
   - question: "Should mushrooms be cooked before going on pizza?"
     answer: "Usually yes. A brief skillet cook removes substantial moisture and begins browning, reducing the chance of a wet center during the pizza's short bake."
   - question: "Which mushrooms work well on mixed mushroom pizza?"
-    answer: "Verified cultivated cremini, oyster, shiitake, and maitake provide contrasting shapes and textures. Use only mushrooms sold or professionally confirmed as food."
+    answer: "Verified cultivated cremini, oyster, shiitake, and maitake provide contrasting shapes and textures. Use only labelled cultivated mushrooms sold for food by a reputable supplier."
   - question: "Why is mushroom pizza sometimes watery?"
     answer: "Raw wet mushrooms, crowded toppings, fresh mozzarella that was not drained, cool baking surfaces, and too much sauce can all release more water than the crust can shed."
   - question: "Can this pizza be made without cheese?"
@@ -83,13 +85,13 @@ Cremini supplies compact slices and deep browning. Oyster mushrooms tear into ir
 
 The [oyster mushroom guide](/mushrooms/oyster-mushroom-guide/) distinguishes the cultivated product from the broader species group, while the [maitake guide](/mushrooms/maitake-mushroom-guide/) explains its branching anatomy and identification limits.
 
-Shiitake can replace cremini if the tough stems are removed. King oyster works when sliced thin and browned fully. Morels require particular caution: FDA has documented illness associated with raw or undercooked morels and advises confirming every wild-type mushroom. This recipe does not provide the long, species-specific cooking protocol needed for an uncertain morel product, so they are not the default.
+Shiitake can replace cremini if the tough stems are removed. King oyster works when sliced thin and browned fully. Use the listed cultivated mushrooms only. Do not substitute morels: the [CDC Montana outbreak investigation](https://www.cdc.gov/mmwr/volumes/73/wr/mm7310a1.htm) documented severe illness associated with morels, particularly raw ones. This short pizza cooking method has not been validated for morels.
 
 ## “Commercially sold” and “wild” are not interchangeable assurances
 
 Ask what species is in the package and who supplied it. A mixed box should identify its components. Discard mushrooms with slime, sour odor, colored mold, or extensive decay. A market stall, social post, or familiar common name cannot correct a mistaken identification.
 
-If any component was personally foraged, keep it out of the pizza unless every specimen has been confirmed in person by qualified local expertise and local rules permit collection. Mixed meals make later identification harder because pieces are cut, cooked, and covered with other ingredients.
+Exclude personally foraged mushrooms from this recipe. Its ingredients and cooking steps are designed for labelled cultivated food mushrooms. Mixed meals make later identification harder because pieces are cut, cooked, and covered with other ingredients.
 
 ## Shape each species for the same cooking window
 
@@ -229,5 +231,6 @@ FDA outbreak guidance supports the strong boundary around wild-type mushrooms an
 2. U.S. Food and Drug Administration. [Selecting and Serving Produce Safely](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely). Supports produce washing, separation and refrigeration practices.
 3. USDA Food Safety and Inspection Service. [Leftovers and Food Safety](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety). Supports the two-hour refrigeration, three-to-four-day storage and reheating guidance.
 4. U.S. Department of Agriculture. [FoodData Central](https://fdc.nal.usda.gov/). Reference for future ingredient-matched nutrition calculations; no nutrient claim is inferred from the cover image.
+5. Centers for Disease Control and Prevention. [Morel mushroom outbreak investigation](https://www.cdc.gov/mmwr/volumes/73/wr/mm7310a1.htm).
 
 *Editorial status: reviewed by the MushroomScope editorial team on September 11, 2026; no named chef or test kitchen independently validated this recipe.*

@@ -10,15 +10,17 @@ revisionSummary: "Rebuilt the comparison around cap attachment, longitudinal sec
 draft: false
 featured: false
 relatedEntries: ["identification/how-to-identify-mushrooms", "identification/mushroom-cap-shapes", "identification/mushroom-identification-safety-checklist"]
-coverImage: "../../assets/identification/false-morel-vs-morel.jpg"
-coverAlt: "Side-by-side editorial comparison of a true morel and a false morel"
-imageCredit: "MushroomScope AI-generated editorial illustration"
-imageNote: "Visual context only; not evidence for identifying or eating a wild specimen."
+coverImage: "../../assets/identification/morel-safety-evidence-chart.png"
+coverAlt: "Morel-like mushroom evidence chart: document attachment and section, reject uncertain specimens and recognize true morel risks"
+imageCredit: "Original MushroomScope conceptual safety diagram"
+imageNote: "Original text and geometric diagram of an observation workflow. It contains no specimen image and provides no identification or eating clearance."
 sources:
   - title: "CDC — Public health foraging guidance (2026)"
     url: "https://www.cdc.gov/chemical-radiological-surveillance/media/pdfs/2026/04/PCPHCoP-Newsletter-Foraging-508.pdf"
   - title: "CDC MMWR — Outbreak Linked to Morel Mushroom Exposure, Montana, 2023"
     url: "https://www.cdc.gov/mmwr/volumes/73/wr/mm7310a1.htm"
+  - title: "NAMA — Mushroom Poisoning Syndromes"
+    url: "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
   - title: "Poison Control — Wild Mushroom Warning"
     url: "https://www.poison.org/articles/wild-mushroom-warning"
   - title: "Global Biodiversity Information Facility — Species Search"
@@ -127,6 +129,8 @@ The broader [mushroom identification safety checklist](/identification/mushroom-
 
 ## Toxicity of false morels
 
+[NAMA’s gyromitrin syndrome summary](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/) documents toxicity in several named taxa and distinguishes other morel-like fungi whose toxins are uncertain. Do not infer a detoxification method from a common name.
+
 Some *Gyromitra* are associated with gyromitrin and its toxic breakdown products. Illness can involve gastrointestinal and neurologic effects and may become severe. Toxin concentration and individual susceptibility can vary, so a history of eating a similarly named mushroom without symptoms does not make a new collection safe.
 
 Do not use boiling, drying, repeated water changes, or traditional preparation as a home detoxification experiment. Preparation can expose other people to contaminated material or fumes, and partial toxin reduction is not reliable clearance. CDC's 2026 public-health foraging guidance describes *Gyromitra* false morels as not edible and notes possible nausea, vomiting, abdominal pain, diarrhea, and seizures.
@@ -161,3 +165,4 @@ Use the weakest missing decisive character to set confidence. If the cap attachm
 2. [CDC MMWR: outbreak linked to morel exposure](https://www.cdc.gov/mmwr/volumes/73/wr/mm7310a1.htm)
 3. [Poison Control: wild mushroom warning](https://www.poison.org/articles/wild-mushroom-warning)
 4. [GBIF species search](https://www.gbif.org/species/search)
+5. [NAMA mushroom poisoning syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/)

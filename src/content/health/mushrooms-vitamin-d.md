@@ -14,10 +14,10 @@ relatedEntries: ["health/mushroom-nutrition-guide", "health/mushroom-supplements
 evidenceLevel: moderate
 reviewStatus: editorial
 reviewDate: 2026-08-04
-coverImage: "../../assets/health/mushrooms-vitamin-d.jpg"
-coverAlt: "Cultivated button mushrooms shown before and during controlled ultraviolet exposure"
-imageCredit: "Original MushroomScope AI-generated editorial illustration"
-imageNote: "AI-generated conceptual illustration of a UV-exposure comparison. The pictured device and samples are fictional; no treatment protocol, measured vitamin D content or medical benefit is established."
+coverImage: "../../assets/health/mushrooms-vitamin-d-evidence-chart.png"
+coverAlt: "Evidence chart explaining UV conversion to vitamin D2, reading the product nutrition label and clinical limitations"
+imageCredit: "Original MushroomScope data and explanatory diagram"
+imageNote: "Original MushroomScope explanatory chart based on NIH ODS and the cited controlled study; no apparatus or specimen photo, exposure protocol, or clinical treatment advice."
 sources:
   - title: "NIH Office of Dietary Supplements — Vitamin D: Health Professional Fact Sheet"
     url: "https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/"

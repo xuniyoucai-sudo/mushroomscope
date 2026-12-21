@@ -7,10 +7,10 @@ category: identification
 author: "MushroomScope Editorial Team"
 publishDate: 2026-09-10
 updatedDate: 2026-12-17
-coverImage: "../../assets/identification/amanita-identification-editorial-v2.png"
-coverAlt: "AI editorial illustration of varied Amanita-like mushrooms showing white gills, a skirt ring, cap patches, and two forms of basal veil remnants"
-imageCredit: "Original AI editorial illustration created for MushroomScope"
-imageNote: "Source: MushroomScope editorial production. Original work; all rights reserved. AI-generated genus-level editorial context, not a voucher photograph, universal Amanita template, or sufficient evidence for identification or edibility."
+coverImage: "../../assets/identification/amanita-safety-evidence-chart.png"
+coverAlt: "Amanita evidence chart: document the whole base, retain uncertainty and seek immediate help after suspected ingestion"
+imageCredit: "Original MushroomScope conceptual safety diagram"
+imageNote: "Original text and geometric diagram of an observation workflow. It contains no specimen image and provides no identification or eating clearance."
 draft: false
 featured: false
 relatedEntries: ["identification/how-to-identify-mushrooms", "identification/mushroom-identification-safety-checklist", "identification/poisonous-mushroom-warning-signs"]
@@ -22,7 +22,7 @@ sources:
   - title: "NAMA — Mushroom Poisoning Syndromes"
     url: "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
   - title: "GBIF — Amanita"
-    url: "https://www.gbif.org/species/2519278"
+    url: "https://www.gbif.org/species/6005964"
 faq:
   - question: "What features should be checked when Amanita is possible?"
     answer: "Document the entire stem base, universal-veil remnants, partial veil or ring, free-gill attachment, spore color, cap margin, developmental stage, tree partners, region, and microscopic evidence."
@@ -120,7 +120,7 @@ Record all plausible trees, not just the nearest trunk. Note whether roots may c
 
 An olive-capped *Amanita* in California, eastern North America, Europe, or East Asia does not automatically carry the same species name. Toxic lookalikes can resemble edible mushrooms familiar to people from another country.
 
-CDC's 2025–2026 Northern California report described 39 suspected amatoxin cases, three liver transplants, and four deaths; many patients had previously foraged similar-looking mushrooms elsewhere. Regional expertise is therefore a safety control, not a taxonomic luxury.
+The [CDC Northern California case report](https://www.cdc.gov/mmwr/volumes/75/wr/mm7520a2.htm) described 39 suspected amatoxin cases, three liver transplants, and four deaths; many patients had previously foraged similar-looking mushrooms elsewhere. Regional expertise is therefore a safety control, not a taxonomic luxury.
 
 ## Developmental stages prevent false rules
 
@@ -262,6 +262,6 @@ For applied examples, compare the red, warted, concentrically zoned base in the 
 1. Centers for Disease Control and Prevention. [Amanita Species Mushroom Poisonings — Northern California, November 2025–March 2026](https://www.cdc.gov/mmwr/volumes/75/wr/mm7520a2.htm). Public-health evidence for delayed amatoxin risk, visual misidentification limits, and immediate poison-control response.
 2. Centers for Disease Control and Prevention. [Health Care Utilization and Outcomes Associated with Accidental Poisonous Mushroom Ingestions — United States, 2016–2018](https://www.cdc.gov/mmwr/volumes/70/wr/mm7010a1.htm). National accidental-ingestion context.
 3. North American Mycological Association. [Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Syndrome context; not a substitute for emergency care.
-4. Global Biodiversity Information Facility. [*Amanita* genus record](https://www.gbif.org/species/2519278). Taxonomic and occurrence-data checkpoint, not a regional key.
+4. Global Biodiversity Information Facility. [*Amanita* genus record](https://www.gbif.org/species/6005964). Taxonomic and occurrence-data checkpoint, not a regional key.
 
 *Editorial review: September 10, 2026. No named toxicologist, clinician, or taxonomist reviewed this page. Recheck public-health advice, poison-center access, taxonomy, and source links before acting on a real specimen.*

@@ -10,10 +10,10 @@ revisionSummary: "Added a taxonomy-claim safety gate with rank, source date, syn
 draft: false
 featured: false
 relatedEntries: ["identification/how-to-identify-mushrooms", "identification/mushroom-photo-checklist", "identification/mushroom-habitat-identification"]
-coverImage: "../../assets/identification/mushroom-identification-safety-checklist.jpg"
-coverAlt: "Complete mushroom specimen beside gloves, field notes, and a safety checklist"
-imageCredit: "MushroomScope AI-generated editorial illustration"
-imageNote: "Visual context only; not evidence for identifying or eating a wild specimen."
+coverImage: "../../assets/identification/identification-safety-evidence-chart.png"
+coverAlt: "Mushroom safety workflow: retain evidence, obtain local in-person identification and contact poison control after suspected poisoning"
+imageCredit: "Original MushroomScope conceptual safety diagram"
+imageNote: "Original text and geometric diagram of an observation workflow. It contains no specimen image and provides no identification or eating clearance."
 sources:
   - title: "CDC MMWR — Health Care Utilization and Outcomes Associated with Accidental Poisonous Mushroom Ingestions"
     url: "https://www.cdc.gov/mmwr/volumes/70/wr/mm7010a1.htm"

@@ -7,12 +7,10 @@ author: "MushroomScope Editorial Team"
 publishDate: 2026-09-27
 draft: false
 featured: false
-coverImage: "../../assets/identification/edible-mushroom-lookalikes-editorial-v2.png"
-coverAlt: "Editorial field layout showing complete mushroom specimens, cross-sections, and blank comparison notes"
-imageCredit: "Original MushroomScope AI-assisted editorial image"
-imageSource: "MushroomScope editorial production"
-imageLicense: "Original work; all rights reserved"
-imageNote: "Editorial illustration only; it cannot establish identity or edibility."
+coverImage: "../../assets/identification/edible-lookalike-evidence-chart.png"
+coverAlt: "Lookalike evidence workflow: record observations, conflicts and missing details before qualified local examination"
+imageCredit: "Original MushroomScope conceptual safety diagram"
+imageNote: "Original text and geometric diagram of an observation workflow. It contains no specimen image and provides no identification or eating clearance."
 reviewStatus: editorial
 relatedEntries: ["identification/how-to-identify-mushrooms", "identification/mushroom-identification-safety-checklist", "identification/mushroom-photo-checklist", "identification/poisonous-mushroom-warning-signs"]
 cap: { shape: ["record the intact outline and developmental stage"], color: ["record in neutral light without using color as an edibility test"], surface: ["note scales, fibers, slime, cracking, and removable veil material"], size: "Measure several representative specimens rather than estimating from a photograph." }

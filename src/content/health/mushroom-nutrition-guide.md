@@ -13,10 +13,10 @@ relatedEntries: ["health/cooked-vs-raw-mushrooms", "health/mushrooms-vitamin-d",
 evidenceLevel: established
 reviewStatus: editorial
 reviewDate: 2026-08-01
-coverImage: "../../assets/health/mushroom-nutrition-guide.jpg"
-coverAlt: "Assorted cultivated mushrooms arranged for a nutrition overview"
-imageCredit: "Original MushroomScope AI-generated editorial illustration"
-imageNote: "AI-generated conceptual illustration. The scale reading, labels and pictured ingredients are fictional visual context and do not document a nutrition measurement or medical benefit."
+coverImage: "../../assets/health/mushroom-nutrition-data-chart.png"
+coverAlt: "Bar chart comparing fiber and protein per 100 grams in raw white mushrooms, raw portobello and boiled white mushrooms"
+imageCredit: "Original MushroomScope data and explanatory diagram"
+imageNote: "Original MushroomScope data chart. USDA SR28 records 11260, 11265 and 11261; the values are reference samples, and the full data and links appear below."
 sources:
   - title: "USDA SR28 — Mushrooms, white, raw (NDB 11260)"
     url: "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg11.pdf#page=1046"
