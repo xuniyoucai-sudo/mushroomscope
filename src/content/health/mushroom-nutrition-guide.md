@@ -18,10 +18,10 @@ coverAlt: "Assorted cultivated mushrooms arranged for a nutrition overview"
 imageCredit: "Original MushroomScope AI-generated editorial illustration"
 imageNote: "Original AI-generated editorial illustration; visual context only and not evidence of a medical benefit."
 sources:
-  - title: "USDA FoodData Central — Mushrooms, white, raw (169251)"
-    url: "https://fdc.nal.usda.gov/food-details/169251/nutrients"
-  - title: "USDA FoodData Central — Mushrooms, portabella, raw (169255)"
-    url: "https://fdc.nal.usda.gov/food-details/169255/nutrients"
+  - title: "USDA SR28 — Mushrooms, white, raw (NDB 11260)"
+    url: "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg11.pdf#page=1046"
+  - title: "USDA SR28 — Mushrooms, portabella, raw (NDB 11265)"
+    url: "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg11.pdf#page=1018"
   - title: "FDA — Dietary Supplements"
     url: "https://www.fda.gov/food/dietary-supplements"
   - title: "NIH Office of Dietary Supplements — Vitamin D"
@@ -56,7 +56,7 @@ medicalDisclaimer: "Educational information only. This page does not diagnose, t
 | Portobello, 100 g | 22 kcal | 1.3 g | 2.11 g |
 | Portobello, 1 whole piece (84 g) | about 18 kcal | about 1.1 g | about 1.8 g |
 
-Sources: [USDA white mushroom record 169251](https://fdc.nal.usda.gov/food-details/169251/nutrients) and [USDA portobello reference data and household weights](https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg11.pdf#page=1018). Portion rows scale the 100 g values by portion weight before rounding. Weigh the actual piece for a more precise estimate. See the [portobello species guide](/mushrooms/portobello-mushroom-guide/) for how retail names relate to maturity.
+Sources: [USDA SR28 white mushroom record 11260](https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg11.pdf#page=1046) and [USDA portobello reference data and household weights](https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg11.pdf#page=1018). The raw white mushroom [household measure](https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg11.pdf#page=1048) is 70 g per cup of pieces or slices; the [portobello household measure](https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg11.pdf#page=1020) is 84 g per whole piece. Portion rows scale the 100 g values by portion weight before rounding. Weigh the actual piece for a more precise estimate. See the [portobello species guide](/mushrooms/portobello-mushroom-guide/) for how retail names relate to maturity.
 
 ### Fiber and protein in boiled white mushrooms
 

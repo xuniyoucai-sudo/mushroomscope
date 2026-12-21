@@ -16,8 +16,8 @@ coverAlt: "Pale oyster-like mushrooms and a contrasting brown shelf-like cluster
 imageCredit: "Original MushroomScope editorial illustration"
 imageNote: "Original AI-generated comparison context only; do not use this image to identify or eat a wild mushroom."
 sources:
-  - title: "North American Mycological Association — Mushroom Poisonings"
-    url: "https://namyco.org/interests/toxicology/mushroom-poisonings/"
+  - title: "North American Mycological Association — Mushroom Poisoning Syndromes"
+    url: "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
   - title: "NCBI Taxonomy Browser"
     url: "https://www.ncbi.nlm.nih.gov/taxonomy"
   - title: "Global Biodiversity Information Facility — Species Search"
@@ -162,7 +162,7 @@ Jack-o'-lantern mushrooms (*Omphalotus* species) may form dense orange clusters 
 
 Photograph the intact base and a lengthwise section. Record whether stems arise separately or from a shared base, whether cap and flesh remain orange internally, and whether the growth is upright rather than laterally shelf-like. Bioluminescence is not a safe field requirement: it may be weak, require darkness and dark adaptation, and be absent from a casual observation.
 
-The [chanterelle versus jack-o'-lantern guide](/identification/chanterelle-vs-jack-o-lantern/) covers *Omphalotus* structure in more detail. A poisonous orange cluster should never be dismissed because a phone image made it look tan.
+The [chanterelle versus jack-o'-lantern guide](/identification/chanterelle-vs-jack-o-lantern/) covers *Omphalotus* structure in more detail. A poisonous orange cluster should never be dismissed because a phone image made it look tan. [NAMA’s poisoning syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/) document gastrointestinal illness from Omphalotus species.
 
 ## Compare wood-growing gilled clusters beyond shape
 
@@ -188,6 +188,6 @@ After the first pass, reveal the candidate list and compare every predicted char
 
 ## References
 
-1. North American Mycological Association. [Mushroom Poisonings](https://namyco.org/interests/toxicology/mushroom-poisonings/).
+1. North American Mycological Association. [Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/).
 2. NCBI. [Taxonomy Browser](https://www.ncbi.nlm.nih.gov/taxonomy).
 3. Global Biodiversity Information Facility. [Species Search](https://www.gbif.org/species/search).

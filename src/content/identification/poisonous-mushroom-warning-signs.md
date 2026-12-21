@@ -16,8 +16,8 @@ coverAlt: "Unidentified woodland mushrooms left in place beside a plain warning 
 imageCredit: "Original MushroomScope editorial illustration"
 imageNote: "Original AI-generated safety illustration; no pictured mushroom is identified as edible or poisonous."
 sources:
-  - title: "North American Mycological Association — Mushroom Poisonings"
-    url: "https://namyco.org/interests/toxicology/mushroom-poisonings/"
+  - title: "North American Mycological Association — Mushroom Poisoning Syndromes"
+    url: "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
   - title: "CDC — Poisoning Prevention"
     url: "https://www.cdc.gov/poisoning-prevention/"
   - title: "Poison Control"
@@ -121,7 +121,7 @@ Risk also rises when people combine alcohol, unfamiliar foods, or multiple wild 
 
 If ingestion may have occurred, time matters. Contact emergency services or a poison center immediately. Preserve remaining raw mushrooms, cooked food, packaging, photos, and notes if it is safe. Record when the mushroom was eaten, how much may have been eaten, how it was prepared, who ate it, symptoms, and any medical conditions or medications involved.
 
-Do not induce vomiting unless a medical professional instructs you to do so. Do not wait for symptoms to become severe. Some mushroom poisonings can have delayed symptoms, and a period of feeling better does not always mean the risk has passed.
+Do not induce vomiting unless a medical professional instructs you to do so. Do not wait for symptoms to become severe. Some mushroom poisonings can have delayed symptoms, and a period of feeling better does not always mean the risk has passed. [NAMA’s amanitin syndrome account](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/) describes delayed illness and apparent recovery before potentially severe organ injury.
 
 Online communities can sometimes help identify a specimen, but they are not emergency care. Use them only if they do not delay professional help.
 
@@ -165,6 +165,6 @@ Small parasol-shaped mushrooms need the same restraint as dramatic poisonous spe
 
 ## References
 
-1. North American Mycological Association. [Mushroom Poisonings](https://namyco.org/interests/toxicology/mushroom-poisonings/).
+1. North American Mycological Association. [Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/).
 2. CDC. [Poisoning Prevention](https://www.cdc.gov/poisoning-prevention/).
 3. Poison Control. [Poison Help](https://www.poison.org/).

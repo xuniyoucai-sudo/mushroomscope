@@ -18,8 +18,8 @@ imageNote: "Original AI-generated educational field-documentation scene; it cann
 sources:
   - title: "USDA Forest Service — Commercially Harvested Mushrooms of the Pacific Northwest"
     url: "https://www.fs.usda.gov/pnw/pubs/pnw_gtr309.pdf"
-  - title: "Michigan State University Extension — Michigan's Wild Harvested Mushrooms"
-    url: "https://archive.lib.msu.edu/DMC/extension_publications/e2777/E2777-2002.PDF"
+  - title: "Michigan State University Extension — Don’t Pick Poison! (E-2777; Marquette County mirror)"
+    url: "https://cms4files.revize.com/marquettemi/departments/health_department/archives/docs/PDFs/MSU_MushroomBrochure.pdf"
   - title: "Montana State University — Collecting Fungi and Mushrooms for Identification"
     url: "https://urbanipm.montana.edu/resources/submitting-mushrooms.html"
   - title: "Poison Control — Wild Mushroom Warning"
@@ -54,7 +54,7 @@ Turn the mushroom over before judging the cap. Photograph the underside in even 
 - **Cap and stem:** Measure the cap and stem, then note texture, net-like reticulation, dots, or color zones.
 - **Flesh reaction:** Make one fresh cut, photograph it immediately and again after a short interval, and state exactly where any color appears.
 
-Color shifts are characters, not safety labels. The USDA Forest Service description of king bolete includes pale young pores and the absence of blue bruising, but that combination belongs to a complete species description rather than a universal edibility rule. A reaction—or its absence—cannot settle a species name by itself.
+Color shifts are characters, not safety labels. [MSU Extension bulletin E-2777](https://cms4files.revize.com/marquettemi/departments/health_department/archives/docs/PDFs/MSU_MushroomBrochure.pdf) specifically warns against red-pored and blue-staining boletes; it does not establish that other boletes are safe. The USDA Forest Service description of king bolete includes pale young pores and the absence of blue bruising, but that combination belongs to a complete species description rather than a universal edibility rule. A reaction—or its absence—cannot settle a species name by itself.
 
 Readers evaluating a pale-pored, reticulate-stemmed candidate can use the [porcini field guide](/mushrooms/porcini-mushroom-guide/) to document tube depth, the stem network, living-tree context, and regional *Boletus edulis* complex limits. It remains a comparison record, not an edibility clearance.
 
@@ -151,7 +151,7 @@ The [pine bolete guide](/mushrooms/pine-bolete-mushroom-guide/) applies this wor
 The [bay bolete species guide](/mushrooms/bay-bolete-mushroom-guide/) applies this workflow to timed pore bruising, stem ornamentation, woodland host evidence, and separation from the *Boletus edulis* complex.
 
 1. [USDA Forest Service — Commercially Harvested Mushrooms of the Pacific Northwest](https://www.fs.usda.gov/pnw/pubs/pnw_gtr309.pdf)
-2. [Michigan State University Extension — Michigan's Wild Harvested Mushrooms](https://archive.lib.msu.edu/DMC/extension_publications/e2777/E2777-2002.PDF)
+2. [Michigan State University Extension — Don’t Pick Poison! (E-2777; Marquette County mirror)](https://cms4files.revize.com/marquettemi/departments/health_department/archives/docs/PDFs/MSU_MushroomBrochure.pdf)
 3. [Montana State University — Collecting Fungi and Mushrooms for Identification](https://urbanipm.montana.edu/resources/submitting-mushrooms.html)
 4. [Poison Control — Wild Mushroom Warning](https://www.poison.org/articles/wild-mushroom-warning)
 The dedicated [mushroom pore-surface guide](/identification/mushroom-pore-surface-guide/) explains how to measure pore density, section tube layers, and record bruising by tissue zone before applying a regional bolete key.
