@@ -31,6 +31,10 @@ sources:
     url: "https://calpoison.org/about-wild-mushrooms"
   - title: "NAMA — Mushroom Poisoning Syndromes"
     url: "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
+  - title: "MushroomExpert — Amanita phalloides field characters"
+    url: "https://www.mushroomexpert.com/amanita_phalloides.html"
+  - title: "First Nature — Amanita phalloides"
+    url: "https://www.first-nature.com/fungi/amanita-phalloides.php"
 faq:
   - question: "What features suggest a death cap mushroom?"
     answer: "A typical record combines an olive to yellow-green cap, white free gills, white spore deposit, a skirt-like ring, and a sack-like volva around the complete stem base in compatible host habitat."
@@ -66,7 +70,7 @@ habitat:
   regions: ["Europe", "North America", "Australia", "New Zealand", "introduced temperate regions"]
   substrates: ["soil beneath oaks", "broadleaf woodland soil", "urban tree root zones"]
 season:
-  summary: "Season varies with climate; fruiting often follows autumn or winter rains in temperate regions."
+  summary: "These months are an illustrative Northern Hemisphere temperate range; fruiting also follows local rain and may occur outside it. Regional season varies."
   months: ["August", "September", "October", "November", "December"]
 edibility:
   status: inedible
@@ -92,7 +96,7 @@ The death cap, *Amanita phalloides*, is responsible for severe and fatal mushroo
 
 No cooking method makes a death cap safe. Boiling, frying, drying, freezing, pickling, or discarding cooking water does not reliably destroy amatoxins. Tasting and spitting is unsafe and unnecessary. Keep children and pets away from fruit bodies, wash hands after handling during documentation, and prevent fragments from entering a food basket.
 
-Identification education remains useful because whole-specimen records help poison specialists and local mycologists. A typical death cap combines a smooth olive to yellow-green cap, white free gills, white spores, a skirt-like ring, and a sack-like volva around a bulbous base. Yet color and veil remnants vary, so no single feature or photograph can exclude a deadly amanita.
+Identification education remains useful because whole-specimen records help poison specialists and local mycologists. The [MushroomExpert description](https://www.mushroomexpert.com/amanita_phalloides.html) and [First Nature field account](https://www.first-nature.com/fungi/amanita-phalloides.php) describe a typical combination of a smooth olive to yellow-green cap, white free gills, white spores, a skirt-like ring, and a sack-like volva around a bulbous base. Yet color and veil remnants vary, so no single feature or photograph can exclude a deadly amanita.
 
 ## Document the complete base before the cap
 

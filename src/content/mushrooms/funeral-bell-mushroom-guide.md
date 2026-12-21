@@ -30,6 +30,8 @@ sources:
     url: "https://www.poison.org/articles/wild-mushroom-warning"
   - title: "CDC MMWR — Amanita phalloides poisonings"
     url: "https://www.cdc.gov/mmwr/volumes/66/wr/mm6621a1.htm"
+  - title: "MushroomExpert — Galerina marginata field characters"
+    url: "https://www.mushroomexpert.com/galerina_marginata.html"
 faq:
   - question: "Why is Galerina marginata called funeral bell or deadly Galerina?"
     answer: "It contains amatoxins associated with delayed, potentially fatal liver injury. The common names communicate hazard but do not identify a specimen."
@@ -124,7 +126,7 @@ Excavate the base and record attached mycelium and wood. Do not infer a volva fr
 
 ## Obtain and interpret the spore deposit conservatively
 
-A mature cap can produce a rusty-brown to cinnamon-brown deposit. Use white and dark nonabsorbent surfaces, cover against drafts, and label the setup with its cluster. The [spore-print protocol](/identification/how-to-make-spore-print/) helps distinguish actual deposition from moisture stains.
+A mature cap can produce a rusty-brown to cinnamon-brown deposit. The [MushroomExpert species account](https://www.mushroomexpert.com/galerina_marginata.html) describes rusty spores, wood habitat, and a ring that may disappear. Use white and dark nonabsorbent surfaces, cover against drafts, and label the setup with its cluster. The [spore-print protocol](/identification/how-to-make-spore-print/) helps distinguish actual deposition from moisture stains.
 
 Brown spores narrow the comparison but do not prove *G. marginata*. A thick deposit is also needed for honest color judgment. If the cap releases nothing, report “no deposit obtained” rather than calling the paper white.
 
@@ -165,7 +167,7 @@ For each numbered cluster, record:
 5. Stem measurements, veil or ring evidence, base, internal section, and odor without tasting.
 6. Spore-deposit result, microscopy, key used, unresolved alternatives, identifier, and confidence.
 
-This record can support a poison center, mycological society, or herbarium. It also makes clear why an AI image on this page is only editorial context: generated pixels cannot document the variability, microscopic structures, or chain of custody of a real specimen.
+This record can support a poison center, mycological society, or herbarium. The field photograph on this page is one documented observation; it cannot show the full variation, microscopic features, or chain of custody of a different specimen. Use the original observation link for the photograph’s context.
 
 ## Separate identification confidence from emergency action
 
@@ -205,6 +207,7 @@ The [common rustgill field guide](/mushrooms/common-rustgill-mushroom-guide/) co
 2. NCBI. [Taxonomy Browser: *Galerina marginata*](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Galerina+marginata). Independent lineage checkpoint.
 3. North American Mycological Association. [Mushroom poisoning syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Amatoxin syndrome and response context.
 4. Poison Control. [Wild mushroom safety](https://www.poison.org/articles/wild-mushroom-warning). Immediate exposure guidance.
-5. CDC. [Amanita phalloides mushroom poisonings—Northern California](https://www.cdc.gov/mmwr/volumes/66/wr/mm6621a1.htm). Clinical public-health context for amatoxin poisoning; this report concerns a different amatoxin-containing mushroom and is not transferred as species-specific epidemiology.
+5. Kuo M. [Galerina marginata](https://www.mushroomexpert.com/galerina_marginata.html). Morphology and comparison context.
+6. CDC. [Amanita phalloides mushroom poisonings—Northern California](https://www.cdc.gov/mmwr/volumes/66/wr/mm6621a1.htm). Clinical public-health context for amatoxin poisoning; this report concerns a different amatoxin-containing mushroom and is not transferred as species-specific epidemiology.
 
 *Editorial review: October 14, 2026. This page has no named toxicologist or clinical reviewer. It is conservative educational guidance, not diagnosis or treatment.*

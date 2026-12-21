@@ -38,9 +38,19 @@ class Page(HTMLParser):
         self.noindex = False
         self.jsonld = False
         self.json_text = ''
+        self.citation_urls = set()
+        self.reference_links = set()
+        self.in_references = False
+        self.reference_href = None
+        self.reference_text = ''
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
+        if tag == 'section' and attrs.get('aria-labelledby') == 'source-quality':
+            self.in_references = True
+        if tag == 'a' and self.in_references:
+            self.reference_href = attrs.get('href')
+            self.reference_text = ''
         if tag == 'meta':
             if attrs.get('name') == 'description':
                 self.description = bool(attrs.get('content', '').strip())
@@ -58,16 +68,31 @@ class Page(HTMLParser):
     def handle_data(self, data):
         if self.jsonld:
             self.json_text += data
+        if self.reference_href:
+            self.reference_text += data
 
     def handle_endtag(self, tag):
+        if tag == 'a' and self.reference_href:
+            if self.reference_text.strip():
+                self.reference_links.add(self.reference_href)
+            self.reference_href = None
+        if tag == 'section' and self.in_references:
+            self.in_references = False
         if tag == 'script' and self.jsonld:
-            json.loads(self.json_text)
+            document = json.loads(self.json_text)
+            for item in document.get('@graph', []):
+                self.citation_urls.update(source['url'] for source in item.get('citation', []) if source.get('url'))
             self.jsonld = False
+
+    def check_references(self, url):
+        missing = self.citation_urls - self.reference_links
+        assert not missing, (url, 'declared references missing named visible links', sorted(missing))
 
 def check_local_page(html, url, dist):
     page = Page()
     page.feed(html)
     assert page.description and not page.noindex, url
+    page.check_references(url)
     for link in page.links:
         if link.startswith('#'):
             continue
@@ -111,6 +136,7 @@ def main():
             page = Page()
             page.feed(html)
             assert page.description and not page.noindex, url
+            page.check_references(url)
         if len(sys.argv) > 4:
             baseline = urls(Path(sys.argv[4]).read_text())
             for url in sorted(candidate - baseline):

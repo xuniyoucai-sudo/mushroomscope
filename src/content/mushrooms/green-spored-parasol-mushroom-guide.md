@@ -104,7 +104,7 @@ Cut one mature cap through the center and photograph flesh thickness. White fles
 
 ## Confirm free gills and their color change
 
-The gills are free: their inner ends stop before reaching the stem, leaving a narrow collar or gap. A cap torn from the stem can make attachment difficult to read, so section an intact specimen vertically. Photograph the junction with side light and a scale. Crowded pale gills on a young cap may offer no obvious warning of the green spores to come.
+The gills are generally free or narrowly attached, as described in the [MushroomExpert species account](https://www.mushroomexpert.com/chlorophyllum_molybdites.html). Free gills end before the stem, leaving a narrow collar or gap. A cap torn from the stem can make attachment difficult to read, so section an intact specimen vertically. Photograph the junction with side light and a scale. Crowded pale gills on a young cap may offer no obvious warning of the green spores to come.
 
 As mature spores accumulate, gills can shift through grayish tones toward dull green. Soil, grass stain, camera processing, and decay can alter apparent color, so compare a clean interior area with a neutral card. Green-looking gills are useful only when the tissue is healthy and the spore deposit agrees.
 
