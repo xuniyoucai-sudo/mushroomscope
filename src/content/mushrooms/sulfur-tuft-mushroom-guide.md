@@ -6,22 +6,28 @@ keywords: ["sulfur tuft", "Hypholoma fasciculare", "sulfur tuft identification"]
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-10-12
-updatedDate: 2026-11-12
-revisionSummary: "Added a gill-maturation grid, one-wood-unit colony map, and matched spore-deposit controls for clustered wood fungi."
-coverImage: "../../assets/species/sulfur-tuft-editorial.png"
-coverAlt: "Original AI editorial image showing sulfur tuft fruit bodies and the field structures discussed in this guide"
-imageCredit: "Original MushroomScope AI editorial image"
-imageSource: "OpenAI image generation, directed and reviewed by MushroomScope"
-imageLicense: "Original editorial asset; all rights reserved"
-imageNote: "AI-generated habitat context, not a field photograph, specimen record, or identification proof."
+updatedDate: 2026-12-21
+revisionSummary: "Replaced synthetic imagery with a traceable community field photograph and explicit observation limitations."
+coverImage: "../../assets/species/sulfur-tuft-field-175543401.jpg"
+coverAlt: "Yellowish to olive-brown gills on the underside with the stem; cap surface and cluster substrate are not visible."
+imageCredit: "Field photograph of Hypholoma fasciculare by Michel Langeveld"
+imageSource: "https://www.inaturalist.org/photos/175543401"
+imageLicense: "CC BY 4.0"
+imageSourceUrl: "https://www.inaturalist.org/photos/175543401"
+imageLicenseUrl: "https://creativecommons.org/licenses/by/4.0/"
+imageNote: "iNaturalist observation 104726384, 2022-01-10, research-grade community identification. Yellowish to olive-brown gills on the underside with the stem; cap surface and cluster substrate are not visible. Resized for web display; no independent specialist determination. Never use a photograph alone for identification or food clearance."
 draft: false
 featured: false
 relatedEntries: ["identification/how-to-identify-mushrooms", "identification/mushroom-identification-safety-checklist", "identification/mushroom-habitat-identification"]
 sources:
+  - title: "MushroomExpert — Hypholoma fasciculare"
+    url: "https://www.mushroomexpert.com/hypholoma_fasciculare.html"
   - title: "GBIF Species Search — Hypholoma fasciculare"
     url: "https://www.gbif.org/species/search?q=Hypholoma%20fasciculare"
   - title: "NCBI Taxonomy Browser — Hypholoma fasciculare"
     url: "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Hypholoma+fasciculare"
+  - title: "UBC Beaty Biodiversity Museum — Hypholoma fasciculare toxicity"
+    url: "https://explore.beatymuseum.ubc.ca/mushroomsup/H_fasciculare.html"
   - title: "North American Mycological Association — Mushroom Poisoning Syndromes"
     url: "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
   - title: "Poison Control — Wild Mushroom Warning"
@@ -114,7 +120,7 @@ Map variation across the group rather than selecting the most textbook cap. If o
 
 ## Keep toxicology advice conservative
 
-Sulfur tuft is treated as poisonous and is linked with gastrointestinal poisoning. Do not taste it to test bitterness, and do not assume cooking, drying, or pickling makes it safe. This page is an identification-record framework, not edible clearance.
+The [UBC Beaty Biodiversity Museum sulfur tuft profile](https://explore.beatymuseum.ubc.ca/mushroomsup/H_fasciculare.html) documents gastrointestinal poisoning and notes uncertainty about the role of specific compounds in humans. Do not assume a predictable dose or symptom course. Do not taste it to test bitterness, and do not assume cooking, drying, or pickling makes it safe. This page is an identification-record framework, not edible clearance.
 
 If someone may have eaten an unidentified wild mushroom, contact a poison center or emergency service promptly rather than waiting for a webpage match. Preserve uncooked material, trimmings, meal remnants, photographs, the collection location, and timing. Symptoms and urgency can vary, and internet certainty should not delay professional assessment.
 

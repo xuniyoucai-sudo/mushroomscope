@@ -6,18 +6,22 @@ keywords: ["common inky cap", "Coprinopsis atramentaria", "inky cap alcohol inte
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-09-08
-updatedDate: 2026-11-01
-revisionSummary: "Added a timed deliquescence series, alcohol-risk evidence boundary, buried-wood mapping, and contradiction-led inkcap comparisons."
-coverImage: "../../assets/species/common-inkcap-editorial.png"
-coverAlt: "Gray common inkcap mushrooms at several ages beside buried hardwood, including one cap beginning to deliquesce"
-imageCredit: "Original AI-generated MushroomScope editorial image"
-imageSource: "MushroomScope editorial production"
-imageLicense: "Original work; all rights reserved"
-imageNote: "Original AI editorial habitat image; not a voucher photograph or sufficient evidence for identification, edibility, or alcohol safety."
+updatedDate: 2026-12-21
+revisionSummary: "Replaced synthetic imagery with a traceable community field photograph and explicit observation limitations."
+coverImage: "../../assets/species/inky-cap-field-7862618.jpg"
+coverAlt: "Cluster of gray-brown inkcap-like mushrooms beside a tree base; complete bases and microscopic traits are not visible."
+imageCredit: "Field photograph of Coprinopsis atramentaria by Garrett Taylor (fungee)"
+imageSource: "https://www.inaturalist.org/photos/7862618"
+imageLicense: "CC0 1.0"
+imageSourceUrl: "https://www.inaturalist.org/photos/7862618"
+imageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+imageNote: "iNaturalist observation 6253290, 2017-05-17, research-grade community identification. Cluster of gray-brown inkcap-like mushrooms beside a tree base; complete bases and microscopic traits are not visible. Resized for web display; no independent specialist determination. Never use a photograph alone for identification or food clearance."
 draft: false
 featured: false
 relatedEntries: ["identification/how-to-identify-mushrooms", "identification/mushroom-identification-safety-checklist", "identification/mushroom-spore-colors"]
 sources:
+  - title: "Gary Emberger — Coprinopsis atramentaria"
+    url: "https://www.mushroomexpert.com/fungionwood/gilled%20fungi/species%20pages/Coprinopsis%20atramentarius.htm"
   - title: "GBIF — Coprinopsis atramentaria"
     url: "https://www.gbif.org/species/5242740"
   - title: "NCBI Taxonomy Browser — Coprinopsis atramentaria"

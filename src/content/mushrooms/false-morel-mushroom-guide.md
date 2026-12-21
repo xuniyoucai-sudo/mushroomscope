@@ -6,18 +6,22 @@ keywords: ["false morel mushroom", "Gyromitra esculenta", "false morel identific
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-12-06
-updatedDate: 2026-12-06
-revisionSummary: "Initial publication with cap-fold mapping, section evidence, true-morel separation, regional taxonomy, gyromitrin uncertainty, exposure response, and image limitations."
+updatedDate: 2026-12-21
+revisionSummary: "Replaced synthetic imagery with a traceable community field photograph and explicit observation limitations."
 draft: false
 featured: false
-coverImage: "../../assets/species/false-morel-mushroom-editorial.png"
-coverAlt: "Original AI editorial image of three reddish brown false morels with irregular folded caps in sandy spring conifer woodland"
-imageCredit: "Original MushroomScope editorial image (AI-generated)"
-imageSource: "OpenAI image generation, directed and reviewed by MushroomScope"
-imageLicense: "Original editorial asset; all rights reserved"
-imageNote: "AI-generated editorial context only; not a voucher photograph, identification proof, toxicity assay, or food clearance."
+coverImage: "../../assets/species/false-morel-field-127810881.jpg"
+coverAlt: "Dark reddish-brown convoluted cap on forest litter; the internal structure is not visible."
+imageCredit: "Field photograph of Gyromitra esculenta by Andrew Melton"
+imageSource: "https://www.inaturalist.org/photos/127810881"
+imageLicense: "CC BY 4.0"
+imageSourceUrl: "https://www.inaturalist.org/photos/127810881"
+imageLicenseUrl: "https://creativecommons.org/licenses/by/4.0/"
+imageNote: "iNaturalist observation 78123370, 2021-05-01, research-grade community identification. Dark reddish-brown convoluted cap on forest litter; the internal structure is not visible. Resized for web display; no independent specialist determination. Never use a photograph alone for identification or food clearance."
 relatedEntries: ["mushrooms/morel-mushroom-guide", "identification/edible-mushroom-lookalikes", "identification/poisonous-mushroom-warning-signs", "identification/mushroom-identification-safety-checklist"]
 sources:
+  - title: "UBC Beaty Biodiversity Museum — Gyromitra esculenta"
+    url: "https://explore.beatymuseum.ubc.ca/mushroomsup/G_esculenta.html"
   - title: "GBIF — Gyromitra esculenta"
     url: "https://www.gbif.org/species/search?q=Gyromitra%20esculenta"
   - title: "NCBI Taxonomy Browser — Gyromitra esculenta"

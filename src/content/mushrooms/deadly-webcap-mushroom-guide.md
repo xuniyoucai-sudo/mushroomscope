@@ -6,25 +6,29 @@ keywords: ["deadly webcap", "Cortinarius rubellus", "orellanine mushroom poisoni
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-10-19
-updatedDate: 2026-10-19
+updatedDate: 2026-12-21
 reviewStatus: editorial
-revisionSummary: "Original poisonous-species guide covering cortina evidence, spruce ecology, regional boundaries, delayed orellanine injury, and emergency documentation."
+revisionSummary: "Replaced synthetic imagery with a traceable community field photograph and explicit observation limitations."
 draft: false
 featured: false
-coverImage: "../../assets/species/deadly-webcap-editorial.png"
-coverAlt: "Orange-brown deadly webcaps with pointed fibrillose caps, rusty gills, yellow-banded stems, and cobwebby cortina traces among spruce needles"
-imageCredit: "Original AI-generated MushroomScope editorial image"
-imageNote: "AI-generated editorial context showing intended structural features; not a specimen record or identification evidence."
-imageSource: "MushroomScope editorial production"
-imageLicense: "Original work; all rights reserved"
+coverImage: "../../assets/species/deadly-webcap-field-93384549.jpg"
+coverAlt: "Several orange-brown webcaps among moss and conifer debris; gills and microscopic characters are not visible."
+imageCredit: "Field photograph of Cortinarius rubellus by Albert Cardona"
+imageSource: "https://www.inaturalist.org/photos/93384549"
+imageLicense: "CC BY 4.0"
+imageSourceUrl: "https://www.inaturalist.org/photos/93384549"
+imageLicenseUrl: "https://creativecommons.org/licenses/by/4.0/"
+imageNote: "iNaturalist observation 58488538, 2020-09-01, research-grade community identification. Several orange-brown webcaps among moss and conifer debris; gills and microscopic characters are not visible. Resized for web display; no independent specialist determination. Never use a photograph alone for identification or food clearance."
 relatedEntries: ["identification/mushroom-veils-rings-guide", "mushrooms/funeral-bell-mushroom-guide", "identification/poisonous-mushroom-warning-signs"]
 sources:
+  - title: "First Nature — Cortinarius rubellus field account"
+    url: "https://www.first-nature.com/fungi/cortinarius-rubellus.php"
   - title: "NCBI Taxonomy — Cortinarius rubellus"
     url: "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=326983"
-  - title: "Merck Veterinary Manual — Orellanine mushrooms"
-    url: "https://www.merckvetmanual.com/toxicology/poisonous-mushrooms/toxin-latent-period-24-hours-after-ingestion-of-mushrooms"
-  - title: "Clinical Toxicology — Orellanine toxicity after Cortinarius rubellus ingestion"
-    url: "https://doi.org/10.1080/15563650.2022.2054576"
+  - title: "Diaz — Nephrotoxic Mushroom Poisoning: Global Epidemiology, Clinical Manifestations, and Management"
+    url: "https://pubmed.ncbi.nlm.nih.gov/34629291/"
+  - title: "Québec Poison Control Centre — severe Cortinarius rubellus poisoning case"
+    url: "https://www.ciusss-capitalenationale.gouv.qc.ca/antipoison/sites/d8/files/Microsites/CAPQ/intoxication_grave_par_un_cortinaire.pdf"
   - title: "NAMA — Mushroom Poisoning Syndromes"
     url: "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
 faq:
@@ -142,7 +146,7 @@ Edible chanterelles do not have true blade-like rusty gills, rusty spore deposit
 
 ## Understand the delayed kidney-injury pattern
 
-Orellanine toxicity is notable for a long latent period. Gastrointestinal discomfort, thirst, headache, weakness, flank pain, and changes in urination may be delayed for days, and the presentation varies. By the time symptoms are obvious, kidney injury may already be substantial. Published case series report acute and chronic renal injury, with some patients requiring dialysis or transplantation.
+[NAMA describes a delayed orellanine syndrome](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/), and a [2020 Québec Poison Control Centre case](https://www.ciusss-capitalenationale.gouv.qc.ca/antipoison/sites/d8/files/Microsites/CAPQ/intoxication_grave_par_un_cortinaire.pdf) documents a confirmed C. rubellus ingestion. Orellanine toxicity can have a long latent period. Gastrointestinal discomfort, thirst, headache, weakness, flank pain, and changes in urination may be delayed for days, and the presentation varies. By the time symptoms are obvious, kidney injury may already be substantial. Published case series report acute and chronic renal injury, with some patients requiring dialysis or transplantation.
 
 The absence of early vomiting does not rule out a dangerous exposure. That differs from several rapid gastrointestinal mushroom syndromes and explains why clinicians need the meal history even when the patient initially appears well. Dose, species, preparation, patient factors, and time to assessment influence the course; a website cannot calculate individual risk.
 
@@ -169,8 +173,8 @@ For a non-gilled conifer-floor comparison, the [bleeding tooth fungus guide](/mu
 ## References
 
 1. National Center for Biotechnology Information. [*Cortinarius rubellus* taxonomy record](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=326983). Name and lineage context.
-2. Merck Veterinary Manual. [Mushroom toxins with latent periods longer than 24 hours](https://www.merckvetmanual.com/toxicology/poisonous-mushrooms/toxin-latent-period-24-hours-after-ingestion-of-mushrooms). Orellanine mechanism and delayed renal syndrome.
-3. Reumaux et al. [Orellanine toxicity after *Cortinarius rubellus* ingestion](https://doi.org/10.1080/15563650.2022.2054576). Clinical case series reporting acute and chronic renal injury.
+2. Diaz. [Nephrotoxic Mushroom Poisoning: Global Epidemiology, Clinical Manifestations, and Management](https://pubmed.ncbi.nlm.nih.gov/34629291/). Orellanine mechanism and delayed renal syndrome.
+3. Reumaux et al. [Orellanine toxicity after *Cortinarius rubellus* ingestion](https://www.ciusss-capitalenationale.gouv.qc.ca/antipoison/sites/d8/files/Microsites/CAPQ/intoxication_grave_par_un_cortinaire.pdf). Clinical case series reporting acute and chronic renal injury.
 4. North American Mycological Association. [Mushroom poisoning syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Poison-response context and syndrome overview.
 
 ## Frequently asked questions

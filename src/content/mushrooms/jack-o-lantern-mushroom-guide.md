@@ -6,17 +6,19 @@ keywords: ["jack-o'-lantern mushroom", "Omphalotus", "jack o lantern mushroom id
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-10-18
-updatedDate: 2026-11-24
+updatedDate: 2026-12-21
 reviewStatus: editorial
-revisionSummary: "Original safety-focused field guide with attachment mapping, gill anatomy, regional species limits, lookalike separation, and poisoning response."
+revisionSummary: "Replaced synthetic imagery with a traceable community field photograph and explicit observation limitations."
 draft: false
 featured: false
-coverImage: "../../assets/species/jack-o-lantern-editorial.png"
-coverAlt: "Cluster of orange jack-o'-lantern mushrooms on decaying hardwood, with sharp decurrent gills visible"
-imageCredit: "Original AI-generated MushroomScope editorial image"
-imageNote: "AI-generated editorial context showing intended structural features; not a specimen record or identification evidence."
-imageSource: "MushroomScope editorial production"
-imageLicense: "Original work; all rights reserved"
+coverImage: "../../assets/species/jack-o-lantern-field-439953108.jpg"
+coverAlt: "Orange caps, true gills running down stems; this close-up does not show full habitat or mature spore deposit."
+imageCredit: "Field photograph of Omphalotus illudens by Alan Rockefeller"
+imageSource: "https://www.inaturalist.org/photos/439953108"
+imageLicense: "CC BY 4.0"
+imageSourceUrl: "https://www.inaturalist.org/photos/439953108"
+imageLicenseUrl: "https://creativecommons.org/licenses/by/4.0/"
+imageNote: "iNaturalist observation 246436169, 2024-10-09, research-grade community identification. Orange caps, true gills running down stems; this close-up does not show full habitat or mature spore deposit. Resized for web display; no independent specialist determination. Never use a photograph alone for identification or food clearance."
 relatedEntries: ["identification/chanterelle-vs-jack-o-lantern", "mushrooms/chanterelle-mushroom-guide", "mushrooms/false-chanterelle-mushroom-guide"]
 sources:
   - title: "NAMA — Mushroom Poisoning Syndromes"
