@@ -16,6 +16,12 @@ imageLicense: "Original editorial asset; all rights reserved"
 imageNote: "AI-generated habitat illustration; not a field photograph, voucher specimen, or identification evidence."
 relatedEntries: ["mushrooms/smoky-bracket-fungus-guide", "mushrooms/turkey-tail-mushroom-guide", "identification/mushroom-pore-surface-guide"]
 sources:
+  - title: "Multi-gene phylogeny and taxonomy of Postia and related genera"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6712536/"
+  - title: "Postia caesia complex in the temperate Northern Hemisphere"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7259241/"
+  - title: "NCBI Taxonomy — Cyanosporus caesius, taxon 290189"
+    url: "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=290189"
   - title: "NCBI Taxonomy Browser — Postia caesia"
     url: "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Postia+caesia"
   - title: "GBIF — Postia caesia"
@@ -37,7 +43,7 @@ faq:
     answer: "This guide does not recommend it as food. A web page cannot authenticate a collection or establish individual safety."
 scientificName: "Postia caesia"
 commonNames: ["blueing bracket", "blue cheese polypore"]
-taxonomy: { kingdom: Fungi, phylum: Basidiomycota, class: Agaricomycetes, order: Polyporales, family: Dacryobolaceae, genus: Postia }
+taxonomy: { kingdom: Fungi, phylum: Basidiomycota, class: Agaricomycetes, order: Polyporales, family: Postiaceae, genus: Postia }
 identification:
   summary: "Soft annual white to grey brackets on dead conifer wood, often developing restrained blue-grey stains and a fine pale pore surface."
   keyFeatures: ["Soft annual shelves", "Blue-grey bruising", "Fine pale pores", "Dead conifer substrate", "White watery flesh"]
@@ -159,6 +165,10 @@ The [turkey tail guide](/mushrooms/turkey-tail-mushroom-guide/) covers a thinner
 This article has editorial review only and no named mycologist, toxicologist, or clinician reviewer. NCBI and GBIF support name and occurrence context; First Nature provides a field-profile comparison; NAMA supports conservative poisoning response. None authorizes ingestion or remote confirmation.
 
 The original AI editorial cover was compared with the site’s Smoky Bracket and Tinder Fungus images for natural diffuse light, restrained color, connected shelf bases, visible pores, realistic wood texture, and woodland depth. It contains no text or watermark and passed a full-frame check, but it is not a field photograph or identification evidence.
+
+## Classification note
+
+NCBI lists *Cyanosporus caesius* as the current name, *Postia caesia* as its homotypic synonym, and Postiaceae as the family. The [multi-gene treatment](https://pmc.ncbi.nlm.nih.gov/articles/PMC6712536/) recognizes *Cyanosporus*, while the [Northern Hemisphere treatment](https://pmc.ncbi.nlm.nih.gov/articles/PMC7259241/) retains the complex within *Postia*; here the established *Postia* name is retained for continuity but the family follows NCBI. A blue stain alone does not establish species identity. [NCBI Taxonomy — Cyanosporus caesius, taxon 290189](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=290189).
 
 ## References
 

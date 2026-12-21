@@ -29,8 +29,8 @@ sources:
     url: "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
   - title: "Poison Control — Wild Mushroom Warning"
     url: "https://www.poison.org/articles/wild-mushroom-warning"
-  - title: "Queensland Poisons Information Centre — Mushroom poisoning"
-    url: "https://www.poisonsinfo.health.qld.gov.au/types-of-poisoning/mushrooms"
+  - title: "Queensland Poisons Information Centre — Green-spored parasol"
+    url: "https://www.poisonsinfo.health.qld.gov.au/plants-and-mushrooms/green-spored-parasol-chlorophyllum-molybdites"
 faq:
   - question: "What is the most useful clue for green-spored parasol?"
     answer: "A mature green-gray spore deposit is highly informative when paired with the scaly cap, free gills, ringed stem, complete base, lawn habitat, and regional key."
@@ -184,6 +184,6 @@ For a checkable lawn record, photograph the same marked fruit body before and af
 2. Global Biodiversity Information Facility. [*Chlorophyllum molybdites* species record](https://www.gbif.org/species/5243168). Taxonomic and occurrence context.
 3. North American Mycological Association. [Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Gastrointestinal syndrome context.
 4. Poison Control. [Wild mushroom warning](https://www.poison.org/articles/wild-mushroom-warning). Exposure response guidance.
-5. Queensland Poisons Information Centre. [Mushroom poisoning](https://www.poisonsinfo.health.qld.gov.au/types-of-poisoning/mushrooms). Poison-response and symptom guidance.
+5. Queensland Poisons Information Centre. [Green-spored parasol: description and poisoning](https://www.poisonsinfo.health.qld.gov.au/plants-and-mushrooms/green-spored-parasol-chlorophyllum-molybdites). Poison-response and symptom guidance.
 
 *Editorial review dated October 18, 2026. No named mycologist or clinician reviewed this page; taxonomy, regional lookalikes, and poison-response contacts should be rechecked at each substantive revision.*

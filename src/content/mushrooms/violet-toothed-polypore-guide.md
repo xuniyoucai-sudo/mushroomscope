@@ -18,6 +18,8 @@ draft: false
 featured: false
 relatedEntries: ["identification/mushroom-habitat-identification", "identification/mushroom-pore-surface-guide", "identification/mushroom-identification-safety-checklist"]
 sources:
+  - title: "Complete mitochondrial genome of Trichaptum biforme"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13202695/"
   - title: "GBIF Species Search — Trichaptum biforme"
     url: "https://www.gbif.org/species/search?q=Trichaptum%20biforme"
   - title: "NCBI Taxonomy Browser — Trichaptum biforme"
@@ -41,7 +43,7 @@ faq:
     answer: "This guide does not present the thin tough brackets as food and cannot clear any wild collection."
 scientificName: "Trichaptum biforme"
 commonNames: ["Violet-toothed polypore"]
-taxonomy: { kingdom: Fungi, phylum: Basidiomycota, class: Agaricomycetes, order: Polyporales, family: Polyporaceae, genus: Trichaptum }
+taxonomy: { kingdom: Fungi, phylum: Basidiomycota, class: Agaricomycetes, order: Hymenochaetales, family: Trichaptaceae, genus: Trichaptum }
 identification:
   summary: "Thin semicircular brackets on dead hardwood, with gray-brown hairy zonation above and a fresh violet to lilac pore surface below that soon tears into small teeth and fades with age."
   keyFeatures: ["Thin overlapping brackets", "Gray-brown hairy zoned cap", "Violet-lilac fresh fertile surface", "Pores splitting into teeth", "Dead hardwood substrate"]
@@ -197,6 +199,10 @@ Number every colony on the log and trace whether brackets share continuous tissu
 Sample microscopy from a single labeled colony rather than pooling fragments. If two morphologies meet, preserve the boundary in photographs and treat it as a mixed-colony hypothesis until anatomy or sequence evidence resolves it. This protocol prevents an attractive violet edge from lending its identity to every neighboring shelf.
 
 The [hairy curtain crust guide](/mushrooms/hairy-curtain-crust-fungus-guide/) covers another thin, hairy hardwood bracket, but its fertile underside remains smooth rather than developing the pores and split teeth tracked here.
+
+## Classification note
+
+The species-level mitochondrial genome treatment places *Trichaptum biforme* in Trichaptaceae, Hymenochaetales. Older records may retain Polyporaceae; this profile follows the named study and current order assignment. [Complete mitochondrial genome of Trichaptum biforme](https://pmc.ncbi.nlm.nih.gov/articles/PMC13202695/).
 
 ## References
 

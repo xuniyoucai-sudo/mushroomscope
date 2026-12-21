@@ -16,6 +16,8 @@ imageLicense: "Original editorial asset; all rights reserved"
 imageNote: "AI-generated editorial context, not a voucher photograph or identification evidence."
 relatedEntries: ["mushrooms/turkey-tail-mushroom-guide", "mushrooms/smoky-bracket-fungus-guide", "mushrooms/violet-toothed-polypore-guide", "identification/mushroom-pore-surface-guide"]
 sources:
+  - title: "EPPO Global Database — Pycnoporus cinnabarinus"
+    url: "https://gd.eppo.int/taxon/PYCPCI"
   - title: "GBIF species search — Pycnoporus cinnabarinus"
     url: "https://www.gbif.org/species/search?q=Pycnoporus%20cinnabarinus"
   - title: "NCBI Taxonomy Browser — Pycnoporus cinnabarinus"
@@ -166,6 +168,10 @@ These steps convert “bright orange bracket” into a testable observation. No 
 The cover is a 1536 by 1024 pixel original AI editorial image reviewed beside the site's Scarlet Waxcap and Purple Brittlegill natural-light covers. It uses diffuse daylight, restrained woodland colors, visible bark scale, complete lateral attachments, and a moderate depth of field. The foreground pores remain clear without sharpening halos, and the file contains no text, watermark, logo, or collage.
 
 The image communicates thin orange shelves on hardwood and exposes one matching pore surface. It cannot establish pore density, tissue anatomy, host species, location, or identity; those generated details remain illustrative and are not field evidence.
+
+## Classification note
+
+EPPO uses *Pycnoporus cinnabarinus* as its preferred name and lists *Trametes cinnabarina* as another scientific name. Some modern classifications use the latter combination, so search both names; the common name and URL are retained for continuity. [EPPO Global Database — Pycnoporus cinnabarinus](https://gd.eppo.int/taxon/PYCPCI).
 
 ## References
 

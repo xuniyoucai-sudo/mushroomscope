@@ -27,7 +27,7 @@ sources:
   - title: "CDC wild mushroom poisoning report"
     url: "https://www.cdc.gov/mmwr/volumes/66/wr/mm6633a1.htm"
   - title: "Queensland mushroom poisoning guidance"
-    url: "https://www.poisonsinfo.health.qld.gov.au/types-of-poisoning/mushrooms"
+    url: "https://www.poisonsinfo.health.qld.gov.au/plants-and-mushrooms"
 faq:
   - question: "Is there a universal test for an edible mushroom?"
     answer: "No. Color, animal feeding, cap peeling, silverware reactions, smell, and cooking are not universal edibility tests."
@@ -140,4 +140,4 @@ Seek urgent professional help and, when safe, preserve specimens, leftovers, pho
 1. U.S. Health Resources and Services Administration. [Poison Help](https://poisonhelp.hrsa.gov/). Immediate U.S. poison-center access and emergency guidance.
 2. North American Mycological Association. [Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Syndrome-oriented toxicology and response context.
 3. Centers for Disease Control and Prevention. [Wild mushroom poisoning outbreak report](https://www.cdc.gov/mmwr/volumes/66/wr/mm6633a1.htm). Evidence that informal identification can lead to severe poisoning.
-4. Queensland Poisons Information Centre. [Mushroom poisoning](https://www.poisonsinfo.health.qld.gov.au/types-of-poisoning/mushrooms). Public-health advice emphasizing prompt professional assessment.
+4. Queensland Poisons Information Centre. [Mushroom poisoning](https://www.poisonsinfo.health.qld.gov.au/plants-and-mushrooms). Public-health advice emphasizing prompt professional assessment.

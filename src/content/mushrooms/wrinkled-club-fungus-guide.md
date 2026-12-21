@@ -16,6 +16,8 @@ imageLicense: "Original editorial asset; all rights reserved"
 imageNote: "AI-generated editorial context, not a voucher photograph or identification evidence."
 relatedEntries: ["mushrooms/giant-club-fungus-guide", "mushrooms/violet-coral-fungus-guide", "identification/mushroom-habitat-identification", "identification/edible-mushroom-lookalikes"]
 sources:
+  - title: "New Zealand species of Clavulina — family circumscription discussion"
+    url: "https://www.funnz.org.nz/sites/default/files/MycologicalNotes45-Clavulina.pdf"
   - title: "GBIF species search — Clavulina rugosa"
     url: "https://www.gbif.org/species/search?q=Clavulina%20rugosa"
   - title: "NCBI Taxonomy Browser — Clavulina rugosa"
@@ -166,6 +168,10 @@ The illustration deliberately shows small ivory clubs, twisted folds, and limite
 8. Preserve uncertainty and seek regional review.
 
 The result should explain why the material follows a wrinkled-club hypothesis and what still prevents a species-level conclusion. That evidence chain is more useful than a confident label built on a pale silhouette.
+
+## Classification note
+
+The cited mycological treatment discusses alternative family boundaries within Cantharellales: some classifications use a broad Hydnaceae that incorporates Clavulinaceae. This profile retains Clavulinaceae as a narrower family grouping; the species name remains *Clavulina rugosa*. [New Zealand species of Clavulina — family circumscription discussion](https://www.funnz.org.nz/sites/default/files/MycologicalNotes45-Clavulina.pdf).
 
 ## References
 

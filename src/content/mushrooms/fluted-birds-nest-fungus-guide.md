@@ -14,6 +14,8 @@ draft: false
 featured: false
 relatedEntries: ["mushrooms/puffball-mushroom-guide", "identification/mushroom-photo-checklist", "identification/mushroom-habitat-identification", "identification/mushroom-season-guide"]
 sources:
+  - title: "Molecular systematics of the bird’s nest fungi (Nidulariaceae)"
+    url: "https://www.sciencedirect.com/science/article/pii/S1878614621000532"
   - title: "GBIF species search — Cyathus striatus"
     url: "https://www.gbif.org/species/search?q=Cyathus%20striatus"
   - title: "NCBI Taxonomy Browser — Cyathus striatus"
@@ -211,6 +213,10 @@ The outer wall carries shaggy hairs that protect and camouflage developing fruit
 ### Can rain spread the fungus into a house?
 
 Splash dispersal moves peridioles locally; indoor growth still requires suitable moist organic material. Moisture control is the practical priority.
+
+## Classification note
+
+The cited multi-locus study recognizes Nidulariaceae as a monophyletic family. Some database hierarchies place *Cyathus* under Agaricaceae; this guide retains the family circumscription used in the named study. [Molecular systematics of the bird’s nest fungi (Nidulariaceae)](https://www.sciencedirect.com/science/article/pii/S1878614621000532).
 
 ## References
 

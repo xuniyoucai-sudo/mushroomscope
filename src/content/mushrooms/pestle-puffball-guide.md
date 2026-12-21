@@ -16,6 +16,8 @@ imageLicense: "Original editorial asset; all rights reserved"
 imageNote: "AI-generated editorial context, not a voucher photograph or identification evidence."
 relatedEntries: ["mushrooms/common-puffball-mushroom-guide", "mushrooms/giant-puffball-mushroom-guide", "identification/edible-mushroom-lookalikes", "identification/mushroom-habitat-identification"]
 sources:
+  - title: "NatureServe — Lycoperdon excipuliforme classification"
+    url: "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.946878/Lycoperdon_excipuliforme"
   - title: "GBIF species search — Lycoperdon excipuliforme"
     url: "https://www.gbif.org/species/search?q=Lycoperdon%20excipuliforme"
   - title: "NCBI Taxonomy Browser — Lycoperdon excipuliforme"
@@ -164,6 +166,10 @@ A repeat visit can resolve questions that one collection cannot. Mark positions 
 Keep weather and camera settings with the observations. Apparent surface color, granule density, and opening size can change dramatically between wet and dry days. A chronological series should therefore describe real changes rather than treating every visual difference as taxonomic. If a specimen vanishes, record removal, grazing, trampling, or uncertainty instead of reconstructing a life stage from memory.
 
 A smaller pear-shaped colony joined to decaying timber belongs on the [stump puffball evidence path](/mushrooms/stump-puffball-fungus-guide/), which tests wood continuity, granular skin, gleba change, and apical spore release separately from the tall pestle form.
+
+## Classification note
+
+NatureServe uses Agaricaceae in its current species treatment, while GBIF and some collections use Lycoperdaceae. The family label here follows the former classification; the name *Lycoperdon excipuliforme* does not clear a puffball-like collection for food. [NatureServe — Lycoperdon excipuliforme classification](https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.946878/Lycoperdon_excipuliforme).
 
 ## References
 

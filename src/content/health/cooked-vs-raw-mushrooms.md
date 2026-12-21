@@ -13,12 +13,10 @@ relatedEntries: ["health/mushroom-nutrition-guide", "health/mushrooms-vitamin-d"
 evidenceLevel: moderate
 reviewStatus: editorial
 reviewDate: 2026-09-22
-coverImage: "../../assets/health/cooked-vs-raw-mushrooms.jpg"
-coverAlt: "Cultivated mushrooms presented raw and cooked for a food preparation comparison"
-imageCredit: "Original MushroomScope editorial illustration"
-imageNote: "Original editorial illustration; visual context is not evidence of a medical benefit."
-imageSource: "MushroomScope editorial production"
-imageLicense: "Original work; all rights reserved"
+coverImage: "../../assets/health/cooked-raw-mushroom-yield-chart.png"
+coverAlt: "Illustrative mushroom batch mass calculation: 300 grams raw to 180 grams cooked yields a factor of 0.60"
+imageCredit: "Original MushroomScope yield calculation diagram"
+imageNote: "Original arithmetic example of cooked yield; hypothetical weights and no measured nutrient retention or health outcome."
 sources:
   - title: "USDA FoodData Central"
     url: "https://fdc.nal.usda.gov/"
@@ -28,17 +26,21 @@ sources:
     url: "https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/"
   - title: "FDA — Selecting and Serving Produce Safely"
     url: "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
+  - title: "Clinical features of shiitake dermatitis: systematic review"
+    url: "https://pubmed.ncbi.nlm.nih.gov/28054338/"
+  - title: "National Capital Poison Center — Wild mushroom warning"
+    url: "https://www.poison.org/articles/wild-mushroom-warning"
   - title: "Household processing and agaritine in cultivated Agaricus"
     url: "https://pubmed.ncbi.nlm.nih.gov/12396396/"
   - title: "Commercial mushrooms — nutritional quality and effect of cooking"
     url: "https://www.sciencedirect.com/science/article/pii/S0308814603002024"
 faq:
-  - question: "Does cooked vs. raw mushrooms: nutrition and safety prove a medical benefit?"
-    answer: "No. Nutrient data, traditional use, laboratory experiments, observational studies, and clinical trials answer different questions and cannot be treated as equivalent."
-  - question: "Can a mushroom supplement replace treatment?"
-    answer: "No. Do not delay diagnosis or replace prescribed care. Discuss supplement use with a qualified clinician who knows your conditions and medicines."
-  - question: "How can product claims be evaluated?"
-    answer: "Check the scientific species, plant or fungal part, preparation, dose, independent identity and contaminant testing, study population, and measured outcome."
+  - question: "Do cooked mushrooms contain more protein than raw mushrooms?"
+    answer: "A higher value per 100 grams can reflect evaporated water. Compare the same starting batch, cooked yield and nutrient retention before interpreting the difference."
+  - question: "Is it safe to eat raw shiitake mushrooms?"
+    answer: "Raw or lightly cooked shiitake has been associated with a skin reaction. Follow supplier cooking instructions and seek medical advice for suspected reactions."
+  - question: "Does cooking make a poisonous wild mushroom safe?"
+    answer: "No. Cooking cannot authenticate an unknown mushroom or reliably remove dangerous mushroom toxins. Seek prompt poison-center advice after suspected ingestion."
 evidenceSummary: "Evidence must be interpreted in the specific context of preparation, nutrient interpretation, and food safety; broad treatment claims are not supported by food composition or preliminary research alone."
 medicalDisclaimer: "Educational information only. This page does not diagnose, treat, or replace individualized medical care."
 ---
@@ -72,13 +74,13 @@ Mushroom cell walls contain chitin and other structural polysaccharides that hum
 
 Large portions, high-fat sauces, garlic, onions, and other meal components can contribute to symptoms attributed broadly to “mushrooms.” If mild symptoms recur, record species, portion, cooking method, ingredients, timing, and symptoms and discuss the pattern with an appropriate clinician. Do not deliberately challenge a suspected allergy at home.
 
-Cooking cannot make an unidentified poisonous mushroom safe. Some toxins remain hazardous after heating, drying, or freezing. Use only cultivated mushrooms sold as food unless a qualified local expert has examined a complete wild collection and local guidance permits its use.
+Cooking cannot make an unidentified poisonous mushroom safe. Some toxins remain hazardous after heating, drying, or freezing. Use commercially supplied cultivated food mushrooms in this preparation comparison. [Poison Control](https://www.poison.org/articles/wild-mushroom-warning) advises expert identification of wild mushrooms and warns that cooking cannot make a poisonous mushroom safe.
 
 ## Raw use is species- and product-specific
 
 Cultivated button, cremini, and portobello mushrooms are sometimes served raw in salads, but raw produce still needs clean sourcing and handling. Choose firm refrigerated mushrooms without slime, mold, extensive damage, or sour odor. Wash under running water rather than with soap, dry, cut with clean utensils, and prevent contact with raw animal foods.
 
-Do not assume every cultivated species is intended for raw use. Shiitake is generally cooked, and raw or undercooked shiitake has been associated with a distinctive dermatitis in susceptible people. Other specialty mushrooms may be tough, poorly tolerated, or sold with cooking instructions. Follow supplier guidance and local food-safety advice.
+Do not assume every cultivated species is intended for raw use. Shiitake is generally cooked, and a [systematic review of 50 published cases](https://pubmed.ncbi.nlm.nih.gov/28054338/) documented a skin reaction predominantly after consumption of raw or lightly cooked shiitake. Other specialty mushrooms may be tough, poorly tolerated, or sold with cooking instructions. Follow supplier guidance and local food-safety advice.
 
 Raw dried mushroom powder is not equivalent to a clean fresh salad ingredient. Drying does not prove identity, eliminate contaminants, or make every species appropriate without cooking. Supplements and extracts also have different composition and regulation from food.
 
@@ -122,7 +124,7 @@ Allergic reactions can occur to raw or cooked mushrooms. Urgent symptoms such as
 
 ## Choose preparation by product, tolerance, and meal context
 
-Buy mushrooms identified for culinary sale, refrigerate as directed, trim spoiled tissue, prevent contact with raw animal foods, and use a method appropriate to the species. Record raw weight and cooked yield if comparing nutrition. Seek urgent care for breathing difficulty, facial or throat swelling, faintness, or severe persistent symptoms, and retain the food package and meal details.
+Buy mushrooms identified for culinary sale, refrigerate as directed, discard spoiled mushrooms, prevent contact with raw animal foods, and use a method appropriate to the species. Record raw weight and cooked yield if comparing nutrition. Seek urgent care for breathing difficulty, facial or throat swelling, faintness, or severe persistent symptoms, and retain the food package and meal details.
 
 Choose cooking for flavor, texture, supplier directions, and safe handling rather than expecting one method to maximize every nutrient. Use modest measured additions when comparing nutrition, and count sauces and oils as part of the finished dish. People who enjoy raw cultivated button mushrooms can still vary preparation; people who tolerate only cooked mushrooms do not need to force raw servings for a supposed universal benefit.
 
@@ -140,18 +142,6 @@ Weigh a raw batch before cooking and the edible cooked portion afterward. If 300
 
 Retention is a separate question. Minerals generally do not evaporate, but they may remain in discarded liquid. Heat-sensitive or water-soluble compounds can change with time, temperature, oxygen, and whether the cooking liquid is eaten. Added oil and salt belong in the finished-dish calculation. For household decisions, weigh ingredients and use a consistent database entry rather than claiming laboratory precision.
 
-### Cooking methods change different variables
-
-Sautéing combines surface heat, evaporation, and added fat; crowding lowers surface temperature and prolongs steaming. Roasting exposes more surface to dry heat, while simmering moves soluble material into broth that may still be consumed. Microwaving uses water already in the food but depends on portion geometry and stirring. Grilling adds intense local heat and can char a marinade before a thick cap becomes evenly tender.
-
-No single method maximizes every compound. Choose a method for the identified species, supplier instructions, safe handling, desired texture, and the whole recipe. UV-exposed vitamin D2 is determined substantially by the starting product and storage, so a cooked-versus-raw comparison should not merge UV-treated and untreated packages.
-
-## Keep a symptom record without performing a challenge
-
-When non-urgent digestive symptoms recur, record the scientific or commercial species, product source, raw weight, cooked weight, method, other ingredients, portion, time eaten, onset, duration, and medicines. Garlic, onion, cream, alcohol, and a large fat load can confound a meal-level observation. Bring the record to an appropriate clinician; it is not a diagnosis.
-
-Do not deliberately repeat exposure after hives, swelling, breathing difficulty, faintness, or a suspected wild-mushroom reaction. Cooking does not reliably remove allergens and cannot detoxify an unknown species. For severe allergic symptoms use emergency services; for a possible poisonous mushroom contact the local poison service or medical facility promptly and retain remaining material when safe.
-
 ## Antioxidant comparisons need the same denominator discipline
 
 The [mushroom-antioxidants evidence guide](/health/mushroom-antioxidants/) shows why fresh weight, dry matter, extraction method and human outcomes must remain separate when a cooking article cites ergothioneine or glutathione values.
@@ -164,3 +154,6 @@ The [vegan mushroom stroganoff method](/recipes/vegan-mushroom-stroganoff/) give
 2. [FDA — Dietary Supplements](https://www.fda.gov/food/dietary-supplements)
 3. [NIH Office of Dietary Supplements — Vitamin D](https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/)
 4. [FDA — Selecting and Serving Produce Safely](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely)
+
+5. [Clinical features of shiitake dermatitis: systematic review](https://pubmed.ncbi.nlm.nih.gov/28054338/).
+6. [National Capital Poison Center — Wild mushroom warning](https://www.poison.org/articles/wild-mushroom-warning).

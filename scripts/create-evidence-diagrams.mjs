@@ -58,3 +58,13 @@ await chart('identification-safety-evidence-chart','FIELD SAFETY • CONCEPT DIA
   ['Require in-person identification','Local expert examination of every intended specimen.'],
   ['If poisoning is suspected','Contact poison control promptly; do not wait for symptoms.'],
 ]),'Sources: CDC MMWR 70(10); National Capital Poison Center','identification');
+await chart('oyster-mushroom-nutrition-evidence-chart','USDA FOOD COMPOSITION','Raw oyster mushrooms','NDB 11987 • raw edible portion',steps([
+  ['100 g reference sample','33 kcal • 3.31 g protein • 2.30 g fiber'],
+  ['86 g sliced cup','Approximately 28 kcal • 2.85 g protein • 1.98 g fiber'],
+  ['For a prepared recipe','Record raw mass, added ingredients and cooked yield.'],
+]),'Source: USDA SR28 NDB 11987, report pages 1006 and 1008');
+await chart('cooked-raw-mushroom-yield-chart','ILLUSTRATIVE MASS BALANCE','Compare cooking by yield','Example calculation • illustrative quantities',steps([
+  ['300 g raw batch','Starting edible mushroom weight.'],
+  ['180 g cooked batch','Yield factor = 180 / 300 = 0.60.'],
+  ['100 g cooked portion','Represents about 167 g starting mass; retention varies.'],
+]),'Example arithmetic only; not a measured nutrient retention study');

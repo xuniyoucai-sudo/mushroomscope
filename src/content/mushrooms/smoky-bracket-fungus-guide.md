@@ -18,6 +18,8 @@ imageLicense: "Original editorial asset; all rights reserved"
 imageNote: "AI-generated editorial context, not a voucher photograph or identification evidence."
 relatedEntries: ["mushrooms/turkey-tail-mushroom-guide", "mushrooms/violet-toothed-polypore-guide", "mushrooms/cinnabar-polypore-guide", "identification/mushroom-pore-surface-guide", "identification/mushroom-habitat-identification"]
 sources:
+  - title: "Phylogeny and diversity of Bjerkandera (2021)"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8093185/"
   - title: "GBIF species search — Bjerkandera adusta"
     url: "https://www.gbif.org/species/search?q=Bjerkandera%20adusta"
   - title: "NCBI Taxonomy Browser — Bjerkandera adusta"
@@ -39,7 +41,7 @@ faq:
     answer: "This guide makes no food or treatment recommendation. The fruit bodies are thin and tough, and laboratory or environmental research does not establish a safe or effective home preparation."
 scientificName: "Bjerkandera adusta"
 commonNames: ["Smoky bracket", "Smoky polypore", "Burnt polypore"]
-taxonomy: { kingdom: Fungi, phylum: Basidiomycota, class: Agaricomycetes, order: Polyporales, family: Meruliaceae, genus: Bjerkandera }
+taxonomy: { kingdom: Fungi, phylum: Basidiomycota, class: Agaricomycetes, order: Polyporales, family: Phanerochaetaceae, genus: Bjerkandera }
 identification:
   summary: "A thin, often overlapping hardwood bracket with grey to brown zoned upper surfaces, a pale growing margin, and a smoke-grey to dark grey finely porous underside."
   keyFeatures: ["Thin overlapping brackets", "Grey-brown zoned upper surface", "Smoky grey pore layer", "Pale active margin", "White rot of deciduous wood"]
@@ -226,6 +228,10 @@ If the context and pore surface are orange rather than smoky gray, compare the m
 For a pale pore surface paired with coarse gray-white cap hairs, use the [hairy bracket fungus guide](/mushrooms/hairy-bracket-fungus-guide/) instead of treating every weathered gray shelf as smoky bracket.
 
 The [blueing bracket guide](/mushrooms/blueing-bracket-fungus-guide/) separates soft, thicker, blue-grey-staining conifer brackets from this species' thin shelves and smoky pore layer.
+
+## Classification note
+
+A molecular phylogenetic study of *Bjerkandera* places the genus in Phanerochaetaceae, with *B. adusta* specimens included. Older catalogues use Meruliaceae; this profile follows the cited phylogenetic treatment. [Phylogeny and diversity of Bjerkandera (2021)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8093185/).
 
 ## References
 

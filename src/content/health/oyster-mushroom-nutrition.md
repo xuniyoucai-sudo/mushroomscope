@@ -12,12 +12,10 @@ evidenceLevel: moderate
 reviewStatus: editorial
 reviewDate: 2026-10-28
 revisionSummary: "Added original USDA matched oyster nutrition and explicit cup conversion, and updated the handling reference."
-coverImage: "../../assets/health/oyster-mushroom-nutrition-editorial-v2.png"
-coverAlt: "Cultivated oyster mushroom cluster beside a cooked serving and kitchen scale for a food-composition comparison"
-imageCredit: "Original MushroomScope AI-assisted editorial image"
-imageSource: "MushroomScope editorial production"
-imageLicense: "Original work; all rights reserved"
-imageNote: "Editorial nutrition context only; not a laboratory measurement, identification reference, or serving recommendation."
+coverImage: "../../assets/health/oyster-mushroom-nutrition-evidence-chart.png"
+coverAlt: "USDA oyster mushroom nutrient data comparing 100 grams raw and an 86 gram sliced cup"
+imageCredit: "Original MushroomScope data diagram"
+imageNote: "Original chart based on USDA SR28 raw reference record 11987 and its household weight; the serving values are calculated, not a measured recipe."
 relatedEntries: ["mushrooms/oyster-mushroom-guide", "health/mushroom-nutrition-guide", "health/cooked-vs-raw-mushrooms", "recipes/garlic-butter-oyster-mushrooms"]
 sources:
   - title: "USDA FoodData Central"
@@ -28,6 +26,8 @@ sources:
     url: "https://www.dietaryguidelines.gov/"
   - title: "Penn State Extension — Preparing and Preserving Mushrooms"
     url: "https://extension.psu.edu/preparing-and-preserving-mushrooms"
+  - title: "NIH Office of Dietary Supplements — Vitamin D"
+    url: "https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/"
   - title: "USDA SR28 — Raw oyster mushroom NDB 11987"
     url: "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg11.pdf#page=1006"
 faq:
@@ -73,7 +73,7 @@ Protein quality is also more than the printed gram total. A mixed diet supplies 
 
 ## Fiber is present, but the meal determines its significance
 
-Fungal cell walls contain materials classified within dietary fiber measurements, including beta-glucans and chitin-associated structures. This supports the ordinary statement that oyster mushrooms contribute fiber. It does not justify a fixed value for every strain or recipe, and it does not establish that a serving prevents or treats a digestive, metabolic, cardiovascular, or immune condition.
+The USDA raw oyster record measures total dietary fiber. It supports the ordinary statement that oyster mushrooms contribute fiber; it does not quantify a particular cell-wall constituent. It does not justify a fixed value for every strain or recipe, and it does not establish that a serving prevents or treats a digestive, metabolic, cardiovascular, or immune condition.
 
 Serving context matters. A small garnish contributes less fiber than a substantial cooked portion, while a mushroom-and-barley soup may obtain much of its fiber from barley and vegetables. A product label advertising beta-glucans may refer to a measurement method, an extract, or a broad polysaccharide assay. Check what was measured and in which material instead of converting the phrase into a clinical promise.
 
@@ -83,7 +83,7 @@ People increasing fiber rapidly may notice gastrointestinal discomfort, but symp
 
 Oyster mushrooms can contribute several B vitamins and minerals, but exact amounts depend on strain, substrate, maturity, storage, water loss, and analytical sample. A database value is a representative observation, not a certificate for the cluster in a refrigerator. Use it for planning at a reasonable level of precision, not to claim that a particular serving contains an exact laboratory quantity.
 
-Vitamin D deserves special caution. Mushrooms can form vitamin D2 after ultraviolet exposure, but exposure differs between crops and products. A cluster grown and handled without meaningful ultraviolet exposure should not be assumed to be a rich source simply because another product was UV-treated. When vitamin D matters, use the package declaration or a matched analyzed entry and consider the rest of the diet and any clinician-directed supplementation.
+Vitamin D deserves special caution. As the [NIH Office of Dietary Supplements](https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/) explains, mushrooms can form vitamin D2 after ultraviolet exposure, but exposure differs between crops and products. A cluster grown and handled without meaningful ultraviolet exposure should not be assumed to be a rich source simply because another product was UV-treated. When vitamin D matters, use the package declaration or a matched analyzed entry and consider the rest of the diet and any clinician-directed supplementation.
 
 Mineral values can also look more impressive after drying because the comparison uses less water. That concentration does not mean dried powder has become a balanced meal, and it may bring more sodium or other ingredients when sold as a flavored blend. Check the ingredient list and serving size together with the nutrient panel.
 
@@ -119,29 +119,11 @@ Follow recalls for the named product and lot. Foodborne risk is not visible in a
 
 Allergic or other adverse reactions can occur. Trouble breathing, facial or throat swelling, fainting, confusion, severe weakness, persistent vomiting, or other severe symptoms require urgent care. Preserve the package, lot, leftovers, preparation details, amount eaten, and timing. Do not use an online nutrition article to determine whether a wild specimen was edible or whether a serious reaction is safe to watch at home.
 
-## Use a yield worksheet instead of copying one nutrition number
-
-For one home batch, record the raw edible mushroom mass after trimming, the mass and label data for every added ingredient, and the final cooked mass after the pan has stopped losing visible water. Divide the finished batch into weighed portions. This preserves total recipe nutrients while acknowledging that evaporation changes the per-100-gram denominator. It also reveals when oil, butter, or sauce—not the mushroom—accounts for most calories or sodium.
-
-Keep three columns: matched database or package value, amount used, and contribution to the full recipe. Mark any substitution, such as a generic raw oyster entry used for a labeled king oyster product, as an uncertainty rather than hiding it behind decimal precision. A household worksheet does not create laboratory data; it creates a transparent estimate that another reader can reproduce.
-
-## Answer protein and fiber queries at the meal level
-
-Oyster mushrooms contain both protein and fiber. The practical answer is that a fresh serving contributes modest amounts of each because much of its weight is water. It should not be presented as a concentrated protein replacement without comparing the complete meal. If mushrooms replace meat on texture alone, check what will supply the protein, iron, vitamin B12, calories, and other nutrients the former meal provided.
-
-For fiber, compare the cooked portion with the whole plate. Beans, whole grains, vegetables, nuts, and seeds may contribute much more than a garnish of mushrooms. This is why the general [nutrition guide](/health/mushroom-nutrition-guide/) owns broad “are mushrooms fiber or protein” searches, while this page answers the species-specific food question. The [oyster species guide](/mushrooms/oyster-mushroom-guide/) remains the identification and ecology page, and the oyster hub organizes cultivation and cooking rather than competing for nutrition intent.
-
 ## Separate gross weight, drained weight, and edible cooked yield
 
 For canned, jarred, frozen, or pre-seasoned oyster mushrooms, the package weight may include brine, sauce, ice glaze, or substrate fragments that are not eaten. Record the declared net weight, any drained-weight statement, the mass after draining by a defined method, and the final cooked mass. Use the nutrition basis printed on that exact product when available; do not multiply a per-serving label by an improvised drained weight without checking how the manufacturer defines the serving.
 
 For a kitchen comparison, drain in the same sieve for the same time, blot or do not blot consistently, weigh before cooking, and weigh the finished batch after it stops steaming heavily. Divide the finished nutrients by the actual number of portions served. This procedure explains why a plate may appear nutrient-dense per 100 grams after water loss without claiming that heat created protein, fiber, or minerals.
-
-## Match the species and product before borrowing a database row
-
-“Oyster mushroom” can refer to several cultivated *Pleurotus* species, strains, and retail forms. A database row for raw *Pleurotus ostreatus* should not silently stand in for a pink oyster product, a king oyster stem, a dried powder, or a restaurant dish. Record the package species when supplied, country, raw or cooked state, preservation method, and whether the value comes from a label, a composite food database, or a laboratory paper.
-
-When no exact match exists, present the closest row as a comparison rather than a measurement. State the mismatch plainly and avoid extra decimal places. The species guide covers the anatomy and naming of the [oyster mushroom itself](/mushrooms/oyster-mushroom-guide/), while the broader [mushroom nutrition guide](/health/mushroom-nutrition-guide/) answers the cross-species fiber-versus-protein intent.
 
 ## Count sodium and cooking fat as recipe inputs
 
@@ -177,3 +159,6 @@ No. The presence of a cell-wall component does not establish a clinical outcome 
 2. U.S. Food and Drug Administration. [How to Understand and Use the Nutrition Facts Label](https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label). Serving and label interpretation.
 3. U.S. Department of Agriculture and U.S. Department of Health and Human Services. [Dietary Guidelines for Americans](https://www.dietaryguidelines.gov/). Whole-diet context.
 4. Penn State Extension. [Preparing and Preserving Mushrooms](https://extension.psu.edu/preparing-and-preserving-mushrooms). Handling and storage context.
+
+5. [USDA SR28 raw oyster mushroom reference](https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg11.pdf#page=1006).
+6. [NIH Office of Dietary Supplements — Vitamin D](https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/).

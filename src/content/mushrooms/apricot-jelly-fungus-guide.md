@@ -18,6 +18,8 @@ imageLicense: "Original work; all rights reserved"
 imageNote: "AI-generated editorial illustration; not a voucher photograph or sufficient evidence for identification or edibility."
 relatedEntries: ["mushrooms/orange-peel-fungus-guide", "mushrooms/jelly-tooth-mushroom-guide", "mushrooms/witchs-butter-fungus-guide", "identification/mushroom-habitat-identification"]
 sources:
+  - title: "Index Fungorum — Guepinia helvelloides classification"
+    url: "https://www.indexfungorum.org/Names/NamesRecord.asp?RecordID=189772"
   - title: "GBIF — Guepinia helvelloides"
     url: "https://www.gbif.org/taxon/6L5F9"
   - title: "USDA Forest Service — Field Guide to Common Macrofungi"
@@ -39,7 +41,7 @@ faq:
     answer: "This page makes no food recommendation. Regional identity, substrate exposure, condition, and lookalike risk cannot be resolved from a web comparison."
 scientificName: "Guepinia helvelloides"
 commonNames: ["Apricot jelly", "Apricot jelly fungus", "Salmon salad"]
-taxonomy: { kingdom: Fungi, phylum: Basidiomycota, class: Dacrymycetes, order: Dacrymycetales, family: Guepiniaceae, genus: Guepinia }
+taxonomy: { kingdom: Fungi, phylum: Basidiomycota, class: Agaricomycetes, order: Auriculariales, genus: Guepinia }
 identification:
   summary: "An upright salmon-apricot gelatinous fungus forming spatula-, tongue-, or split-funnel-shaped smooth lobes, often in clusters on soil over buried wood or woody debris."
   keyFeatures: ["Salmon-apricot translucent tissue", "Upright spatula or slit-funnel form", "Smooth rather than gilled fertile surface", "Rubbery-gelatinous texture", "Clusters associated with buried or decaying wood"]
@@ -171,6 +173,10 @@ Not reliably. Dehydration changes color, translucency, thickness, and shape, so 
 This page makes no food recommendation. Regional identity, substrate exposure, condition, and lookalike risk cannot be resolved from a web comparison.
 
 The [common jellyspot field guide](/mushrooms/common-jellyspot-fungus-guide/) covers minute amber cushions on wood. Measure them in millimeters before comparing them with larger fan-, spoon-, or tongue-shaped apricot jelly bodies.
+
+## Classification note
+
+Index Fungorum and NatureServe place *Guepinia helvelloides* in Agaricomycetes, Auriculariales, with family assignment uncertain (incertae sedis). The class and order are updated here; a definite family label would overstate the cited classification. [Index Fungorum — Guepinia helvelloides classification](https://www.indexfungorum.org/Names/NamesRecord.asp?RecordID=189772).
 
 ## References
 
