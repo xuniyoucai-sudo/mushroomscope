@@ -7,16 +7,20 @@ category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-10-11
 updatedDate: 2026-11-03
-coverImage: "../../assets/species/brick-cap-mushroom-editorial.png"
-coverAlt: "Original AI editorial image of brick-red ringless mushrooms clustered on a weathered hardwood stump with one mature gill surface visible"
-imageCredit: "Original MushroomScope AI editorial image"
-imageSource: "OpenAI image generation, directed and reviewed by MushroomScope"
-imageLicense: "Original editorial asset; all rights reserved"
-imageNote: "AI-generated habitat context, not a field photograph, specimen record, or identification proof."
 draft: false
 featured: false
 relatedEntries: ["mushrooms/honey-fungus-mushroom-guide", "mushrooms/velvet-shank-mushroom-guide", "identification/mushroom-gill-types", "identification/how-to-make-spore-print"]
+coverImage: "../../assets/species/brick-cap-mushroom-photo-453319664.jpg"
+coverAlt: "Cluster of brick-brown Hypholoma caps on a log"
+imageCredit: "Hypholoma lateritium photograph by nebrooks"
+imageSource: "https://www.inaturalist.org/observations/253198422"
+imageLicense: "CC BY 4.0"
+imageNote: "The cluster documents cap color and wood context; gill attachment and the complete stem bases are hidden. iNaturalist research-grade community observation #253198422 (2021-11-07); 2 matching species identifications recorded during review. Resized without cropping; no specialist verification or food clearance."
+imageSourceUrl: "https://www.inaturalist.org/observations/253198422"
+imageLicenseUrl: "https://creativecommons.org/licenses/by/4.0/"
 sources:
+  - title: "MushroomExpert — Hypholoma sublateritium (synonym of H. lateritium)"
+    url: "https://www.mushroomexpert.com/hypholoma_sublateritium.html"
   - title: "GBIF Species Search — Hypholoma lateritium"
     url: "https://www.gbif.org/species/search?q=Hypholoma%20lateritium"
   - title: "NCBI Taxonomy — Hypholoma lateritium"
@@ -214,6 +218,12 @@ Taste is subjective and unnecessary for resolving a potentially dangerous wood-g
 ### What should be archived with photographs?
 
 Keep measurements, substrate and host evidence, developmental-stage notes, spore deposit, region, weather, key used, and a voucher number when lawful.
+
+## Source-linked evidence
+
+The account under the synonym describes crowded fruiting on hardwood, brick-colored cap centers and gills that darken during development. A cap photograph cannot exclude dangerous wood-growing species.
+
+[Source: MushroomExpert — Hypholoma sublateritium (synonym of H. lateritium)](https://www.mushroomexpert.com/hypholoma_sublateritium.html)
 
 ## References
 

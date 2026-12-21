@@ -10,14 +10,18 @@ updatedDate: 2026-10-24
 revisionSummary: "Initial publication with cap-relief, hydration, wood-decay, developmental, range, microscopy, and lookalike documentation workflows."
 draft: false
 featured: false
-coverImage: "../../assets/species/wrinkled-peach-editorial.png"
-coverAlt: "Original AI editorial image of pink wrinkled peach mushrooms with netted caps, pale gills, short stems, and complete attachment to a mossy hardwood log"
-imageCredit: "Original AI editorial illustration created for MushroomScope"
-imageSource: "MushroomScope editorial production"
-imageLicense: "Original work; all rights reserved"
-imageNote: "AI-generated editorial illustration; not a voucher photograph or sufficient evidence for identification or edibility."
 relatedEntries: ["mushrooms/porcelain-fungus-guide", "mushrooms/beefsteak-fungus-guide", "mushrooms/rooting-shank-mushroom-guide", "identification/mushroom-habitat-identification"]
+coverImage: "../../assets/species/wrinkled-peach-mushroom-photo-163479657.jpg"
+coverAlt: "Pink Rhodotus palmatus with raised netted cap relief on wood"
+imageCredit: "Rhodotus palmatus photograph by Matthew Rose"
+imageSource: "https://www.inaturalist.org/observations/98215665"
+imageLicense: "CC BY 4.0"
+imageNote: "Raised cap relief is visible. Gill attachment and microscopic characters are outside this view. iNaturalist research-grade community observation #98215665 (2021-10-14); 2 matching species identifications recorded during review. Resized without cropping; no specialist verification or food clearance."
+imageSourceUrl: "https://www.inaturalist.org/observations/98215665"
+imageLicenseUrl: "https://creativecommons.org/licenses/by/4.0/"
 sources:
+  - title: "MushroomExpert — Rhodotus palmatus"
+    url: "https://www.mushroomexpert.com/rhodotus_palmatus.html"
   - title: "GBIF — Rhodotus palmatus"
     url: "https://www.gbif.org/species/2537058"
   - title: "NCBI Taxonomy Browser — Rhodotus palmatus"
@@ -142,7 +146,7 @@ Pink caps are vulnerable to misleading processing. Save a raw or unedited origin
 
 Make a second series in open shade rather than mixing flash, warm sunlight, and forest-green reflected light. If white balance is corrected, disclose the reference and retain the original. Color supports the identification only after anatomy and substrate are established. A careful report may describe salmon, peach, rose, or pinkish buff across different fruit bodies instead of forcing every pixel into one named shade.
 
-The editorial image on this page is an original AI-assisted illustration, not a photographed collection. It is designed to show the intended combination of reticulate cap, pale gills, short stems, and hardwood context, but it cannot document natural variation or prove a field name. Readers should compare real specimens with current regional keys, verifiable vouchers, and locally appropriate expertise.
+Raised cap relief is visible. Gill attachment and microscopic characters are outside this view. The linked observation allows the reader to inspect the original record.
 
 ## Frequently asked questions
 
@@ -165,6 +169,12 @@ Possibly. The reticulate relief varies with hydration and development, so substr
 ### Is wrinkled peach edible?
 
 This guide makes no food recommendation. An online comparison cannot verify a collection, and edibility reports do not resolve identity, condition, contamination, or individual response.
+
+## Source-linked evidence
+
+The species account records caps about 3–8 cm across, with variable raised patterns, and a frequently off-center stalk. A smooth cap can occur; record the gills and decayed hardwood attachment as independent evidence.
+
+[Source: MushroomExpert — Rhodotus palmatus](https://www.mushroomexpert.com/rhodotus_palmatus.html)
 
 ## References
 

@@ -8,14 +8,18 @@ author: "MushroomScope Editorial Team"
 publishDate: 2026-11-14
 draft: false
 featured: false
-coverImage: "../../assets/species/bleeding-fairy-helmet-editorial.png"
-coverAlt: "Original AI editorial image of reddish-brown bleeding fairy helmet mushrooms on decayed hardwood, with pale gills and one broken stem showing a small dark wine-red latex droplet"
-imageCredit: "Original MushroomScope AI editorial image"
-imageSource: "OpenAI image generation, directed and reviewed by MushroomScope"
-imageLicense: "Original editorial asset; all rights reserved"
-imageNote: "AI-generated editorial context, not a voucher photograph or identification evidence."
 relatedEntries: ["mushrooms/common-bonnet-mushroom-guide", "mushrooms/clustered-bonnet-mushroom-guide", "identification/mushroom-latex-field-guide", "identification/mushroom-gill-types"]
+coverImage: "../../assets/species/bleeding-fairy-helmet-photo-46128337.jpg"
+coverAlt: "Small reddish-brown Mycena haematopus clustered on wood"
+imageCredit: "Mycena haematopus photograph by Ben Keen"
+imageSource: "https://www.inaturalist.org/observations/29552998"
+imageLicense: "CC0 1.0"
+imageNote: "The photograph shows caps and wood attachment; it does not show a latex response or microscopic features. iNaturalist research-grade community observation #29552998 (2019-07-25); 4 matching species identifications recorded during review. Resized without cropping; no specialist verification or food clearance."
+imageSourceUrl: "https://www.inaturalist.org/observations/29552998"
+imageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
 sources:
+  - title: "MushroomExpert — Mycena haematopus"
+    url: "https://www.mushroomexpert.com/mycena_haematopus.html"
   - title: "GBIF species search — Mycena haematopus"
     url: "https://www.gbif.org/species/search?q=Mycena%20haematopus"
   - title: "NCBI Taxonomy Browser — Mycena haematopus"
@@ -154,11 +158,9 @@ If illness follows wild mushroom ingestion, contact local emergency services or 
 
 Take only the material needed for a proportionate voucher where collection is permitted. Photograph the rest in place, and avoid stripping a whole log merely to repeat a latex test.
 
-## Audit the editorial image
+## Read the field photograph
 
-The 1536 × 1024 cover is an original AI-assisted editorial image. It was compared with the site’s Clustered Bonnet and Common Bonnet natural-light covers. It uses restrained burgundy-brown color, diffuse woodland light, realistic wet hardwood and moss, complete bases, clear striate caps and a controlled depth of field. It has no text, watermark, logo or collage seam.
-
-One cleanly broken stem carries a small dark red droplet. The restrained diagnostic detail avoids graphic imagery, but it remains illustrative. It cannot prove latex chemistry, microscopic anatomy, wood identity or the species of a real collection.
+The photograph shows caps and wood attachment; it does not show a latex response or microscopic features. The linked observation documents one community-identified collection; use the species account for broader morphology.
 
 ## Build a reviewable bleeding-fairy-helmet packet
 
@@ -174,6 +176,12 @@ One cleanly broken stem carries a small dark red droplet. The restrained diagnos
 A good packet makes the wine-red latex one linked character rather than the whole diagnosis. The record remains reusable even when a reviewer decides the species name is too narrow.
 
 For a return survey, map a fixed length of log and count fresh, mature, damaged and collapsed fruit bodies in separate columns. Record bark loss, contact with soil, recent rainfall and the photographed face of the wood. A later flush near the same mark demonstrates repeated fruiting at that substrate unit, not the age, size or genetic identity of the hidden mycelium. This restraint keeps an ecological note from becoming an unsupported population claim.
+
+## Source-linked evidence
+
+The account describes reddish-purple fluid especially at the stem base and growth on decayed wood, predominantly hardwood. A photograph of intact fruit bodies does not demonstrate the fluid response.
+
+[Source: MushroomExpert — Mycena haematopus](https://www.mushroomexpert.com/mycena_haematopus.html)
 
 ## References
 

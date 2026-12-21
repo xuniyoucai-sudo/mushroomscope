@@ -6,16 +6,20 @@ keywords: ["destroying angel mushroom", "white Amanita", "Amanita bisporigera", 
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-10-15
-coverImage: "../../assets/species/destroying-angel-editorial.png"
-coverAlt: "Original AI editorial image of two white destroying angel Amanitas showing free white gills, skirtlike ring, bulb, and saclike volva in hardwood woodland"
-imageCredit: "Original MushroomScope AI editorial image"
-imageSource: "MushroomScope editorial production"
-imageLicense: "Original work; all rights reserved"
-imageNote: "AI-generated habitat context, not a field photograph, specimen record, or identification proof."
 draft: false
 featured: false
 relatedEntries: ["identification/amanita-identification-guide", "identification/mushroom-stem-features", "identification/poisonous-mushroom-warning-signs", "identification/mushroom-identification-safety-checklist"]
+coverImage: "../../assets/species/destroying-angel-mushroom-photo-736564149.jpg"
+coverAlt: "White Amanita bisporigera with white cap and stem ring in woodland"
+imageCredit: "Amanita bisporigera photograph by Judy Dobles"
+imageSource: "https://www.inaturalist.org/observations/401314960"
+imageLicense: "CC BY 4.0"
+imageNote: "An eastern North American example from a broader complex. The basal volva is partly obscured; the image cannot resolve species identity or exclusion from a food collection. iNaturalist research-grade community observation #401314960 (2026-09-18); 2 matching species identifications recorded during review. Resized without cropping; no specialist verification or food clearance."
+imageSourceUrl: "https://www.inaturalist.org/observations/401314960"
+imageLicenseUrl: "https://creativecommons.org/licenses/by/4.0/"
 sources:
+  - title: "MushroomExpert — Amanita bisporigera"
+    url: "https://www.mushroomexpert.com/amanita_bisporigera.html"
   - title: "CDC MMWR — Amanita phalloides poisoning"
     url: "https://www.cdc.gov/mmwr/volumes/66/wr/mm6621a1.htm"
   - title: "NAMA — Mushroom Poisoning Syndromes"
@@ -164,6 +168,12 @@ This reconstruction is for responders and identifiers, not a home clearance proc
 Not every deadly member of *Amanita* section Phalloideae is uniformly white. Pale forms of [death cap](/mushrooms/death-cap-mushroom-guide/) can overlap with destroying angels, while typical olive pigment may be weak after rain or hidden in a button. Preserve the complete volva, ring, mature gills, host context, and regional evidence; from a safety standpoint an unresolved deadly amanita requires the same emergency boundary.
 
 Dense ringless clusters with attached gills and truly conjoined bases require the separate [white domecap comparison](/mushrooms/white-domecap-mushroom-guide/), but that redirect is valid only after every white specimen has been excavated to exclude a volva or bulb.
+
+## Source-linked evidence
+
+The eastern North American account describes white fruit bodies, a stem ring and a sac-like basal veil. The complete base is essential documentation, and species separation requires additional characters. NAMA describes delayed amatoxin illness; suspected ingestion is an emergency even before symptoms.
+
+[Source: MushroomExpert — Amanita bisporigera](https://www.mushroomexpert.com/amanita_bisporigera.html)
 
 ## References
 

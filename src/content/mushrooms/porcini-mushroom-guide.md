@@ -8,16 +8,20 @@ author: "MushroomScope Editorial Team"
 publishDate: 2026-09-20
 updatedDate: 2026-12-04
 revisionSummary: "Added host-evidence ranking, regional porcini-complex boundaries, measurable pore and stem records, and market-form checks for dried and frozen products."
-coverImage: "../../assets/species/porcini-mushroom-editorial-v2.png"
-coverAlt: "AI editorial image of two brown porcini with pale pore surfaces and thick reticulate stems on a moist woodland floor"
-imageCredit: "Original AI editorial image created for MushroomScope"
-imageSource: "MushroomScope editorial production"
-imageLicense: "Original work; all rights reserved"
-imageNote: "AI-generated woodland context; not a voucher photograph or sufficient evidence for identification or edibility."
 draft: false
 featured: false
 relatedEntries: ["identification/bolete-identification-guide", "identification/mushroom-identification-safety-checklist", "identification/mushroom-habitat-identification"]
+coverImage: "../../assets/species/porcini-mushroom-photo-772027292.jpg"
+coverAlt: "Brown porcini in woodland with a pale pore surface and thick stem"
+imageCredit: "Boletus edulis photograph by Óscar Sampedro"
+imageSource: "https://www.inaturalist.org/observations/418975302"
+imageLicense: "CC BY 4.0"
+imageNote: "The Spanish observation shows a brown cap, pale pores and thick stem; the complete stem network and microscopic characters are not documented. iNaturalist research-grade community observation #418975302 (2026-12-05); 4 matching species identifications recorded during review. Resized without cropping; no specialist verification or food clearance."
+imageSourceUrl: "https://www.inaturalist.org/observations/418975302"
+imageLicenseUrl: "https://creativecommons.org/licenses/by/4.0/"
 sources:
+  - title: "MushroomExpert — Boletus edulis"
+    url: "https://www.mushroomexpert.com/boletus_edulis.html"
   - title: "GBIF — Boletus edulis"
     url: "https://www.gbif.org/taxon/MCH9"
   - title: "Species Fungorum Plus — Boletus edulis"
@@ -194,7 +198,7 @@ Reject packages with moisture intrusion, insects, abnormal odor, damaged seals, 
 
 This page cannot confirm that a wild mushroom is edible. If illness follows consumption, contact local emergency services or a poison center promptly. Preserve uncooked pieces, trimmings, photographs, packaging, and meal timing. Do not wait for a webpage comparison.
 
-The cover is an original AI editorial image, not a field observation or voucher. This draft received editorial review only; no named mycologist or clinician reviewed it.
+The Spanish observation shows a brown cap, pale pores and thick stem; the complete stem network and microscopic characters are not documented. The linked community record is available for inspection. This draft received editorial review only; no named mycologist or clinician reviewed it.
 
 ## Quantify the pore layer instead of relying on a white-to-olive impression
 
@@ -207,6 +211,12 @@ Keep every measurement tied to cap width and specimen number. A thick tube layer
 Map each fruit body within a measured plot and record the distance to trunks, canopy projection, roots exposed at the surface, litter type, soil moisture, slope, and competing ectomycorrhizal hosts. Porcini concepts occur with different trees across regions, and the nearest visible trunk may not be the relevant partner. Where several potential hosts overlap, report the habitat as mixed rather than assigning a relationship by proximity.
 
 Revisit the same plot after comparable rainfall and retain fixed camera positions. A repeated association can strengthen an ecological record but does not prove an individual mycorrhizal connection without root-level evidence. This boundary matters when comparing regional *Boletus edulis* complex members whose macroscopic forms overlap.
+
+## Source-linked evidence
+
+The European account describes white young pores that become yellowish to olive and a netted stem. North American porcini names cover disputed species boundaries; record the region and host association before applying a European name.
+
+[Source: MushroomExpert — Boletus edulis](https://www.mushroomexpert.com/boletus_edulis.html)
 
 ## References
 

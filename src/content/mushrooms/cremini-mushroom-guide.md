@@ -10,12 +10,18 @@ updatedDate: 2026-11-16
 revisionSummary: "Added a retail-lot provenance audit, veil-stage sampling grid, and cooked-mass comparison separating strain color, maturity, storage loss, and kitchen geometry."
 draft: false
 featured: false
-coverImage: "../../assets/species/cremini-mushroom.jpg"
-coverAlt: "Cultivated brown Agaricus bisporus mushrooms emerging from a compost casing layer"
-imageCredit: "MushroomScope AI-generated editorial illustration"
-imageNote: "Visual context only; not evidence for identifying a wild specimen."
 relatedEntries: ["recipes/stuffed-portobello-mushrooms", "recipes/grilled-portobello-burgers", "health/mushroom-nutrition-guide"]
+coverImage: "../../assets/species/cremini-mushroom-photo-usda.jpg"
+coverAlt: "USDA photograph of brown crimini mushrooms displayed for sale"
+imageCredit: "Agaricus bisporus photograph by USDA/Lance Cheung"
+imageSource: "https://commons.wikimedia.org/wiki/File:20161028-AMS-LSC-0500_%2830202109333%29.jpg"
+imageLicense: "US government public domain"
+imageNote: "USDA caption identifies the retail display as crimini; no cultivation conditions, nutritional measurements or wild identification are shown. Resized without cropping."
+imageSourceUrl: "https://commons.wikimedia.org/wiki/File:20161028-AMS-LSC-0500_%2830202109333%29.jpg"
+imageLicenseUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
 sources:
+  - title: "USDA SR28 — Vegetables and Vegetable Products, NDB 11266 and related mushroom entries"
+    url: "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg11.pdf"
   - title: "NCBI Taxonomy Browser"
     url: "https://www.ncbi.nlm.nih.gov/taxonomy"
   - title: "USDA FoodData Central"
@@ -114,7 +120,7 @@ A young cultivated fruit body begins as a compact button with the cap margin tuc
 - **Flesh:** White and firm, sometimes bruising pale pink or brown; mild mushroom aroma.
 - **Spore print:** Dark chocolate brown.
 
-In a production tray, adjacent buttons can show several stages at once: sealed veil, stretched veil, first tear, and fully exposed gills. That series is more informative than a single idealized specimen because it shows which traits change with age. The site's cover image documents a cultivated brown crop in casing and one overturned mushroom with pink-brown gills; it is visual context, not a field-identification plate.
+In a production tray, adjacent buttons can show several stages at once: sealed veil, stretched veil, first tear, and fully exposed gills. That series is more informative than a single idealized specimen because it shows which traits change with age. USDA caption identifies the retail display as crimini; no cultivation conditions, nutritional measurements or wild identification are shown.
 
 ### Why a wild lawn mushroom is a different problem
 
@@ -251,6 +257,20 @@ Store half the lot as directed and measure it again after a fixed interval. Keep
 For a cooking comparison, cut equal edible raw masses into the same geometry. Use one pan, heat setting, oil mass, salt mass, loading density, and endpoint. Record released liquid, time to its evaporation, final cooked mass, and surface color. Repeat with a second package before making a general claim. The result separates lot moisture and slice geometry from the popular assumption that a darker label automatically means stronger nutrition or flavor.
 
 This audit also protects search intent. The [nutrition guide](/health/mushroom-nutrition-guide/) answers fiber-versus-protein and food-composition questions using defined database entries. The [portobello guide](/mushrooms/portobello-mushroom-guide/) focuses on the mature open-cap form. This page owns the cultivated cremini market stage and its practical comparison with button and portobello, not wild *Agaricus* identification.
+
+## Source-linked evidence
+
+USDA Standard Reference 28 provides separate raw food-composition records. Values below are per 100 g edible raw product.
+
+| Market form (USDA NDB) | Energy (kcal) | Protein (g) | Fiber (g) |
+| --- | ---: | ---: | ---: |
+| White button (11260) | 22 | 3.09 | 1.0 |
+| Cremini (11266) | 22 | 2.50 | 0.6 |
+| Portabella (11265) | 22 | 2.11 | 1.3 |
+
+These are separate sampled food entries, rather than a controlled experiment following one crop through maturity. Differences cannot establish that cap opening causes a nutrient change. Cooked products and recipes require separate records.
+
+[Source: USDA SR28 — Vegetables and Vegetable Products, NDB 11266 and related mushroom entries](https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg11.pdf)
 
 ## References
 

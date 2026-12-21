@@ -8,14 +8,18 @@ author: "MushroomScope Editorial Team"
 publishDate: 2026-11-09
 draft: false
 featured: false
-coverImage: "../../assets/species/crown-tipped-coral-editorial.png"
-coverAlt: "Original AI editorial image of pale crown-tipped coral fungi branching from a mossy decaying hardwood log"
-imageCredit: "Original MushroomScope AI editorial image"
-imageSource: "OpenAI image generation, directed and reviewed by MushroomScope"
-imageLicense: "Original editorial asset; all rights reserved"
-imageNote: "AI-generated editorial context, not a voucher photograph or identification evidence."
 relatedEntries: ["mushrooms/violet-coral-fungus-guide", "mushrooms/coral-tooth-mushroom-guide", "identification/mushroom-habitat-identification", "identification/how-to-identify-mushrooms"]
+coverImage: "../../assets/species/crown-tipped-coral-fungus-photo-579313874.jpg"
+coverAlt: "A branching crown coral colony on decaying wood"
+imageCredit: "Artomyces pyxidatus photograph by lizfrost47"
+imageSource: "https://www.inaturalist.org/observations/320412171"
+imageLicense: "CC BY 4.0"
+imageNote: "The older colony shows repeated branching tips; its color is not a standard for young colonies and spores are not visible. iNaturalist research-grade community observation #320412171 (2025-10-08); 3 matching species identifications recorded during review. Resized without cropping; no specialist verification or food clearance."
+imageSourceUrl: "https://www.inaturalist.org/observations/320412171"
+imageLicenseUrl: "https://creativecommons.org/licenses/by/4.0/"
 sources:
+  - title: "MushroomExpert — Artomyces pyxidatus"
+    url: "https://www.mushroomexpert.com/artomyces_pyxidatus.html"
   - title: "GBIF species search — Artomyces pyxidatus"
     url: "https://www.gbif.org/species/search?q=Artomyces%20pyxidatus"
   - title: "NCBI Taxonomy Browser — Artomyces pyxidatus"
@@ -32,7 +36,7 @@ faq:
   - question: "Can color identify Artomyces pyxidatus?"
     answer: "No. Cream, buff, tan, and pinkish tones vary with age, moisture, and light. Crown-shaped tips, wood attachment, branching, spores, region, and a current key carry more weight."
   - question: "Is crown-tipped coral fungus edible?"
-    answer: "Some field references discuss it as edible when young, but this page does not clear a wild collection for food. Coral fungi include difficult and gastrointestinally troublesome lookalikes."
+    answer: "The sources used here do not establish reliable food safety. Do not use this guide to decide whether to eat a wild coral fungus."
   - question: "What should be photographed for a useful record?"
     answer: "Photograph the whole colony, complete wood attachment, repeated crown tips, branch junctions, base, habitat, and a labeled cross-section, then retain microscopy notes when species-level certainty matters."
 scientificName: "Artomyces pyxidatus"
@@ -55,8 +59,8 @@ season:
   summary: "Most often recorded from summer into autumn, with timing governed by rain, temperature, wood moisture, and region."
   months: ["June", "July", "August", "September", "October"]
 edibility:
-  status: conditional
-  notes: "Reported food use does not replace regional identification; this guide does not recommend eating a wild coral fungus."
+  status: unknown
+  notes: "The cited sources do not establish food safety; this guide does not recommend eating a wild coral fungus."
 toxicity:
   level: unknown
   notes: "Coral-fungus lookalikes and individual gastrointestinal reactions require conservative treatment of uncertain collections."
@@ -92,7 +96,7 @@ Use diffuse natural light and photograph a complete branch system, then a close 
 
 Count and describe rather than declaring every fork a crown. Record the proportion of clearly crowned tips, branch width below the terminal, and whether the tips are erect, flattened, toothed, or simply divided. A few damaged star-like ends in an otherwise different coral are weak evidence. Repetition across multiple fresh branches is much stronger.
 
-Phone processing can create bright halos along pale edges. Keep an unsharpened original and include a scale. The cover image illustrates the intended architecture, but its many perfect crowns are editorial context and cannot supply measurements for a real collection.
+Phone processing can create bright halos along pale edges. Keep an unsharpened original and include a scale. The older colony shows repeated branching tips; its color is not a standard for young colonies and spores are not visible.
 
 ## Read branching from the base upward
 
@@ -136,7 +140,7 @@ Leave most of the colony intact. The fruit body is a reproductive structure and 
 
 ## Keep food claims behind a verified identity
 
-Some regional field guides describe young crown-tipped coral fungus as edible. That statement is not permission to eat a collection identified online. The observer still needs a current local identification, clean substrate, fresh condition, lawful harvest, and a conservative assessment of lookalikes and individual tolerance.
+The sources used here do not establish reliable food safety for this species. Do not eat a wild coral fungus on the basis of this guide.
 
 Do not use taste as an identification test. Avoid old, insect-damaged, waterlogged, polluted, or roadside material, and do not assume cooking fixes an identification error. If illness follows mushroom ingestion, contact local emergency or poison-control services promptly and retain uncooked material, meal remnants, photographs, timing, and collection details.
 
@@ -153,11 +157,15 @@ Do not use taste as an identification test. Avoid old, insect-damaged, waterlogg
 
 The diagnostic value lies in the combination. Crowned terminals without wood attachment are incomplete; hardwood growth without repeated crowns is equally incomplete. A connected record makes those limits visible.
 
-## Audit the editorial image
+## Read the field photograph
 
-The cover is a 1536 by 1024 pixel original AI editorial image. It was reviewed beside the site's Scarlet Waxcap and Purple Brittlegill reference covers for diffuse natural light, restrained color, realistic forest texture, complete attachment, environmental scale, and moderate depth of field. The clusters are sharp without obvious stretching, text, watermark, logo, or collage seams.
+The older colony shows repeated branching tips; its color is not a standard for young colonies and spores are not visible. The linked observation documents one community-identified collection; use the species account for broader morphology.
 
-It depicts the correct editorial cues: pale branching colonies attached to a decaying hardwood log and repeated crown-like terminals. It remains unsuitable as identification evidence because branch counts, exact anatomy, host, spores, and locality were generated rather than observed.
+## Source-linked evidence
+
+The species account describes wood-attached colonies with cup-shaped ends bordered by several points, typically on hardwood. Fresh color varies and the account does not establish food safety.
+
+[Source: MushroomExpert — Artomyces pyxidatus](https://www.mushroomexpert.com/artomyces_pyxidatus.html)
 
 ## References
 

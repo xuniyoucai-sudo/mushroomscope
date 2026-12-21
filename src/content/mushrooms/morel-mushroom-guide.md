@@ -10,12 +10,18 @@ updatedDate: 2026-10-16
 revisionSummary: "Added cap-pit measurements, full longitudinal section controls, burn-site ecology boundaries, cooking traceability, and false-morel stop rules."
 draft: false
 featured: false
-coverImage: "../../assets/species/morel-mushroom-editorial-v2.png"
-coverAlt: "Original AI-generated editorial illustration of several tan true morels with pitted caps attached to pale stems on damp leaf litter in a hardwood forest"
-imageCredit: "Original MushroomScope AI-generated editorial illustration"
-imageNote: "Visual context only; this AI-generated illustration is not identification evidence or a specimen record."
 relatedEntries: ["identification/false-morel-vs-morel", "identification/how-to-identify-mushrooms", "identification/mushroom-identification-safety-checklist", "identification/mushroom-habitat-identification"]
+coverImage: "../../assets/species/morel-mushroom-photo-253067355.jpg"
+coverAlt: "One pitted Morchella esculenta fruit body among forest litter"
+imageCredit: "Morchella esculenta photograph by Fabian Graubereich"
+imageSource: "https://www.inaturalist.org/observations/147105142"
+imageLicense: "CC0 1.0"
+imageNote: "One European species example within a broader genus guide; the photograph does not show a longitudinal section or establish food safety. iNaturalist research-grade community observation #147105142 (2022-05-02); 2 matching species identifications recorded during review. Resized without cropping; no specialist verification or food clearance."
+imageSourceUrl: "https://www.inaturalist.org/observations/147105142"
+imageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
 sources:
+  - title: "CDC MMWR — Montana morel-associated outbreak"
+    url: "https://www.cdc.gov/mmwr/volumes/73/wr/mm7310a1.htm"
   - title: "Catalogue of Life — Morchella genus"
     url: "https://www.catalogueoflife.org/data/taxon/5V59"
   - title: "GBIF — Morchella"
@@ -87,7 +93,7 @@ Morel is a useful common name, but it does not settle a species name or a food d
 
 True morels are known for a cap surface made of deep pits separated by raised ridges. In the usual field pattern, the cap is attached to the stem and a careful lengthwise section reveals one hollow interior. The Michigan Department of Natural Resources uses these broad characters to distinguish *Morchella* from morel-like fungi, while also emphasizing that false morels can occur at the same time and in similar places. Those characters are a starting point, not a complete species diagnosis.
 
-If the mushroom has already been eaten and anyone becomes unwell, stop treating this as an identification exercise. Keep leftovers, uncooked pieces, photographs, and a note of the time and amount consumed, then contact local emergency services, a poison center, or a healthcare professional promptly. The U.S. FDA advises that wild-mushroom poisonings range from mild illness to life-threatening outcomes and that false morels should not be eaten.
+If an unidentified wild mushroom has been eaten, contact a poison center or emergency medical services promptly, even before symptoms appear. Keep leftovers, uncooked pieces, photographs, and a note of the time and amount consumed, then contact local emergency services, a poison center, or a healthcare professional promptly. The U.S. FDA advises that wild-mushroom poisonings range from mild illness to life-threatening outcomes and that false morels should not be eaten.
 
 ## Record the true-morel pattern before naming a species
 
@@ -123,7 +129,7 @@ True morels have a long culinary reputation, but that reputation belongs to corr
 
 For readers who have an authenticated edible mushroom and appropriate local guidance, use food-grade containers, keep it cool and clean, and do not eat raw or lightly cooked material. The University of Alaska Fairbanks Cooperative Extension notes both the importance of proper identification and the possibility of allergic or gastrointestinal reactions. Never sample a wild mushroom to test identity, and do not serve an uncertain collection to another person.
 
-The safest choice for someone who cannot obtain qualified local confirmation is to leave the mushroom unconsumed. Symptoms such as vomiting, diarrhea, dizziness, confusion, seizure, jaundice, breathing difficulty, or severe abdominal pain after an unidentified mushroom need urgent professional advice. Preserve evidence for responders; do not wait for a web discussion to reach a conclusion.
+The safest choice for someone who cannot obtain qualified local confirmation is to leave the mushroom unconsumed. Suspected ingestion of an unidentified mushroom needs prompt professional advice even if the person feels well. Preserve evidence for responders; do not wait for a web discussion to reach a conclusion.
 
 ## Build a complete observation record
 
@@ -159,8 +165,6 @@ Do not use an unverified wild collection as food or cultivation material. Morel 
 
 The [Catalogue of Life checklist record](https://www.catalogueoflife.org/data/taxon/5V59) uses the same taxon identifier as the GBIF record and provides an alternate direct taxonomic source. It confirms the genus only; the morel species within a collection require distinct evidence.
 
-## References
-
 ## Quantify the ridges, pits, and cap attachment
 
 Photograph the cap straight on and in profile with a scale. Record cap height and width, the number of primary vertical ridges across a defined view, pit depth, ridge color, and whether the lower cap edge joins the stem directly or hangs free as a skirt. These measurements make a collection reviewable without pretending that one ratio separates every *Morchella* species.
@@ -183,3 +187,13 @@ Morels have a culinary history, but raw or undercooked material can cause illnes
 4. U.S. Food and Drug Administration. [Investigation of Illnesses: Morel Mushrooms (May 2023)](https://www.fda.gov/food/outbreaks-foodborne-illness/investigation-illnesses-morel-mushrooms-may-2023). Illness investigation and conservative wild-mushroom safety guidance.
 
 *Editorial review: August 23, 2026. Regional taxonomy, seasonality, land access, and poison-response contacts should be rechecked at every substantive update.*
+
+## Source-linked evidence
+
+In the 2023 Montana outbreak, investigators identified 51 illnesses, including three hospitalizations and two deaths. Illness was more strongly associated with raw morels than those at least partly cooked. The outbreak does not establish a preparation method that guarantees safety.
+
+[Source: CDC MMWR — Montana morel-associated outbreak](https://www.cdc.gov/mmwr/volumes/73/wr/mm7310a1.htm)
+
+## References
+
+- [CDC outbreak investigation, Montana, 2023](https://www.cdc.gov/mmwr/volumes/73/wr/mm7310a1.htm).

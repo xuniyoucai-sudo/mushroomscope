@@ -9,14 +9,18 @@ publishDate: 2026-08-25
 updatedDate: 2026-12-21
 draft: false
 featured: false
-coverImage: "../../assets/species/pink-oyster-mushroom-editorial-v2.jpg"
-coverAlt: "Coral-pink oyster mushrooms with decurrent gills fruiting from a cultivated substrate block"
-imageCredit: "Original MushroomScope AI-generated editorial image"
-imageNote: "Cultivation context only; not a field specimen or evidence for identifying a wild mushroom."
-imageSource: "MushroomScope editorial production"
-imageLicense: "Original work; all rights reserved"
 relatedEntries: ["mushrooms/oyster-mushroom-guide", "growing/grow-oyster-mushrooms-home", "identification/oyster-mushroom-lookalikes", "growing/mushroom-substrate-guide"]
+coverImage: "../../assets/species/pink-oyster-mushroom-photo-238937590.jpg"
+coverAlt: "Pink oyster mushroom underside with radiating pink gills"
+imageCredit: "Pleurotus djamor photograph by sh_rodes"
+imageSource: "https://www.inaturalist.org/observations/139672993"
+imageLicense: "CC BY 4.0"
+imageNote: "A Brazilian field observation; the image does not document a cultivated strain or edible product supply chain. iNaturalist research-grade community observation #139672993 (2022-10-22); 2 matching species identifications recorded during review. Resized without cropping; no specialist verification or food clearance."
+imageSourceUrl: "https://www.inaturalist.org/observations/139672993"
+imageLicenseUrl: "https://creativecommons.org/licenses/by/4.0/"
 sources:
+  - title: "University of Florida IFAS — Oyster Mushrooms of Florida"
+    url: "https://ask.ifas.ufl.edu/publication/PP384"
   - title: "GBIF — Pleurotus djamor"
     url: "https://www.gbif.org/species/2526599"
   - title: "NCBI Taxonomy Browser — Pleurotus djamor"
@@ -170,6 +174,12 @@ Pink oyster color is not a fixed strain label. To understand a crop, fruit genet
 Keep fresh-air changes independent of temperature where possible. High carbon dioxide can lengthen stems and reduce cap expansion, while heat changes development speed and water demand; altering both at once produces an attractive photograph but a weak explanation. Weigh each cluster at harvest, measure representative cap diameter and stem length, and note edge cracking, surface dryness, and bruising. Compare usable yield rather than selecting the pinkest cap.
 
 For home-growing context, the [oyster mushroom hub](/hubs/oyster-mushroom-guide/) distinguishes species selection from troubleshooting, while the [fruiting-conditions guide](/growing/mushroom-fruiting-conditions/) provides a general sensor framework. Pink oyster remains a warm-fruiting crop with strain-specific limits, so supplier instructions and a small controlled trial should outrank a universal temperature copied from another *Pleurotus* species.
+
+## Source-linked evidence
+
+The extension account records variable cap color and descending gills in Pleurotus, and cautions against relying on morphology alone. The pink color is supporting evidence, not a food-safety decision.
+
+[Source: University of Florida IFAS — Oyster Mushrooms of Florida](https://ask.ifas.ufl.edu/publication/PP384)
 
 ## References
 

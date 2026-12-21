@@ -9,12 +9,18 @@ updatedDate: 2026-11-26
 revisionSummary: "Added a specimen-linked ridge continuity audit, mixed-patch separation map, and region-bounded naming record for high-impression chanterelle queries."
 draft: false
 featured: false
-coverImage: "../../assets/species/chanterelle-mushroom-editorial-v2.jpg"
-coverAlt: "Golden chanterelles with wavy caps and blunt decurrent ridges growing among moss and woodland leaf litter"
-imageCredit: "Original MushroomScope editorial illustration"
-imageNote: "Original AI-generated editorial image for habitat context only; it is not evidence for identifying or eating a wild specimen."
 relatedEntries: ["identification/chanterelle-vs-jack-o-lantern", "identification/how-to-identify-mushrooms", "identification/mushroom-habitat-identification", "recipes/garlic-butter-oyster-mushrooms"]
+coverImage: "../../assets/species/chanterelle-mushroom-photo-430849322.jpg"
+coverAlt: "Underside of a golden Cantharellus cibarius showing blunt ridges"
+imageCredit: "Cantharellus cibarius photograph by Piermario Maculan"
+imageSource: "https://www.inaturalist.org/observations/241726630"
+imageLicense: "CC0 1.0"
+imageNote: "The image shows underside ridges; the complete upper cap, substrate and local species comparison are missing. iNaturalist research-grade community observation #241726630 (2024-09-14); 2 matching species identifications recorded during review. Resized without cropping; no specialist verification or food clearance."
+imageSourceUrl: "https://www.inaturalist.org/observations/241726630"
+imageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
 sources:
+  - title: "First Nature — Cantharellus cibarius"
+    url: "https://www.first-nature.com/fungi/cantharellus-cibarius.php"
   - title: "GBIF — Cantharellus cibarius Fr."
     url: "https://www.gbif.org/species/5249504"
   - title: "NCBI Taxonomy — Cantharellus cibarius"
@@ -206,6 +212,12 @@ Assign a code to each sampled fruit body before moving it. On the underside, tra
 Map clustered wood-based mushrooms separately from scattered soil-and-moss fruit bodies, even when their colors overlap. A jack-o'-lantern cluster arising from buried roots can appear terrestrial from above. Expose only enough attachment to distinguish soil, litter, and wood, then photograph nearby trees and restore the site. Do not let one convincing chanterelle label clear every orange mushroom in the frame.
 
 For records outside the well-supported European concept of *C. cibarius*, save locality, tree partners, macroscopic measurements, deposit, microscopy method, key used, and voucher details. A locally keyed species or “*Cantharellus* sp.” can be more accurate than exporting the familiar European name. This preserves the search intent—how to evaluate a chanterelle-like collection—without pretending one global yellow species exists.
+
+## Source-linked evidence
+
+The European field account describes forked ridges descending the stem. This feature needs regional context and additional characters; it cannot exclude poisonous lookalikes or establish food safety.
+
+[Source: First Nature — Cantharellus cibarius](https://www.first-nature.com/fungi/cantharellus-cibarius.php)
 
 ## References
 
