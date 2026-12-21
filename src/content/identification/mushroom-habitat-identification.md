@@ -12,7 +12,7 @@ featured: false
 relatedEntries: ["identification/how-to-identify-mushrooms", "identification/mushroom-photo-checklist", "mushrooms/turkey-tail-mushroom-guide"]
 coverImage: "../../assets/identification/mushroom-habitat-identification.jpg"
 coverAlt: "Forest habitat scene showing mushrooms in different substrate contexts"
-imageCredit: "Original MushroomScope editorial illustration"
+imageCredit: "MushroomScope AI-generated editorial illustration"
 imageSource: "MushroomScope editorial production"
 imageLicense: "Original work; all rights reserved"
 imageNote: "Visual context only; not evidence for identifying or eating a wild specimen."

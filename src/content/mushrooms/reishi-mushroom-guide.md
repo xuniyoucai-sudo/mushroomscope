@@ -12,7 +12,7 @@ draft: false
 featured: false
 coverImage: "../../assets/species/reishi-mushroom.jpg"
 coverAlt: "Glossy reddish-brown Ganoderma brackets growing on a decaying hardwood stump"
-imageCredit: "Original MushroomScope editorial illustration"
+imageCredit: "MushroomScope AI-generated editorial illustration"
 imageNote: "Visual context only; not evidence for identifying a wild specimen."
 imageSource: "MushroomScope editorial production"
 imageLicense: "Original work; all rights reserved"

@@ -10,7 +10,7 @@ draft: false
 featured: false
 coverImage: "../../assets/identification/mushroom-cap-shapes.jpg"
 coverAlt: "Educational arrangement showing multiple mushroom cap profiles and margin positions"
-imageCredit: "Original MushroomScope editorial illustration"
+imageCredit: "MushroomScope AI-generated editorial illustration"
 imageNote: "Existing original cap-profile illustration reused as visual context; it is not a specimen record or edibility test."
 relatedEntries: ["identification/mushroom-cap-shapes", "identification/mushroom-veils-rings-guide", "identification/mushroom-photo-checklist", "identification/mushroom-gill-types"]
 sources:

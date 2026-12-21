@@ -12,7 +12,7 @@ featured: false
 relatedEntries: ["identification/mushroom-gill-types", "identification/how-to-identify-mushrooms", "identification/mushroom-stem-features"]
 coverImage: "../../assets/identification/mushroom-spore-colors.jpg"
 coverAlt: "Mushroom caps and a set of spore prints in contrasting colors"
-imageCredit: "Original MushroomScope editorial illustration"
+imageCredit: "MushroomScope AI-generated editorial illustration"
 imageNote: "Visual context only; not evidence for identifying or eating a wild specimen."
 sources:
   - title: "NCBI Taxonomy Browser"

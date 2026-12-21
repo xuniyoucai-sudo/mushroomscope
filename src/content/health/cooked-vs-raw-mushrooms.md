@@ -5,8 +5,8 @@ keywords: ["cooked vs. raw mushrooms: nutrition and safety", "mushroom nutrition
 category: health
 author: "MushroomScope Editorial Team"
 publishDate: 2026-07-31
-updatedDate: 2026-09-28
-revisionSummary: "Rebuilt the guide around water-loss yield factors, heat transfer, species-specific raw limits, method-specific texture, and matched-weight nutrient interpretation."
+updatedDate: 2026-12-21
+revisionSummary: "Added the original cooking and agaritine analytical studies and retained the narrow food-safety boundaries."
 draft: false
 featured: false
 relatedEntries: ["health/mushroom-nutrition-guide", "health/mushrooms-vitamin-d", "recipes/sauteed-mushrooms-recipe"]
@@ -28,6 +28,10 @@ sources:
     url: "https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/"
   - title: "FDA — Selecting and Serving Produce Safely"
     url: "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
+  - title: "Household processing and agaritine in cultivated Agaricus"
+    url: "https://pubmed.ncbi.nlm.nih.gov/12396396/"
+  - title: "Commercial mushrooms — nutritional quality and effect of cooking"
+    url: "https://www.sciencedirect.com/science/article/pii/S0308814603002024"
 faq:
   - question: "Does cooked vs. raw mushrooms: nutrition and safety prove a medical benefit?"
     answer: "No. Nutrient data, traditional use, laboratory experiments, observational studies, and clinical trials answer different questions and cannot be treated as equivalent."
@@ -44,7 +48,7 @@ medicalDisclaimer: "Educational information only. This page does not diagnose, t
 **August 2026 editorial note:** The practical choice is not raw versus cooked in isolation. Match preparation to safety, texture, and the meal pattern, then use the [mushroom nutrition guide](/health/mushroom-nutrition-guide/) and [gut-health evidence guide](/health/mushrooms-gut-health/) for broader context.
 
 
-Cooking changes water content, texture, digestibility, and measured nutrient concentration; it also supports safer produce handling. The useful question is not whether mushrooms are “healthy” in the abstract, but what material was studied, in whom, at what dose, against what comparison, and with which outcome. This page focuses on preparation, nutrient interpretation, and food safety.
+Cooking changes water content, texture and measured nutrient concentration. Some methods alter nutrient retention, as the [commercial mushroom cooking study](https://www.sciencedirect.com/science/article/pii/S0308814603002024) illustrates. Follow the FDA handling and product-specific guidance. The useful question is not whether mushrooms are “healthy” in the abstract, but what material was studied, in whom, at what dose, against what comparison, and with which outcome. This page focuses on preparation, nutrient interpretation, and food safety.
 
 Cooking changes a mushroom first by moving water. A 200-gram raw batch may weigh much less after sautéing because steam left the pan; comparing 100 grams raw with 100 grams cooked can therefore make retained nutrients appear “higher” through concentration. Species, starting moisture, cut size, heat, time, oil, salt, and drained liquid all affect the result, so compare the same starting batch or use a documented yield factor.
 
@@ -87,6 +91,8 @@ Boiling or simmering transfers flavor and some soluble material into the broth. 
 Microwaving can heat mushrooms with little added fat, but uneven portions need stirring or rotation and a standing period. Air frying emphasizes surface drying; overcrowding still produces steam. No method is automatically “healthiest” independent of the full recipe, portion, dietary needs, and safe handling.
 
 ## Avoid overinterpreting agaritine discussions
+
+A [household-processing study of cultivated Agaricus](https://pubmed.ncbi.nlm.nih.gov/12396396/) measured method-dependent agaritine reductions and transfer into broth. It did not establish a human cancer-risk change from an ordinary raw or cooked serving.
 
 *Agaricus bisporus* contains naturally occurring compounds including agaritine, and laboratory studies have examined how storage and cooking affect levels. Laboratory hazard questions, exposure amounts, animal studies, and actual human outcomes are different layers of evidence. A single mechanistic result should not be converted into a claim that ordinary mushrooms cause or prevent disease.
 

@@ -10,7 +10,7 @@ draft: false
 featured: false
 coverImage: "../../assets/species/wood-ear-mushroom.jpg"
 coverAlt: "Reddish-brown ear-shaped Auricularia mushrooms attached to damp hardwood"
-imageCredit: "Original MushroomScope editorial illustration"
+imageCredit: "MushroomScope AI-generated editorial illustration"
 imageSource: "MushroomScope editorial production"
 imageLicense: "Original work; all rights reserved"
 imageNote: "Visual context only; not evidence for identifying a wild specimen."

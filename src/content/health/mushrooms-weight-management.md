@@ -6,6 +6,8 @@ keywords: ["mushrooms weight management","mushrooms weight loss evidence","mushr
 category: health
 author: "MushroomScope Editorial Team"
 publishDate: 2026-09-25
+updatedDate: 2026-12-21
+revisionSummary: "Replaced the repeated introduction with the actual satiety and substitution trial contexts and limits."
 draft: false
 featured: false
 evidenceLevel: preliminary
@@ -25,6 +27,10 @@ sources:
     url: "https://www.niddk.nih.gov/health-information/weight-management/choosing-a-safe-successful-weight-loss-program"
   - title: "Dietary Guidelines for Americans"
     url: "https://www.dietaryguidelines.gov/"
+  - title: "Poddar et al. — One-year randomized mushroom substitution study"
+    url: "https://www.sciencedirect.com/science/article/pii/S0195666313003905"
+  - title: "Randomized ten-day satiety and intake comparison"
+    url: "https://pubmed.ncbi.nlm.nih.gov/28647383/"
 faq:
   - question: "Do mushrooms burn fat?"
     answer: "No. Mushrooms do not independently burn body fat; their practical role is as a low-energy ingredient in an overall pattern."
@@ -56,11 +62,11 @@ Fullness depends on volume, protein, fiber, fat, texture, palatability, eating r
 
 ### The comparison that matters
 
-Fresh mushrooms are water-rich and relatively low in energy, so they can add volume and savory texture to meals. Weight change, however, reflects the sustained eating pattern, activity, physiology, medicines, sleep, access, and health conditions. The useful comparison keeps species or product, dose, preparation, population, and outcome aligned rather than borrowing certainty from a different exposure.
+A [10-day randomized crossover study](https://pubmed.ncbi.nlm.nih.gov/28647383/) compared substantially different masses of white button mushrooms and meat. Although it reported some differences in fullness, overall energy intake over the ten-day periods did not differ. Fullness ratings alone cannot demonstrate lasting weight loss.
 
 ## What substitution trials actually test
 
-In a substitution trial, participants may replace part of a meat dish or another energy-dense ingredient with mushrooms. Any difference reflects the whole swap: energy, fat, protein, water, portion volume, flavor, and possibly expectations. Such a study can inform a specific meal strategy but cannot establish that a mushroom compound burns fat. Adherence outside the controlled meals is also crucial.
+In a substitution trial, participants may replace part of a meat dish or another energy-dense ingredient with mushrooms. Any difference reflects the whole swap: energy, fat, protein, water, portion volume, flavor, and possibly expectations. Such a study can inform a specific meal strategy but cannot establish that a mushroom compound burns fat. Adherence outside the controlled meals is also crucial. A [one-year randomized substitution trial](https://www.sciencedirect.com/science/article/pii/S0195666313003905) enrolled 73 adults with obesity and compared a dietary program in which mushrooms replaced red meat with a standard dietary program. The observed weight differences apply to that dietary substitution and program; they do not establish a fat-burning ingredient.
 
 ## Weight change needs adequate follow-up
 

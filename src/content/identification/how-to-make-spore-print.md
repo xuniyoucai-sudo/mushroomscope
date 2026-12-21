@@ -12,7 +12,7 @@ revisionSummary: "Added a print-to-specimen chain-of-custody check, negative-con
 relatedEntries: ["identification/mushroom-spore-colors", "identification/how-to-identify-mushrooms", "identification/mushroom-photo-checklist"]
 coverImage: "../../assets/identification/how-to-make-spore-print.png"
 coverAlt: "A mushroom cap under a clear bowl on adjoining white and black cards, with a pale spore deposit forming beneath it"
-imageCredit: "Original MushroomScope editorial image generated for this guide"
+imageCredit: "MushroomScope AI-generated editorial illustration"
 imageNote: "Illustrative setup only. A spore print cannot establish a wild mushroom's identity or edibility."
 sources:
   - title: "Iowa State University Extension — Tips for Collecting and Identifying Mushrooms"

@@ -12,7 +12,7 @@ draft: false
 featured: false
 coverImage: "../../assets/species/oyster-mushroom.jpg"
 coverAlt: "Overlapping gray oyster mushroom clusters growing on a fallen hardwood log"
-imageCredit: "Original MushroomScope editorial illustration"
+imageCredit: "MushroomScope AI-generated editorial illustration"
 imageSource: "MushroomScope editorial production"
 imageLicense: "Original work; all rights reserved"
 imageNote: "Visual context only; not evidence for identifying a wild specimen."

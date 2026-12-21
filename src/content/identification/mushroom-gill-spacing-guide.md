@@ -10,7 +10,7 @@ draft: false
 featured: false
 coverImage: "../../assets/identification/mushroom-gill-types.jpg"
 coverAlt: "Educational underside comparison showing several mushroom gill arrangements"
-imageCredit: "Original MushroomScope editorial illustration"
+imageCredit: "MushroomScope AI-generated editorial illustration"
 imageNote: "Existing original educational illustration reused as structural context; it is not a specimen record or edibility test."
 relatedEntries: ["identification/mushroom-gill-types", "identification/mushroom-field-measurement-guide", "identification/mushroom-photo-checklist", "identification/mushroom-cap-margin-guide"]
 sources:

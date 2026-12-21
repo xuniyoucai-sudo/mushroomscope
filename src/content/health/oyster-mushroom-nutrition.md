@@ -5,13 +5,13 @@ keywords: ["oyster mushroom nutrition", "oyster mushroom protein", "oyster mushr
 category: health
 author: "MushroomScope Editorial Team"
 publishDate: 2026-09-26
-updatedDate: 2026-10-28
+updatedDate: 2026-12-21
 draft: false
 featured: false
 evidenceLevel: moderate
 reviewStatus: editorial
 reviewDate: 2026-10-28
-revisionSummary: "Added a drained-yield protocol, species-and-product matching rules, sodium accounting for packaged foods, and an uncertainty budget for meal-level comparisons."
+revisionSummary: "Added original USDA matched oyster nutrition and explicit cup conversion, and updated the handling reference."
 coverImage: "../../assets/health/oyster-mushroom-nutrition-editorial-v2.png"
 coverAlt: "Cultivated oyster mushroom cluster beside a cooked serving and kitchen scale for a food-composition comparison"
 imageCredit: "Original MushroomScope AI-assisted editorial image"
@@ -26,8 +26,10 @@ sources:
     url: "https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label"
   - title: "USDA and HHS — Dietary Guidelines for Americans"
     url: "https://www.dietaryguidelines.gov/"
-  - title: "Penn State Extension — Mushroom Food Safety"
-    url: "https://extension.psu.edu/forage-and-food-crops/mushrooms/food-safety"
+  - title: "Penn State Extension — Preparing and Preserving Mushrooms"
+    url: "https://extension.psu.edu/preparing-and-preserving-mushrooms"
+  - title: "USDA SR28 — Raw oyster mushroom NDB 11987"
+    url: "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg11.pdf#page=1006"
 faq:
   - question: "Are oyster mushrooms a protein food?"
     answer: "They contain protein, but a normal fresh serving is not a concentrated protein source comparable gram-for-gram with legumes, eggs, fish, meat, or many soy foods."
@@ -63,7 +65,7 @@ Water content is the largest reason casual comparisons fail. One hundred grams o
 
 ## Read calories and macronutrients on a like-for-like basis
 
-Begin with the serving size. Copy calories, protein, total carbohydrate, dietary fiber, total fat, and sodium from the same label or database record. Then note whether the record includes cooking fat, sauce, breading, or salt. Do not combine calories from a plain raw entry with protein or fiber from a cooked recipe entry; that produces a meal that never existed.
+The archived [USDA SR28 raw oyster mushroom record](https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg11.pdf#page=1006) (NDB 11987, Pleurotus ostreatus) reports 33 kcal, 3.31 g protein and 2.3 g fiber per 100 g edible portion. Its [86 g sliced-cup measure](https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg11.pdf#page=1008) scales to about 28 kcal, 2.85 g protein and 1.98 g fiber. Compare the actual product and preparation. Begin with the serving size. Copy calories, protein, total carbohydrate, dietary fiber, total fat, and sodium from the same label or database record. Then note whether the record includes cooking fat, sauce, breading, or salt. Do not combine calories from a plain raw entry with protein or fiber from a cooked recipe entry; that produces a meal that never existed.
 
 Fresh oyster mushrooms are generally a low-energy-density food because much of their mass is water and they contain relatively little fat before cooking. That description changes when a recipe adds oil, butter, coconut milk, cheese, batter, or concentrated sauce. Those ingredients may be appropriate, but nutrition claims should describe the finished dish. “Low calorie” on the raw ingredient does not automatically characterize a fried or cream-based preparation.
 
@@ -174,4 +176,4 @@ No. The presence of a cell-wall component does not establish a clinical outcome 
 1. USDA Agricultural Research Service. [FoodData Central](https://fdc.nal.usda.gov/). Food-composition records and documentation.
 2. U.S. Food and Drug Administration. [How to Understand and Use the Nutrition Facts Label](https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label). Serving and label interpretation.
 3. U.S. Department of Agriculture and U.S. Department of Health and Human Services. [Dietary Guidelines for Americans](https://www.dietaryguidelines.gov/). Whole-diet context.
-4. Penn State Extension. [Mushroom Food Safety](https://extension.psu.edu/forage-and-food-crops/mushrooms/food-safety). Production and handling context.
+4. Penn State Extension. [Preparing and Preserving Mushrooms](https://extension.psu.edu/preparing-and-preserving-mushrooms). Handling and storage context.

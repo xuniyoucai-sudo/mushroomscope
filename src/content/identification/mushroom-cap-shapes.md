@@ -12,7 +12,7 @@ featured: false
 relatedEntries: ["identification/mushroom-gill-types", "identification/mushroom-stem-features", "identification/how-to-identify-mushrooms"]
 coverImage: "../../assets/identification/mushroom-cap-shapes.jpg"
 coverAlt: "Educational arrangement showing several common mushroom cap profiles"
-imageCredit: "Original MushroomScope editorial illustration"
+imageCredit: "MushroomScope AI-generated editorial illustration"
 imageNote: "Visual context only; not evidence for identifying or eating a wild specimen."
 sources:
   - title: "Queensland Herbarium — Collecting and Preserving Fungi Specimens"

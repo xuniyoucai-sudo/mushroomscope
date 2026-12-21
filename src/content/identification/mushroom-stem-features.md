@@ -12,7 +12,7 @@ featured: false
 relatedEntries: ["identification/mushroom-cap-shapes", "identification/mushroom-gill-types", "identification/how-to-identify-mushrooms", "identification/mushroom-cross-section-guide"]
 coverImage: "../../assets/identification/mushroom-stem-features.jpg"
 coverAlt: "Educational mushroom stem comparison showing rings, bases, texture, and shape"
-imageCredit: "Original MushroomScope editorial illustration"
+imageCredit: "MushroomScope AI-generated editorial illustration"
 imageSource: "MushroomScope editorial production"
 imageLicense: "Original work; all rights reserved"
 imageNote: "Visual context only; not evidence for identifying or eating a wild specimen."

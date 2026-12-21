@@ -12,7 +12,7 @@ featured: false
 relatedEntries: ["identification/mushroom-spore-colors", "identification/mushroom-voucher-specimen-guide", "identification/how-to-identify-mushrooms", "identification/oyster-mushroom-lookalikes"]
 coverImage: "../../assets/identification/mushroom-spore-colors.jpg"
 coverAlt: "Educational mushroom spore deposits and specimens arranged for comparison"
-imageCredit: "Original MushroomScope editorial illustration"
+imageCredit: "MushroomScope AI-generated editorial illustration"
 imageSource: "MushroomScope editorial production"
 imageLicense: "Original work; all rights reserved"
 imageNote: "Reused editorial context only; it is not a microscope image, voucher, or identification result."

@@ -11,7 +11,7 @@ draft: false
 featured: false
 coverImage: "../../assets/species/turkey-tail-mushroom.jpg"
 coverAlt: "Thin zoned turkey tail brackets overlapping on fallen hardwood"
-imageCredit: "Original MushroomScope editorial illustration"
+imageCredit: "MushroomScope AI-generated editorial illustration"
 imageSource: "MushroomScope editorial production"
 imageLicense: "Original work; all rights reserved"
 imageNote: "Visual context only; not evidence for identifying a wild specimen."

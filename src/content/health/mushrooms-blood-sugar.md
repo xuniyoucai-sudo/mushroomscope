@@ -6,8 +6,8 @@ keywords: ["mushrooms blood sugar","mushrooms diabetes evidence","mushroom gluco
 category: health
 author: "MushroomScope Editorial Team"
 publishDate: 2026-09-25
-updatedDate: 2026-10-17
-revisionSummary: "Added meal-matched comparison design, medication and symptom stop rules, denominator controls, and a clearer food-versus-supplement evidence boundary."
+updatedDate: 2026-12-21
+revisionSummary: "Connected diabetes meal and hypoglycemia guidance to the specific sections and official patient reference."
 draft: false
 featured: false
 evidenceLevel: preliminary
@@ -22,11 +22,13 @@ imageNote: "Editorial context only; the image is not evidence of a health benefi
 relatedEntries: ["health/mushroom-nutrition-guide","health/cooked-vs-raw-mushrooms","health/mushroom-supplements-guide"]
 sources:
   - title: "American Diabetes Association Standards of Care"
-    url: "https://diabetesjournals.org/care/issue/49/Supplement_1"
+    url: "https://diabetesjournals.org/care/article/49/Supplement_1/S89/163932/5-Facilitating-Positive-Health-Behaviors-and-Well"
   - title: "USDA FoodData Central"
     url: "https://fdc.nal.usda.gov/"
   - title: "NIDDK: Diabetes overview"
     url: "https://www.niddk.nih.gov/health-information/diabetes/overview"
+  - title: "NIDDK — Low blood glucose (hypoglycemia)"
+    url: "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/low-blood-glucose-hypoglycemia"
 faq:
   - question: "Do mushrooms lower blood sugar?"
     answer: "Plain mushrooms can fit a diabetes eating pattern, but evidence does not establish them as an independent glucose-lowering treatment."
@@ -46,7 +48,7 @@ medicalDisclaimer: "Educational information only. Editorial review; no named cli
 
 ## Mushrooms are a food choice, not diabetes treatment
 
-Plain mushrooms are generally low in digestible carbohydrate per fresh serving and can fit many eating patterns. That does not mean they lower blood glucose independently or treat diabetes. The effect of a mushroom dish depends on portion, grain or starch, sauce, added sugar, fat, cooking, and what it replaces. Diabetes treatment decisions require individualized medical care, not a food headline.
+Plain mushrooms are generally low in digestible carbohydrate per fresh serving and can fit many eating patterns. That does not mean they lower blood glucose independently or treat diabetes. The effect of a mushroom dish depends on portion, grain or starch, sauce, added sugar, fat, cooking, and what it replaces. The [2026 ADA nutrition recommendations](https://diabetesjournals.org/care/article/49/Supplement_1/S89/163932/5-Facilitating-Positive-Health-Behaviors-and-Well) emphasize individualized meal planning and the impact of carbohydrate, fat and protein. Diabetes treatment decisions require individualized medical care, not a food headline.
 
 ## The whole meal drives the glucose response
 
@@ -82,7 +84,7 @@ Fasting glucose, postprandial glucose, continuous-monitor readings, insulin, HOM
 
 ## Medication and hypoglycemia safety
 
-Anyone using insulin or medicines that can cause hypoglycemia should coordinate dietary changes and supplements with the treating team. Sweating, shaking, confusion, weakness, or altered consciousness can signal urgent low glucose, but symptoms vary; follow the personal treatment plan and seek emergency help when severe. Do not respond to a supplement claim by independently changing medicine.
+Anyone using insulin or medicines that can cause hypoglycemia should coordinate dietary changes and supplements with the treating team. [NIDDK hypoglycemia guidance](https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/low-blood-glucose-hypoglycemia) identifies symptoms and medication-related risk. Sweating, shaking, confusion, weakness, or altered consciousness can signal urgent low glucose, but symptoms vary; follow the personal treatment plan and seek emergency help when severe. Do not respond to a supplement claim by independently changing medicine.
 
 ## Build a useful food experiment with a clinician
 
@@ -176,6 +178,6 @@ A useful conclusion is limited: this measured meal produced this observed respon
 
 ## References
 
-1. [American Diabetes Association Standards of Care](https://diabetesjournals.org/care/issue/49/Supplement_1)
+1. [American Diabetes Association Standards of Care](https://diabetesjournals.org/care/article/49/Supplement_1/S89/163932/5-Facilitating-Positive-Health-Behaviors-and-Well)
 2. [USDA FoodData Central](https://fdc.nal.usda.gov/)
 3. [NIDDK: Diabetes overview](https://www.niddk.nih.gov/health-information/diabetes/overview)

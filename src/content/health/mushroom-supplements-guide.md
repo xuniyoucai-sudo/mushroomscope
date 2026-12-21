@@ -5,8 +5,8 @@ keywords: ["mushroom supplement label", "mushroom supplement testing", "suppleme
 category: health
 author: "MushroomScope Editorial Team"
 publishDate: 2026-07-31
-updatedDate: 2026-08-24
-revisionSummary: "Rebuilt the guide around product identity, fungal material, extract and dose interpretation, lot-specific testing, claim-to-study matching, interactions, adverse-event response, and purchase decisions."
+updatedDate: 2026-12-21
+revisionSummary: "Linked the direct NIH consumer resource and primary glucan assay method."
 draft: false
 featured: false
 evidenceLevel: insufficient
@@ -23,7 +23,9 @@ sources:
   - title: "FDA — Mixing Medications and Dietary Supplements"
     url: "https://www.fda.gov/consumers/consumer-updates/mixing-medications-and-dietary-supplements-can-endanger-your-health"
   - title: "NIH ODS — Dietary Supplements: What You Need to Know"
-    url: "https://ods.od.nih.gov/HealthInformation/healthinformation.aspx"
+    url: "https://ods.od.nih.gov/factsheets/WYNTK-Consumer/"
+  - title: "McCleary and Draga — Measurement of beta-glucan in mushrooms and mycelial products"
+    url: "https://pubmed.ncbi.nlm.nih.gov/26957216/"
 faq:
   - question: "Does FDA approve mushroom supplements before sale?"
     answer: "No. FDA does not approve dietary supplements for safety and effectiveness before they are marketed; manufacturers are responsible for compliance."
@@ -83,7 +85,7 @@ Ask what material entered the extraction, which solvents were used, what the fin
 
 Polysaccharides are a broad class that includes starch. A high “total polysaccharides” result may therefore reflect non-fungal carbohydrate and does not by itself confirm meaningful mushroom beta-glucan content.
 
-Beta-glucan assays are more specific only when the method, units, sample, and laboratory are disclosed. The number still does not prove a health benefit. Beta-glucans differ in structure, and clinical relevance depends on the exact preparation and outcome.
+Beta-glucan assays are more specific only when the method, units, sample, and laboratory are disclosed. [McCleary and Draga’s method paper](https://pubmed.ncbi.nlm.nih.gov/26957216/) describes glucan measurement in both mushrooms and mycelial products. The number still does not prove a health benefit. Beta-glucans differ in structure, and clinical relevance depends on the exact preparation and outcome.
 
 The [mushroom beta-glucan evidence guide](/health/mushroom-beta-glucans/) separates composition claims from human clinical evidence. Treat a marker result as quality information, not as a treatment guarantee.
 
@@ -199,4 +201,4 @@ The [shiitake health-benefits evidence guide](/health/shiitake-health-benefits/)
 
 1. [FDA 101: Dietary Supplements](https://www.fda.gov/consumers/consumer-updates/fda-101-dietary-supplements)
 2. [FDA: Mixing Medications and Dietary Supplements](https://www.fda.gov/consumers/consumer-updates/mixing-medications-and-dietary-supplements-can-endanger-your-health)
-3. [NIH Office of Dietary Supplements: Health Information](https://ods.od.nih.gov/HealthInformation/healthinformation.aspx)
+3. [NIH Office of Dietary Supplements: Health Information](https://ods.od.nih.gov/factsheets/WYNTK-Consumer/)

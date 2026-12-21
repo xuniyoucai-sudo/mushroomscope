@@ -12,7 +12,7 @@ featured: false
 relatedEntries: ["mushrooms/oyster-mushroom-guide", "identification/mushroom-stem-features", "identification/mushroom-photo-checklist", "identification/mushroom-spore-colors"]
 coverImage: "../../assets/identification/mushroom-gill-types.jpg"
 coverAlt: "Underside comparison illustrating several mushroom gill attachment patterns"
-imageCredit: "Original MushroomScope editorial illustration"
+imageCredit: "MushroomScope AI-generated editorial illustration"
 imageNote: "Visual context only; not evidence for identifying or eating a wild specimen."
 imageSource: "MushroomScope editorial production"
 imageLicense: "Original work; all rights reserved"

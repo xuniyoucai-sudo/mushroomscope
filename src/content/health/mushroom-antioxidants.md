@@ -6,8 +6,8 @@ keywords: ["mushroom antioxidants","ergothioneine mushrooms","glutathione mushro
 category: health
 author: "MushroomScope Editorial Team"
 publishDate: 2026-09-24
-updatedDate: 2026-11-07
-revisionSummary: "Added dry-matter normalization, cooking-water mass balance, and an exposure-to-outcome evidence table for interpreting ergothioneine and glutathione claims."
+updatedDate: 2026-12-21
+revisionSummary: "Added the original food-composition study supporting the glutathione and ergothioneine discussion."
 draft: false
 featured: false
 evidenceLevel: preliminary
@@ -27,6 +27,8 @@ sources:
     url: "https://pubmed.ncbi.nlm.nih.gov/33806754/"
   - title: "USDA FoodData Central"
     url: "https://fdc.nal.usda.gov/"
+  - title: "Kalaras et al. — Measured mushroom ergothioneine and glutathione"
+    url: "https://doi.org/10.1016/j.foodchem.2017.04.109"
 faq:
   - question: "Are mushrooms high in antioxidants?"
     answer: "Some mushrooms contain measurable ergothioneine, glutathione, and other compounds, but values vary and a high assay result is not a clinical outcome."
@@ -54,7 +56,7 @@ Ergothioneine is a sulfur-containing amino-acid derivative made by certain micro
 
 ## Glutathione and other measured compounds
 
-Glutathione is part of cellular redox systems and is measured in some mushrooms. Phenolic measurements and vitamin or mineral composition add other layers. These compounds differ in stability, absorption, metabolism, and quantity eaten. Adding their laboratory activities into a single antioxidant score obscures those differences. It also ignores the rest of the meal and the body’s regulated enzyme systems.
+Glutathione is part of cellular redox systems and is measured in some mushrooms. [Kalaras et al.](https://doi.org/10.1016/j.foodchem.2017.04.109) measured ergothioneine and glutathione in mushroom samples; it assessed composition, not disease incidence or treatment. Phenolic measurements and vitamin or mineral composition add other layers. These compounds differ in stability, absorption, metabolism, and quantity eaten. Adding their laboratory activities into a single antioxidant score obscures those differences. It also ignores the rest of the meal and the body’s regulated enzyme systems.
 
 ### The comparison that matters
 

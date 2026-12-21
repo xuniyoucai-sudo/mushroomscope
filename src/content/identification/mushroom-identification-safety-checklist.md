@@ -12,7 +12,7 @@ featured: false
 relatedEntries: ["identification/how-to-identify-mushrooms", "identification/mushroom-photo-checklist", "identification/mushroom-habitat-identification"]
 coverImage: "../../assets/identification/mushroom-identification-safety-checklist.jpg"
 coverAlt: "Complete mushroom specimen beside gloves, field notes, and a safety checklist"
-imageCredit: "Original MushroomScope editorial illustration"
+imageCredit: "MushroomScope AI-generated editorial illustration"
 imageNote: "Visual context only; not evidence for identifying or eating a wild specimen."
 sources:
   - title: "CDC MMWR — Health Care Utilization and Outcomes Associated with Accidental Poisonous Mushroom Ingestions"

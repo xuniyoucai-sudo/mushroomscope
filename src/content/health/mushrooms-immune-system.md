@@ -6,8 +6,8 @@ keywords: ["mushrooms immune system", "mushroom beta glucans", "immune support m
 category: health
 author: "MushroomScope Editorial Team"
 publishDate: 2026-08-15
-updatedDate: 2026-11-28
-revisionSummary: "Separated immune markers from patient outcomes and added a claim-to-evidence audit for named products."
+updatedDate: 2026-12-21
+revisionSummary: "Linked positive and null human immune-marker evidence without generalizing to prevention or treatment."
 draft: false
 featured: false
 relatedEntries: ["health/mushroom-beta-glucans", "health/mushroom-supplements-guide", "health/turkey-tail-benefits-evidence"]
@@ -25,6 +25,10 @@ sources:
     url: "https://www.nccih.nih.gov/health/using-dietary-supplements-wisely"
   - title: "USDA FoodData Central"
     url: "https://fdc.nal.usda.gov/"
+  - title: "Systematic review — fungal beta-glucan randomized trials"
+    url: "https://pubmed.ncbi.nlm.nih.gov/33876798/"
+  - title: "Randomized pilot — oral beta-glucan and innate immune responses"
+    url: "https://pubmed.ncbi.nlm.nih.gov/25268806/"
 faq:
   - question: "Do mushrooms boost the immune system?"
     answer: "Boost is not a precise medical claim. Mushroom compounds can affect immune markers in research, but that does not prove better health outcomes for every person."
@@ -46,7 +50,7 @@ The cautious position is this: edible mushrooms can fit into a nutritious diet, 
 
 Research may examine whole mushrooms, hot-water extracts, purified polysaccharides, mycelium products, or combined formulas. Even when the common name is familiar, the studied material may not match a grocery-store serving or a capsule on a shelf.
 
-Beta-glucans are one major research topic. Their structure, solubility, dose, and source matter. The [mushroom beta-glucans guide](/health/mushroom-beta-glucans/) explains why one label claim cannot stand in for measured identity and human outcomes.
+Beta-glucans are one major research topic. Their structure, solubility, dose, and source matter. A [systematic review of randomized fungal beta-glucan trials](https://pubmed.ncbi.nlm.nih.gov/33876798/) covered multiple preparations and clinical settings. A [separate small oral beta-glucan pilot](https://pubmed.ncbi.nlm.nih.gov/25268806/) found no improvement in the tested innate immune responses. The findings cannot establish that culinary mushrooms prevent infections. The [mushroom beta-glucans guide](/health/mushroom-beta-glucans/) explains why one label claim cannot stand in for measured identity and human outcomes.
 
 ## Why "immune support" is too vague
 

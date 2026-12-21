@@ -5,8 +5,8 @@ keywords: ["fungal beta glucans evidence", "mushroom beta glucan trials", "beta 
 category: health
 author: "MushroomScope Editorial Team"
 publishDate: 2026-07-31
-updatedDate: 2026-08-24
-revisionSummary: "Expanded the review with assay interpretation, trial-endpoint distinctions, food-versus-extract comparisons, product-equivalence checks, safety boundaries, and a claim-screening worksheet."
+updatedDate: 2026-12-21
+revisionSummary: "Linked the review and made a negative human immune-response result explicit."
 draft: false
 featured: false
 evidenceLevel: moderate
@@ -57,9 +57,9 @@ For example, evidence and permitted food claims associated with oat beta-glucan 
 
 ## What randomized trials show
 
-A 2021 systematic review identified 34 randomized trials of orally administered fungal beta-(1→3,1→6)-D-glucans. It included products from yeast, *Aureobasidium pullulans*, oyster mushroom, shiitake, and reishi, with doses from 2.5 to 1,000 mg per day and study periods up to 6.5 months. That range is useful context, but it is not a dosing recommendation: participants, preparations, comparison groups, and outcomes varied substantially.
+A [2021 systematic review](https://pubmed.ncbi.nlm.nih.gov/33876798/) identified 34 randomized trials of orally administered fungal beta-(1→3,1→6)-D-glucans. It included products from yeast, *Aureobasidium pullulans*, oyster mushroom, shiitake, and reishi, with doses from 2.5 to 1,000 mg per day and study periods up to 6.5 months. That range is useful context, but it is not a dosing recommendation: participants, preparations, comparison groups, and outcomes varied substantially.
 
-The review reported signals in some respiratory, allergy, wellbeing, metabolic, and adjunct-treatment settings, while cellular and molecular immune findings were inconsistent. Its authors called for more work on dose and mechanisms. The careful conclusion is narrower than “boosts immunity.” An immune-marker change is not automatically protection from infection, and fewer self-reported symptoms in one product trial does not establish effectiveness across the category.
+The review reported signals in some respiratory, allergy, wellbeing, metabolic, and adjunct-treatment settings, while cellular and molecular immune findings were inconsistent. Its authors called for more work on dose and mechanisms. The careful conclusion is narrower than “boosts immunity.” In a [15-participant randomized pilot](https://pubmed.ncbi.nlm.nih.gov/25268806/), orally administered beta-glucan did not improve the measured cytokine or leukocyte microbicidal responses. An immune-marker change is not automatically protection from infection, and fewer self-reported symptoms in one product trial does not establish effectiveness across the category.
 
 Cancer-treatment studies need particular care. Some clinical research has examined fungal beta-glucans as adjuncts, but this does not make an over-the-counter mushroom product a cancer treatment. Anyone receiving cancer therapy should discuss any supplement, including its exact label and dose, with their oncology team before using it.
 

@@ -6,8 +6,8 @@ keywords: ["shiitake health benefits", "shiitake nutrition", "lentinan evidence"
 category: health
 author: "MushroomScope Editorial Team"
 publishDate: 2026-09-27
-updatedDate: 2026-10-05
-revisionSummary: "Added an exposure-equivalence audit, absolute-risk interpretation, food-versus-adjunct evidence boundaries, and a practical safety screen for shiitake products."
+updatedDate: 2026-12-21
+revisionSummary: "Corrected two mismatched PubMed citations and documented phase III null survival and dermatitis case-review evidence."
 draft: false
 featured: false
 evidenceLevel: preliminary
@@ -26,11 +26,13 @@ sources:
   - title: "USDA FoodData Central"
     url: "https://fdc.nal.usda.gov/"
   - title: "Lentinan meta-analysis"
-    url: "https://pubmed.ncbi.nlm.nih.gov/22388782/"
+    url: "https://pubmed.ncbi.nlm.nih.gov/19596954/"
   - title: "Shiitake dermatitis review"
-    url: "https://pubmed.ncbi.nlm.nih.gov/23167794/"
+    url: "https://pubmed.ncbi.nlm.nih.gov/28054338/"
   - title: "Memorial Sloan Kettering — Shiitake"
     url: "https://www.mskcc.org/cancer-care/integrative-medicine/herbs/shiitake-mushroom"
+  - title: "Yoshino et al. — Phase III S-1 versus S-1 plus lentinan"
+    url: "https://www.sciencedirect.com/science/article/pii/S0959804916322675"
 faq:
   - question: "Is shiitake proven to treat cancer?"
     answer: "No. Defined lentinan preparations have been studied as adjuncts in particular settings, but shiitake food or retail supplements must not replace cancer care."
@@ -72,7 +74,7 @@ When reading a claim, record the scientific name, fungal part, extraction method
 
 ## What lentinan cancer research can support
 
-Lentinan has been studied as an adjunct to conventional cancer treatment, especially in research conducted in East Asia. “Adjunct” is the controlling word: participants received it alongside established care in specific regimens, not as proof that cooked shiitake or an over-the-counter powder can treat cancer. Study designs, cancer types, background therapies, administration routes, and outcome reporting vary. Some reviews describe signals of benefit, but heterogeneity and study quality limit broad conclusions.
+Lentinan has been studied as an adjunct to conventional cancer treatment, especially in research conducted in East Asia. “Adjunct” is the controlling word: participants received it alongside established care in specific regimens, not as proof that cooked shiitake or an over-the-counter powder can treat cancer. Study designs, cancer types, background therapies, administration routes, and outcome reporting vary. The [Oba et al. patient-data meta-analysis](https://pubmed.ncbi.nlm.nih.gov/19596954/) pooled five advanced gastric cancer trials (650 participants). A subsequent [phase III S-1 trial](https://www.sciencedirect.com/science/article/pii/S0959804916322675) found no statistically significant overall survival advantage with added lentinan. Neither finding establishes a benefit from eating shiitake.
 
 These studies do not justify delaying surgery, radiation, chemotherapy, immunotherapy, hormonal therapy, or another prescribed treatment. They also do not establish a safe self-treatment dose. A person in cancer care should discuss any concentrated mushroom product with the oncology team because formulation uncertainty, adverse effects, liver or kidney function, bleeding risk, immune effects, and interactions can change the decision. Food used normally in meals is a separate question from high-dose extracts.
 
@@ -88,7 +90,7 @@ The editorial rule used here is to report the material, outcome, and uncertainty
 
 ## Shiitake dermatitis is a specific food-safety boundary
 
-Shiitake dermatitis is a striking, intensely itchy eruption with linear or whip-like streaks. It is classically associated with eating raw or undercooked shiitake, although only a clinician can diagnose a rash and distinguish it from allergic, infectious, drug-related, or other causes. Onset can be delayed, so the mushroom meal may not be the first suspected exposure.
+Shiitake dermatitis is a striking, intensely itchy eruption with linear or whip-like streaks. It is classically associated with eating raw or undercooked shiitake, although only a clinician can diagnose a rash and distinguish it from allergic, infectious, drug-related, or other causes. Onset can be delayed, so the mushroom meal may not be the first suspected exposure. A [2017 systematic review](https://pubmed.ncbi.nlm.nih.gov/28054338/) described 50 reported patients, mostly after raw or undercooked consumption; case reports cannot establish incidence.
 
 Thorough cooking is a sensible prevention step. It does not turn every reaction into a home-diagnosis problem, and it does not make a known allergy safe. Seek urgent medical care for breathing difficulty, facial or throat swelling, faintness, rapidly worsening symptoms, extensive blistering, mucosal involvement, or another severe reaction. For a less acute but persistent rash, document when shiitake was eaten, whether it was raw or cooked, when symptoms began, medicines and supplements used, and photographs over time for the clinician.
 
@@ -151,8 +153,8 @@ Yes. Thorough cooking is prudent for food safety and tolerance and reduces the r
 ## References
 
 1. U.S. Department of Agriculture. [FoodData Central](https://fdc.nal.usda.gov/). Food-composition records; choose the entry matching form and preparation.
-2. Oba K, et al. [Individual patient based meta-analysis of lentinan for unresectable or recurrent gastric cancer](https://pubmed.ncbi.nlm.nih.gov/22388782/). Preparation-specific adjunctive evidence, not evidence for culinary shiitake.
-3. Boels D, et al. [Shiitake dermatitis recorded by French poison control centers](https://pubmed.ncbi.nlm.nih.gov/23167794/). Clinical-pattern and exposure context.
+2. Oba K, et al. [Individual patient based meta-analysis of lentinan for unresectable or recurrent gastric cancer](https://pubmed.ncbi.nlm.nih.gov/19596954/). Preparation-specific adjunctive evidence, not evidence for culinary shiitake.
+3. Nguyen AH, et al. [Clinical features of shiitake dermatitis: a systematic review](https://pubmed.ncbi.nlm.nih.gov/28054338/). Clinical-pattern and exposure context.
 4. Memorial Sloan Kettering Cancer Center. [Shiitake](https://www.mskcc.org/cancer-care/integrative-medicine/herbs/shiitake-mushroom). Evidence, adverse-effect, and interaction cautions.
 ## Build a claim-to-material evidence table
 

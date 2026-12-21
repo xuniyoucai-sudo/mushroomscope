@@ -5,8 +5,8 @@ keywords: ["fruiting body vs. mycelium: understanding mushroom products", "mushr
 category: health
 author: "MushroomScope Editorial Team"
 publishDate: 2026-07-31
-updatedDate: 2026-09-28
-revisionSummary: "Rebuilt the comparison around biomass provenance, residual substrate, extraction inputs, lot-specific assays, label traceability, and study-product matching."
+updatedDate: 2026-12-21
+revisionSummary: "Linked the actual fungal anatomy and measurement methodology to the product comparison."
 draft: false
 featured: false
 relatedEntries: ["health/mushroom-supplements-guide", "health/mushroom-beta-glucans", "health/lion-s-mane-benefits-evidence"]
@@ -26,6 +26,10 @@ sources:
     url: "https://www.fda.gov/food/dietary-supplements"
   - title: "NIH Office of Dietary Supplements — Vitamin D"
     url: "https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/"
+  - title: "Utah State University Extension — Mushroom anatomy and growth"
+    url: "https://extension.usu.edu/yardandgarden/research/a-beginners-guide-to-growing-mushrooms-at-home"
+  - title: "McCleary and Draga — Measurement of beta-glucan in mushrooms and mycelial products"
+    url: "https://pubmed.ncbi.nlm.nih.gov/26957216/"
 faq:
   - question: "Does fruiting body vs. mycelium: understanding mushroom products prove a medical benefit?"
     answer: "No. Nutrient data, traditional use, laboratory experiments, observational studies, and clinical trials answer different questions and cannot be treated as equivalent."
@@ -45,9 +49,9 @@ Fruiting bodies and cultured mycelium are different materials; substrate, extrac
 
 ## Define fruiting body, mycelium, and growth substrate
 
-The fruiting body is the spore-producing structure commonly recognized as a mushroom. Mycelium is the network of fungal filaments that grows through a food source or culture medium. Both are genuine fungal structures, but they are not interchangeable ingredients and neither is automatically superior for every research question.
+The [Utah State University Extension mushroom guide](https://extension.usu.edu/yardandgarden/research/a-beginners-guide-to-growing-mushrooms-at-home) defines the visible reproductive body and the vegetative mycelium. The fruiting body produces spores; mycelium is a network of fungal filaments growing in a substrate. Both are genuine fungal structures, but they are not interchangeable ingredients and neither is automatically superior for every research question.
 
-Commercial mycelium may be separated from liquid culture or harvested together with a solid grain substrate. When colonized grain is dried and milled as one material, the resulting powder can contain substantial residual starch and other grain components. A label that says only “mycelium” may not reveal how much fungal biomass was separated from or remains mixed with substrate.
+Commercial mycelium may be separated from liquid culture or harvested together with a solid grain substrate. When colonized grain is dried and milled as one material, the resulting powder can contain substantial residual starch and other grain components. A label that says only “mycelium” may not reveal how much fungal biomass was separated from or remains mixed with substrate. [McCleary and Draga](https://pubmed.ncbi.nlm.nih.gov/26957216/) describe methods for measuring glucans in mushrooms and mycelial products; an assay result is a composition measure, not a clinical outcome.
 
 Fruiting-body powder can also vary. Species identity, maturity, drying temperature, particle size, storage, and extraction all influence composition. “100% fruiting body” describes a source part, not purity, potency, clinical effectiveness, or freedom from contaminants.
 

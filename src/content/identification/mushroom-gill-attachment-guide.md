@@ -10,7 +10,7 @@ draft: false
 featured: false
 coverImage: "../../assets/identification/mushroom-gill-types.jpg"
 coverAlt: "Educational underside comparison of several mushroom gill attachment patterns"
-imageCredit: "Original MushroomScope editorial illustration"
+imageCredit: "MushroomScope AI-generated editorial illustration"
 imageNote: "Existing original gill illustration reused as terminology context; it is not a specimen record or edibility test."
 relatedEntries: ["identification/mushroom-gill-types", "identification/mushroom-gill-spacing-guide", "identification/mushroom-cross-section-guide", "identification/mushroom-spore-colors"]
 sources:

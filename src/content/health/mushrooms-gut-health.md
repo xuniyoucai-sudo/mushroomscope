@@ -6,8 +6,8 @@ keywords: ["mushrooms and gut health", "mushroom fiber", "prebiotic mushrooms"]
 category: health
 author: "MushroomScope Editorial Team"
 publishDate: 2026-08-15
-updatedDate: 2026-08-24
-revisionSummary: "Expanded the gut-health guide to 1500+ words with deeper evidence interpretation, tolerance guidance, meal planning, supplement boundaries, and safety caveats."
+updatedDate: 2026-12-21
+revisionSummary: "Replaced the inaccessible general fiber source with FDA dietary fiber education on digestion and fiber types."
 draft: false
 featured: false
 relatedEntries: ["health/mushroom-nutrition-guide", "health/mushroom-beta-glucans", "health/cooked-vs-raw-mushrooms"]
@@ -21,8 +21,8 @@ imageNote: "Original AI-generated editorial image illustrating dietary context; 
 sources:
   - title: "USDA FoodData Central"
     url: "https://fdc.nal.usda.gov/"
-  - title: "NIH Office of Dietary Supplements — Dietary Fiber"
-    url: "https://ods.od.nih.gov/factsheets/DietaryFiber-HealthProfessional/"
+  - title: "FDA — Dietary Fiber: Interactive Nutrition Facts Label"
+    url: "https://www.accessdata.fda.gov/scripts/interactivenutritionfactslabel/assets/InteractiveNFL_DietaryFiber_October2021.pdf"
   - title: "FDA — Dietary Supplements"
     url: "https://www.fda.gov/food/dietary-supplements"
 faq:
@@ -141,5 +141,5 @@ A serving of cooked cultivated mushrooms, a purified beta-glucan, a whole powder
 ## References
 
 1. USDA. [FoodData Central](https://fdc.nal.usda.gov/).
-2. NIH Office of Dietary Supplements. [Dietary Fiber](https://ods.od.nih.gov/factsheets/DietaryFiber-HealthProfessional/).
+2. FDA. [Dietary Fiber: Interactive Nutrition Facts Label](https://www.accessdata.fda.gov/scripts/interactivenutritionfactslabel/assets/InteractiveNFL_DietaryFiber_October2021.pdf).
 3. FDA. [Dietary Supplements](https://www.fda.gov/food/dietary-supplements).

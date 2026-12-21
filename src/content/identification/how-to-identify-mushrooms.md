@@ -12,7 +12,7 @@ featured: false
 relatedEntries: ["identification/mushroom-photo-checklist", "identification/mushroom-spore-colors", "identification/mushroom-stem-features", "identification/mushroom-cross-section-guide"]
 coverImage: "../../assets/identification/how-to-identify-mushrooms.jpg"
 coverAlt: "Mushroom specimen documented with cap, gills, stem base, habitat notes, and spore print"
-imageCredit: "Original MushroomScope editorial illustration"
+imageCredit: "MushroomScope AI-generated editorial illustration"
 imageNote: "Visual context only; not evidence for identifying or eating a wild specimen."
 sources:
   - title: "University of Kentucky Forestry — Photographing Mushrooms for Identification"

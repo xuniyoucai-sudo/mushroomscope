@@ -12,7 +12,7 @@ draft: false
 featured: false
 coverImage: "../../assets/species/shiitake-mushroom.jpg"
 coverAlt: "Brown-capped shiitake mushrooms fruiting from an inoculated hardwood log"
-imageCredit: "Original MushroomScope editorial illustration"
+imageCredit: "MushroomScope AI-generated editorial illustration"
 imageSource: "MushroomScope editorial production"
 imageLicense: "Original work; all rights reserved"
 imageNote: "Visual context only; not evidence for identifying a wild specimen."
