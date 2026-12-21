@@ -6,6 +6,8 @@ keywords: ["mushroom taxonomy", "mushroom scientific names", "mushroom synonyms"
 category: identification
 author: "MushroomScope Editorial Team"
 publishDate: 2026-12-20
+updatedDate: 2026-12-22
+revisionSummary: "Added concept-level reconciliation and a reproducible lookup ledger for conflicting taxonomic databases."
 draft: false
 featured: false
 relatedEntries: ["identification/how-to-identify-mushrooms", "identification/mushroom-identification-safety-checklist", "identification/mushroom-voucher-specimen-guide"]
@@ -89,6 +91,21 @@ A synonym is another scientific name associated with a taxonomic concept under a
 Record the name printed by the original source, the currently used name according to a cited source, and the lookup date. Never silently replace historical wording. A later reviewer needs to know which concept the observer meant and which literature was available.
 
 Author citations and publication details can distinguish identical-looking strings, but do not copy them from an unverified snippet. Follow the selected source and store its stable identifier when available. If databases disagree, report the disagreement and dates rather than choosing whichever result looks newer.
+
+## Reconcile concepts, not only name strings
+
+Two sources can use the same spelling for differently circumscribed taxa, or different combinations for substantially the same concept. Record each source's stable identifier, returned name, rank, authorship when supplied, accepted or synonym status, parent lineage, match type, and access date. A copied name string alone cannot show which concept was applied.
+
+Create one lookup row per database instead of blending results into a single “current name.” Store the exact submitted query and any manual choice among multiple results. If a fuzzy matcher returns a close spelling, preserve both strings. An automated match score is a name-processing clue, never specimen evidence.
+
+| Source | Submitted query | Returned name and ID | Status | Parent lineage | Access date | Decision |
+| --- | --- | --- | --- | --- | --- | --- |
+| Database A | Exact string | Verbatim result and stable ID | Accepted, synonym, ambiguous, or unmatched | Returned ranks | ISO date | Retain, map, or investigate |
+| Database B | Same string | Verbatim result and stable ID | Source-specific relationship | Returned ranks | ISO date | Explain agreement or conflict |
+
+When sources conflict, test whether the cause is a delayed update, rank change, alternate classification, homonym, spelling variant, or genuinely different circumscription. Cite a current revision or regional checklist when the project chooses a working concept. Keep alternatives in the ledger and set a review trigger instead of erasing them.
+
+Link the selected concept to the collection's [identification uncertainty log](/identification/mushroom-identification-uncertainty-log/). The nomenclatural ledger shows which name a source accepts; the uncertainty log shows whether specimen evidence supports that taxon. Neither should silently replace the other.
 
 ## Audit a proposed family or genus
 

@@ -5,8 +5,8 @@ keywords: ["mushroom photography checklist for identification", "mushroom identi
 category: identification
 author: "MushroomScope Editorial Team"
 publishDate: 2026-07-31
-updatedDate: 2026-12-21
-revisionSummary: "Added paired relocation and detail frames for repeat visits, with a rule for retaining uncertain matches."
+updatedDate: 2026-12-22
+revisionSummary: "Added an image manifest, color controls, and an uncertainty handoff that prevent mixed-collection evidence."
 draft: false
 featured: false
 relatedEntries: ["identification/how-to-identify-mushrooms", "identification/mushroom-habitat-identification", "identification/mushroom-identification-safety-checklist"]
@@ -132,6 +132,16 @@ Include the habitat frame, group habit, cap top, side profile, complete undersid
 Avoid a collage that shrinks every surface until it cannot be enlarged. Upload individual full-resolution files when the platform allows, then add a labeled overview. Do not replace backgrounds with generated scenery or use AI enhancement that invents gills, pores, or texture. Cropping and exposure correction should preserve the original feature.
 
 Ask a bounded question: “Does this collection fit genus X, and which feature separates it from Y?” is more productive than “Can I eat this?” Remote identification should never be used as permission to consume a wild mushroom.
+
+## Build an image manifest before requesting a name
+
+Copy original filenames into a table with the collection code, specimen number, view, timestamp, device, and every edit applied. Keep a read-only original set and export edited copies separately. A filename such as `C014-S2-underside-original.jpg` is more auditable than renaming a phone image `chanterelle-final.jpg` after someone suggests a name.
+
+Record missing views explicitly. If the base was not captured, enter `base unavailable`; never borrow a base photograph from a nearby fruit body. When several mushrooms appear together, mark which frames show the same individual and which show only the surrounding patch. This manifest lets a reviewer detect accidental mixtures before comparing species.
+
+For color-dependent questions, add one neutral-light frame and, when practical, a color reference under the same light. Record whether automatic white balance, night mode, HDR, flash, or a filter was active. Preserve the uncorrected file even when an exposure-adjusted copy is easier to inspect. Color correction cannot recover a feature that was clipped, blurred, or never photographed.
+
+When evidence supports multiple candidates, link the manifest to an [identification uncertainty log](/identification/mushroom-identification-uncertainty-log/). State which exact frame supports or conflicts with each candidate. A strong cap photograph must not conceal a missing underside, base, substrate, or developmental stage.
 
 ## Pair a relocation frame with each repeat detail series
 
