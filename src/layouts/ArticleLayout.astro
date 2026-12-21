@@ -191,8 +191,8 @@ const schema = [
 ---
 <BaseLayout title={title} seoTitle={seoTitle} description={description} image={coverImage?.src} imageAlt={coverAlt || title} type="article" allowAds={true} schema={schema}>
   <div class="shell py-8"><Breadcrumbs items={[{ label: categoryName, href: `/${category}/` }, { label: title }]} /></div>
-  <article class="shell grid gap-10 lg:grid-cols-[minmax(0,1fr)_300px]">
-    <div>
+  <article class="shell grid grid-cols-1 gap-10 lg:grid-cols-[minmax(0,1fr)_300px]">
+    <div class="min-w-0">
       <header class="max-w-4xl">
         <p class="eyebrow">{categoryName}</p>
         <h1 class="mt-4 font-serif text-4xl leading-tight sm:text-6xl">{title}</h1>

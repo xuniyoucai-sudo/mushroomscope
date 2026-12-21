@@ -7,24 +7,21 @@ category: health
 author: "MushroomScope Editorial Team"
 publishDate: 2026-09-25
 updatedDate: 2026-12-21
-revisionSummary: "Connected diabetes meal and hypoglycemia guidance to the specific sections and official patient reference."
+revisionSummary: "Rechecked ADA guidance, added the human systematic review and direct USDA food-composition evidence, and removed a repeated general claim."
 draft: false
 featured: false
 evidenceLevel: preliminary
 reviewStatus: editorial
 reviewDate: 2026-09-28
-coverImage: "../../assets/health/mushrooms-blood-sugar-editorial-v2.png"
-coverAlt: "Original evidence-review editorial image for mushrooms and blood sugar: food evidence without treatment claims"
-imageCredit: "Original MushroomScope AI-assisted editorial image"
-imageSource: "MushroomScope editorial production"
-imageLicense: "Original work; all rights reserved"
-imageNote: "Editorial context only; the image is not evidence of a health benefit or product endorsement."
+coverOmissionReason: nonessential-rights-unverified
 relatedEntries: ["health/mushroom-nutrition-guide","health/cooked-vs-raw-mushrooms","health/mushroom-supplements-guide"]
 sources:
   - title: "American Diabetes Association Standards of Care"
     url: "https://diabetesjournals.org/care/article/49/Supplement_1/S89/163932/5-Facilitating-Positive-Health-Behaviors-and-Well"
-  - title: "USDA FoodData Central"
-    url: "https://fdc.nal.usda.gov/"
+  - title: "USDA SR28 — Vegetables and Vegetable Products, raw white mushrooms p. 1046"
+    url: "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg11.pdf"
+  - title: "2023 systematic review — Mushroom consumption and cardiometabolic outcomes"
+    url: "https://pubmed.ncbi.nlm.nih.gov/36904079/"
   - title: "NIDDK: Diabetes overview"
     url: "https://www.niddk.nih.gov/health-information/diabetes/overview"
   - title: "NIDDK — Low blood glucose (hypoglycemia)"
@@ -60,11 +57,11 @@ Mushrooms contribute fiber, but a typical fresh serving is not an exceptionally 
 
 ### The comparison that matters
 
-Plain mushrooms are generally low in digestible carbohydrate per fresh serving and can fit many eating patterns. That does not mean they lower blood glucose independently or treat diabetes. The useful comparison keeps species or product, dose, preparation, population, and outcome aligned rather than borrowing certainty from a different exposure.
+The [USDA SR28 record for 100 g raw white mushrooms](https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg11.pdf#page=1046) reports 3.26 g total carbohydrate and 1.0 g dietary fiber. The arithmetic difference is 2.26 g per 100 g; this is an approximate food-composition comparison, not a measured glucose response or an individualized carbohydrate prescription. Check the specific preparation and portion in the full meal.
 
 ## What observational studies can show
 
-Prospective cohorts can test whether mushroom intake is associated with diabetes incidence or metabolic markers. People who eat more mushrooms may differ in overall diet, education, activity, healthcare, smoking, and body weight. Researchers adjust for measured factors, but residual confounding and inaccurate food-frequency reporting remain. Association can justify trials; it cannot prove that mushrooms caused lower risk.
+Prospective cohorts can test whether mushroom intake is associated with diabetes incidence or metabolic markers. People who eat more mushrooms may differ in overall diet, education, activity, healthcare, smoking, and body weight. Researchers adjust for measured factors, but residual confounding and inaccurate food-frequency reporting remain. Association can justify trials; it cannot prove that mushrooms caused lower risk. A [2023 systematic review of human mushroom consumption](https://pubmed.ncbi.nlm.nih.gov/36904079/) found limited observational evidence without an association with fasting glucose or type 2 diabetes morbidity or mortality. That evidence does not establish a glucose-lowering treatment.
 
 ## Why extract trials do not describe dinner
 
@@ -179,5 +176,5 @@ A useful conclusion is limited: this measured meal produced this observed respon
 ## References
 
 1. [American Diabetes Association Standards of Care](https://diabetesjournals.org/care/article/49/Supplement_1/S89/163932/5-Facilitating-Positive-Health-Behaviors-and-Well)
-2. [USDA FoodData Central](https://fdc.nal.usda.gov/)
+2. [USDA SR28 — Vegetables and Vegetable Products, raw white mushrooms p. 1046](https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg11.pdf)
 3. [NIDDK: Diabetes overview](https://www.niddk.nih.gov/health-information/diabetes/overview)

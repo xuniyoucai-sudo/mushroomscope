@@ -6,28 +6,25 @@ category: health
 author: "MushroomScope Editorial Team"
 publishDate: 2026-07-31
 updatedDate: 2026-12-21
-revisionSummary: "Corrected the occupational case report attribution and connected anaphylaxis response guidance to the FDA patient resource."
+revisionSummary: "Rechecked ingestion and occupational case evidence and updated food-allergy and wild-mushroom emergency references."
 draft: false
 featured: false
 relatedEntries: ["health/mushroom-supplements-guide", "health/fruiting-body-vs-mycelium", "identification/mushroom-identification-safety-checklist"]
 evidenceLevel: preliminary
 reviewStatus: editorial
 reviewDate: 2026-08-06
-coverImage: "../../assets/health/mushroom-allergy-intolerance.jpg"
-coverAlt: "Cultivated mushroom samples on a clinical evaluation tray with gloves and caution symbol"
-imageCredit: "Original MushroomScope editorial illustration"
-imageNote: "Original editorial illustration; visual context only and not medical diagnostic evidence."
+coverOmissionReason: nonessential-rights-unverified
 sources:
   - title: "FDA — Food Allergies"
-    url: "https://www.fda.gov/food/buy-store-serve-safe-food/food-allergies-what-you-need-know"
+    url: "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies"
   - title: "FDA — What You Need to Know about Foodborne Illnesses"
     url: "https://www.fda.gov/food/consumers/what-you-need-know-about-foodborne-illnesses"
   - title: "Ali and Smith — Agaricus bisporus mushroom anaphylaxis: A case report and review of the literature"
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11401239/"
   - title: "Baruffini et al. — Occupational allergic IgE-mediated disease from Boletus edulis: case report"
     url: "https://pubmed.ncbi.nlm.nih.gov/16983976/"
-  - title: "Poison Control — Food poisoning: Symptoms, treatment, and causes"
-    url: "https://www.poison.org/articles/food-poisoning"
+  - title: "Poison Control — Wild mushroom poisoning"
+    url: "https://www.poison.org/articles/wild-mushroom-warning"
 faq:
   - question: "Can I tell from symptoms alone whether mushrooms caused an allergy?"
     answer: "No. Skin, gastrointestinal, breathing, and dizziness symptoms can have multiple causes, including food allergy and foodborne illness. A clinician needs the timing, food and ingredient details, medical history, and appropriate testing to determine the cause."
@@ -55,7 +52,7 @@ Food allergy is an immune response to a food protein. The FDA notes that reactio
 
 By contrast, nausea, vomiting, diarrhea, fever, or abdominal symptoms can also occur with foodborne illness. The FDA’s foodborne-illness guidance explains that onset and symptoms vary by organism and exposure; a single symptom pattern does not tell you which cause applies. If more than one person became ill after the same meal, save the product details and tell a clinician or local health authority—do not assume the shared food was an allergen.
 
-Unknown wild mushrooms are a separate urgent problem. Toxic mushroom exposure is not made safe by an internet identification, a recipe, or a symptom comparison. If an unknown or wild mushroom may have been eaten, contact local emergency or poison-control services promptly and preserve relevant details only if doing so is safe.
+Unknown wild mushrooms are a separate urgent problem. Toxic mushroom exposure is not made safe by an internet identification, a recipe, or a symptom comparison. If an unknown or wild mushroom may have been eaten, [contact local emergency or poison-control services promptly](https://www.poison.org/articles/wild-mushroom-warning) and preserve relevant details only if doing so is safe.
 
 ### Match the response to the exposure, not one symptom
 
@@ -88,7 +85,7 @@ This is not a home diagnostic test. It makes the history more useful. A clinicia
 
 ## Separate emergency symptoms from non-urgent patterns
 
-Breathing difficulty, throat or tongue swelling, fainting, confusion, blue or gray skin, or rapidly progressing widespread hives requires emergency care. [FDA recognition and response guidance](https://www.fda.gov/food/buy-store-serve-safe-food/food-allergies-what-you-need-know) explains the importance of prompt treatment for anaphylaxis. Follow the local emergency plan and prescribed epinephrine instructions; do not wait to see whether symptoms resolve or attempt a home food challenge.
+Breathing difficulty, throat or tongue swelling, fainting, confusion, blue or gray skin, or rapidly progressing widespread hives requires emergency care. [FDA recognition and response guidance](https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies) explains the importance of prompt treatment for anaphylaxis. Follow the local emergency plan and prescribed epinephrine instructions; do not wait to see whether symptoms resolve or attempt a home food challenge.
 
 Vomiting, severe abdominal pain, neurologic symptoms, or illness after a wild or unidentified mushroom also requires prompt poison-control or emergency consultation. Keep uncooked specimens, leftovers, packaging, photographs, time eaten, estimated amount, and all meal ingredients when safe. Do not induce vomiting unless instructed.
 
@@ -184,10 +181,10 @@ Do not perform a home re-challenge to make the notes more convincing. A prior mi
 
 ## References
 
-1. [FDA — Food Allergies](https://www.fda.gov/food/buy-store-serve-safe-food/food-allergies-what-you-need-know)
+1. [FDA — Food Allergies](https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies)
 2. [FDA — What You Need to Know about Foodborne Illnesses](https://www.fda.gov/food/consumers/what-you-need-know-about-foodborne-illnesses)
 3. [Ali and Smith — *Agaricus bisporus* mushroom anaphylaxis: A case report and review of the literature](https://pmc.ncbi.nlm.nih.gov/articles/PMC11401239/)
 4. [Baruffini et al. — Occupational allergic IgE-mediated disease from *Boletus edulis*: case report](https://pubmed.ncbi.nlm.nih.gov/16983976/)
-5. [Poison Control — Food poisoning: Symptoms, treatment, and causes](https://www.poison.org/articles/food-poisoning)
+5. [Poison Control — Wild mushroom poisoning](https://www.poison.org/articles/wild-mushroom-warning)
 
 *Editorial review: September 10, 2026. No named allergist, clinician, toxicologist, or occupational-health specialist reviewed this page. Emergency guidance and product records should be rechecked at every substantive update.*

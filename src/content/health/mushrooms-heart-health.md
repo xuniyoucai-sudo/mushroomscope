@@ -6,25 +6,24 @@ keywords: ["mushrooms and heart health", "mushroom nutrition", "heart healthy mu
 category: health
 author: "MushroomScope Editorial Team"
 publishDate: 2026-08-15
-updatedDate: 2026-11-14
-revisionSummary: "Added an endpoint-by-endpoint evidence ladder, a sodium mass-balance method, and a repeatable meal-substitution audit while preserving conservative medical boundaries."
+updatedDate: 2026-12-21
+revisionSummary: "Rechecked cardiovascular evidence, added the human systematic review and direct food-composition and medication safety references."
 draft: false
 featured: false
 relatedEntries: ["health/mushroom-nutrition-guide", "health/cooked-vs-raw-mushrooms", "health/mushroom-beta-glucans"]
 evidenceLevel: preliminary
 reviewStatus: editorial
 reviewDate: 2026-08-15
-coverImage: "../../assets/health/mushrooms-heart-health-editorial-v2.jpg"
-coverAlt: "Cultivated mushrooms with whole grains, beans, leafy greens, olive oil, and lemon in a balanced meal setting"
-imageCredit: "Original MushroomScope editorial illustration"
-imageNote: "Original AI-generated editorial image illustrating a balanced meal context; it is not evidence that mushrooms prevent or treat cardiovascular disease."
+coverOmissionReason: nonessential-rights-unverified
 sources:
-  - title: "American Heart Association — Suggested Servings from Each Food Group"
-    url: "https://www.heart.org/en/healthy-living/healthy-eating/eat-smart/nutrition-basics/suggested-servings-from-each-food-group"
-  - title: "USDA FoodData Central"
-    url: "https://fdc.nal.usda.gov/"
-  - title: "FDA — Dietary Supplements"
-    url: "https://www.fda.gov/food/dietary-supplements"
+  - title: "American Heart Association — Managing Blood Pressure with a Heart-Healthy Diet"
+    url: "https://www.heart.org/en/health-topics/high-blood-pressure/changes-you-can-make-to-manage-high-blood-pressure/managing-blood-pressure-with-a-heart-healthy-diet/"
+  - title: "USDA SR28 food-composition records"
+    url: "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg11.pdf"
+  - title: "2023 systematic review — Mushroom consumption and cardiometabolic outcomes"
+    url: "https://pubmed.ncbi.nlm.nih.gov/36904079/"
+  - title: "FDA — Mixing Medications and Dietary Supplements"
+    url: "https://www.fda.gov/consumers/consumer-updates/mixing-medications-and-dietary-supplements-can-endanger-your-health"
 faq:
   - question: "Are mushrooms proven to prevent heart disease?"
     answer: "No. Mushrooms can fit into heart-conscious eating patterns, but ordinary servings or supplements have not been proven to prevent or treat cardiovascular disease."
@@ -44,13 +43,13 @@ The strongest practical case is ordinary food use: identified edible mushrooms, 
 
 ## Nutrients that matter
 
-USDA FoodData Central shows that mushroom composition varies by species and preparation. Many cultivated mushrooms contribute water, some fiber, B vitamins, potassium, copper, selenium, and savory amino-acid flavor. They are not a major protein replacement by themselves, but they can stretch meat-based dishes or make plant-forward meals more satisfying.
+USDA SR28 food-composition records shows that mushroom composition varies by species and preparation. Many cultivated mushrooms contribute water, some fiber, B vitamins, potassium, copper, selenium, and savory amino-acid flavor. They are not a major protein replacement by themselves, but they can stretch meat-based dishes or make plant-forward meals more satisfying.
 
 For heart-oriented cooking, the preparation often matters as much as the mushroom. A skillet of mushrooms cooked with moderate oil, herbs, garlic, and a splash of acid is very different from the same mushrooms buried under large amounts of butter, cream, and salty processed ingredients.
 
 ## What the evidence can and cannot say
 
-Food-composition data can explain why mushrooms fit into nutritious meals. Observational studies can suggest dietary associations. Small clinical trials can test specific outcomes in specific groups. None of these automatically proves that a mushroom food, powder, tea, or extract reduces heart attacks, strokes, cholesterol, or blood pressure.
+Food-composition data can explain why mushrooms fit into nutritious meals. Observational studies can suggest dietary associations. Small clinical trials can test specific outcomes in specific groups. None of these automatically establishes a cardiovascular treatment. A [2023 human systematic review](https://pubmed.ncbi.nlm.nih.gov/36904079/) found limited observational evidence without an association with fasting total or LDL cholesterol or cardiovascular morbidity or mortality; it does not establish protection against heart attacks or stroke.
 
 Be cautious with broad claims about beta-glucans, antioxidants, ergothioneine, or "immune support." These are plausible research topics, but a mechanistic claim is not the same as a demonstrated clinical outcome. For a deeper ingredient-level discussion, see the [mushroom beta-glucans guide](/health/mushroom-beta-glucans/) and the broader [mushroom nutrition guide](/health/mushroom-nutrition-guide/).
 
@@ -140,7 +139,7 @@ This method produces a modest but useful conclusion: a particular mushroom prepa
 
 ### Do mushrooms contain cholesterol?
 
-Plain mushrooms do not contain dietary cholesterol. The final dish may still contain cholesterol, saturated fat, or excess sodium depending on how it is cooked and what is served with it.
+The USDA SR28 records for raw white and raw portabella mushrooms report 0 mg cholesterol per 100 g. The final dish may still contain cholesterol, saturated fat, or excess sodium depending on how it is cooked and what is served with it.
 
 ### Are raw mushrooms better for the heart than cooked mushrooms?
 
@@ -152,6 +151,6 @@ Daily use can be reasonable for people who tolerate them, but variety matters. R
 
 ## References
 
-1. American Heart Association. [Suggested Servings from Each Food Group](https://www.heart.org/en/healthy-living/healthy-eating/eat-smart/nutrition-basics/suggested-servings-from-each-food-group).
-2. USDA. [FoodData Central](https://fdc.nal.usda.gov/).
-3. FDA. [Dietary Supplements](https://www.fda.gov/food/dietary-supplements).
+1. American Heart Association. [Managing Blood Pressure with a Heart-Healthy Diet](https://www.heart.org/en/health-topics/high-blood-pressure/changes-you-can-make-to-manage-high-blood-pressure/managing-blood-pressure-with-a-heart-healthy-diet/).
+2. USDA. [FoodData Central](https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg11.pdf).
+3. FDA. [Dietary Supplements](https://www.fda.gov/consumers/consumer-updates/mixing-medications-and-dietary-supplements-can-endanger-your-health).

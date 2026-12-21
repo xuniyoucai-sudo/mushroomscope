@@ -6,16 +6,13 @@ category: health
 author: "MushroomScope Editorial Team"
 publishDate: 2026-07-31
 updatedDate: 2026-12-21
-revisionSummary: "Linked the direct NIH consumer resource and primary glucan assay method."
+revisionSummary: "Rechecked FDA and NIH regulatory, interaction and reporting guidance; linked the adverse-event reporting route."
 draft: false
 featured: false
 evidenceLevel: insufficient
 reviewStatus: editorial
 reviewDate: 2026-08-01
-coverImage: "../../assets/health/mushroom-supplements-guide.jpg"
-coverAlt: "Unbranded mushroom supplement containers beside testing documents and inspection tools"
-imageCredit: "Original MushroomScope editorial illustration"
-imageNote: "Original editorial illustration; visual context is not evidence of a medical benefit."
+coverOmissionReason: nonessential-rights-unverified
 relatedEntries: ["health/mushroom-beta-glucans", "health/reishi-benefits-evidence", "health/lion-s-mane-benefits-evidence"]
 sources:
   - title: "FDA 101 — Dietary Supplements"
@@ -24,6 +21,8 @@ sources:
     url: "https://www.fda.gov/consumers/consumer-updates/mixing-medications-and-dietary-supplements-can-endanger-your-health"
   - title: "NIH ODS — Dietary Supplements: What You Need to Know"
     url: "https://ods.od.nih.gov/factsheets/WYNTK-Consumer/"
+  - title: "FDA — How to Report a Problem with Dietary Supplements"
+    url: "https://www.fda.gov/food/dietary-supplements/how-report-problem-dietary-supplements"
   - title: "McCleary and Draga — Measurement of beta-glucan in mushrooms and mycelial products"
     url: "https://pubmed.ncbi.nlm.nih.gov/26957216/"
 faq:
@@ -167,7 +166,7 @@ Stop the product and seek urgent care for trouble breathing, facial or throat sw
 
 Keep the package, lot number, receipt, amount taken, timing, other medicines and supplements, and symptom timeline. Do not restart a suspected product on your own to see whether the reaction repeats.
 
-Use the appropriate adverse-event reporting system. In the United States, FDA provides reporting routes for serious supplement problems; other countries have their own regulators and poison-information services.
+Use the appropriate adverse-event reporting system. In the United States, [FDA provides reporting routes for serious supplement problems](https://www.fda.gov/food/dietary-supplements/how-report-problem-dietary-supplements); other countries have their own regulators and poison-information services.
 
 ## Use a practical purchase decision
 

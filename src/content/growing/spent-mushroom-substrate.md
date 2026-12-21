@@ -26,12 +26,12 @@ equipment: ["closed labeled containers", "dedicated waste tools", "scale", "appr
 contaminationRisks: [{ name: "Suspect blocks are opened in production", prevention: "Seal and remove them without opening, following local waste rules." }, { name: "Plastic enters organic reuse", prevention: "Remove bags, filters, ties, clips, and labels first." }]
 steps: [{ title: "Identify the lot", instruction: "Link material to ingredients, species, flushes, dates, and contamination history." }, { title: "Separate suspect material", instruction: "Isolate foul, moldy, infested, or untraceable blocks." }, { title: "Choose a destination", instruction: "Assign later flush, compost, limited soil trial, or disposal." }, { title: "Remove packaging", instruction: "Separate all plastic and labels before organic reuse." }, { title: "Document outcome", instruction: "Record quantity, destination, observations, and final disposition." }]
 sources:
-  - title: "Penn State post-crop substrate guidance"
-    url: "https://extension.psu.edu/forage-and-food-crops/mushrooms/production-and-harvesting"
-  - title: "EPA composting analysis"
-    url: "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=10001375.TXT"
-  - title: "Spent substrate composition study"
-    url: "https://pubmed.ncbi.nlm.nih.gov/27078983/"
+  - title: "Penn State — Spent Mushroom Substrate"
+    url: "https://extension.psu.edu/spent-mushroom-substrate"
+  - title: "Penn State — Practical Tips for Healthy Soil in a Home Garden"
+    url: "https://extension.psu.edu/practical-tips-for-healthy-soil-in-a-home-garden"
+  - title: "Penn State — Spent Mushroom Substrate as a Soil Amendment in Turf"
+    url: "https://extension.psu.edu/spent-mushroom-substrate-as-a-soil-amendment-in-turf"
 faq:
   - question: "Can spent mushroom blocks go directly in a garden?"
     answer: "Not automatically. Original ingredients, salts, moisture, maturity, contamination, and plant sensitivity must be considered."
@@ -89,7 +89,7 @@ Apply a measured thin layer to one small bed and leave an adjacent strip untreat
 
 ## Soil amendment rates require context
 
-As a soil amendment, pH, electrical conductivity, soluble salts, nitrogen availability, maturity, and contaminants matter. Mushroom compost sold as a tested product is not equivalent to a fresh home block. High rates can harm salt-sensitive plants or temporarily alter nutrient availability. A soil or compost test is appropriate before broad agricultural use.
+As a soil amendment, pH, electrical conductivity, soluble salts, nitrogen availability, maturity, and contaminants matter. Mushroom compost sold as a tested product is not equivalent to a fresh home block. High rates can harm salt-sensitive plants or temporarily alter nutrient availability. [Penn State’s spent substrate guidance](https://extension.psu.edu/spent-mushroom-substrate) reports substantial variation in composition and lower sodium in its weathered samples. Its [turf guidance](https://extension.psu.edu/spent-mushroom-substrate-as-a-soil-amendment-in-turf) recommends soluble salt testing when suitability is uncertain. These commercial compost observations cannot establish a safe rate for an arbitrary home straw or hardwood block. A soil or compost test is appropriate before broad agricultural use.
 
 ### Test the variables most likely to injure a crop
 
@@ -167,6 +167,6 @@ Record the final destination and quantity. A batch ledger connecting original fo
 
 ## References
 
-1. [Penn State post-crop substrate guidance](https://extension.psu.edu/forage-and-food-crops/mushrooms/production-and-harvesting)
-2. [EPA composting analysis](https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=10001375.TXT)
-3. [Spent substrate composition study](https://pubmed.ncbi.nlm.nih.gov/27078983/)
+1. [Penn State — Spent Mushroom Substrate](https://extension.psu.edu/spent-mushroom-substrate)
+2. [Penn State — Practical Tips for Healthy Soil in a Home Garden](https://extension.psu.edu/practical-tips-for-healthy-soil-in-a-home-garden)
+3. [Penn State — Spent Mushroom Substrate as a Soil Amendment in Turf](https://extension.psu.edu/spent-mushroom-substrate-as-a-soil-amendment-in-turf)
