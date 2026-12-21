@@ -24,8 +24,8 @@ sources:
     url: "https://www.poison.org/articles/wild-mushroom-warning"
   - title: "NCBI Taxonomy Browser — Amanita bisporigera"
     url: "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Amanita+bisporigera"
-  - title: "GBIF — Amanita bisporigera"
-    url: "https://www.gbif.org/species/5240284"
+  - title: "GBIF — Amanita bisporigera (nominal species)"
+    url: "https://www.gbif.org/species/5452051"
 faq:
   - question: "What is a destroying angel mushroom?"
     answer: "The name covers several deadly white Amanita species rather than one worldwide species. They commonly combine a white cap, free white gills, white spore deposit, skirtlike ring, and bulb enclosed by a saclike volva near compatible trees."
@@ -171,6 +171,6 @@ Dense ringless clusters with attached gills and truly conjoined bases require th
 2. North American Mycological Association. [Mushroom poisoning syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Amatoxin syndrome and response context.
 3. Poison Control. [Wild mushroom warning](https://www.poison.org/articles/wild-mushroom-warning). Immediate exposure guidance.
 4. NCBI. [Taxonomy Browser: *Amanita bisporigera*](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Amanita+bisporigera). Nomenclatural checkpoint.
-5. GBIF. [*Amanita bisporigera* species record](https://www.gbif.org/species/5240284). Distribution context with record-quality limits.
+5. GBIF. [*Amanita bisporigera* species record](https://www.gbif.org/species/5452051). Nominal species record only; it does not cover every taxon referred to as the destroying angel complex. Distribution context with record-quality limits.
 
 *Editorial review: October 15, 2026. This page has no named expert or clinical reviewer and cannot replace poison-control, medical, or regional mycological assessment.*

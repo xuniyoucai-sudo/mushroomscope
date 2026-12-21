@@ -5,6 +5,8 @@ keywords: ["maitake mushroom benefits","Grifola frondosa evidence","maitake nutr
 category: health
 author: "MushroomScope Editorial Team"
 publishDate: 2026-09-24
+updatedDate: 2026-12-21
+revisionSummary: "Linked a specific immune-marker trial and documented glucose-lowering and anticoagulant interaction concerns."
 draft: false
 featured: false
 evidenceLevel: preliminary
@@ -24,6 +26,10 @@ sources:
     url: "https://fdc.nal.usda.gov/"
   - title: "FDA 101: Dietary Supplements"
     url: "https://www.fda.gov/consumers/consumer-updates/fda-101-dietary-supplements"
+  - title: "Deng et al. — Phase I/II maitake polysaccharide extract trial"
+    url: "https://pubmed.ncbi.nlm.nih.gov/19253021/"
+  - title: "Memorial Sloan Kettering — Maitake"
+    url: "https://www.mskcc.org/cancer-care/integrative-medicine/herbs/maitake"
 faq:
   - question: "Is maitake proven to treat cancer?"
     answer: "No. Human evidence is insufficient for a treatment claim, and maitake must not replace oncology care."
@@ -59,15 +65,15 @@ Build an exposure record before applying a study: authenticated *Grifola frondos
 
 ## Human studies remain product-specific
 
-An older systematic review found a lack of systematic study of maitake safety and effectiveness in humans and called for randomized trials. Newer individual studies may answer narrower questions, but one positive trial does not erase concerns about sample size, multiple outcomes, short follow-up, commercial involvement, or replication. Readers should examine the registered outcome and full methods instead of relying on the abstract conclusion.
+A [2009 systematic review](https://pubmed.ncbi.nlm.nih.gov/19476741/) found a lack of systematic study of maitake safety and effectiveness in humans and called for randomized trials. Newer individual studies may answer narrower questions, but one positive trial does not erase concerns about sample size, multiple outcomes, short follow-up, commercial involvement, or replication. Readers should examine the registered outcome and full methods instead of relying on the abstract conclusion.
 
 ## Immune findings need clinical context
 
-Laboratory experiments often measure cytokines, immune-cell activity, or responses in animals. Such work can identify mechanisms worth testing, but an immune marker is not automatically a patient benefit. More activity is not universally desirable in allergy, autoimmune disease, transplantation, or treatment that deliberately changes immune function. A clinically useful trial must connect a defined exposure to outcomes people can feel, function with, or survive.
+A [2009 phase I/II dose-escalation study](https://pubmed.ncbi.nlm.nih.gov/19253021/) enrolled 34 postmenopausal breast cancer patients who were disease-free following initial treatment. After three weeks of a liquid maitake extract, some immune measures increased and others decreased. Its primary endpoints were safety and tolerability, and it did not establish anti-cancer efficacy or an effective diabetes treatment. Laboratory experiments often measure cytokines, immune-cell activity, or responses in animals. Such work can identify mechanisms worth testing, but an immune marker is not automatically a patient benefit. More activity is not universally desirable in allergy, autoimmune disease, transplantation, or treatment that deliberately changes immune function. A clinically useful trial must connect a defined exposure to outcomes people can feel, function with, or survive.
 
 ## Blood-glucose claims exceed the evidence
 
-Maitake is frequently marketed around blood sugar. Cell and animal results cannot determine a human dose, and small human studies of extracts do not show that a culinary portion treats diabetes. Anyone using insulin or glucose-lowering medicine should not add a concentrated product and adjust medication independently. Changes in eating pattern, weight, illness, and treatment can all alter glucose, making unmonitored attribution unsafe.
+Maitake is frequently marketed around blood sugar. Cell and animal results cannot determine a human dose, and small human studies of extracts do not show that a culinary portion treats diabetes. [Memorial Sloan Kettering’s maitake monograph](https://www.mskcc.org/cancer-care/integrative-medicine/herbs/maitake) identifies possible interactions with glucose-lowering medicines and a warfarin case report. Anyone using these medications should discuss the concentrated product with their prescribing clinician before use and avoid changing medication independently. Changes in eating pattern, weight, illness, and treatment can all alter glucose, making unmonitored attribution unsafe.
 
 ### Questions to ask before accepting the claim
 

@@ -17,7 +17,7 @@ imageNote: "AI-generated editorial macro illustration; not a field photograph, v
 relatedEntries: ["mushrooms/scarlet-elf-cup-guide", "mushrooms/orange-peel-fungus-guide", "identification/mushroom-habitat-identification"]
 sources:
   - title: "GBIF — Scutellinia scutellata"
-    url: "https://www.gbif.org/species/2582561"
+    url: "https://www.gbif.org/species/2593897"
   - title: "NCBI Taxonomy Browser — Scutellinia scutellata"
     url: "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Scutellinia+scutellata"
   - title: "USDA Forest Service — Fungi in Forest Ecosystems"
@@ -37,7 +37,7 @@ faq:
     answer: "It is not treated here as food. The fruit bodies are tiny, identification may require microscopy, and a webpage cannot assess a collection or exposure risk."
 scientificName: "Scutellinia scutellata"
 commonNames: ["eyelash cup fungus", "eyelash pixie cup", "molly eye-winker"]
-externalIds: { gbif: "2582561" }
+externalIds: { gbif: "2593897" }
 taxonomy: { kingdom: Fungi, phylum: Ascomycota, class: Pezizomycetes, order: Pezizales, family: Pyronemataceae, genus: Scutellinia }
 identification:
   summary: "Minute sessile orange to scarlet discs on wet decaying plant material, with conspicuous stiff dark hairs around the margin and spores formed on the exposed upper surface."
@@ -183,7 +183,7 @@ It is valuable when paired with scale, substrate, locality, and multiple angles.
 
 ## References
 
-1. [GBIF — *Scutellinia scutellata*](https://www.gbif.org/species/2582561). Accepted-name and occurrence-record context.
+1. [GBIF — *Scutellinia scutellata*](https://www.gbif.org/species/2593897). Accepted-name and occurrence-record context.
 2. [NCBI Taxonomy Browser — *Scutellinia scutellata*](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Scutellinia+scutellata). Lineage and name checkpoint.
 3. [USDA Forest Service — Fungi in Forest Ecosystems](https://www.fs.usda.gov/research/treesearch/1550). Forest decomposer and habitat-recording context.
 4. [NAMA — Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Conservative exposure-response guidance.

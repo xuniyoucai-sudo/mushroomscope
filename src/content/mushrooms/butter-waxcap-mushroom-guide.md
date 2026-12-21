@@ -19,7 +19,7 @@ imageNote: "AI-generated editorial image; not a voucher photograph, locality rec
 relatedEntries: ["mushrooms/scarlet-waxcap-mushroom-guide", "mushrooms/meadow-waxcap-guide", "identification/mushroom-habitat-identification"]
 sources:
   - title: "GBIF — Hygrocybe ceracea"
-    url: "https://www.gbif.org/species/2538444"
+    url: "https://www.gbif.org/species/2538644"
   - title: "First Nature — Hygrocybe ceracea"
     url: "https://www.first-nature.com/fungi/hygrocybe-ceracea.php"
   - title: "Natural England — Grassland fungi and waxcap habitats"
@@ -164,7 +164,7 @@ One observation cannot establish that relationship. Record management and repeat
 
 ## References
 
-1. Global Biodiversity Information Facility. [*Hygrocybe ceracea* species record](https://www.gbif.org/species/2538444). Taxonomic backbone and occurrence context.
+1. Global Biodiversity Information Facility. [*Hygrocybe ceracea* species record](https://www.gbif.org/species/2538644). Taxonomic backbone and occurrence context.
 2. First Nature. [*Hygrocybe ceracea*, Butter Waxcap](https://www.first-nature.com/fungi/hygrocybe-ceracea.php). Field characters, habitat, and comparison context.
 3. Natural England. [Grassland fungi and waxcap habitat resources](https://publications.naturalengland.org.uk/publication/5909600931893248). Survey, grassland ecology, and conservation context.
 4. North American Mycological Association. [Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Conservative poisoning-response guidance.

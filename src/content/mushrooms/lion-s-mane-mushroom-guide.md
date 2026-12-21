@@ -16,7 +16,7 @@ imageNote: "Visual context only; not evidence for identifying a wild specimen."
 relatedEntries: ["growing/grow-lion-s-mane-home", "health/lion-s-mane-benefits-evidence", "identification/how-to-identify-mushrooms"]
 sources:
   - title: "GBIF — Hericium erinaceus"
-    url: "https://www.gbif.org/species/2536821"
+    url: "https://www.gbif.org/species/5248508"
   - title: "USDA FoodData Central"
     url: "https://fdc.nal.usda.gov/"
   - title: "Cornell Small Farms — Lion's Mane Production Guide"
@@ -251,7 +251,7 @@ The comparison can explain asymmetric growth and yellowing without pretending to
 
 ## References
 
-1. Global Biodiversity Information Facility. [*Hericium erinaceus* species record](https://www.gbif.org/species/2536821). Used for accepted-name and occurrence-context checks; individual records still require evaluation.
+1. Global Biodiversity Information Facility. [*Hericium erinaceus* species record](https://www.gbif.org/species/5248508). Used for accepted-name and occurrence-context checks; individual records still require evaluation.
 2. U.S. Department of Agriculture. [FoodData Central](https://fdc.nal.usda.gov/). Used for ingredient-matched food-composition context rather than product-specific claims.
 3. Cornell Small Farms Program. [Specialty mushroom cultivation resources](https://smallfarms.cornell.edu/projects/mushrooms/). Used for hardwood-block production, harvest, and post-harvest context.
 4. Spelman K, et al. [Benefits, side effects, and uses of *Hericium erinaceus* as a supplement: a systematic review](https://pubmed.ncbi.nlm.nih.gov/40959699/). Used to bound clinical and product-equivalence claims.

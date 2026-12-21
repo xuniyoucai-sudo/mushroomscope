@@ -18,8 +18,8 @@ imageLicense: "Original work; all rights reserved"
 imageNote: "AI-generated editorial image; not a voucher photograph, locality record, or evidence sufficient for identification or edibility."
 relatedEntries: ["mushrooms/trooping-funnel-mushroom-guide", "mushrooms/clouded-agaric-mushroom-guide", "identification/mushroom-gill-types", "identification/mushroom-habitat-identification"]
 sources:
-  - title: "GBIF — Leucopaxillus giganteus"
-    url: "https://www.gbif.org/species/2532134"
+  - title: "GBIF — Leucopaxillus giganteus (synonym record)"
+    url: "https://www.gbif.org/species/2532719"
   - title: "First Nature — Leucopaxillus giganteus"
     url: "https://www.first-nature.com/fungi/leucopaxillus-giganteus.php"
   - title: "NCBI Taxonomy — Leucopaxillus giganteus"
@@ -166,7 +166,7 @@ No. It is an original AI editorial image with no voucher, collection date, verif
 
 ## References
 
-1. Global Biodiversity Information Facility. [*Leucopaxillus giganteus* species record](https://www.gbif.org/species/2532134). Taxonomic and occurrence context.
+1. Global Biodiversity Information Facility. [*Leucopaxillus giganteus* species record](https://www.gbif.org/species/2532719). GBIF lists Leucopaxillus giganteus as a synonym of Aspropaxillus giganteus (accepted record 2532720). Taxonomic and occurrence context.
 2. First Nature. [*Leucopaxillus giganteus*, Giant Funnel](https://www.first-nature.com/fungi/leucopaxillus-giganteus.php). Field characters, habitat, and comparison notes.
 3. National Center for Biotechnology Information. [*Leucopaxillus giganteus* taxonomy](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Leucopaxillus+giganteus). Independent nomenclatural and lineage checkpoint.
 4. North American Mycological Association. [Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Poisoning-response context.

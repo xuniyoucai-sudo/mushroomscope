@@ -21,7 +21,7 @@ imageSourceUrl: "https://commons.wikimedia.org/wiki/File:GalrinaMarginata.jpg"
 imageLicenseUrl: "https://creativecommons.org/licenses/by/4.0/"
 sources:
   - title: "GBIF — Galerina marginata"
-    url: "https://www.gbif.org/species/2522439"
+    url: "https://www.gbif.org/species/8118872"
   - title: "NCBI Taxonomy Browser — Galerina marginata"
     url: "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Galerina+marginata"
   - title: "NAMA — Mushroom Poisoning Syndromes"
@@ -201,7 +201,7 @@ Clinical testing and treatment decisions belong to professionals. The voucher su
 
 The [common rustgill field guide](/mushrooms/common-rustgill-mushroom-guide/) covers a ringless ochre conifer-wood species with yellow gills that become rusty, while this page retains the high-consequence *Galerina* exclusion intent.
 
-1. Global Biodiversity Information Facility. [*Galerina marginata* species record](https://www.gbif.org/species/2522439). Taxonomy and occurrence context.
+1. Global Biodiversity Information Facility. [*Galerina marginata* species record](https://www.gbif.org/species/8118872). Taxonomy and occurrence context.
 2. NCBI. [Taxonomy Browser: *Galerina marginata*](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Galerina+marginata). Independent lineage checkpoint.
 3. North American Mycological Association. [Mushroom poisoning syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Amatoxin syndrome and response context.
 4. Poison Control. [Wild mushroom safety](https://www.poison.org/articles/wild-mushroom-warning). Immediate exposure guidance.

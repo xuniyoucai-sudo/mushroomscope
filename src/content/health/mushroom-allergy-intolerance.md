@@ -5,8 +5,8 @@ keywords: ["mushroom allergy symptoms", "mushroom intolerance", "mushroom allerg
 category: health
 author: "MushroomScope Editorial Team"
 publishDate: 2026-07-31
-updatedDate: 2026-11-26
-revisionSummary: "Added a product-and-route challenge boundary, lot-linked record method, and clinician handoff that distinguishes cultivated food, supplements, workplace exposure, and unknown wild mushrooms."
+updatedDate: 2026-12-21
+revisionSummary: "Corrected the occupational case report attribution and connected anaphylaxis response guidance to the FDA patient resource."
 draft: false
 featured: false
 relatedEntries: ["health/mushroom-supplements-guide", "health/fruiting-body-vs-mycelium", "identification/mushroom-identification-safety-checklist"]
@@ -19,12 +19,12 @@ imageCredit: "Original MushroomScope editorial illustration"
 imageNote: "Original editorial illustration; visual context only and not medical diagnostic evidence."
 sources:
   - title: "FDA — Food Allergies"
-    url: "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies"
+    url: "https://www.fda.gov/food/buy-store-serve-safe-food/food-allergies-what-you-need-know"
   - title: "FDA — What You Need to Know about Foodborne Illnesses"
     url: "https://www.fda.gov/food/consumers/what-you-need-know-about-foodborne-illnesses"
   - title: "Ali and Smith — Agaricus bisporus mushroom anaphylaxis: A case report and review of the literature"
-    url: "https://pubmed.ncbi.nlm.nih.gov/39282616/"
-  - title: "Del Santo et al. — Occupational allergic IgE-mediated disease from Boletus edulis: case report"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11401239/"
+  - title: "Baruffini et al. — Occupational allergic IgE-mediated disease from Boletus edulis: case report"
     url: "https://pubmed.ncbi.nlm.nih.gov/16983976/"
   - title: "Poison Control — Food poisoning: Symptoms, treatment, and causes"
     url: "https://www.poison.org/articles/food-poisoning"
@@ -65,13 +65,13 @@ For a wild or unidentified mushroom, do not wait for a symptom pattern to resemb
 
 ## What the mushroom-specific evidence does—and does not—show
 
-Mushroom-triggered food allergy is documented, but the evidence base is small enough that it should not be turned into a self-diagnosis rule. A 2024 case report and literature review describes anaphylaxis associated with *Agaricus bisporus* (button, portobello, and Swiss brown varieties) and notes that such reports are uncommon. Case reports establish that a reaction can happen; they cannot tell whether mushrooms caused a particular person’s symptoms, whether cooked and raw forms behave the same way for that person, or whether every mushroom species must be avoided.
+Mushroom-triggered food allergy is documented, but the evidence base is small enough that it should not be turned into a self-diagnosis rule. A [2024 case report and literature review by Ali and Smith](https://pmc.ncbi.nlm.nih.gov/articles/PMC11401239/) describes anaphylaxis associated with *Agaricus bisporus* (button, portobello, and Swiss brown varieties) and notes that such reports are uncommon. Case reports establish that a reaction can happen; they cannot tell whether mushrooms caused a particular person’s symptoms, whether cooked and raw forms behave the same way for that person, or whether every mushroom species must be avoided.
 
 The practical implication is conservative: do not infer safety from a prior mild reaction, a negative internet checklist, or a different person’s experience. Keep the relevant product, ingredient list, preparation method, timing, symptoms, and any lot code for clinical assessment. The FDA notes that some symptoms have causes other than food allergy and advises proper care and diagnosis rather than assumption.
 
 ## Ingestion and workplace exposure are not interchangeable
 
-People who grow, pack, dry, or process mushrooms can have repeated exposure to spores, dust, and workplace materials. An occupational case report involving dried *Boletus edulis* documented respiratory and skin symptoms from workplace exposure in one worker who did not report symptoms from eating mushrooms. That does not prove that every grower is allergic or that eating and inhaling are equivalent; it shows why the exposure route and work pattern belong in the clinical history.
+People who grow, pack, dry, or process mushrooms can have repeated exposure to spores, dust, and workplace materials. The [occupational case report by Baruffini et al.](https://pubmed.ncbi.nlm.nih.gov/16983976/) involving dried *Boletus edulis* documented respiratory and skin symptoms from workplace exposure in one worker who did not report symptoms from eating mushrooms. That does not prove that every grower is allergic or that eating and inhaling are equivalent; it shows why the exposure route and work pattern belong in the clinical history.
 
 If symptoms repeatedly occur at work or improve away from work, record the task, material, ventilation, protective equipment, timing, and coworkers’ observations. Discuss the pattern with an occupational-health clinician or other qualified medical professional. Avoid deliberately exposing yourself again to “see what happens.”
 
@@ -88,7 +88,7 @@ This is not a home diagnostic test. It makes the history more useful. A clinicia
 
 ## Separate emergency symptoms from non-urgent patterns
 
-Breathing difficulty, throat or tongue swelling, fainting, confusion, blue or gray skin, or rapidly progressing widespread hives requires emergency care. Follow the local emergency plan and prescribed epinephrine instructions; do not wait to see whether symptoms resolve or attempt a home food challenge.
+Breathing difficulty, throat or tongue swelling, fainting, confusion, blue or gray skin, or rapidly progressing widespread hives requires emergency care. [FDA recognition and response guidance](https://www.fda.gov/food/buy-store-serve-safe-food/food-allergies-what-you-need-know) explains the importance of prompt treatment for anaphylaxis. Follow the local emergency plan and prescribed epinephrine instructions; do not wait to see whether symptoms resolve or attempt a home food challenge.
 
 Vomiting, severe abdominal pain, neurologic symptoms, or illness after a wild or unidentified mushroom also requires prompt poison-control or emergency consultation. Keep uncooked specimens, leftovers, packaging, photographs, time eaten, estimated amount, and all meal ingredients when safe. Do not induce vomiting unless instructed.
 
@@ -184,10 +184,10 @@ Do not perform a home re-challenge to make the notes more convincing. A prior mi
 
 ## References
 
-1. [FDA — Food Allergies](https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies)
+1. [FDA — Food Allergies](https://www.fda.gov/food/buy-store-serve-safe-food/food-allergies-what-you-need-know)
 2. [FDA — What You Need to Know about Foodborne Illnesses](https://www.fda.gov/food/consumers/what-you-need-know-about-foodborne-illnesses)
-3. [Ali and Smith — *Agaricus bisporus* mushroom anaphylaxis: A case report and review of the literature](https://pubmed.ncbi.nlm.nih.gov/39282616/)
-4. [Del Santo et al. — Occupational allergic IgE-mediated disease from *Boletus edulis*: case report](https://pubmed.ncbi.nlm.nih.gov/16983976/)
+3. [Ali and Smith — *Agaricus bisporus* mushroom anaphylaxis: A case report and review of the literature](https://pmc.ncbi.nlm.nih.gov/articles/PMC11401239/)
+4. [Baruffini et al. — Occupational allergic IgE-mediated disease from *Boletus edulis*: case report](https://pubmed.ncbi.nlm.nih.gov/16983976/)
 5. [Poison Control — Food poisoning: Symptoms, treatment, and causes](https://www.poison.org/articles/food-poisoning)
 
 *Editorial review: September 10, 2026. No named allergist, clinician, toxicologist, or occupational-health specialist reviewed this page. Emergency guidance and product records should be rechecked at every substantive update.*

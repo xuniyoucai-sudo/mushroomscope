@@ -19,7 +19,7 @@ imageNote: "AI-generated editorial context, not a field photograph, voucher, or 
 relatedEntries: ["mushrooms/puffball-mushroom-guide", "identification/amanita-identification-guide", "identification/mushroom-photo-checklist", "identification/mushroom-spore-colors"]
 sources:
   - title: "GBIF — Calvatia gigantea"
-    url: "https://www.gbif.org/species/2537430"
+    url: "https://www.gbif.org/species/2536058"
   - title: "NCBI Taxonomy Browser — Calvatia gigantea"
     url: "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Calvatia+gigantea"
   - title: "NAMA — Mushroom Poisoning Syndromes"
@@ -39,7 +39,7 @@ faq:
     answer: "No. A photograph cannot verify the entire interior, maturity, contamination, legality, or local lookalikes; obtain qualified local in-person confirmation before any food decision."
 scientificName: "Calvatia gigantea"
 commonNames: ["Giant puffball", "Giant puff-ball"]
-externalIds: { gbif: "2537430" }
+externalIds: { gbif: "2536058" }
 taxonomy: { kingdom: Fungi, phylum: Basidiomycota, class: Agaricomycetes, order: Agaricales, family: Agaricaceae, genus: Calvatia }
 identification:
   summary: "A very large rounded to irregular pale puffball with no external cap or stem and a young interior that is uniformly solid white."
@@ -188,7 +188,7 @@ When a closed gasteroid body has already opened into thick rays around a separat
 
 The [common earthball guide](/mushrooms/common-earthball-fungus-guide/) explains why a coarse thick rind and purple-black maturing interior belong to a different, poisonous field problem.
 
-1. Global Biodiversity Information Facility. [*Calvatia gigantea* species record](https://www.gbif.org/species/2537430). Taxonomic backbone and occurrence context.
+1. Global Biodiversity Information Facility. [*Calvatia gigantea* species record](https://www.gbif.org/species/2536058). Taxonomic backbone and occurrence context.
 2. National Center for Biotechnology Information. [NCBI Taxonomy Browser — *Calvatia gigantea*](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Calvatia+gigantea). Independent nomenclature checkpoint.
 3. North American Mycological Association. [Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Poison-response context.
 4. First Nature. [*Calvatia gigantea*, Giant Puffball](https://www.first-nature.com/fungi/calvatia-gigantea.php). Regional morphology, habitat, season, and maturation account.

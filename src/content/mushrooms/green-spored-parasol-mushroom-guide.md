@@ -24,7 +24,7 @@ sources:
   - title: "MushroomExpert — Chlorophyllum molybdites"
     url: "https://www.mushroomexpert.com/chlorophyllum_molybdites.html"
   - title: "GBIF — Chlorophyllum molybdites"
-    url: "https://www.gbif.org/species/5240443"
+    url: "https://www.gbif.org/species/5243168"
   - title: "NAMA — Mushroom Poisoning Syndromes"
     url: "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
   - title: "Poison Control — Wild Mushroom Warning"
@@ -44,7 +44,7 @@ faq:
     answer: "Contact the appropriate poison service or veterinarian promptly, keep a specimen and photographs, and do not wait for symptoms or an online identification."
 scientificName: "Chlorophyllum molybdites"
 commonNames: ["Green-spored parasol", "False parasol"]
-externalIds: { gbif: "5240443" }
+externalIds: { gbif: "5243168" }
 taxonomy:
   kingdom: Fungi
   phylum: Basidiomycota
@@ -181,7 +181,7 @@ Prioritize prompt collection and inaccessible disposal where small children or a
 For a checkable lawn record, photograph the same marked fruit body before and after the gills visibly mature, then pair those frames with the actual deposit surface. This short sequence prevents a green cast from lighting or grass reflection from being reported as spore color. Keep the complete stem base, ring, cap scales, and deposit tied to one numbered specimen.
 
 1. Kuo M. [*Chlorophyllum molybdites*](https://www.mushroomexpert.com/chlorophyllum_molybdites.html). Character-based description and North American comparisons.
-2. Global Biodiversity Information Facility. [*Chlorophyllum molybdites* species record](https://www.gbif.org/species/5240443). Taxonomic and occurrence context.
+2. Global Biodiversity Information Facility. [*Chlorophyllum molybdites* species record](https://www.gbif.org/species/5243168). Taxonomic and occurrence context.
 3. North American Mycological Association. [Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Gastrointestinal syndrome context.
 4. Poison Control. [Wild mushroom warning](https://www.poison.org/articles/wild-mushroom-warning). Exposure response guidance.
 5. Queensland Poisons Information Centre. [Mushroom poisoning](https://www.poisonsinfo.health.qld.gov.au/types-of-poisoning/mushrooms). Poison-response and symptom guidance.

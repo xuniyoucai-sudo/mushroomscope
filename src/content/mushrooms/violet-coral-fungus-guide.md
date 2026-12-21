@@ -17,7 +17,7 @@ imageNote: "AI-generated habitat illustration; not a field photograph, voucher s
 relatedEntries: ["mushrooms/cauliflower-fungus-mushroom-guide", "mushrooms/coral-tooth-mushroom-guide", "mushrooms/crown-tipped-coral-fungus-guide", "identification/mushroom-habitat-identification"]
 sources:
   - title: "GBIF — Clavaria zollingeri"
-    url: "https://www.gbif.org/species/2530856"
+    url: "https://www.gbif.org/species/5244510"
   - title: "NCBI Taxonomy Browser — Clavaria zollingeri"
     url: "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Clavaria+zollingeri"
   - title: "USDA Forest Service — Ecology and Management of Rare Fungi"
@@ -37,7 +37,7 @@ faq:
     answer: "This guide does not recommend it as food. Small coral fungi are difficult to identify, regional knowledge differs, and a webpage cannot assess identity, contamination, condition, or individual risk."
 scientificName: "Clavaria zollingeri"
 commonNames: ["violet coral fungus", "magenta coral fungus"]
-externalIds: { gbif: "2530856" }
+externalIds: { gbif: "5244510" }
 taxonomy: { kingdom: Fungi, phylum: Basidiomycota, class: Agaricomycetes, order: Agaricales, family: Clavariaceae, genus: Clavaria }
 identification:
   summary: "A compact cluster of upright, repeatedly branching violet to lilac clubs arising from soil or litter, without a cap, gills, pores, or teeth."
@@ -181,7 +181,7 @@ For dense yellow clubs that remain mostly unbranched, compare the [golden spindl
 
 Before leaving a site, make one final context frame that includes the colony, scale, substrate transition, surrounding vegetation, and a north or slope reference. Write the observation number in the field notes rather than placing text into the habitat. This wider record can later reveal mowing, foot traffic, drainage, or canopy context missed by macro photographs. It also lets a reviewer distinguish a single compact colony from scattered fruit bodies that only appeared continuous in a close crop. When submitting the record, retain coordinates at the privacy level required for sensitive fungi and land access.
 
-1. [GBIF — *Clavaria zollingeri*](https://www.gbif.org/species/2530856). Taxonomic backbone and occurrence-record context.
+1. [GBIF — *Clavaria zollingeri*](https://www.gbif.org/species/5244510). Taxonomic backbone and occurrence-record context.
 2. [NCBI Taxonomy Browser — *Clavaria zollingeri*](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Clavaria+zollingeri). Lineage and name checkpoint.
 3. [USDA Forest Service — Ecology and Management of Rare Fungi](https://www.fs.usda.gov/research/treesearch/6234). Habitat-aware documentation and conservation context.
 4. [NAMA — Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Conservative exposure-response guidance.

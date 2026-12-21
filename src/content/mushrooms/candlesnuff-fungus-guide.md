@@ -17,7 +17,7 @@ imageNote: "AI-generated habitat illustration; not a field photograph, voucher s
 relatedEntries: ["mushrooms/dead-mans-fingers-fungus-guide", "mushrooms/jelly-tooth-mushroom-guide", "identification/mushroom-habitat-identification"]
 sources:
   - title: "GBIF — Xylaria hypoxylon"
-    url: "https://www.gbif.org/species/2576247"
+    url: "https://www.gbif.org/species/5255147"
   - title: "NCBI Taxonomy Browser — Xylaria hypoxylon"
     url: "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Xylaria+hypoxylon"
   - title: "USDA Forest Service — Wood Decay Fungi"
@@ -37,7 +37,7 @@ faq:
     answer: "This guide does not recommend it as food. It is tough, easily confused with other small dark stromatic fungi, and remote identification cannot establish food safety."
 scientificName: "Xylaria hypoxylon"
 commonNames: ["candlesnuff fungus", "candlestick fungus", "carbon antlers"]
-externalIds: { gbif: "2576247" }
+externalIds: { gbif: "5255147" }
 taxonomy: { kingdom: Fungi, phylum: Ascomycota, class: Sordariomycetes, order: Xylariales, family: Xylariaceae, genus: Xylaria }
 identification:
   summary: "Small, tough, upright black stromata with flattened or forked antler-like upper portions that are often dusted white when young, arising from decaying wood."
@@ -175,7 +175,7 @@ For hard rounded black stromata rather than branched antlers, use the [cramp bal
 
 ## References
 
-1. [GBIF — *Xylaria hypoxylon*](https://www.gbif.org/species/2576247). Taxonomic backbone and occurrence context.
+1. [GBIF — *Xylaria hypoxylon*](https://www.gbif.org/species/5255147). Taxonomic backbone and occurrence context.
 2. [NCBI Taxonomy Browser — *Xylaria hypoxylon*](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Xylaria+hypoxylon). Lineage and name checkpoint.
 3. [USDA Forest Service — Wood Decay Fungi](https://www.fs.usda.gov/research/treesearch/6223). Dead-wood ecology context.
 4. [NAMA — Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Conservative exposure-response guidance.

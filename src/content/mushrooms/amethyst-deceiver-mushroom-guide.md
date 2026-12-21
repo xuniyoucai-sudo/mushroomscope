@@ -17,7 +17,7 @@ imageNote: "AI-generated editorial context, not a field photograph, voucher, or 
 relatedEntries: ["identification/mushroom-gill-types", "identification/mushroom-spore-colors", "identification/mushroom-habitat-identification", "identification/mushroom-photo-checklist"]
 sources:
   - title: "GBIF — Laccaria amethystina"
-    url: "https://www.gbif.org/species/2530909"
+    url: "https://www.gbif.org/species/2530983"
   - title: "NCBI Taxonomy Browser — Laccaria amethystina"
     url: "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Laccaria+amethystina"
   - title: "NAMA — Mushroom Poisoning Syndromes"
@@ -37,7 +37,7 @@ faq:
     answer: "No. Remote images cannot exclude regional lookalikes, contamination, maturity, or individual reaction; obtain qualified local in-person confirmation before any food decision."
 scientificName: "Laccaria amethystina"
 commonNames: ["Amethyst deceiver", "Amethyst laccaria"]
-externalIds: { gbif: "2530909" }
+externalIds: { gbif: "2530983" }
 taxonomy: { kingdom: Fungi, phylum: Basidiomycota, class: Agaricomycetes, order: Agaricales, family: Hydnangiaceae, genus: Laccaria }
 identification:
   summary: "A small woodland mushroom with violet coloration when fresh, thick widely spaced gills, a slender fibrous stem, and a white spore deposit."
@@ -166,7 +166,7 @@ For the brown, strongly hygrophanous side of this genus, use the [common deceive
 
 ## References
 
-1. Global Biodiversity Information Facility. [*Laccaria amethystina* species record](https://www.gbif.org/species/2530909). Taxonomic backbone and occurrence context.
+1. Global Biodiversity Information Facility. [*Laccaria amethystina* species record](https://www.gbif.org/species/2530983). Taxonomic backbone and occurrence context.
 2. National Center for Biotechnology Information. [NCBI Taxonomy Browser — *Laccaria amethystina*](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Laccaria+amethystina). Independent nomenclature checkpoint.
 3. North American Mycological Association. [Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Poison-response context.
 4. First Nature. [*Laccaria amethystina*, Amethyst Deceiver](https://www.first-nature.com/fungi/laccaria-amethystina.php). Regional morphology, habitat, season, and spore description.

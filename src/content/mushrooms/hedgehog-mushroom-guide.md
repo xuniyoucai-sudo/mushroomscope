@@ -17,7 +17,7 @@ featured: false
 relatedEntries: ["identification/how-to-identify-mushrooms", "identification/mushroom-identification-safety-checklist", "mushrooms/chanterelle-mushroom-guide"]
 sources:
   - title: "GBIF — Hydnum repandum"
-    url: "https://www.gbif.org/species/6327318"
+    url: "https://www.gbif.org/species/2554716"
   - title: "NCBI Taxonomy Browser — Hydnum repandum"
     url: "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Hydnum+repandum"
   - title: "NAMA — Mushroom Poisoning Syndromes"
@@ -37,7 +37,7 @@ faq:
     answer: "They fruit from soil in woodland and form mycorrhizal partnerships with trees. Host community, region, rainfall, elevation, and season all affect occurrence."
 scientificName: "Hydnum repandum"
 commonNames: ["Hedgehog mushroom", "Wood hedgehog", "Hedgehog fungus"]
-externalIds: { gbif: "6327318" }
+externalIds: { gbif: "2554716" }
 taxonomy: { kingdom: Fungi, phylum: Basidiomycota, class: Agaricomycetes, order: Cantharellales, family: Hydnaceae, genus: Hydnum }
 identification:
   summary: "A pale cream-to-buff woodland mushroom with an irregular fleshy cap and a fertile underside of soft pendant teeth that run slightly onto a stout pale stem."
@@ -237,7 +237,7 @@ The [bleeding tooth fungus guide](/mushrooms/bleeding-tooth-fungus-guide/) provi
 
 GBIF and NCBI support the accepted-name and lineage framework. NAMA supports conservative poisoning response, while FDA supports handling of verified food products. Claims about close species are deliberately bounded where regional keys, microscopy, or DNA are required.
 
-1. [GBIF — *Hydnum repandum*](https://www.gbif.org/species/6327318). Used for the accepted-name concept and occurrence-record framework; individual records still require their own quality review.
+1. [GBIF — *Hydnum repandum*](https://www.gbif.org/species/2554716). Used for the accepted-name concept and occurrence-record framework; individual records still require their own quality review.
 2. [NCBI Taxonomy Browser — *Hydnum repandum*](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Hydnum+repandum). Used to cross-check the taxonomic lineage, not as a field-identification key.
 3. [North American Mycological Association — Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Used for the conservative poisoning-response boundary.
 4. [U.S. Food and Drug Administration — Selecting and Serving Produce Safely](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely). Used only for handling verified food products, not wild-specimen identification.

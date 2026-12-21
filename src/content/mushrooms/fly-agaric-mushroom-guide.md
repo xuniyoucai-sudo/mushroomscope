@@ -27,7 +27,7 @@ sources:
   - title: "Poison Control — Amanita muscaria poisoning"
     url: "https://www.poison.org/articles/amanita-muscaria-mushrooms-226"
   - title: "GBIF — Amanita muscaria"
-    url: "https://www.gbif.org/species/5240320"
+    url: "https://www.gbif.org/species/8168319"
 faq:
   - question: "How is fly agaric recognized?"
     answer: "A mature collection commonly combines a red to orange cap with removable pale universal-veil warts, free white gills, a white ring, a bulbous base with concentric veil zones, white spores, and a tree-associated woodland habitat. No single feature proves the name."
@@ -199,6 +199,6 @@ For veil evidence, map each cap patch and basal fragment to a numbered specimen 
 2. NCBI. [Taxonomy Browser: *Amanita muscaria*](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Amanita+muscaria). Nomenclatural checkpoint.
 3. North American Mycological Association. [Mushroom poisoning syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Syndrome overview and response context.
 4. Poison Control. [Amanita muscaria mushroom poisoning](https://www.poison.org/articles/amanita-muscaria-mushrooms-226). Exposure guidance.
-5. GBIF. [*Amanita muscaria* species record](https://www.gbif.org/species/5240320). Distribution context with record-quality limits.
+5. GBIF. [*Amanita muscaria* species record](https://www.gbif.org/species/8168319). Distribution context with record-quality limits.
 
 *Editorial review: October 15, 2026. This page has no named expert or clinical reviewer and should be checked against current regional taxonomy and poison-control guidance.*

@@ -19,7 +19,7 @@ imageNote: "AI-generated editorial illustration; not a voucher photograph or suf
 relatedEntries: ["identification/bolete-identification-guide", "mushrooms/porcini-mushroom-guide", "mushrooms/pine-bolete-mushroom-guide"]
 sources:
   - title: "GBIF — Imleria badia"
-    url: "https://www.gbif.org/species/2524505"
+    url: "https://www.gbif.org/species/7832732"
   - title: "NCBI Taxonomy Browser — Imleria badia"
     url: "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Imleria+badia"
   - title: "North American Mycological Association — Mushroom Poisoning Syndromes"
@@ -39,7 +39,7 @@ faq:
     answer: "It fruits from soil in temperate woodland, often with conifers and sometimes broadleaf trees. Host, region, weather, and the current local species concept should be recorded rather than inferred from one nearby tree."
 scientificName: "Imleria badia"
 commonNames: ["Bay bolete", "Bay-brown bolete"]
-externalIds: { gbif: "2524505" }
+externalIds: { gbif: "7832732" }
 taxonomy: { kingdom: Fungi, phylum: Basidiomycota, class: Agaricomycetes, order: Boletales, family: Boletaceae, genus: Imleria }
 identification:
   summary: "A soil-fruiting woodland bolete with a smooth chestnut to bay-brown cap, yellow pores becoming olive with age, brownish longitudinally fibrous stem, and variable blue bruising of the pore surface."
@@ -177,7 +177,7 @@ For a host-specific yellow comparison, the [larch bolete guide](/mushrooms/larch
 
 ## References
 
-1. Global Biodiversity Information Facility. [*Imleria badia* species record](https://www.gbif.org/species/2524505). Taxonomic backbone and occurrence context.
+1. Global Biodiversity Information Facility. [*Imleria badia* species record](https://www.gbif.org/species/7832732). Taxonomic backbone and occurrence context.
 2. National Center for Biotechnology Information. [NCBI Taxonomy Browser — *Imleria badia*](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Imleria+badia). Independent lineage and nomenclature checkpoint.
 3. North American Mycological Association. [Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Conservative poisoning-response context.
 4. U.S. Food and Drug Administration. [Selecting and Serving Produce Safely](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely). General handling guidance for verified food products.

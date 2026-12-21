@@ -19,7 +19,7 @@ imageNote: "AI-generated editorial illustration; not a voucher photograph or suf
 relatedEntries: ["mushrooms/porcelain-fungus-guide", "mushrooms/beefsteak-fungus-guide", "mushrooms/rooting-shank-mushroom-guide", "identification/mushroom-habitat-identification"]
 sources:
   - title: "GBIF — Rhodotus palmatus"
-    url: "https://www.gbif.org/species/2534994"
+    url: "https://www.gbif.org/species/2537058"
   - title: "NCBI Taxonomy Browser — Rhodotus palmatus"
     url: "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Rhodotus+palmatus"
   - title: "USDA Forest Service — Field Guide to Common Macrofungi"
@@ -168,7 +168,7 @@ This guide makes no food recommendation. An online comparison cannot verify a co
 
 ## References
 
-1. [GBIF — Rhodotus palmatus](https://www.gbif.org/species/2534994)
+1. [GBIF — Rhodotus palmatus](https://www.gbif.org/species/2537058)
 2. [NCBI Taxonomy Browser — Rhodotus palmatus](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Rhodotus+palmatus)
 3. [USDA Forest Service — Field Guide to Common Macrofungi](https://www.fs.usda.gov/nrs/pubs/gtr/gtr_nrs79.pdf)
 4. [North American Mycological Association — Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/)

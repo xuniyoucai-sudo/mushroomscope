@@ -16,8 +16,8 @@ draft: false
 featured: false
 relatedEntries: ["identification/how-to-identify-mushrooms", "identification/mushroom-identification-safety-checklist", "mushrooms/field-mushroom-guide"]
 sources:
-  - title: "GBIF — Collybia nuda"
-    url: "https://www.gbif.org/species/5240470"
+  - title: "GBIF — Lepista nuda (blewit synonym)"
+    url: "https://www.gbif.org/species/5242048"
   - title: "NCBI Taxonomy Browser — Collybia nuda"
     url: "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Collybia+nuda"
   - title: "NAMA — Mushroom Poisoning Syndromes"
@@ -219,7 +219,7 @@ No. It may suggest names but cannot reliably assess spores, disappearing veils, 
 
 ## References
 
-1. [GBIF — *Collybia nuda*](https://www.gbif.org/species/5240470). Accepted-name and occurrence context; individual records still require verification.
+1. [GBIF — *Lepista nuda* (blewit synonym)](https://www.gbif.org/species/5242048). GBIF backbone uses the synonymous name Lepista nuda; the site follows the newer Collybia nuda combination. The record is for nomenclature and occurrence context, not individual specimen confirmation.
 2. [NCBI Taxonomy Browser — *Collybia nuda*](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Collybia+nuda). Independent nomenclature checkpoint.
 3. [NAMA — Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Conservative poisoning-response context, not an edibility endorsement.
 4. [FDA — Selecting and Serving Produce Safely](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely). General handling principles for verified food products.

@@ -19,7 +19,7 @@ imageNote: "AI-generated editorial illustration; not a voucher photograph or suf
 relatedEntries: ["mushrooms/scarlet-elf-cup-guide", "mushrooms/orange-peel-fungus-guide", "mushrooms/dead-mans-fingers-fungus-guide", "identification/mushroom-habitat-identification"]
 sources:
   - title: "GBIF — Chlorociboria aeruginascens"
-    url: "https://www.gbif.org/species/2584103"
+    url: "https://www.gbif.org/species/8411734"
   - title: "NCBI Taxonomy Browser — Chlorociboria aeruginascens"
     url: "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Chlorociboria+aeruginascens"
   - title: "USDA Forest Service — Field Guide to Common Macrofungi"
@@ -180,7 +180,7 @@ This guide makes no food recommendation. The fruit bodies are minute, species-le
 
 ## References
 
-1. [GBIF — Chlorociboria aeruginascens](https://www.gbif.org/species/2584103)
+1. [GBIF — Chlorociboria aeruginascens](https://www.gbif.org/species/8411734)
 2. [NCBI Taxonomy Browser — Chlorociboria aeruginascens](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Chlorociboria+aeruginascens)
 3. [USDA Forest Service — Field Guide to Common Macrofungi](https://www.fs.usda.gov/nrs/pubs/gtr/gtr_nrs79.pdf)
 4. [North American Mycological Association — Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/)

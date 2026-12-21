@@ -18,7 +18,7 @@ imageNote: "AI-generated habitat context, not a field photograph or identificati
 relatedEntries: ["mushrooms/wood-ear-mushroom-guide", "mushrooms/cloud-ear-mushroom-guide", "identification/mushroom-habitat-identification", "identification/how-to-identify-mushrooms"]
 sources:
   - title: "GBIF — Auricularia auricula-judae"
-    url: "https://www.gbif.org/species/2553352"
+    url: "https://www.gbif.org/species/5249271"
   - title: "NCBI Taxonomy Browser — Auricularia auricula-judae"
     url: "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Auricularia+auricula-judae"
   - title: "First Nature — Auricularia auricula-judae"
@@ -38,7 +38,7 @@ faq:
     answer: "This page does not verify a wild collection for food. Use traceable commercial products, or obtain local expert confirmation and assess contamination, condition, and individual tolerance."
 scientificName: "Auricularia auricula-judae"
 commonNames: ["jelly ear", "wood ear", "elder ear"]
-externalIds: { gbif: "2553352" }
+externalIds: { gbif: "5249271" }
 taxonomy: { kingdom: Fungi, phylum: Basidiomycota, class: Agaricomycetes, order: Auriculariales, family: Auriculariaceae, genus: Auricularia }
 identification:
   summary: "A brown, ear-shaped gelatinous wood fungus whose thin lobes swell when wet and contract when dry, often recorded on dead elder in Europe."

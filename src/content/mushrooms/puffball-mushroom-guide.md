@@ -16,7 +16,7 @@ imageNote: "Visual context only; this AI-generated illustration is not identific
 relatedEntries: ["identification/how-to-identify-mushrooms", "identification/mushroom-identification-safety-checklist", "identification/mushroom-cap-shapes", "identification/poisonous-mushroom-warning-signs"]
 sources:
   - title: "GBIF — Calvatia gigantea"
-    url: "https://www.gbif.org/species/5243177"
+    url: "https://www.gbif.org/species/2536058"
   - title: "Missouri Department of Conservation — Mushroom Guide"
     url: "https://mdc.mo.gov/sites/default/files/mo_nature/downloads/page/MushroomGuide.pdf"
   - title: "Penn State Extension — Giant Puffball"
@@ -36,7 +36,7 @@ faq:
     answer: "No. Rounded fungi include other puffballs and earthballs. Surface, attachment, complete internal structure, maturity, habitat, and regional expertise must agree."
 scientificName: "Calvatia gigantea"
 commonNames: ["giant puffball"]
-externalIds: { gbif: "5243177" }
+externalIds: { gbif: "2536058" }
 taxonomy:
   kingdom: Fungi
   phylum: Basidiomycota
@@ -190,7 +190,7 @@ The attachment record helps separate a uniformly gasteroid body from buried deve
 
 Compare the [common earthball guide](/mushrooms/common-earthball-fungus-guide/) before applying any puffball name to a thick-skinned, coarsely scaled round fungus with a darkening interior.
 
-1. Global Biodiversity Information Facility. [*Calvatia gigantea* species record](https://www.gbif.org/species/5243177). Taxonomic placement and nomenclature.
+1. Global Biodiversity Information Facility. [*Calvatia gigantea* species record](https://www.gbif.org/species/2536058). Taxonomic placement and nomenclature.
 2. Missouri Department of Conservation. [A Guide to Missouri’s Edible and Poisonous Mushrooms](https://mdc.mo.gov/sites/default/files/mo_nature/downloads/page/MushroomGuide.pdf). Regional identification and lookalike context.
 3. Penn State Extension. [Giant Puffball](https://extension.psu.edu/programs/master-gardener/counties/pike/publications/sights-of-the-season/fall/giant-puffball). Morphology, habitat, and life-cycle context.
 4. North American Mycological Association. [Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Poison-response context.

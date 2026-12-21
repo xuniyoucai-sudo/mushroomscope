@@ -19,7 +19,7 @@ imageNote: "AI-generated editorial illustration; not a voucher photograph or suf
 relatedEntries: ["identification/mushroom-gill-types", "identification/mushroom-veils-rings-guide", "identification/how-to-make-spore-print", "mushrooms/inky-cap-mushroom-guide"]
 sources:
   - title: "GBIF — Lacrymaria lacrymabunda"
-    url: "https://www.gbif.org/species/2534550"
+    url: "https://www.gbif.org/species/5242798"
   - title: "NCBI Taxonomy Browser — Lacrymaria lacrymabunda"
     url: "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Lacrymaria+lacrymabunda"
   - title: "North American Mycological Association — Mushroom Poisoning Syndromes"
@@ -39,7 +39,7 @@ faq:
     answer: "This page does not recommend it as food or clear any wild specimen. Identity, regional lookalikes, condition, contamination, and individual response require conservative local expertise."
 scientificName: "Lacrymaria lacrymabunda"
 commonNames: ["Weeping widow", "Weeping widow mushroom"]
-externalIds: { gbif: "2534550" }
+externalIds: { gbif: "5242798" }
 taxonomy: { kingdom: Fungi, phylum: Basidiomycota, class: Agaricomycetes, order: Agaricales, family: Psathyrellaceae, genus: Lacrymaria }
 identification:
   summary: "A fragile dark-spored mushroom with a tawny radially fibrous cap, ragged veil remnants, a weak ring zone, gills that become mottled dark, and bead-like droplets along young gill edges."
@@ -179,7 +179,7 @@ Spontaneous fruiting from rich soil or buried debris is not controlled cultivati
 
 ## References
 
-1. Global Biodiversity Information Facility. [*Lacrymaria lacrymabunda* species record](https://www.gbif.org/species/2534550). Taxonomic backbone and occurrence context.
+1. Global Biodiversity Information Facility. [*Lacrymaria lacrymabunda* species record](https://www.gbif.org/species/5242798). Taxonomic backbone and occurrence context.
 2. National Center for Biotechnology Information. [NCBI Taxonomy Browser — *Lacrymaria lacrymabunda*](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Lacrymaria+lacrymabunda). Independent nomenclature checkpoint.
 3. North American Mycological Association. [Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Conservative poisoning-response context.
 4. Natural History Museum. [*Lacrymaria lacrymabunda* Species Dictionary](https://www.nhm.ac.uk/our-science/data/uk-species/taxon?tvk=NHMSYS0001485967). Accepted-name and historical-synonym context.

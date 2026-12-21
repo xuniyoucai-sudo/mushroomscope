@@ -17,8 +17,8 @@ imageLicense: "Original editorial asset; all rights reserved"
 imageNote: "AI-generated habitat context, not a field photograph or identification evidence."
 relatedEntries: ["mushrooms/oak-mazegill-guide", "mushrooms/birch-polypore-mushroom-guide", "mushrooms/turkey-tail-mushroom-guide", "identification/mushroom-pore-surface-guide"]
 sources:
-  - title: "GBIF — Lenzites betulina"
-    url: "https://www.gbif.org/species/5249991"
+  - title: "GBIF — Lenzites betulinus (birch mazegill)"
+    url: "https://www.gbif.org/species/5465199"
   - title: "NCBI Taxonomy Browser — Lenzites betulina"
     url: "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Lenzites+betulina"
   - title: "First Nature — Lenzites betulina"
@@ -38,7 +38,7 @@ faq:
     answer: "This guide does not recommend it as food. The fruit bodies are tough, and an online image cannot establish identity, cleanliness, or individual safety."
 scientificName: "Lenzites betulina"
 commonNames: ["birch mazegill", "multicolor gill polypore", "gilled polypore"]
-externalIds: { gbif: "5249991" }
+externalIds: { gbif: "5465199" }
 taxonomy: { kingdom: Fungi, phylum: Basidiomycota, class: Agaricomycetes, order: Polyporales, family: Polyporaceae, genus: Lenzites }
 identification:
   summary: "A tough semicircular wood bracket with a hairy concentrically zoned cap and a pale underside of branching, cross-connected maze-like plates."
@@ -166,7 +166,7 @@ An absence of birch mazegill from the driest face does not prove moisture caused
 
 ## Interpret database records carefully
 
-GBIF supports occurrence discovery, while NCBI provides a lineage checkpoint. Neither validates an image automatically. Older records may use broader concepts, uncertain hosts, duplicate observations, or names affected by later phylogenetic work.
+GBIF lists Lenzites betulinus and treats Trametes betulina as its synonym; the article uses the familiar Lenzites betulina spelling. GBIF supports occurrence discovery, while NCBI provides a lineage checkpoint. Neither validates an image automatically. Older records may use broader concepts, uncertain hosts, duplicate observations, or names affected by later phylogenetic work.
 
 Check regional literature and preserve the name used by each cited record. If genus placement differs among sources, report the difference rather than silently merging the evidence.
 

@@ -17,7 +17,7 @@ featured: false
 relatedEntries: ["identification/bolete-identification-guide", "identification/mushroom-habitat-identification", "mushrooms/pine-bolete-mushroom-guide", "identification/mushroom-identification-safety-checklist"]
 sources:
   - title: "GBIF — Leccinum versipelle"
-    url: "https://www.gbif.org/species/2524420"
+    url: "https://www.gbif.org/species/2524490"
   - title: "NCBI Taxonomy Browser — Leccinum versipelle"
     url: "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Leccinum+versipelle"
   - title: "Index Fungorum — fungal name database"
@@ -167,7 +167,7 @@ Insect entry also changes the evidence. Larvae can hollow the stem, introduce br
 
 ## References
 
-1. GBIF. [*Leccinum versipelle* species record](https://www.gbif.org/species/2524420). Name and occurrence context; individual mapped records require verification.
+1. GBIF. [*Leccinum versipelle* species record](https://www.gbif.org/species/2524490). Name and occurrence context; individual mapped records require verification.
 2. NCBI. [Taxonomy Browser: *Leccinum versipelle*](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Leccinum+versipelle). Taxonomic and linked sequence context.
 3. Index Fungorum. [Fungal name database](https://www.indexfungorum.org/). Nomenclatural checkpoint for current literature searches.
 4. North American Mycological Association. [Mushroom poisoning syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Conservative exposure-response context.

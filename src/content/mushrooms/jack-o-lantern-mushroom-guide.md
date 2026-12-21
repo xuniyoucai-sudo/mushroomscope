@@ -26,7 +26,7 @@ sources:
   - title: "MushroomExpert — Omphalotus illudens"
     url: "https://www.mushroomexpert.com/omphalotus_illudens.html"
   - title: "GBIF — Omphalotus illudens"
-    url: "https://www.gbif.org/species/2531437"
+    url: "https://www.gbif.org/species/2538084"
   - title: "UC IPM — Mushrooms and Other Nuisance Fungi in Lawns"
     url: "https://ipm.ucanr.edu/PMG/PESTNOTES/pn74100.html"
 faq:
@@ -42,7 +42,7 @@ faq:
     answer: "Contact a poison center or emergency service promptly, especially if symptoms begin. Keep leftovers, photographs, and timing details; do not wait for an online identification."
 scientificName: "Omphalotus illudens"
 commonNames: ["Jack-o'-lantern mushroom", "Eastern jack-o'-lantern"]
-externalIds: { gbif: "2531437" }
+externalIds: { gbif: "2538084" }
 taxonomy:
   kingdom: Fungi
   phylum: Basidiomycota
@@ -159,7 +159,7 @@ The strongest conclusion may be genus-level. A local mycological society, herbar
 1. North American Mycological Association. [Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Syndrome and response context.
 2. Poison Control. [Wild mushroom warning](https://www.poison.org/articles/wild-mushroom-warning). Immediate poisoning guidance.
 3. Kuo M. [*Omphalotus illudens*](https://www.mushroomexpert.com/omphalotus_illudens.html). North American morphology, ecology, and comparisons.
-4. Global Biodiversity Information Facility. [*Omphalotus illudens* species record](https://www.gbif.org/species/2531437). Taxonomic and occurrence context.
+4. Global Biodiversity Information Facility. [*Omphalotus illudens* species record](https://www.gbif.org/species/2538084). Taxonomic and occurrence context.
 5. University of California Integrated Pest Management. [Mushrooms and Other Nuisance Fungi in Lawns](https://ipm.ucanr.edu/PMG/PESTNOTES/pn74100.html). Buried wood and lawn-fruiting context.
 
 *Editorial review dated October 18, 2026. No named mycologist or clinician reviewed this page; taxonomy, regional lookalikes, and poison-response contacts should be rechecked at each substantive revision.*

@@ -15,7 +15,7 @@ featured: false
 relatedEntries: ["growing/mushroom-growing-beginners", "identification/how-to-identify-mushrooms", "mushrooms/field-mushroom-guide"]
 sources:
   - title: "GBIF — Stropharia rugosoannulata"
-    url: "https://www.gbif.org/species/2533275"
+    url: "https://www.gbif.org/species/2533347"
   - title: "NCBI Taxonomy Browser — Stropharia rugosoannulata"
     url: "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Stropharia+rugosoannulata"
   - title: "NAMA — Mushroom Poisoning Syndromes"
@@ -192,7 +192,7 @@ After a mulch bed fruits, map the cluster positions and measure remaining chip d
 For the production system rather than the species diagnosis, the [outdoor mushroom-bed guide](/growing/outdoor-mushroom-bed/) maps moisture zones, chip provenance and seasonal yield while keeping every harvest subject to separate identification.
 
 
-1. [GBIF — *Stropharia rugosoannulata*](https://www.gbif.org/species/2533275). Accepted-name and occurrence context; individual records require verification.
+1. [GBIF — *Stropharia rugosoannulata*](https://www.gbif.org/species/2533347). Accepted-name and occurrence context; individual records require verification.
 2. [NCBI Taxonomy Browser — *Stropharia rugosoannulata*](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Stropharia+rugosoannulata). Independent lineage checkpoint.
 3. [NAMA — Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Conservative poisoning-response context.
 4. [FDA — Selecting and Serving Produce Safely](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely). General handling principles for verified produce.

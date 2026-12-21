@@ -17,7 +17,7 @@ featured: false
 relatedEntries: ["mushrooms/inky-cap-mushroom-guide", "identification/mushroom-veils-rings-guide", "identification/how-to-make-spore-print", "identification/poisonous-mushroom-warning-signs"]
 sources:
   - title: "GBIF — Coprinopsis variegata"
-    url: "https://www.gbif.org/species/2534224"
+    url: "https://www.gbif.org/species/5448870"
   - title: "NCBI Taxonomy Browser — Coprinopsis variegata"
     url: "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Coprinopsis+variegata"
   - title: "MycoBank — fungal name database"
@@ -169,7 +169,7 @@ For smaller honey-brown clusters with removable mica-like veil grains rather tha
 
 For an ochre wood-grower whose yellow gills mature toward rusty orange instead of deliquescing black, follow the [common rustgill field guide](/mushrooms/common-rustgill-mushroom-guide/) and keep the deposit linked to the specimen.
 
-1. GBIF. [*Coprinopsis variegata* species record](https://www.gbif.org/species/2534224). Accepted-name and occurrence context, subject to record-level verification.
+1. GBIF. [*Coprinopsis variegata* species record](https://www.gbif.org/species/5448870). Accepted-name and occurrence context, subject to record-level verification.
 2. NCBI. [Taxonomy Browser: *Coprinopsis variegata*](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Coprinopsis+variegata). Taxonomic placement and linked sequence context.
 3. MycoBank. [Fungal nomenclatural database](https://www.mycobank.org/). Name-history checkpoint for current literature searches.
 4. North American Mycological Association. [Mushroom poisoning syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Exposure-response and syndrome context.

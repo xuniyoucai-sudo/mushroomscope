@@ -19,7 +19,7 @@ imageNote: "AI-generated editorial illustration; not a voucher photograph or suf
 relatedEntries: ["mushrooms/puffball-mushroom-guide", "mushrooms/giant-puffball-mushroom-guide", "mushrooms/common-earthball-fungus-guide", "identification/mushroom-habitat-identification"]
 sources:
   - title: "GBIF — Lycoperdon perlatum"
-    url: "https://www.gbif.org/species/5242880"
+    url: "https://www.gbif.org/species/5243258"
   - title: "NCBI Taxonomy Browser — Lycoperdon perlatum"
     url: "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Lycoperdon+perlatum"
   - title: "North American Mycological Association — Mushroom Poisoning Syndromes"
@@ -39,7 +39,7 @@ faq:
     answer: "It is recorded on woodland soil, humus, litter, and decaying woody debris in many temperate regions. Substrate, forest type, locality, and developmental stage should be recorded together."
 scientificName: "Lycoperdon perlatum"
 commonNames: ["Common puffball", "Gem-studded puffball", "Devil's snuffbox"]
-externalIds: { gbif: "5242880" }
+externalIds: { gbif: "5243258" }
 taxonomy: { kingdom: Fungi, phylum: Basidiomycota, class: Agaricomycetes, order: Agaricales, family: Lycoperdaceae, genus: Lycoperdon }
 identification:
   summary: "A small pear-shaped puffball with a narrowed sterile base, pale surface bearing detachable conical spines, and a mature apical pore above an olive-brown powdery spore mass."
@@ -169,7 +169,7 @@ For pear-shaped puffballs arising in crowded groups directly from rotten logs, s
 
 ## References
 
-1. Global Biodiversity Information Facility. [*Lycoperdon perlatum* species record](https://www.gbif.org/species/5242880). Taxonomic backbone and occurrence context.
+1. Global Biodiversity Information Facility. [*Lycoperdon perlatum* species record](https://www.gbif.org/species/5243258). Taxonomic backbone and occurrence context.
 2. National Center for Biotechnology Information. [NCBI Taxonomy Browser — *Lycoperdon perlatum*](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Lycoperdon+perlatum). Independent nomenclature checkpoint.
 3. North American Mycological Association. [Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Conservative poisoning-response context.
 4. U.S. Food and Drug Administration. [Selecting and Serving Produce Safely](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely). General handling guidance for verified foods.

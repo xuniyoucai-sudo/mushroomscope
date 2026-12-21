@@ -18,7 +18,7 @@ imageNote: "AI-generated habitat illustration; not a field photograph, voucher s
 relatedEntries: ["mushrooms/porcini-mushroom-guide", "mushrooms/pine-bolete-mushroom-guide", "identification/mushroom-pore-surface-guide"]
 sources:
   - title: "GBIF — Tylopilus felleus"
-    url: "https://www.gbif.org/species/2524417"
+    url: "https://www.gbif.org/species/2524910"
   - title: "NCBI Taxonomy Browser — Tylopilus felleus"
     url: "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Tylopilus+felleus"
   - title: "USDA Forest Service — Ecology of Ectomycorrhizal Fungi"
@@ -38,7 +38,7 @@ faq:
     answer: "It is generally rejected as food because intense bitterness can ruin a dish and gastrointestinal reactions are reported. This page does not clear any specimen for eating."
 scientificName: "Tylopilus felleus"
 commonNames: ["bitter bolete", "bitter tylopilus"]
-externalIds: { gbif: "2524417" }
+externalIds: { gbif: "2524910" }
 taxonomy: { kingdom: Fungi, phylum: Basidiomycota, class: Agaricomycetes, order: Boletales, family: Boletaceae, genus: Tylopilus }
 identification:
   summary: "A brown-capped bolete with whitish pores that mature pink, a stout pale stem bearing a coarse dark raised net, and non-bluing pale flesh."
@@ -192,7 +192,7 @@ Pair those observations with one vertical section through cap and stem. Record t
 
 ## References
 
-1. [GBIF — *Tylopilus felleus*](https://www.gbif.org/species/2524417). Taxonomic backbone and occurrence context.
+1. [GBIF — *Tylopilus felleus*](https://www.gbif.org/species/2524910). Taxonomic backbone and occurrence context.
 2. [NCBI Taxonomy Browser — *Tylopilus felleus*](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Tylopilus+felleus). Lineage and accepted-name checkpoint.
 3. [USDA Forest Service — Ecology of Ectomycorrhizal Fungi](https://www.fs.usda.gov/research/treesearch/26701). Tree-root association context.
 4. [NAMA — Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Conservative exposure-response guidance.

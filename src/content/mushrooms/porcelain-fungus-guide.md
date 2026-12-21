@@ -19,7 +19,7 @@ imageNote: "Illustrative context only; this is not a field specimen or identific
 relatedEntries: ["identification/mushroom-gill-types", "identification/mushroom-veils-rings-guide", "identification/mushroom-habitat-identification", "mushrooms/velvet-shank-mushroom-guide"]
 sources:
   - title: "GBIF — Mucidula mucida"
-    url: "https://www.gbif.org/species/2539204"
+    url: "https://www.gbif.org/species/2537081"
   - title: "Woodland Trust — Porcelain Fungus"
     url: "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/fungi-and-lichens/porcelain-fungus/"
   - title: "NCBI Taxonomy Browser"
@@ -39,7 +39,7 @@ faq:
     answer: "Some sources record a food-use history, but this page cannot verify a wild specimen or its condition. Obtain local expert confirmation and never infer edibility from a photograph."
 scientificName: "Mucidula mucida"
 commonNames: ["porcelain fungus", "porcelain mushroom", "poached egg fungus"]
-externalIds: { gbif: "2539204" }
+externalIds: { gbif: "2537081" }
 taxonomy:
   kingdom: Fungi
   phylum: Basidiomycota
@@ -202,7 +202,7 @@ Porcelain fungi on the underside of a branch often curve so caps become more hor
 
 Do not rotate a loose branch merely to create a familiar photograph. Record its position first, then document any controlled repositioning. This gravity-aware record can explain curved stems while preserving the difference between growth response and a taxonomic character.
 
-1. Global Biodiversity Information Facility. [*Mucidula mucida* species record](https://www.gbif.org/species/2539204). Taxonomic and occurrence context.
+1. Global Biodiversity Information Facility. [*Mucidula mucida* species record](https://www.gbif.org/species/2537081). Taxonomic and occurrence context.
 2. Woodland Trust. [Porcelain fungus (*Oudemansiella mucida*)](https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/fungi-and-lichens/porcelain-fungus/). Beech habitat, morphology, season, and ecological context.
 3. National Center for Biotechnology Information. [NCBI Taxonomy Browser](https://www.ncbi.nlm.nih.gov/taxonomy). Independent nomenclature checkpoint.
 4. North American Mycological Association. [Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Poison-response context.

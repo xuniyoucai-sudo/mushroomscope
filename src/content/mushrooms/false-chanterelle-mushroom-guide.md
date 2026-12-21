@@ -20,7 +20,7 @@ imageLicense: "Original work; all rights reserved"
 relatedEntries: ["mushrooms/chanterelle-mushroom-guide", "identification/chanterelle-vs-jack-o-lantern", "identification/mushroom-gill-types"]
 sources:
   - title: "GBIF — Hygrophoropsis aurantiaca"
-    url: "https://www.gbif.org/species/2527554"
+    url: "https://www.gbif.org/species/2525710"
   - title: "First Nature — Hygrophoropsis aurantiaca"
     url: "https://www.first-nature.com/fungi/hygrophoropsis-aurantiaca.php"
   - title: "MushroomExpert — Hygrophoropsis aurantiaca"
@@ -42,7 +42,7 @@ faq:
     answer: "No. A defensible record needs the underside, complete stem, actual substrate, several developmental stages, region, and sometimes microscopy or expert review."
 scientificName: "Hygrophoropsis aurantiaca"
 commonNames: ["False chanterelle"]
-externalIds: { gbif: "2527554" }
+externalIds: { gbif: "2525710" }
 taxonomy:
   kingdom: Fungi
   phylum: Basidiomycota
@@ -152,7 +152,7 @@ Orange gilled mushrooms in broadleaved litter are not automatically false chante
 
 ## References
 
-1. Global Biodiversity Information Facility. [*Hygrophoropsis aurantiaca* species record](https://www.gbif.org/species/2527554). Taxonomic and occurrence context.
+1. Global Biodiversity Information Facility. [*Hygrophoropsis aurantiaca* species record](https://www.gbif.org/species/2525710). Taxonomic and occurrence context.
 2. First Nature. [*Hygrophoropsis aurantiaca*](https://www.first-nature.com/fungi/hygrophoropsis-aurantiaca.php). Macroscopic field characters and habitat summary.
 3. Kuo M. [*Hygrophoropsis aurantiaca*](https://www.mushroomexpert.com/hygrophoropsis_aurantiaca.html). Character-based North American description and comparisons.
 4. North American Mycological Association. [Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Syndrome and response context.

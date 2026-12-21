@@ -22,7 +22,7 @@ imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Amanita_phalloides_9505
 imageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
 sources:
   - title: "GBIF — Amanita phalloides"
-    url: "https://www.gbif.org/species/5240344"
+    url: "https://www.gbif.org/species/5240325"
   - title: "CDC MMWR — Amanita phalloides poisonings"
     url: "https://www.cdc.gov/mmwr/volumes/66/wr/mm6621a1.htm"
   - title: "StatPearls — Amatoxin Mushroom Toxicity"
@@ -44,7 +44,7 @@ faq:
     answer: "No. Buttons hide critical structures, bases are often buried, cap color varies, and multiple Amanita species overlap. In-person regional expertise is needed for consequential decisions."
 scientificName: "Amanita phalloides"
 commonNames: ["Death cap"]
-externalIds: { gbif: "5240344" }
+externalIds: { gbif: "5240325" }
 taxonomy:
   kingdom: Fungi
   phylum: Basidiomycota
@@ -186,7 +186,7 @@ Contact local emergency services or a poison center immediately; amatoxin illnes
 
 ## References
 
-1. Global Biodiversity Information Facility. [*Amanita phalloides* species record](https://www.gbif.org/species/5240344). Taxonomic and occurrence context.
+1. Global Biodiversity Information Facility. [*Amanita phalloides* species record](https://www.gbif.org/species/5240325). Taxonomic and occurrence context.
 2. Centers for Disease Control and Prevention. [Amanita phalloides mushroom poisonings](https://www.cdc.gov/mmwr/volumes/66/wr/mm6621a1.htm). Documented outbreak timing, clinical course, and public-health lessons.
 3. StatPearls. [Amatoxin Mushroom Toxicity](https://www.ncbi.nlm.nih.gov/books/NBK431052/). Clinical toxicology overview and delayed presentation.
 4. California Poison Control System. [About wild mushrooms](https://calpoison.org/about-wild-mushrooms). Prevention and immediate response guidance.

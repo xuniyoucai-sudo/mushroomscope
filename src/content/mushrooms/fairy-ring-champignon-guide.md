@@ -19,7 +19,7 @@ imageNote: "AI-generated editorial illustration; not a voucher photograph or suf
 relatedEntries: ["identification/mushroom-cap-shapes", "identification/mushroom-gill-types", "mushrooms/field-mushroom-guide"]
 sources:
   - title: "GBIF — Marasmius oreades"
-    url: "https://www.gbif.org/species/2537452"
+    url: "https://www.gbif.org/species/2537250"
   - title: "NCBI Taxonomy Browser — Marasmius oreades"
     url: "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Marasmius+oreades"
   - title: "North American Mycological Association — Mushroom Poisoning Syndromes"
@@ -39,7 +39,7 @@ faq:
     answer: "The underground fungus can alter water and nutrient availability, producing darker growth, dry zones, or no visible turf effect. A ring pattern alone does not identify the fungus or dictate treatment."
 scientificName: "Marasmius oreades"
 commonNames: ["Fairy ring champignon", "Fairy ring mushroom", "Scotch bonnet"]
-externalIds: { gbif: "2537452" }
+externalIds: { gbif: "2537250" }
 taxonomy: { kingdom: Fungi, phylum: Basidiomycota, class: Agaricomycetes, order: Agaricales, family: Marasmiaceae, genus: Marasmius }
 identification:
   summary: "A small grassland mushroom with a dry buff hygrophanous cap often bearing a low umbo, pale widely spaced gills, a tough wiry ringless stem, white spores, and fruiting in scattered lines or arcs."
@@ -177,7 +177,7 @@ For a larger, thick-fleshed spring grassland species with very crowded pale gill
 
 ## References
 
-1. Global Biodiversity Information Facility. [*Marasmius oreades* species record](https://www.gbif.org/species/2537452). Taxonomic backbone and occurrence context.
+1. Global Biodiversity Information Facility. [*Marasmius oreades* species record](https://www.gbif.org/species/2537250). Taxonomic backbone and occurrence context.
 2. National Center for Biotechnology Information. [NCBI Taxonomy Browser — *Marasmius oreades*](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Marasmius+oreades). Independent lineage and nomenclature checkpoint.
 3. North American Mycological Association. [Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Poisoning syndromes and response context.
 4. U.S. Food and Drug Administration. [Selecting and Serving Produce Safely](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely). General handling guidance for verified food products.

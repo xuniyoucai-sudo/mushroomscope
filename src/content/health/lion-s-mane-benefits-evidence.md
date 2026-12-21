@@ -6,8 +6,8 @@ keywords: ["lion's mane human trials", "Hericium erinaceus cognition", "lion's m
 category: health
 author: "MushroomScope Editorial Team"
 publishDate: 2026-07-31
-updatedDate: 2026-08-23
-revisionSummary: "Expanded the human-evidence review with trial interpretation, product-matching, safety, and a decision framework without implying professional review."
+updatedDate: 2026-12-21
+revisionSummary: "Corrected the acute crossover study attribution and made its null overall cognition and mood result explicit."
 draft: false
 featured: false
 evidenceLevel: preliminary
@@ -23,7 +23,7 @@ sources:
     url: "https://pubmed.ncbi.nlm.nih.gov/40959699/"
   - title: "Mori et al. — Mild cognitive impairment randomized trial"
     url: "https://pubmed.ncbi.nlm.nih.gov/18844328/"
-  - title: "Docherty et al. — Acute cognition and mood randomized trial"
+  - title: "Surendran et al. — Acute cognition and mood randomized crossover trial"
     url: "https://pubmed.ncbi.nlm.nih.gov/40276537/"
   - title: "FDA 101 — Dietary Supplements"
     url: "https://www.fda.gov/consumers/consumer-updates/fda-101-dietary-supplements"
@@ -64,7 +64,7 @@ Species identity also requires attention. A paper should state *Hericium erinace
 
 ### The small mild-cognitive-impairment trial
 
-One frequently cited double-blind trial randomized 30 Japanese adults with mild cognitive impairment to lion's mane or placebo. Cognitive scale scores improved during the intervention and declined after supplementation stopped. The study is a legitimate signal for more research, but its limitations constrain the conclusion.
+The [Mori et al. double-blind trial](https://pubmed.ncbi.nlm.nih.gov/18844328/) randomized 30 Japanese adults with mild cognitive impairment to lion's mane or placebo. Cognitive scale scores improved during the intervention and declined after supplementation stopped. The study is a legitimate signal for more research, but its limitations constrain the conclusion.
 
 Thirty participants provide a fragile estimate, especially when a result has not been established through larger independent replications. A rating-scale difference is not the same as showing prevention of dementia, restoration of neurons, improved daily independence, or a durable effect after treatment. The participant group, preparation, dose, and study duration also limit generalization to healthy younger adults or to unrelated retail products.
 
@@ -72,13 +72,13 @@ The responsible summary is that one small trial reported a potentially interesti
 
 ### The acute crossover experiment
 
-A separate randomized crossover study tested a standardized extract in 18 healthy younger adults and assessed acute cognition and mood outcomes. A crossover design lets each participant receive both intervention and control at different times, which can be efficient, but a sample of 18 remains very small. Acute testing cannot answer whether an effect persists for weeks or months, whether it changes disease risk, or whether daily use is safe over the long term.
+The [Surendran et al. randomized crossover study](https://pubmed.ncbi.nlm.nih.gov/40276537/) tested a standardized fruiting-body extract in 18 healthy younger adults. It reported no significant overall cognitive or mood improvement at 90 minutes compared with placebo; one pegboard task improved. A crossover design lets each participant receive both intervention and control at different times, which can be efficient, but a sample of 18 remains very small. Acute testing cannot answer whether an effect persists for weeks or months, whether it changes disease risk, or whether daily use is safe over the long term.
 
 Small cognitive studies may use multiple tasks and time points. That makes preregistration, correction for multiple comparisons, and replication especially important. A favorable result on one task should not be converted into a sweeping promise of sharper memory or focus. The study authors' call for further chronic-supplementation research reflects that uncertainty.
 
 ### Why the systematic review does not settle the question
 
-A systematic review can organize the available studies, but it cannot transform a sparse, inconsistent evidence base into certainty. Trials may enroll different populations, use different preparations, measure different outcomes, and follow participants for different periods. When studies are not asking the same question, a single headline conclusion obscures more than it explains.
+The [Menon et al. systematic review](https://pubmed.ncbi.nlm.nih.gov/40959699/) included five randomized trials as well as pilot and laboratory studies. A systematic review can organize the available studies, but it cannot transform a sparse, inconsistent evidence base into certainty. Trials may enroll different populations, use different preparations, measure different outcomes, and follow participants for different periods. When studies are not asking the same question, a single headline conclusion obscures more than it explains.
 
 Review readers should look for risk-of-bias assessment, product descriptions, sample sizes, adverse-event reporting, funding, and whether authors separate preclinical from human evidence. Mechanistic findings should not be counted as clinical confirmation simply because they appear in the same review.
 
@@ -152,5 +152,5 @@ Until larger, well-controlled, independently replicated studies test clearly cha
 
 1. [Menon et al., systematic review](https://pubmed.ncbi.nlm.nih.gov/40959699/)
 2. [Mori et al., randomized trial](https://pubmed.ncbi.nlm.nih.gov/18844328/)
-3. [Docherty et al., randomized crossover study](https://pubmed.ncbi.nlm.nih.gov/40276537/)
+3. [Surendran et al., randomized crossover study](https://pubmed.ncbi.nlm.nih.gov/40276537/)
 4. [FDA 101: Dietary Supplements](https://www.fda.gov/consumers/consumer-updates/fda-101-dietary-supplements)
