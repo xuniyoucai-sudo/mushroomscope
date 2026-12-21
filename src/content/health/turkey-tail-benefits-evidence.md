@@ -12,12 +12,10 @@ featured: false
 evidenceLevel: preliminary
 reviewStatus: editorial
 reviewDate: 2026-09-25
-coverImage: "../../assets/health/turkey-tail-benefits-evidence-editorial-v2.png"
-coverAlt: "AI-assisted editorial still life of turkey tail brackets, an unbranded extract bottle, and a closed research notebook"
-imageCredit: "Original MushroomScope AI-assisted editorial image"
-imageSource: "MushroomScope editorial production"
-imageLicense: "Original work; all rights reserved"
-imageNote: "AI-assisted editorial illustration; no pictured material is authenticated and the visual is not evidence of safety, efficacy, or medical benefit."
+coverImage: "../../assets/health/turkey-tail-clinical-evidence-chart.png"
+coverAlt: "Evidence diagram distinguishing PSK studies in Japan, other extracts and unvalidated retail products"
+imageCredit: "Original MushroomScope evidence diagram"
+imageNote: "Original MushroomScope evidence diagram based on NCI PDQ and the cited systematic review; no supplement product or specimen photograph and no clinical endorsement."
 relatedEntries: ["mushrooms/turkey-tail-mushroom-guide", "health/mushroom-supplements-guide", "health/mushroom-beta-glucans"]
 sources:
   - title: "National Cancer Institute — Mushrooms (PDQ®): Turkey Tail and PSK"
@@ -28,8 +26,10 @@ sources:
     url: "https://pubmed.ncbi.nlm.nih.gov/36995535/"
   - title: "FDA — Dietary Supplements"
     url: "https://www.fda.gov/food/dietary-supplements"
-  - title: "FDA — Instructions for Completing Form FDA 3500"
-    url: "https://www.fda.gov/safety/medwatch-forms-fda-safety-reporting/instructions-completing-form-fda-3500"
+  - title: "FDA — How to report a problem with dietary supplements"
+    url: "https://www.fda.gov/food/dietary-supplements/how-report-problem-dietary-supplements"
+  - title: "NCI — Medicinal Mushrooms (PDQ): health professional version"
+    url: "https://www.cancer.gov/about-cancer/treatment/cam/hp/mushrooms-pdq"
 faq:
   - question: "Does turkey tail cure or treat cancer?"
     answer: "No. Research on particular manufactured preparations used alongside conventional care does not establish that turkey tail cures cancer, replaces oncology treatment, or works as self-treatment. Do not delay diagnosis or prescribed care."
@@ -80,7 +80,7 @@ When reading a headline or abstract, keep the conclusion proportional:
 
 ## Read the evidence by preparation, cancer setting, and treatment era
 
-The NCI evidence tables are more useful than a single “works” or “does not work” verdict because they keep product, dose, diagnosis, study design, concurrent therapy, and outcome together. Several cited PSK studies concern postoperative gastric or colorectal cancer care in Japan and combine PSK with chemotherapy regimens used in those trials. That is a narrow historical and clinical question—not evidence that a current U.S. retail powder prevents cancer, treats an established cancer alone, or belongs in every modern regimen.
+The [NCI professional evidence tables](https://www.cancer.gov/about-cancer/treatment/cam/hp/mushrooms-pdq) are more useful than a single “works” or “does not work” verdict because they keep product, dose, diagnosis, study design, concurrent therapy, and outcome together. Several cited PSK studies concern postoperative gastric or colorectal cancer care in Japan and combine PSK with chemotherapy regimens used in those trials. That is a narrow historical and clinical question—not evidence that a current U.S. retail powder prevents cancer, treats an established cancer alone, or belongs in every modern regimen.
 
 Treatment era matters too. Supportive care, staging, surgery, chemotherapy, targeted therapy, and immunotherapy have changed. An older adjunct trial can remain scientifically informative while being difficult to transfer to a person receiving a different regimen today. The treating oncology team is needed to judge whether the original population and co-treatment resemble the current situation and whether adding an untested supplement could complicate treatment or adverse-event attribution.
 
@@ -154,19 +154,9 @@ Stop using the product and seek guidance appropriate to the severity of the reac
 
 Keep the container, label, lot number, purchase source, dose history, other medicines and supplements, and symptom timeline. Do not discard the product until a clinician or relevant reporting authority advises what information or sample may be useful, but keep it secured from accidental use. A temporal association can be important without proving which ingredient caused the event.
 
-Do not assume that “natural” means non-interacting, that a prior tolerated food serving predicts extract tolerance, or that stopping prescribed therapy will clarify a supplement reaction safely. Treatment decisions belong with the oncology team. Report suspected supplement adverse events through the appropriate national system when advised. In the United States, FDA's Form 3500 instructions include dietary supplements among the products for which consumers and health professionals can submit suspected adverse outcomes. Causation does not have to be proven before a report is made; retain the exact product and event details so the report is useful.
+Do not assume that “natural” means non-interacting, that a prior tolerated food serving predicts extract tolerance, or that stopping prescribed therapy will clarify a supplement reaction safely. Treatment decisions belong with the oncology team. Report suspected supplement adverse events through the appropriate national system when advised. In the United States, [FDA’s dietary supplement adverse-event reporting instructions](https://www.fda.gov/food/dietary-supplements/how-report-problem-dietary-supplements) explain how to submit a suspected reaction after seeking appropriate medical advice. Causation does not have to be proven before a report is made; retain the exact product and event details so the report is useful.
 
 Product recalls, formulation changes, and lot differences can also matter. Recheck the exact label and current regulatory information rather than relying on an older review of the brand name.
-
-## A safer way to evaluate a claim
-
-Use this short sequence when a turkey-tail claim cites a study:
-
-1. **Name the exact intervention.** Find PSK, PSP, or the preparation name—not just “turkey tail.”
-2. **Match the clinical setting.** Check diagnosis, treatment, population, dose, and outcome.
-3. **Check the study design.** Look for randomization, comparison group, follow-up, attrition, and whether the result has been replicated.
-4. **Compare the retail product cautiously.** If its identity and manufacture do not match the paper, do not infer equivalence.
-5. **Keep care decisions with the clinical team.** A citation is not an individualized safety review.
 
 ## Audit evidence transfer with four explicit gates
 
@@ -206,7 +196,8 @@ Do not stop and restart the product informally to prove causation. Rechallenge c
 2. [Fritz et al. — Polysaccharide K and *Coriolus versicolor* extracts for lung cancer: a systematic review](https://journals.sagepub.com/doi/full/10.1177/1534735415572883)
 3. [Medicinal Mushroom Supplements in Cancer: A Systematic Review of Clinical Studies](https://pubmed.ncbi.nlm.nih.gov/36995535/)
 4. [FDA — Dietary Supplements](https://www.fda.gov/food/dietary-supplements)
-5. [FDA — Instructions for Completing Form FDA 3500](https://www.fda.gov/safety/medwatch-forms-fda-safety-reporting/instructions-completing-form-fda-3500)
+5. [FDA — How to report a problem with dietary supplements](https://www.fda.gov/food/dietary-supplements/how-report-problem-dietary-supplements)
+6. [NCI professional PDQ summary](https://www.cancer.gov/about-cancer/treatment/cam/hp/mushrooms-pdq)
 
 ## Editorial method and revision note
 

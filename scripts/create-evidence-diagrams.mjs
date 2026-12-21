@@ -73,3 +73,13 @@ await chart('mushroom-identification-observation-chart','FIELD SAFETY • CONCEP
   ['Keep the complete material','Record underside, stem base and missing characteristics.'],
   ['Verify with local expertise','Photographs and apps cannot establish food safety.'],
 ]),'Sources: Kentucky Forestry FORFS 24-10; Montana State Schutter Lab','identification');
+await chart('reishi-clinical-evidence-chart','CLINICAL EVIDENCE • REISHI','What the reviews establish','Product-specific research, with limited certainty',steps([
+  ['Cochrane: 5 trials, 373 participants','Evidence did not support first-line cancer use.'],
+  ['2025 GRADE review: 17 trials, 971 participants','Certainty was very low across all outcomes.'],
+  ['Safety boundary','Discuss supplements with the treating clinical team.'],
+]),'Sources: Cochrane CD007731; Food Science &amp; Nutrition e70423');
+await chart('turkey-tail-clinical-evidence-chart','CLINICAL EVIDENCE • TURKEY TAIL','What did the trial study?','Named interventions in specific treatment settings',steps([
+  ['PSK in Japan','A defined product studied alongside conventional cancer care.'],
+  ['PSP and other extracts','Different preparations require separate evidence.'],
+  ['Retail products and foraged material','No equivalence or self-treatment conclusion follows.'],
+]),'Sources: NCI Medicinal Mushrooms PDQ; Fritz et al. systematic review');

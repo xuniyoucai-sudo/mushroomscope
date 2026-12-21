@@ -12,12 +12,14 @@ featured: false
 evidenceLevel: preliminary
 reviewStatus: editorial
 reviewDate: 2026-08-01
-coverImage: "../../assets/health/reishi-benefits-evidence.jpg"
-coverAlt: "Reishi mushroom and unbranded extract beside scientific review papers"
-imageCredit: "Original MushroomScope editorial illustration"
-imageNote: "Original editorial illustration; visual context is not evidence of a medical benefit."
+coverImage: "../../assets/health/reishi-clinical-evidence-chart.png"
+coverAlt: "Summary diagram of Cochrane five trials with 373 participants and 2025 GRADE review of 17 trials with 971 participants"
+imageCredit: "Original MushroomScope evidence diagram"
+imageNote: "Original MushroomScope evidence diagram based on the cited systematic reviews. Counts describe included research, not treatment effects; no fabricated trial plot or product photograph."
 relatedEntries: ["mushrooms/reishi-mushroom-guide", "health/mushroom-supplements-guide", "health/mushroom-beta-glucans"]
 sources:
+  - title: "FDA — How to report a problem with dietary supplements"
+    url: "https://www.fda.gov/food/dietary-supplements/how-report-problem-dietary-supplements"
   - title: "Cochrane — Ganoderma lucidum for cancer treatment"
     url: "https://www.cochrane.org/evidence/CD007731_g-lucidum-reishi-mushroom-cancer-treatment"
   - title: "GRADE-assessed meta-analysis of Ganoderma clinical trials"
@@ -49,7 +51,7 @@ medicalDisclaimer: "Educational information only. This page does not diagnose, t
 
 Traditional use, chemical analysis, and laboratory activity are valid subjects of study, but none establishes that reishi prevents or treats disease in people. The most defensible reading of the current evidence is narrower: a limited number of human trials have investigated particular *Ganoderma* preparations, often in small or clinically diverse groups, and the results do not justify broad treatment claims.
 
-The [Cochrane review](https://www.cochrane.org/evidence/CD007731_g-lucidum-reishi-mushroom-cancer-treatment) of *Ganoderma lucidum* in cancer care is especially important because cancer claims carry serious consequences. Its included trials had methodological limitations, did not establish a long-term survival benefit, and did not support using Ganoderma as first-line cancer treatment. A change in an immune-cell count or a short-term response measure cannot substitute for outcomes such as survival, disease progression, symptoms, quality of life, and well-characterized harms.
+The [Cochrane review](https://www.cochrane.org/evidence/CD007731_g-lucidum-reishi-mushroom-cancer-treatment) of *Ganoderma lucidum* in cancer care is especially important because cancer claims carry serious consequences. The review included five randomized trials with 373 participants. Its included trials had methodological limitations, did not establish a long-term survival benefit, and did not support using Ganoderma as first-line cancer treatment. A change in an immune-cell count or a short-term response measure cannot substitute for outcomes such as survival, disease progression, symptoms, quality of life, and well-characterized harms.
 
 This page therefore does not provide a “best reishi dose” or recommend a brand. It explains how to distinguish preliminary research from a clinically established benefit and how to reduce avoidable risk when evaluating a product.
 
@@ -119,7 +121,7 @@ Published safety data are less complete than many advertisements imply. Gastroin
 
 People with mushroom allergy should avoid experimentation. Anyone who is pregnant or breastfeeding, is a child, is preparing for surgery, has liver or kidney disease, has a bleeding disorder, has an immune or autoimmune condition, or takes prescription medicines should obtain individualized advice before use. Potential concern is particularly relevant around anticoagulant or antiplatelet medicines and therapies that intentionally alter immune function, but a general webpage cannot determine an individual interaction.
 
-Do not respond to a suspected reaction by switching brands and restarting on your own. Keep the container, lot number, ingredient panel, timing, and amount taken. The [medicinal mushroom safety guide](/health/medicinal-mushroom-safety/) explains how to preserve product identity, medicine context, timing, and lot evidence across concentrated mushroom products. Seek urgent care for trouble breathing, facial or throat swelling, fainting, severe weakness, uncontrolled bleeding, confusion, or another severe symptom. In the United States, serious supplement problems can also be reported through FDA MedWatch; other countries have their own reporting systems.
+Do not respond to a suspected reaction by switching brands and restarting on your own. Keep the container, lot number, ingredient panel, timing, and amount taken. The [medicinal mushroom safety guide](/health/medicinal-mushroom-safety/) explains how to preserve product identity, medicine context, timing, and lot evidence across concentrated mushroom products. Seek urgent care for trouble breathing, facial or throat swelling, fainting, severe weakness, uncontrolled bleeding, confusion, or another severe symptom. In the United States, use the [FDA dietary supplement adverse-event reporting information](https://www.fda.gov/food/dietary-supplements/how-report-problem-dietary-supplements); other countries have their own reporting systems.
 
 ## A practical decision framework
 
@@ -151,11 +153,7 @@ A hot-water fruiting-body extract cannot automatically validate raw powder, an a
 
 Maintain a dated claim ledger linking every user-facing sentence to its supporting source and evidence level. When a source is retracted, corrected, superseded, or found to study a different preparation, update the sentence and correction record. This editorial method improves traceability but does not constitute review by a named clinician, pharmacist, oncologist, or mycologist.
 
-## Oncology claims require unusually narrow language
-
-Cancer treatment decisions are time-sensitive and depend on diagnosis, stage, biomarkers, treatment plan, organ function, and interactions. Reishi should never be framed as a replacement for surgery, radiation, chemotherapy, immunotherapy, targeted therapy, endocrine therapy, or supportive care. A person receiving oncology treatment should discuss the exact product and complete ingredient list with the treating team before use.
-
-Adjunctive trial language also needs discipline. “Studied alongside treatment” does not mean “proven to improve treatment,” and a response-rate signal does not establish longer survival or better quality of life. Differences in background therapy, cancer type, stage, preparation, and follow-up prevent casual pooling into a broad anticancer promise. The Cochrane review's conclusion remains a useful boundary: the available evidence does not justify first-line use.
+## Record harms and uncertainty
 
 Record harms with the same attention as hoped-for benefits. Trials may be too small or short to detect uncommon liver injury, bleeding, allergic reaction, or interactions. Absence of a reported event can reflect weak monitoring rather than proof of safety. Product contamination, substitution, and undeclared ingredients add risks that efficacy trials of a defined preparation may not measure.
 
