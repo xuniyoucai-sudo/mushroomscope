@@ -18,10 +18,14 @@ draft: false
 featured: false
 relatedEntries: ["identification/mushroom-bruising-reactions", "identification/mushroom-gill-types", "identification/mushroom-photo-checklist", "mushrooms/saffron-milk-cap-mushroom-guide"]
 sources:
+  - title: "MushroomExpert — Milky Caps: Lactarius and Lactifluus"
+    url: "https://www.mushroomexpert.com/lactarius.html"
+  - title: "National Capital Poison Center — Wild Mushroom Warning"
+    url: "https://www.poison.org/articles/wild-mushroom-warning"
   - title: "GBIF — Lactarius"
-    url: "https://www.gbif.org/species/2520699"
+    url: "https://www.gbif.org/species/2532156"
   - title: "GBIF — Lactifluus"
-    url: "https://www.gbif.org/species/7240968"
+    url: "https://www.gbif.org/species/6009534"
   - title: "NCBI Taxonomy Browser — Russulaceae"
     url: "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Russulaceae"
   - title: "NAMA — Mushroom Poisoning Syndromes"
@@ -45,11 +49,11 @@ habitat: { summary: "Record the whole stand because many milkcaps form ectomycor
 safetyNotice: "Latex color does not establish identity or edibility. Obtain qualified local, in-person confirmation before any food decision."
 ---
 
-Mushroom “milk” is useful because it is an event rather than a decorative color. A fresh cut can reveal where liquid begins, how much appears, whether it changes color, and whether the exposed tissue stains separately. Those observations help document many members of the Russulaceae, especially *Lactarius* and *Lactifluus*. They do not turn a photograph into a species determination.
+The [MushroomExpert milky-cap treatment](https://www.mushroomexpert.com/lactarius.html) describes latex in both genera, variable quantity in older or dry material, and staining of separate tissues. Mushroom “milk” is useful because it is an event rather than a decorative color. A fresh cut can reveal where liquid begins, how much appears, whether it changes color, and whether the exposed tissue stains separately. Those observations help document many members of the Russulaceae, especially *Lactarius* and *Lactifluus*. They do not turn a photograph into a species determination.
 
 This guide treats latex as a timed field character. It separates liquid color from tissue staining, shows how specimen condition alters the result, and connects the observation to gills, cap texture, host trees, region, and microscopy.
 
-> **Safety boundary:** A web guide cannot confirm that a wild mushroom is edible. Do not use latex color, folklore, animal feeding, or a taste test as permission to eat a collection. If ingestion causes symptoms, contact local emergency services or a poison center and retain uncooked material for identification.
+> **Safety boundary:** A web guide cannot confirm that a wild mushroom is edible. Do not use latex color, folklore, animal feeding, or a taste test as permission to eat a collection. If a potentially poisonous or unidentified mushroom may have been eaten, promptly contact a poison center or emergency service without waiting for symptoms. Retain uncooked material only when safe.
 
 ## Confirm that the liquid comes from mushroom tissue
 
@@ -186,7 +190,7 @@ This intent remains distinct from the general [identification safety checklist](
 Colored fluid is not limited to milkcaps. The [bleeding fairy helmet guide](/mushrooms/bleeding-fairy-helmet-guide/) uses a timed, single-specimen test for dark wine-red latex while keeping hardwood habitat and bonnet anatomy in the evidence chain.
 
 
-- [GBIF — Lactarius](https://www.gbif.org/species/2520699)
-- [GBIF — Lactifluus](https://www.gbif.org/species/7240968)
+- [GBIF — Lactarius](https://www.gbif.org/species/2532156)
+- [GBIF — Lactifluus](https://www.gbif.org/species/6009534)
 - [NCBI Taxonomy Browser — Russulaceae](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Russulaceae)
 - [NAMA — Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/)

@@ -18,10 +18,12 @@ imageSource: "MushroomScope editorial production"
 imageLicense: "Original work; all rights reserved"
 imageNote: "AI-assisted visual context showing plausible pore forms; not a field photograph or identification evidence."
 sources:
+  - title: "US Forest Service — Diseases of Trees in the Great Plains, perennial polypores"
+    url: "https://www.fs.usda.gov/rm/pubs_rm/rm_gtr129.pdf#page=91"
   - title: "British Mycological Society — Fungi Identification"
     url: "https://www.britmycolsoc.org.uk/field_mycology/identification"
-  - title: "US Forest Service — Ecology and Management of Early Successional Habitats in the Central Hardwood Region"
-    url: "https://www.fs.usda.gov/research/treesearch/5892"
+  - title: "US Forest Service — Mushrooms of the National Forests in Alaska, polypore section"
+    url: "https://www.fs.usda.gov/media/225912#page=31"
   - title: "North American Mycological Association — Mushroom Poisoning Syndromes"
     url: "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
   - title: "GBIF — Species Search"
@@ -99,7 +101,7 @@ Most familiar boletes rise from soil on a central stem and are mycorrhizal partn
 
 Many polypores grow directly from wood. Photograph the exact attachment before removal. Determine whether the wood is living or dead, standing or fallen, hardwood or conifer, and whether bark remains. A bracket emerging at ground level may be attached to a buried root. Expose the connection gently instead of describing it as terrestrial.
 
-Texture matters. A young annual bracket can be soft and watery; a perennial conk can be woody with multiple tube layers. Cut a thin radial section and measure cap flesh and tube depth separately. Concentric tube strata suggest repeated growth seasons, while one tube layer often indicates an annual fruit body, though a regional key must interpret the combination.
+Texture matters. A young annual bracket can be soft and watery; a perennial conk can be woody with multiple tube layers. Cut a thin radial section and measure cap flesh and tube depth separately. The [US Forest Service guide to perennial polypores](https://www.fs.usda.gov/rm/pubs_rm/rm_gtr129.pdf#page=91) describes repeated tube layers in vertically sectioned fruit bodies with more than one year of spore production. Concentric tube strata suggest repeated growth seasons, while one tube layer often indicates an annual fruit body, though a regional key must interpret the combination.
 
 The [Artist's Conk guide](/mushrooms/artists-conk-mushroom-guide/) shows how a perennial bracket record uses pore bruising, tube layers, and host context. The [Birch Polypore guide](/mushrooms/birch-polypore-mushroom-guide/) covers a pale annual bracket tied strongly to birch.
 

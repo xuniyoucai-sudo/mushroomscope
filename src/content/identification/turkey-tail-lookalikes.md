@@ -11,12 +11,16 @@ draft: false
 featured: false
 relatedEntries: ["mushrooms/turkey-tail-mushroom-guide", "identification/mushroom-pore-surface-guide", "identification/mushroom-photo-checklist", "mushrooms/artists-conk-mushroom-guide"]
 sources:
+  - title: "MushroomExpert — Trametes versicolor"
+    url: "https://www.mushroomexpert.com/trametes_versicolor.html"
+  - title: "MushroomExpert — False turkey tail (Stereum)"
+    url: "https://mushroomexpert.com/fungionwood/crust%20and%20parchment/species%20pages/Stereum%20ostrea.htm"
   - title: "GBIF — Trametes versicolor"
-    url: "https://www.gbif.org/species/2548136"
+    url: "https://www.gbif.org/species/2548311"
   - title: "NCBI Taxonomy Browser — Trametes versicolor"
     url: "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=5325"
   - title: "GBIF — Stereum"
-    url: "https://www.gbif.org/species/2553036"
+    url: "https://www.gbif.org/species/2513764"
   - title: "NAMA — Mushroom Poisoning Syndromes"
     url: "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
 coverImage: "../../assets/identification/turkey-tail-lookalikes-editorial-v2.png"
@@ -49,7 +53,7 @@ safetyNotice: "A zoned bracket or porous underside cannot establish edibility. U
 
 ## Begin underneath the bracket
 
-Turkey tail, *Trametes versicolor*, earns attention through its concentric bands, but the colorful upper surface is not the best first test. Turn an undamaged mature bracket over. A true turkey tail candidate has a pale fertile surface made of many minute pores. False turkey tail in *Stereum* has a smooth underside without tubes. A bracket with gills, teeth, folds, or conspicuously large angular pores belongs on another branch of the key.
+Turkey tail, *Trametes versicolor*, earns attention through its concentric bands, but the colorful upper surface is not the best first test. Turn an undamaged mature bracket over. A [turkey tail field treatment](https://www.mushroomexpert.com/trametes_versicolor.html) describes a real, finely poroid fertile surface. A [false turkey tail comparison](https://mushroomexpert.com/fungionwood/crust%20and%20parchment/species%20pages/Stereum%20ostrea.htm) describes the smooth fertile underside of *Stereum* and notes uncertainty around North American use of the name *S. ostrea*. A bracket with gills, teeth, folds, or conspicuously large angular pores belongs on another branch of the key.
 
 Use a hand lens and measure pore density across several fresh areas. Do not count where insects, algae, abrasion, or age have damaged the surface. Make a close photograph with a millimeter scale held in the same plane. Then cut a narrow radial section through one bracket. The section should show a real tube layer beneath the upper context rather than pigment or surface pits that merely resemble pores.
 
@@ -169,6 +173,6 @@ Finally, match every coded underside to its upper surface, side profile, attachm
 
 ## References
 
-- [Authoritative source 1](https://www.gbif.org/species/2548136)
-- [Authoritative source 2](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=5325)
+- [GBIF — Trametes versicolor](https://www.gbif.org/species/2548311)
+- [NCBI Taxonomy — Trametes versicolor](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=5325)
 - [Authoritative source 3](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/)

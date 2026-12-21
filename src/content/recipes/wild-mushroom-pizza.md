@@ -67,7 +67,7 @@ recipe:
     - "Rest 2 minutes, cut, and serve."
 ---
 
-“Wild mushroom pizza” is a culinary style, not an instruction to gather unknown fungi. Here it means a mixture of specialty mushrooms with different textures: dense cremini slices, tender oyster petals, and crisp-edged maitake. All should come from a verified commercial food source or an in-person expert determination. The pizza method solves the central technical problem—mushrooms release enough water to soften dough during a short bake—by browning them before they become toppings.
+“Wild mushroom pizza” is a culinary style, not an instruction to gather unknown fungi. Here it means a mixture of specialty mushrooms with different textures: dense cremini slices, tender oyster petals, and crisp-edged maitake. Use labelled cultivated mushrooms from a reputable commercial food supplier for this recipe. The pizza method solves the central technical problem—mushrooms release enough water to soften dough during a short bake—by browning them before they become toppings.
 
 The result is a thin, crisp base with distinct mushrooms rather than a damp blanket under cheese. It uses a garlic-oil base instead of heavy tomato sauce so moisture stays controlled and the individual mushroom aromas remain clear.
 
@@ -197,7 +197,7 @@ Hot mushrooms emit steam directly onto raw dough. A brief spread on a plate shed
 
 ### Is this recipe safe for any foraged mushroom?
 
-No. Each species has its own identification, preparation, and toxicity issues. Use only verified food mushrooms and species-specific guidance.
+No. This recipe is limited to the listed commercially supplied cultivated mushrooms. Do not substitute personally foraged mushrooms or morels.
 
 ## References
 
