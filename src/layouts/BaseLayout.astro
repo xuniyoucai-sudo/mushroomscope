@@ -30,6 +30,12 @@ const imageUrl = image ? new URL(image, Astro.site) : undefined;
 const verification = import.meta.env.PUBLIC_GOOGLE_SITE_VERIFICATION;
 const adsenseCandidate = import.meta.env.PUBLIC_ADSENSE_PUBLISHER_ID?.trim();
 const adsenseId = /^ca-pub-\d{16}$/.test(adsenseCandidate ?? '') ? adsenseCandidate : undefined;
+// Public account identifier verified against the site's existing ads.txt and AdSense account.
+// Ownership verification is independent of activating advertising or consent-dependent scripts.
+const adsenseVerificationId = 'ca-pub-8711357634093602';
+if (adsenseId && adsenseId !== adsenseVerificationId) {
+  throw new Error('AdSense publisher configuration does not match the verified account.');
+}
 const organizationId = 'https://mushroomscope.com/#organization';
 const websiteId = 'https://mushroomscope.com/#website';
 const graph = [
@@ -55,7 +61,7 @@ const structuredData = JSON.stringify({ '@context': 'https://schema.org', '@grap
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="alternate" type="application/rss+xml" title="MushroomScope RSS" href="/rss.xml" />
     {verification && <meta name="google-site-verification" content={verification} />}
-    {adsenseId && <meta name="google-adsense-account" content={adsenseId} />}
+    <meta name="google-adsense-account" content={adsenseVerificationId} />
     <meta name="baidu-site-verification" content="codeva-2aqKHOWOiO" />
     <meta property="og:type" content={type} /><meta property="og:site_name" content={siteName} /><meta property="og:locale" content="en_US" /><meta property="og:title" content={pageTitle} /><meta property="og:description" content={description} /><meta property="og:url" content={canonical} />{imageUrl && <meta property="og:image" content={imageUrl} />}{imageUrl && imageAlt && <meta property="og:image:alt" content={imageAlt} />}
     <meta name="twitter:card" content={imageUrl ? 'summary_large_image' : 'summary'} /><meta name="twitter:title" content={pageTitle} /><meta name="twitter:description" content={description} />{imageUrl && <meta name="twitter:image" content={imageUrl} />}{imageUrl && imageAlt && <meta name="twitter:image:alt" content={imageAlt} />}
