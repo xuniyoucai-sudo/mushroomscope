@@ -260,7 +260,7 @@ The [portobello guide](/mushrooms/portobello-mushroom-guide/) follows the same c
 2. U.S. Department of Agriculture. [FoodData Central](https://fdc.nal.usda.gov/). Food-composition reference; values vary by sample and preparation.
 3. Penn State Extension. [Mushroom Food Safety](https://extension.psu.edu/forage-and-food-crops/mushrooms/food-safety). Production hygiene and preventive-control context.
 4. Schoch CL, et al. [NCBI Taxonomy: a comprehensive update on curation, resources and tools](https://pubmed.ncbi.nlm.nih.gov/32761142/). *Database (Oxford).* 2020.
-5. U.S. Food and Drug Administration. [Selecting and Serving Produce Safely](https://www.fda.gov/consumers/consumer-updates/selecting-and-serving-produce-safely). General produce handling guidance.
+5. U.S. Food and Drug Administration. [Selecting and Serving Produce Safely](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely). General produce handling guidance.
 6. Penn State Extension. [Basic Procedures for Agaricus Mushroom Growing](https://extension.psu.edu/basic-procedures-for-agaricus-mushroom-growing). Phase I/II composting, spawning, casing, pinning, irrigation and harvest sequence.
 7. Morin E, et al. [Genome sequence of the button mushroom *Agaricus bisporus* reveals mechanisms governing adaptation to a humic-rich ecological niche](https://pubmed.ncbi.nlm.nih.gov/23045686/). *Proceedings of the National Academy of Sciences.* 2012. Compost adaptation and substrate-degrading enzyme context.
 

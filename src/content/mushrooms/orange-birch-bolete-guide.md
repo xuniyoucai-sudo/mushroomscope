@@ -25,7 +25,7 @@ sources:
   - title: "NAMA — Mushroom Poisoning Syndromes"
     url: "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
   - title: "FDA — Selecting and Serving Produce Safely"
-    url: "https://www.fda.gov/consumers/consumer-updates/selecting-and-serving-produce-safely"
+    url: "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
 faq:
   - question: "What identifies an orange birch bolete?"
     answer: "The working combination is an orange to brick-orange cap, pale pores rather than gills, a whitish stem densely marked with dark rough scabers, a birch root association, and a documented staining pattern. Regional keys and microscopy may still be needed."
@@ -171,6 +171,6 @@ Insect entry also changes the evidence. Larvae can hollow the stem, introduce br
 2. NCBI. [Taxonomy Browser: *Leccinum versipelle*](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Leccinum+versipelle). Taxonomic and linked sequence context.
 3. Index Fungorum. [Fungal name database](https://www.indexfungorum.org/). Nomenclatural checkpoint for current literature searches.
 4. North American Mycological Association. [Mushroom poisoning syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Conservative exposure-response context.
-5. U.S. Food and Drug Administration. [Selecting and serving produce safely](https://www.fda.gov/consumers/consumer-updates/selecting-and-serving-produce-safely). General handling boundaries after identification.
+5. U.S. Food and Drug Administration. [Selecting and serving produce safely](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely). General handling boundaries after identification.
 
 *Editorial review: October 16, 2026. This page has no named expert or clinical reviewer; check regional taxonomy and food or exposure decisions with qualified local professionals.*

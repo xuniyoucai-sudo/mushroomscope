@@ -220,7 +220,7 @@ Pale frilly dried products belong to a different comparison: the [snow fungus gu
 2. U.S. Department of Agriculture. [FoodData Central](https://fdc.nal.usda.gov/). Food-composition reference; values vary by sample and preparation.
 3. Penn State Extension. [Mushroom Food Safety](https://extension.psu.edu/forage-and-food-crops/mushrooms/food-safety). Production hygiene and preventive-control context.
 4. Schoch CL, et al. [NCBI Taxonomy: a comprehensive update on curation, resources and tools](https://pubmed.ncbi.nlm.nih.gov/32761142/). *Database (Oxford).* 2020.
-5. U.S. Food and Drug Administration. [Selecting and Serving Produce Safely](https://www.fda.gov/consumers/consumer-updates/selecting-and-serving-produce-safely). General produce handling guidance.
+5. U.S. Food and Drug Administration. [Selecting and Serving Produce Safely](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely). General produce handling guidance.
 6. Sun S, et al. [Research progress of *Auricularia heimuer* on cultivation physiology and molecular biology](https://pmc.ncbi.nlm.nih.gov/articles/PMC9685806/). *Frontiers in Microbiology.* 2022. Species history, cultivation biology, and nomenclatural context.
 7. U.S. Food and Drug Administration. [Outbreak Investigation of *Salmonella Stanley*: Wood Ear Mushrooms](https://www.fda.gov/food/outbreaks-foodborne-illness/outbreak-investigation-salmonella-stanley-wood-ear-mushrooms-dried-fungus-september-2020). Historical outbreak and product-handling context; recalled product must be discarded.
 

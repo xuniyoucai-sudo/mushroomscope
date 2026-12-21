@@ -23,7 +23,7 @@ sources:
   - title: "NAMA — Mushroom Poisoning Syndromes"
     url: "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
   - title: "FDA — Selecting and Serving Produce Safely"
-    url: "https://www.fda.gov/consumers/consumer-updates/selecting-and-serving-produce-safely"
+    url: "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
 faq:
   - question: "Can Paddy straw mushroom be identified from one photograph?"
     answer: "No. A complete identification can require intact mature and young material, the fertile surface, gill attachment, base and volva, habitat, region, spore evidence, and sometimes microscopy or DNA."
@@ -172,4 +172,4 @@ The [stubble rosegill guide](/mushrooms/stubble-rosegill-mushroom-guide/) covers
 1. Global Biodiversity Information Facility. [*Volvariella volvacea* species record](https://www.gbif.org/species/5241445). Taxonomic backbone and occurrence context.
 2. National Center for Biotechnology Information. [NCBI Taxonomy Browser](https://www.ncbi.nlm.nih.gov/taxonomy). Independent nomenclature and lineage checkpoint.
 3. North American Mycological Association. [Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Poisoning response and conservative safety context.
-4. U.S. Food and Drug Administration. [Selecting and Serving Produce Safely](https://www.fda.gov/consumers/consumer-updates/selecting-and-serving-produce-safely). General handling guidance for mushrooms used as food.
+4. U.S. Food and Drug Administration. [Selecting and Serving Produce Safely](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely). General handling guidance for mushrooms used as food.

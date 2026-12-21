@@ -17,6 +17,8 @@ imageLicense: "Original work; all rights reserved"
 imageNote: "Original AI-generated editorial image for habitat and bracket-structure context only; it is not a field record or identification evidence."
 relatedEntries: ["identification/how-to-identify-mushrooms", "identification/mushroom-identification-safety-checklist", "mushrooms/chanterelle-mushroom-guide", "identification/mushroom-habitat-identification"]
 sources:
+  - title: "First Nature — Ganoderma applanatum field description"
+    url: "https://www.first-nature.com/fungi/ganoderma-applanatum.php"
   - title: "GBIF — Ganoderma applanatum"
     url: "https://www.gbif.org/species/2549834"
   - title: "NCBI Taxonomy Browser"
@@ -24,7 +26,7 @@ sources:
   - title: "NAMA — Mushroom Poisoning Syndromes"
     url: "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
   - title: "FDA — Selecting and Serving Produce Safely"
-    url: "https://www.fda.gov/consumers/consumer-updates/selecting-and-serving-produce-safely"
+    url: "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
   - title: "USDA Forest Service — Forest Insect and Disease Leaflet: Artist's Conk"
     url: "https://www.fs.usda.gov/Internet/FSE_DOCUMENTS/stelprdb5315942.pdf"
 faq:
@@ -200,7 +202,7 @@ Not every conspicuous wood fungus forms tubes. The [witch's butter guide](/mushr
 1. Global Biodiversity Information Facility. [Ganoderma applanatum species record](https://www.gbif.org/species/2549834). Taxonomic backbone and occurrence context.
 2. National Center for Biotechnology Information. [NCBI Taxonomy Browser](https://www.ncbi.nlm.nih.gov/taxonomy). Independent lineage and nomenclature checkpoint.
 3. North American Mycological Association. [Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Poisoning response and syndrome context.
-4. U.S. Food and Drug Administration. [Selecting and Serving Produce Safely](https://www.fda.gov/consumers/consumer-updates/selecting-and-serving-produce-safely). General handling guidance for mushrooms used as food.
+4. U.S. Food and Drug Administration. [Selecting and Serving Produce Safely](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely). General handling guidance for mushrooms used as food.
 5. U.S. Forest Service. [Forest insect and disease guide: artist's conk](https://www.fs.usda.gov/Internet/FSE_DOCUMENTS/stelprdb5315942.pdf). Host, morphology, pore bruising, internal structure, decay, and tree-risk context.
 
 *Editorial review updated September 27, 2026. The revision added host-condition, perennial-tube, field-measurement, and product-equivalence boundaries; regional taxonomy and poison-response contacts still require periodic checking.*

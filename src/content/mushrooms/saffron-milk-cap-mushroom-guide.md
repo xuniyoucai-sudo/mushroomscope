@@ -16,6 +16,8 @@ imageCredit: "Original MushroomScope AI-generated editorial illustration"
 imageNote: "Visual context only; this AI-generated illustration is not identification evidence or a specimen record."
 relatedEntries: ["identification/how-to-identify-mushrooms", "identification/mushroom-identification-safety-checklist", "mushrooms/chanterelle-mushroom-guide", "identification/mushroom-gill-types"]
 sources:
+  - title: "First Nature — Lactarius deliciosus field description"
+    url: "https://www.first-nature.com/fungi/lactarius-deliciosus.php"
   - title: "GBIF — Lactarius deliciosus"
     url: "https://www.gbif.org/species/5248629"
   - title: "NCBI Taxonomy Browser"
@@ -23,7 +25,7 @@ sources:
   - title: "NAMA — Mushroom Poisoning Syndromes"
     url: "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
   - title: "FDA — Selecting and Serving Produce Safely"
-    url: "https://www.fda.gov/consumers/consumer-updates/selecting-and-serving-produce-safely"
+    url: "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
 faq:
   - question: "Can Saffron milk cap be identified from one photograph?"
     answer: "No. Identification requires the complete specimen, fertile surface, attachment, substrate, habitat, region, developmental stage, and sometimes microscopy or DNA."
@@ -199,6 +201,6 @@ If any mushroom lacks the expected orange latex or shows a contradictory host co
 1. Global Biodiversity Information Facility. [Lactarius deliciosus species record](https://www.gbif.org/species/5248629). Taxonomic backbone and occurrence context.
 2. National Center for Biotechnology Information. [NCBI Taxonomy Browser](https://www.ncbi.nlm.nih.gov/taxonomy). Independent lineage and nomenclature checkpoint.
 3. North American Mycological Association. [Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Poisoning response and syndrome context.
-4. U.S. Food and Drug Administration. [Selecting and Serving Produce Safely](https://www.fda.gov/consumers/consumer-updates/selecting-and-serving-produce-safely). General handling guidance for mushrooms used as food.
+4. U.S. Food and Drug Administration. [Selecting and Serving Produce Safely](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely). General handling guidance for mushrooms used as food.
 
 *Editorial review: October 4, 2026. No named mycologist, clinician, or food-safety specialist reviewed this page. Taxonomy, regional range, and poison-response contacts should be rechecked at every substantive update.*

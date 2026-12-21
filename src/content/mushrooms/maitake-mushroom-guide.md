@@ -257,7 +257,7 @@ Create three small observation windows on already damaged tissue: an untouched c
 2. U.S. Department of Agriculture. [FoodData Central](https://fdc.nal.usda.gov/). Food-composition reference; values vary by sample and preparation.
 3. Penn State Extension. [Mushroom Food Safety](https://extension.psu.edu/forage-and-food-crops/mushrooms/food-safety). Production hygiene and preventive-control context.
 4. Schoch CL, et al. [NCBI Taxonomy: a comprehensive update on curation, resources and tools](https://pubmed.ncbi.nlm.nih.gov/32761142/). *Database (Oxford).* 2020.
-5. U.S. Food and Drug Administration. [Selecting and Serving Produce Safely](https://www.fda.gov/consumers/consumer-updates/selecting-and-serving-produce-safely). General produce handling guidance.
+5. U.S. Food and Drug Administration. [Selecting and Serving Produce Safely](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely). General produce handling guidance.
 6. Missouri Department of Conservation. [Hen of the Woods (Maitake)](https://mdc.mo.gov/discover-nature/field-guide/hen-woods-maitake). Morphology, oak-base habitat, season, spore print, and black-staining-polypore comparison.
 7. UMass Extension. [Root and Butt Rot Caused by Grifola frondosa](https://www.umass.edu/agriculture-food-environment/landscape/fact-sheets/root-butt-rot-caused-by-grifola-frondosa-hen-of-woods). Host-decay context and arboricultural safety boundary.
 

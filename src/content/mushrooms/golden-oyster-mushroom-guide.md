@@ -25,7 +25,7 @@ sources:
   - title: "NAMA — Mushroom Poisoning Syndromes"
     url: "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
   - title: "FDA — Selecting and Serving Produce Safely"
-    url: "https://www.fda.gov/consumers/consumer-updates/selecting-and-serving-produce-safely"
+    url: "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
   - title: "USDA Forest Service — Invasive golden oyster mushrooms"
     url: "https://research.fs.usda.gov/treesearch/69886"
   - title: "PubMed — Effect of light and atmosphere on golden oyster cultivation"
@@ -175,7 +175,7 @@ The result should be reported as a within-cluster series, not a universal fading
 1. Global Biodiversity Information Facility. [Pleurotus citrinopileatus species record](https://www.gbif.org/species/2526504). Taxonomic backbone and occurrence context.
 2. National Center for Biotechnology Information. [NCBI Taxonomy Browser](https://www.ncbi.nlm.nih.gov/taxonomy). Independent lineage and nomenclature checkpoint.
 3. North American Mycological Association. [Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Poisoning response and syndrome context.
-4. U.S. Food and Drug Administration. [Selecting and Serving Produce Safely](https://www.fda.gov/consumers/consumer-updates/selecting-and-serving-produce-safely). General handling guidance for mushrooms used as food.
+4. U.S. Food and Drug Administration. [Selecting and Serving Produce Safely](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely). General handling guidance for mushrooms used as food.
 5. Veerabahu A, Banik M, Lindner D, Pringle A, Jusino M. [Invasive golden oyster mushrooms are disrupting native fungal communities as they spread throughout North America](https://research.fs.usda.gov/treesearch/69886). *Current Biology*. 2025;35(16):3994–4002. Range history, dead-elm community comparison, and modeled spread.
 6. Hu S-H, et al. [Effect of light and atmosphere on the cultivation of the golden oyster mushroom](https://pubmed.ncbi.nlm.nih.gov/23510289/). *International Journal of Medicinal Mushrooms*. 2013;15(1):101–111. Controlled culture-specific light and carbon-dioxide results.
 7. Siwulski M, et al. [Spent mushroom substrate and hydroponic roots as substrates for Pleurotus citrinopileatus](https://pubmed.ncbi.nlm.nih.gov/39338481/). *Molecules*. 2024. Substrate-specific yield and composition measurements.

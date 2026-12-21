@@ -90,7 +90,11 @@ def main():
             match = urls == page.citations
             counts['rendered_match'] += match
             row['source_count'] = str(len(urls))
-            row['source_validity'] = f'INVENTORY: {len(urls)} declared; {len(page.citations)} schema; {len(urls & page.links)} visibly linked; ' + ('schema match' if match else 'schema DIFFERENCE') + '; link access/claim review PENDING'
+            previous_review = row['source_validity'].split('; HTTP checks: ', 1)
+            body_urls = set(re.findall(r'\]\((https?://[^\s)]+)\)', body))
+            row['source_validity'] = f'INVENTORY: {len(urls)} declared; {len(page.citations)} schema; {len(urls & page.links)} visibly linked; {len(body_urls)} distinct Markdown external links; ' + ('schema match' if match else 'schema DIFFERENCE') + '; link access/claim review PENDING'
+            if len(previous_review) == 2:
+                row['source_validity'] += '; HTTP checks: ' + previous_review[1]
             if row['image_attribution'] == 'PENDING':
                 credit = re.search(r'^imageCredit:\s*(.+)$', fm, re.M)
                 row['image_attribution'] = ('DECLARED: ' + credit.group(1) if credit else 'DECLARATION_MISSING') + '; evidence review PENDING'

@@ -25,7 +25,7 @@ sources:
   - title: "NAMA — Mushroom Poisoning Syndromes"
     url: "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
   - title: "FDA — Selecting and Serving Produce Safely"
-    url: "https://www.fda.gov/consumers/consumer-updates/selecting-and-serving-produce-safely"
+    url: "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
   - title: "Mycoscience — Cultivation studies of edible ectomycorrhizal mushrooms"
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10043572/"
   - title: "Frontiers in Microbiology — Matsutake shiro fungal communities"
@@ -199,7 +199,7 @@ State what remains missing, including microscopy, expert confirmation, or curren
 1. Global Biodiversity Information Facility. [Tricholoma matsutake species record](https://www.gbif.org/species/5241820). Taxonomic backbone and occurrence context.
 2. National Center for Biotechnology Information. [NCBI Taxonomy Browser](https://www.ncbi.nlm.nih.gov/taxonomy). Independent lineage and nomenclature checkpoint.
 3. North American Mycological Association. [Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Poisoning response and syndrome context.
-4. U.S. Food and Drug Administration. [Selecting and Serving Produce Safely](https://www.fda.gov/consumers/consumer-updates/selecting-and-serving-produce-safely). General handling guidance for mushrooms used as food.
+4. U.S. Food and Drug Administration. [Selecting and Serving Produce Safely](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely). General handling guidance for mushrooms used as food.
 5. Yamada A, et al. [Cultivation studies of edible ectomycorrhizal mushrooms](https://pmc.ncbi.nlm.nih.gov/articles/PMC10043572/). *Mycoscience*. Review of verified mycorrhization research, host relationships, and the limits of matsutake cultivation.
 6. Kim M, et al. [Fungal interactions in *Tricholoma matsutake* shiro soils](https://pmc.ncbi.nlm.nih.gov/articles/PMC8533266/). *Frontiers in Microbiology*. Field evidence for host symbiosis and the distinctive shiro soil community.
 

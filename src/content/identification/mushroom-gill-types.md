@@ -19,8 +19,8 @@ imageLicense: "Original work; all rights reserved"
 sources:
   - title: "University of Florida IFAS — Oyster Mushrooms"
     url: "https://ask.ifas.ufl.edu/publication/PP384"
-  - title: "University of Washington Miller Library — Mushroom identification"
-    url: "https://depts.washington.edu/hortlib/pal/mushroom-identification/"
+  - title: "Iowa State University Extension — Tips for Collecting and Identifying Mushrooms"
+    url: "https://yardandgarden.extension.iastate.edu/how-to/tips-collecting-and-identifying-mushrooms"
   - title: "North Carolina Poison Control — Mushrooms"
     url: "https://www.ncpoisoncontrol.org/types-of-poisons/plants-and-mushrooms/mushrooms"
 faq:
@@ -168,6 +168,6 @@ The [aniseed funnel guide](/mushrooms/aniseed-funnel-mushroom-guide/) applies de
 The [plums and custard guide](/mushrooms/plums-and-custard-mushroom-guide/) uses a direct stem-junction view and a mature spore deposit to separate yellow attached gills from rusty-spored wood-growing lookalikes.
 
 1. [University of Florida IFAS — Oyster Mushrooms](https://ask.ifas.ufl.edu/publication/PP384)
-2. [University of Washington Miller Library — Mushroom identification](https://depts.washington.edu/hortlib/pal/mushroom-identification/)
+2. [Iowa State University Extension — Tips for Collecting and Identifying Mushrooms](https://yardandgarden.extension.iastate.edu/how-to/tips-collecting-and-identifying-mushrooms)
 3. [North Carolina Poison Control — Mushrooms](https://www.ncpoisoncontrol.org/types-of-poisons/plants-and-mushrooms/mushrooms)
 Two useful structure-first comparisons are the [charcoal burner's unusually pliant crowded gills](/mushrooms/charcoal-burner-mushroom-guide/) and the [trooping funnel's strongly decurrent gills](/mushrooms/trooping-funnel-mushroom-guide/). Neither character is a one-step edibility test, but each shows how attachment and texture can narrow a documented comparison.

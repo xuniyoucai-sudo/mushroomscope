@@ -80,7 +80,7 @@ const sources = {
     ['University of Maryland Extension — Fungiculture', 'https://extension.umd.edu/resource/learn-more-about-mushroom-production-fungiculture'],
   ],
   recipes: [
-    ['FDA — Selecting and Serving Produce Safely', 'https://www.fda.gov/consumers/consumer-updates/selecting-and-serving-produce-safely'],
+    ['FDA — Selecting and Serving Produce Safely', 'https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely'],
     ['USDA FSIS — Leftovers and Food Safety', 'https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety'],
     ['USDA FoodData Central', 'https://fdc.nal.usda.gov/'],
   ],

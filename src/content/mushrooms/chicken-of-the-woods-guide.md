@@ -23,7 +23,7 @@ sources:
   - title: "North American Mycological Association — Mushroom Poisoning Syndromes"
     url: "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
   - title: "U.S. Food and Drug Administration — Selecting and Serving Produce Safely"
-    url: "https://www.fda.gov/consumers/consumer-updates/selecting-and-serving-produce-safely"
+    url: "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
 faq:
   - question: "Can chicken of the woods be identified from its orange color alone?"
     answer: "No. Record the layered shelf shape, pore surface, lack of gills, hardwood attachment, age, region, and complete growth habit. Color by itself cannot establish a species or food decision."
@@ -208,6 +208,6 @@ Weathering can enlarge or tear pores, so label damage separately and use the fre
 1. Global Biodiversity Information Facility. [*Laetiporus sulphureus* species record](https://www.gbif.org/species/9072021). Taxonomic placement and nomenclature.
 2. Missouri Department of Conservation. [Sulfur-Colored Chicken of the Woods](https://mdc.mo.gov/discover-nature/field-guide/sulfur-colored-chicken-woods). Regional morphology, habitat, season, and comparison with *L. cincinnatus*.
 3. North American Mycological Association. [Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Poison-response context.
-4. U.S. Food and Drug Administration. [Selecting and Serving Produce Safely](https://www.fda.gov/consumers/consumer-updates/selecting-and-serving-produce-safely). General clean handling and storage guidance.
+4. U.S. Food and Drug Administration. [Selecting and Serving Produce Safely](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely). General clean handling and storage guidance.
 
 *Editorial review: August 23, 2026. Regional taxonomy, host records, food guidance, and poison-response contacts should be rechecked at each substantive update.*

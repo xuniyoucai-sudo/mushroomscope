@@ -23,7 +23,7 @@ sources:
   - title: "NAMA — Mushroom Poisoning Syndromes"
     url: "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
   - title: "FDA — Selecting and Serving Produce Safely"
-    url: "https://www.fda.gov/consumers/consumer-updates/selecting-and-serving-produce-safely"
+    url: "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
 faq:
   - question: "How does Phoenix oyster differ from the common oyster mushroom?"
     answer: "Phoenix oyster is a warm-fruiting Pleurotus pulmonarius concept, often pale and relatively thin-fleshed. Pleurotus ostreatus is commonly treated as a cooler-fruiting complex, but morphology overlaps and difficult records may require microscopy or DNA."
@@ -197,6 +197,6 @@ For cultivation trials, report biological efficiency only when harvested fresh m
 1. Global Biodiversity Information Facility. [Pleurotus pulmonarius species record](https://www.gbif.org/species/2526548). Accepted-name and mapped occurrence context for the warm-season species concept.
 2. National Center for Biotechnology Information. [*Pleurotus pulmonarius* taxonomy record](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Pleurotus+pulmonarius). Lineage records used to check its placement within *Pleurotus*.
 3. North American Mycological Association. [Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Poisoning response and syndrome context.
-4. U.S. Food and Drug Administration. [Selecting and Serving Produce Safely](https://www.fda.gov/consumers/consumer-updates/selecting-and-serving-produce-safely). General handling guidance for mushrooms used as food.
+4. U.S. Food and Drug Administration. [Selecting and Serving Produce Safely](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely). General handling guidance for mushrooms used as food.
 
 *Editorial status: reviewed by the MushroomScope editorial team; no named mycologist, clinician or food-safety professional reviewed this page. Recheck the local *Pleurotus* concept, culture guidance and poison-response contacts before acting on a real collection.*

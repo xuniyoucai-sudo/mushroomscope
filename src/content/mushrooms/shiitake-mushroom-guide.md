@@ -259,7 +259,7 @@ Do not deliberately re-expose a person to test causality. Preserve packaging and
 2. U.S. Department of Agriculture. [FoodData Central](https://fdc.nal.usda.gov/). Food-composition reference; values vary by sample and preparation.
 3. Penn State Extension. [Mushroom Food Safety](https://extension.psu.edu/forage-and-food-crops/mushrooms/food-safety). Production hygiene and preventive-control context.
 4. Schoch CL, et al. [NCBI Taxonomy: a comprehensive update on curation, resources and tools](https://pubmed.ncbi.nlm.nih.gov/32761142/). *Database (Oxford).* 2020.
-5. U.S. Food and Drug Administration. [Selecting and Serving Produce Safely](https://www.fda.gov/consumers/consumer-updates/selecting-and-serving-produce-safely). General produce handling guidance.
+5. U.S. Food and Drug Administration. [Selecting and Serving Produce Safely](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely). General produce handling guidance.
 6. Stephany MP, et al. [Shiitake Mushroom Dermatitis: A Review](https://pubmed.ncbi.nlm.nih.gov/27566177/). *American Journal of Clinical Dermatology.* 2016;17(5):485–489. Clinical pattern and raw-or-undercooked exposure boundary.
 
 *Editorial review: October 20, 2026. No named clinician, mycologist or cultivation specialist reviewed this page. Scientific names and public-health recommendations should be rechecked at every substantive update.*

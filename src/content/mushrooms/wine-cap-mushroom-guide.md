@@ -21,7 +21,7 @@ sources:
   - title: "NAMA — Mushroom Poisoning Syndromes"
     url: "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
   - title: "FDA — Selecting and Serving Produce Safely"
-    url: "https://www.fda.gov/consumers/consumer-updates/selecting-and-serving-produce-safely"
+    url: "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
 faq:
   - question: "Which character is most useful for recognizing wine caps?"
     answer: "Use the combined pattern of a burgundy-to-tan cap, gray-lilac then purple-brown gills, thick pale stem, cogwheel-like ring, dark purple-brown spores, and wood-chip habitat."
@@ -195,6 +195,6 @@ For the production system rather than the species diagnosis, the [outdoor mushro
 1. [GBIF — *Stropharia rugosoannulata*](https://www.gbif.org/species/2533275). Accepted-name and occurrence context; individual records require verification.
 2. [NCBI Taxonomy Browser — *Stropharia rugosoannulata*](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Stropharia+rugosoannulata). Independent lineage checkpoint.
 3. [NAMA — Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Conservative poisoning-response context.
-4. [FDA — Selecting and Serving Produce Safely](https://www.fda.gov/consumers/consumer-updates/selecting-and-serving-produce-safely). General handling principles for verified produce.
+4. [FDA — Selecting and Serving Produce Safely](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely). General handling principles for verified produce.
 
 Each source supports a defined claim and none serves as remote edibility approval. Editorial review completed October 6, 2026; no named clinical expert or field mycologist independently reviewed the page.

@@ -25,7 +25,7 @@ sources:
   - title: "NAMA — Mushroom Poisoning Syndromes"
     url: "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
   - title: "FDA — Selecting and Serving Produce Safely"
-    url: "https://www.fda.gov/consumers/consumer-updates/selecting-and-serving-produce-safely"
+    url: "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
 faq:
   - question: "How does pine bolete differ from porcini in the broad sense?"
     answer: "Boletus pinophilus is one member of the porcini or edulis complex, characterized in its core range by a reddish-brown cap, stout reticulate stem and conifer association. Names and species limits vary regionally, so the broad market term porcini is not a precise identification."
@@ -245,6 +245,6 @@ For a slimmer chestnut-capped bolete with yellow pores, variable blue bruising, 
 1. Global Biodiversity Information Facility. [Boletus pinophilus species record](https://www.gbif.org/species/5954949). Accepted-name and Eurasian occurrence context used to limit geographic claims.
 2. National Center for Biotechnology Information. [*Boletus pinophilus* taxonomy record](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Boletus+pinophilus). Nomenclatural checkpoint for this pine-associated member of the *B. edulis* group.
 3. North American Mycological Association. [Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Poisoning response and syndrome context.
-4. U.S. Food and Drug Administration. [Selecting and Serving Produce Safely](https://www.fda.gov/consumers/consumer-updates/selecting-and-serving-produce-safely). General handling guidance for mushrooms used as food.
+4. U.S. Food and Drug Administration. [Selecting and Serving Produce Safely](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely). General handling guidance for mushrooms used as food.
 
 *Editorial status: no named mycologist reviewed this draft. Recheck the regional porcini complex, host range and poison-response information before publication.*

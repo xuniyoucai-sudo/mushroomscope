@@ -25,7 +25,7 @@ sources:
   - title: "NAMA — Mushroom Poisoning Syndromes"
     url: "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
   - title: "FDA — Selecting and Serving Produce Safely"
-    url: "https://www.fda.gov/consumers/consumer-updates/selecting-and-serving-produce-safely"
+    url: "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
 faq:
   - question: "What feature gives jelly tooth fungus its name?"
     answer: "Its fruit body is gelatinous and translucent, while the lower fertile surface bears dense, short, soft teeth. The combination matters because many jelly fungi lack teeth and many toothed fungi are firm rather than gelatinous."
@@ -264,6 +264,6 @@ Dark upright structures sharing the same log may be stromatic ascomycetes rather
 1. Global Biodiversity Information Facility. [Pseudohydnum gelatinosum species record](https://www.gbif.org/species/5249353). Nomenclature and geographic occurrence context for the species complex.
 2. National Center for Biotechnology Information. [*Pseudohydnum gelatinosum* taxonomy record](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Pseudohydnum+gelatinosum). Placement within Auriculariales, separate from fleshy *Hydnum* tooth fungi.
 3. North American Mycological Association. [Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Poisoning response and syndrome context.
-4. U.S. Food and Drug Administration. [Selecting and Serving Produce Safely](https://www.fda.gov/consumers/consumer-updates/selecting-and-serving-produce-safely). General handling guidance for mushrooms used as food.
+4. U.S. Food and Drug Administration. [Selecting and Serving Produce Safely](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely). General handling guidance for mushrooms used as food.
 
 *Editorial status: no named mycologist reviewed this draft. Recheck regional *Pseudohydnum* limits, conifer-host evidence and emergency contacts before release.*

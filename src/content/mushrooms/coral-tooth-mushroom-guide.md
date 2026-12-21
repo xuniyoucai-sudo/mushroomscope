@@ -23,7 +23,7 @@ sources:
   - title: "NAMA — Mushroom Poisoning Syndromes"
     url: "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
   - title: "FDA — Selecting and Serving Produce Safely"
-    url: "https://www.fda.gov/consumers/consumer-updates/selecting-and-serving-produce-safely"
+    url: "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
 faq:
   - question: "What separates coral tooth fungus from lion's mane?"
     answer: "Coral tooth forms an open, repeatedly branching framework with many relatively short teeth distributed along branches. Lion's mane usually forms a more compact, unbranched mass with longer hanging spines."
@@ -185,6 +185,6 @@ For a ground-dwelling toothed comparison, the [hedgehog mushroom guide](/mushroo
 1. Global Biodiversity Information Facility. [*Hericium coralloides* species record](https://www.gbif.org/species/5248532). Taxonomic backbone and occurrence context; individual records still require evaluation.
 2. U.S. Forest Service. [Ecology and Management of Early Successional Habitats in the Central Hardwood Region](https://research.fs.usda.gov/treesearch/56332). Broader dead-wood and hardwood-habitat management context, not a species key.
 3. North American Mycological Association. [Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Conservative poison-response context.
-4. U.S. Food and Drug Administration. [Selecting and Serving Produce Safely](https://www.fda.gov/consumers/consumer-updates/selecting-and-serving-produce-safely). General handling boundaries; it does not certify wild food.
+4. U.S. Food and Drug Administration. [Selecting and Serving Produce Safely](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely). General handling boundaries; it does not certify wild food.
 
 *Editorial review: August 26, 2026. This page has editorial review only and has not been reviewed by a named mycologist or clinician. Taxonomy, distribution, and poison-response contacts should be rechecked at every substantive update.*

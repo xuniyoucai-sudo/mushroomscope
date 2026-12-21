@@ -23,7 +23,7 @@ sources:
   - title: "NAMA — Mushroom Poisoning Syndromes"
     url: "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
   - title: "FDA — Selecting and Serving Produce Safely"
-    url: "https://www.fda.gov/consumers/consumer-updates/selecting-and-serving-produce-safely"
+    url: "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
 faq:
   - question: "What features support a blewit identification?"
     answer: "Look for violet young gills and stem, a smooth fading cap, fibrous flesh, pale pinkish-buff spores, litter habitat, and no cortina or rusty spore deposit."
@@ -222,6 +222,6 @@ No. It may suggest names but cannot reliably assess spores, disappearing veils, 
 1. [GBIF — *Collybia nuda*](https://www.gbif.org/species/5240470). Accepted-name and occurrence context; individual records still require verification.
 2. [NCBI Taxonomy Browser — *Collybia nuda*](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Collybia+nuda). Independent nomenclature checkpoint.
 3. [NAMA — Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Conservative poisoning-response context, not an edibility endorsement.
-4. [FDA — Selecting and Serving Produce Safely](https://www.fda.gov/consumers/consumer-updates/selecting-and-serving-produce-safely). General handling principles for verified food products.
+4. [FDA — Selecting and Serving Produce Safely](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely). General handling principles for verified food products.
 
 Taxonomy and distribution were checked against GBIF and NCBI. Safety limits follow NAMA poisoning guidance and FDA handling principles. Each source supports a defined conclusion; uncertainty is retained where regional taxonomy or specimen condition requires direct evidence. Editorial review completed October 5, 2026; no named clinical expert or field mycologist independently reviewed the page.

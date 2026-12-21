@@ -24,7 +24,7 @@ sources:
   - title: "NAMA — Mushroom Poisoning Syndromes"
     url: "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
   - title: "FDA — Selecting and Serving Produce Safely"
-    url: "https://www.fda.gov/consumers/consumer-updates/selecting-and-serving-produce-safely"
+    url: "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
   - title: "Tomšovský et al. — Fomes fomentarius and F. inzengae in Central Europe"
     url: "https://link.springer.com/article/10.1007/s11557-023-01928-y"
   - title: "Peck et al. — Fomes structure as a high-performance material"
@@ -226,7 +226,7 @@ The [red-belted conk complex guide](/mushrooms/red-belted-conk-fungus-guide/) ex
 1. Global Biodiversity Information Facility. [Fomes fomentarius species record](https://www.gbif.org/species/8068867). Accepted-name and distribution context for the tinder-fungus concept.
 2. National Center for Biotechnology Information. [*Fomes fomentarius* taxonomy record](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Fomes+fomentarius). Lineage and nomenclature checkpoint within the perennial polypores.
 3. North American Mycological Association. [Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Poisoning response and syndrome context.
-4. U.S. Food and Drug Administration. [Selecting and Serving Produce Safely](https://www.fda.gov/consumers/consumer-updates/selecting-and-serving-produce-safely). General handling guidance for mushrooms used as food.
+4. U.S. Food and Drug Administration. [Selecting and Serving Produce Safely](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely). General handling guidance for mushrooms used as food.
 5. Tomšovský M, et al. [Ecological, morphological and phylogenetic survey of *Fomes fomentarius* and *F. inzengae*](https://link.springer.com/article/10.1007/s11557-023-01928-y). *Mycological Progress.* 2023. Regional host, elevation and ITS-supported species boundaries.
 6. Peck M, et al. [The complex structure of *Fomes fomentarius* represents an architectural design for high-performance ultralightweight materials](https://pmc.ncbi.nlm.nih.gov/articles/PMC9946349/). *Science Advances.* 2023. Fruit-body layers, material properties and historical material context.
 7. Cristini V, et al. [Incipient decay in beech and linden](https://www.sciencedirect.com/science/article/pii/S0378112724004134). *Forest Ecology and Management.* 2024;566:122101. Controlled evidence that mechanical effects depend on fungus–wood combinations, not bracket appearance alone.

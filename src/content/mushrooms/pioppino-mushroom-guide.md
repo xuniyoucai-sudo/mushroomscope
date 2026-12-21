@@ -25,7 +25,7 @@ sources:
   - title: "NAMA — Mushroom Poisoning Syndromes"
     url: "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
   - title: "FDA — Selecting and Serving Produce Safely"
-    url: "https://www.fda.gov/consumers/consumer-updates/selecting-and-serving-produce-safely"
+    url: "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
   - title: "Royal Botanic Gardens, Kew — Plants of the World Online"
     url: "https://powo.science.kew.org/"
 faq:
@@ -187,7 +187,7 @@ The editorial team has checked the page's claims against the listed taxonomic, b
 1. Global Biodiversity Information Facility. [Cyclocybe aegerita species record](https://www.gbif.org/species/7941167). Taxonomic backbone and occurrence context.
 2. National Center for Biotechnology Information. [NCBI Taxonomy Browser](https://www.ncbi.nlm.nih.gov/taxonomy). Independent lineage and nomenclature checkpoint.
 3. North American Mycological Association. [Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Poisoning response and syndrome context.
-4. U.S. Food and Drug Administration. [Selecting and Serving Produce Safely](https://www.fda.gov/consumers/consumer-updates/selecting-and-serving-produce-safely). General handling guidance for mushrooms used as food.
+4. U.S. Food and Drug Administration. [Selecting and Serving Produce Safely](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely). General handling guidance for mushrooms used as food.
 5. Royal Botanic Gardens, Kew. [Plants of the World Online](https://powo.science.kew.org/). Nomenclatural checkpoint used alongside GBIF and NCBI; database scope does not replace regional identification literature.
 
 *Editorial review: August 27, 2026. This article received editorial, not named-expert or clinical, review. Taxonomy, regional range, and poison-response contacts should be rechecked at every substantive update.*

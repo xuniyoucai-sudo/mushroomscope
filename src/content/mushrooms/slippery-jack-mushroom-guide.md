@@ -22,7 +22,7 @@ sources:
   - title: "NAMA — Mushroom Poisoning Syndromes"
     url: "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
   - title: "FDA — Selecting and Serving Produce Safely"
-    url: "https://www.fda.gov/consumers/consumer-updates/selecting-and-serving-produce-safely"
+    url: "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
 faq:
   - question: "Which features distinguish Suillus luteus from ringless Suillus species?"
     answer: "Look for the combined pattern of a very viscid brown cap, yellow pores, glandular dots on the upper stem, a membranous ring and association with compatible pines. No single feature is sufficient."
@@ -208,6 +208,6 @@ For the yellow-orange, larch-associated comparison, use the [larch bolete guide]
 1. Global Biodiversity Information Facility. [Suillus luteus species record](https://www.gbif.org/species/7777157). Name and occurrence data supporting its broad introduced distribution with pines.
 2. National Center for Biotechnology Information. [*Suillus luteus* taxonomy record](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Suillus+luteus). Lineage checkpoint for separating *Suillus* from superficially similar boletes.
 3. North American Mycological Association. [Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Poisoning response and syndrome context.
-4. U.S. Food and Drug Administration. [Selecting and Serving Produce Safely](https://www.fda.gov/consumers/consumer-updates/selecting-and-serving-produce-safely). General handling guidance for mushrooms used as food.
+4. U.S. Food and Drug Administration. [Selecting and Serving Produce Safely](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely). General handling guidance for mushrooms used as food.
 
 *Editorial review updated October 6, 2026. No named field mycologist or clinician independently reviewed this page.*

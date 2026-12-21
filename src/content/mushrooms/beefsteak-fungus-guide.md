@@ -27,7 +27,7 @@ sources:
   - title: "NAMA — Mushroom Poisoning Syndromes"
     url: "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
   - title: "FDA — Selecting and Serving Produce Safely"
-    url: "https://www.fda.gov/consumers/consumer-updates/selecting-and-serving-produce-safely"
+    url: "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
 faq:
   - question: "Why is Fistulina hepatica called beefsteak fungus?"
     answer: "Fresh brackets can be red, moist, and fibrous when cut, but the common name is a visual analogy and does not establish identity, edibility, or condition."
@@ -231,6 +231,6 @@ The [oak bracket guide](/mushrooms/oak-bracket-fungus-guide/) covers a paler och
 2. National Center for Biotechnology Information. [*Fistulina hepatica* Taxonomy Browser](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Fistulina+hepatica). Current lineage and name checkpoint.
 3. U.S. Department of Agriculture Forest Products Laboratory. [Wood Handbook](https://www.fpl.fs.usda.gov/documnts/fplgtr/fpl_gtr190.pdf). General limits on inferring wood performance from one visible feature.
 4. North American Mycological Association. [Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Emergency-response context; not a substitute for clinical care.
-5. U.S. Food and Drug Administration. [Selecting and Serving Produce Safely](https://www.fda.gov/consumers/consumer-updates/selecting-and-serving-produce-safely). Handling context for already verified food material.
+5. U.S. Food and Drug Administration. [Selecting and Serving Produce Safely](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely). Handling context for already verified food material.
 
 *Editorial review: October 24, 2026. This revision added separate-tube anatomy, age-linked exudate records and attachment-scale host documentation. No named mycologist, arborist, clinician, or chef reviewed this page.*

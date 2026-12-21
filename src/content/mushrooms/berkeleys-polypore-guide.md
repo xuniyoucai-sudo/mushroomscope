@@ -26,7 +26,7 @@ sources:
   - title: "NAMA — Mushroom Poisoning Syndromes"
     url: "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
   - title: "FDA — Selecting and Serving Produce Safely"
-    url: "https://www.fda.gov/consumers/consumer-updates/selecting-and-serving-produce-safely"
+    url: "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
 faq:
   - question: "What separates Berkeley's polypore from maitake in a field record?"
     answer: "Berkeley's polypore generally has fewer, much broader, paler and thicker fronds, while maitake forms many smaller gray-brown spoon-shaped caps. Record pores, base, host, dimensions and a section rather than relying on the rosette silhouette."
@@ -199,6 +199,6 @@ The 1536 × 1024 cover is an original AI-assisted editorial image. It was opened
 2. Global Biodiversity Information Facility. [*Bondarzewia berkeleyi*](https://www.gbif.org/taxon/MH82). Accepted-name and occurrence checkpoint.
 3. National Center for Biotechnology Information. [*Bondarzewia berkeleyi* Taxonomy Browser](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Bondarzewia+berkeleyi). Lineage checkpoint.
 4. North American Mycological Association. [Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Emergency communication context.
-5. U.S. Food and Drug Administration. [Selecting and Serving Produce Safely](https://www.fda.gov/consumers/consumer-updates/selecting-and-serving-produce-safely). Handling principles for already verified food material.
+5. U.S. Food and Drug Administration. [Selecting and Serving Produce Safely](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely). Handling principles for already verified food material.
 
 *Editorial review updated November 3, 2026. No named mycologist, arborist, clinician or chef reviewed this page.*

@@ -28,7 +28,7 @@ sources:
   - title: "NAMA — Mushroom Poisoning Syndromes"
     url: "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
   - title: "FDA — Selecting and Serving Produce Safely"
-    url: "https://www.fda.gov/consumers/consumer-updates/selecting-and-serving-produce-safely"
+    url: "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
 faq:
   - question: "Can Pink oyster mushroom be identified from one photograph?"
     answer: "No. Identification requires the complete specimen, fertile surface, attachment, substrate, habitat, region, developmental stage, and sometimes microscopy or DNA."
@@ -178,6 +178,6 @@ For home-growing context, the [oyster mushroom hub](/hubs/oyster-mushroom-guide/
 3. University of Florida IFAS Extension. [Grow Your Own Oyster Mushrooms at Home](https://ask.ifas.ufl.edu/publication/SS662). Species color context and a home-scale oyster cultivation framework.
 4. Chowdhury G, Sharma R, Sarkar U. [Cultural Studies and Yield Attributes of Pink Oyster Mushroom](https://doi.org/10.15376/biores.19.1.1696-1706). *BioResources*. 2024;19(1):1696–1706. Culture, substrate, spawn-rate, and yield results for one tested system.
 5. North American Mycological Association. [Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Poisoning response and syndrome context.
-6. U.S. Food and Drug Administration. [Selecting and Serving Produce Safely](https://www.fda.gov/consumers/consumer-updates/selecting-and-serving-produce-safely). General handling guidance for mushrooms used as food.
+6. U.S. Food and Drug Administration. [Selecting and Serving Produce Safely](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely). General handling guidance for mushrooms used as food.
 
 *Editorial review: September 27, 2026. Taxonomic scope, warm-strain cultivation evidence, lookalike boundaries, food handling, and poison-response contacts were rechecked editorially; no named mycologist or clinician reviewed this page.*

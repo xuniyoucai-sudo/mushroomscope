@@ -27,7 +27,7 @@ sources:
   - title: "NAMA — Mushroom Poisoning Syndromes"
     url: "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
   - title: "FDA — Selecting and Serving Produce Safely"
-    url: "https://www.fda.gov/consumers/consumer-updates/selecting-and-serving-produce-safely"
+    url: "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
 faq:
   - question: "What separates yellowfoot from a golden chanterelle?"
     answer: "Yellowfoot is usually smaller and thinner, with a hollow yellow stem, brown-gray funnel cap, and grayish blunt folds. Golden chanterelles are generally fleshier and yellow-orange, but neither description confirms a wild specimen."
@@ -204,6 +204,6 @@ A cavity interrupted by insect feeding is not the same as a continuous natural l
 2. GBIF. [*Craterellus tubaeformis*](https://www.gbif.org/species/2554536). Taxonomic backbone and occurrence context.
 3. First Nature. [*Craterellus tubaeformis*](https://www.first-nature.com/fungi/craterellus-tubaeformis.php). Macroscopic description and European comparisons.
 4. NAMA. [Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Poison-response context.
-5. FDA. [Selecting and Serving Produce Safely](https://www.fda.gov/consumers/consumer-updates/selecting-and-serving-produce-safely). General handling guidance.
+5. FDA. [Selecting and Serving Produce Safely](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely). General handling guidance.
 
 *Editorial review: August 28, 2026. Taxonomy, distribution, regional lookalikes, and poison-response contacts are rechecked at substantive updates.*

@@ -29,7 +29,7 @@ sources:
   - title: "NAMA — Mushroom Poisoning Syndromes"
     url: "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
   - title: "FDA — Selecting and Serving Produce Safely"
-    url: "https://www.fda.gov/consumers/consumer-updates/selecting-and-serving-produce-safely"
+    url: "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
 faq:
   - question: "Can Parasol mushroom be identified from one photograph?"
     answer: "No. Identification requires the complete specimen, fertile surface, attachment, substrate, habitat, region, developmental stage, and sometimes microscopy or DNA."
@@ -211,7 +211,7 @@ For lawns, map irrigation heads, mowing lines, fertilizer or pesticide use, road
 1. Global Biodiversity Information Facility. [Macrolepiota procera species record](https://www.gbif.org/species/8914748). Taxonomic backbone and occurrence context.
 2. National Center for Biotechnology Information. [NCBI Taxonomy Browser — Macrolepiota procera](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Macrolepiota+procera). Independent lineage and nomenclature checkpoint.
 3. North American Mycological Association. [Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Poisoning response and syndrome context.
-4. U.S. Food and Drug Administration. [Selecting and Serving Produce Safely](https://www.fda.gov/consumers/consumer-updates/selecting-and-serving-produce-safely). General handling guidance for mushrooms used as food.
+4. U.S. Food and Drug Administration. [Selecting and Serving Produce Safely](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely). General handling guidance for mushrooms used as food.
 5. Missouri Department of Conservation. [Green-Spored Lepiota](https://mdc.mo.gov/discover-nature/field-guide/green-spored-lepiota). Mature gill and spore color, lawn habitat, and poisonous status of *Chlorophyllum molybdites*.
 6. Lehmann, P. F., and Khazan, U. [Mushroom poisoning by Chlorophyllum molybdites in the Midwest United States](https://pubmed.ncbi.nlm.nih.gov/1406900/). Clinical cases, gastrointestinal syndrome, distribution, and the limitation of sterile material.
 

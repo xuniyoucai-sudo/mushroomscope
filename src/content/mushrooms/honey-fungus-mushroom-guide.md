@@ -23,7 +23,7 @@ sources:
   - title: "NAMA — Mushroom Poisoning Syndromes"
     url: "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
   - title: "FDA — Selecting and Serving Produce Safely"
-    url: "https://www.fda.gov/consumers/consumer-updates/selecting-and-serving-produce-safely"
+    url: "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
   - title: "Royal Horticultural Society — Honey fungus"
     url: "https://www.rhs.org.uk/disease/honey-fungus"
   - title: "Science & Advice for Scottish Agriculture — Armillaria"
@@ -230,7 +230,7 @@ For a ringless yellow cluster with olive-gray gills and purple-brown spores, use
 1. Global Biodiversity Information Facility. [Armillaria mellea species record](https://www.gbif.org/species/2536891). Taxonomic backbone and occurrence context.
 2. National Center for Biotechnology Information. [NCBI Taxonomy Browser](https://www.ncbi.nlm.nih.gov/taxonomy). Independent lineage and nomenclature checkpoint.
 3. North American Mycological Association. [Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Poisoning response and syndrome context.
-4. U.S. Food and Drug Administration. [Selecting and Serving Produce Safely](https://www.fda.gov/consumers/consumer-updates/selecting-and-serving-produce-safely). General handling guidance for mushrooms used as food.
+4. U.S. Food and Drug Administration. [Selecting and Serving Produce Safely](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely). General handling guidance for mushrooms used as food.
 5. Royal Horticultural Society. [Honey fungus](https://www.rhs.org.uk/disease/honey-fungus). Garden symptoms, rhizomorph biology, regional species, and management context.
 6. Science & Advice for Scottish Agriculture. [Armillaria diagnostics](https://www.sasa.gov.uk/rd/pest-pathogen-diagnostics/armillaria). Regional species separation and PCR diagnostic context.
 

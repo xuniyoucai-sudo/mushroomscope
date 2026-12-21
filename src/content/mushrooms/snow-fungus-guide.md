@@ -23,7 +23,7 @@ sources:
   - title: "USDA FoodData Central"
     url: "https://fdc.nal.usda.gov/"
   - title: "FDA — Selecting and Serving Produce Safely"
-    url: "https://www.fda.gov/consumers/consumer-updates/selecting-and-serving-produce-safely"
+    url: "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
   - title: "FDA — Dietary Supplements"
     url: "https://www.fda.gov/food/dietary-supplements"
   - title: "Ma et al. — Transformation of Tremella fuciformis and Annulohypoxylon stygium"
@@ -273,7 +273,7 @@ Use the [cloud ear guide](/mushrooms/cloud-ear-mushroom-guide/) when the product
 1. Global Biodiversity Information Facility. [*Tremella fuciformis* species record](https://www.gbif.org/species/5237434). Taxonomic backbone and occurrence context.
 2. National Center for Biotechnology Information. [NCBI Taxonomy Browser: *Tremella fuciformis*](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Tremella+fuciformis). Independent lineage and nomenclature checkpoint.
 3. U.S. Department of Agriculture. [FoodData Central](https://fdc.nal.usda.gov/). Food-composition reference used with dry-versus-rehydrated and serving-basis limits.
-4. U.S. Food and Drug Administration. [Selecting and Serving Produce Safely](https://www.fda.gov/consumers/consumer-updates/selecting-and-serving-produce-safely). General washing, handling, and refrigeration guidance.
+4. U.S. Food and Drug Administration. [Selecting and Serving Produce Safely](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely). General washing, handling, and refrigeration guidance.
 5. U.S. Food and Drug Administration. [Dietary Supplements](https://www.fda.gov/food/dietary-supplements). Regulatory boundary between supplement products and approved drugs.
 6. Ma X, et al. [Efficient Transformation of the White Jelly Mushroom *Tremella fuciformis* and Its Companion Fungus *Annulohypoxylon stygium*](https://pubmed.ncbi.nlm.nih.gov/32450030/). *International Journal of Medicinal Mushrooms*. 2020. Companion-fungus dependence in natural and conventional artificial fruiting, plus authenticated-strain research context.
 7. Sun Y, Pan S, Zhou J. [Tissue cultivation conditions and transcriptome analysis of *Tremella fuciformis* primordia for industrial production purposes](https://pubmed.ncbi.nlm.nih.gov/41831148/). *World Journal of Microbiology and Biotechnology*. 2026. Primordium tissue-culture exception and its defined experimental conditions.

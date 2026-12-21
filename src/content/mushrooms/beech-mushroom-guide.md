@@ -25,7 +25,7 @@ sources:
   - title: "NAMA — Mushroom Poisoning Syndromes"
     url: "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
   - title: "FDA — Selecting and Serving Produce Safely"
-    url: "https://www.fda.gov/consumers/consumer-updates/selecting-and-serving-produce-safely"
+    url: "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
   - title: "Food Chemistry — Nutritional relationships in Hypsizygus marmoreus"
     url: "https://pubmed.ncbi.nlm.nih.gov/39644664/"
   - title: "Frontiers in Microbiology — Low-temperature fruiting of Hypsizygus marmoreus"
@@ -191,7 +191,7 @@ Then separate three conclusions: what the visible anatomy supports, what the sup
 1. Global Biodiversity Information Facility. [Hypsizygus marmoreus species record](https://www.gbif.org/species/2530653). Taxonomic backbone and occurrence context.
 2. National Center for Biotechnology Information. [NCBI Taxonomy Browser](https://www.ncbi.nlm.nih.gov/taxonomy). Independent lineage and nomenclature checkpoint.
 3. North American Mycological Association. [Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Poisoning response and syndrome context.
-4. U.S. Food and Drug Administration. [Selecting and Serving Produce Safely](https://www.fda.gov/consumers/consumer-updates/selecting-and-serving-produce-safely). General handling guidance for mushrooms used as food.
+4. U.S. Food and Drug Administration. [Selecting and Serving Produce Safely](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely). General handling guidance for mushrooms used as food.
 5. Chen J, et al. [Nutritional relationships in mycelia and fruiting bodies of *Hypsizygus marmoreus*](https://pubmed.ncbi.nlm.nih.gov/39644664/). *Food Chemistry*. Species-specific composition and cultivation-medium context.
 6. Zhang J, et al. [Low-temperature fruiting and nutrient accumulation in *Hypsizygus marmoreus*](https://pmc.ncbi.nlm.nih.gov/articles/PMC9315786/). *Frontiers in Microbiology*. Cultivation-stage and fruiting physiology evidence.
 

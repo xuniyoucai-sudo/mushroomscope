@@ -25,7 +25,7 @@ sources:
   - title: "NAMA — Mushroom Poisoning Syndromes"
     url: "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
   - title: "FDA — Selecting and Serving Produce Safely"
-    url: "https://www.fda.gov/consumers/consumer-updates/selecting-and-serving-produce-safely"
+    url: "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
   - title: "First Nature — Agaricus arvensis, Horse Mushroom"
     url: "https://www.first-nature.com/fungi/agaricus-arvensis.php"
   - title: "NAMA — The Mycophile 47(4), Agaricus section Xanthodermatei"
@@ -215,7 +215,7 @@ The [yellow stainer comparison](/mushrooms/yellow-stainer-mushroom-guide/) separ
 1. Global Biodiversity Information Facility. [Agaricus arvensis species record](https://www.gbif.org/species/5243403). Taxonomic backbone and occurrence context.
 2. National Center for Biotechnology Information. [NCBI Taxonomy Browser](https://www.ncbi.nlm.nih.gov/taxonomy). Independent lineage and nomenclature checkpoint.
 3. North American Mycological Association. [Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Poisoning response and syndrome context.
-4. U.S. Food and Drug Administration. [Selecting and Serving Produce Safely](https://www.fda.gov/consumers/consumer-updates/selecting-and-serving-produce-safely). General handling guidance for mushrooms used as food.
+4. U.S. Food and Drug Administration. [Selecting and Serving Produce Safely](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely). General handling guidance for mushrooms used as food.
 5. First Nature. [*Agaricus arvensis*, Horse Mushroom](https://www.first-nature.com/fungi/agaricus-arvensis.php). European field characters, measurements, double-ring structure, season, ecology, odor, spores, and yellow-stainer comparison.
 6. North American Mycological Association. [The Mycophile 47(4)](https://namyco.org/wp-content/uploads/2023/07/The-Mycophile-47.4-July-August-2006.pdf). Section Xanthodermatei context: phenolic odors, yellow discoloration, global distribution, and toxicity range.
 

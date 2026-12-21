@@ -22,7 +22,7 @@ sources:
   - title: "NAMA — Mushroom Poisoning Syndromes"
     url: "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
   - title: "FDA — Selecting and Serving Produce Safely"
-    url: "https://www.fda.gov/consumers/consumer-updates/selecting-and-serving-produce-safely"
+    url: "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
 faq:
   - question: "Why are nameko caps naturally slippery?"
     answer: "A gelatinous surface layer holds water and gives fresh caps their characteristic gloss; it is a species feature, not by itself evidence of spoilage."
@@ -184,7 +184,7 @@ For cultivated clusters, note cap diameter, slime condition, stem length, substr
 1. [NCBI Taxonomy Browser — *Pholiota microspora*](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Pholiota+microspora). Lineage and name checkpoint.
 2. [GBIF species search — *Pholiota microspora*](https://www.gbif.org/species/search?q=Pholiota%20microspora). Occurrence and naming context; individual records require verification.
 3. [NAMA — Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Conservative poisoning-response guidance.
-4. [FDA — Selecting and Serving Produce Safely](https://www.fda.gov/consumers/consumer-updates/selecting-and-serving-produce-safely). General handling guidance for verified produce.
+4. [FDA — Selecting and Serving Produce Safely](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely). General handling guidance for verified produce.
 
 Sources were assigned to specific claims rather than treated as endorsements. Editorial review completed October 6, 2026; no named clinical expert or field mycologist independently reviewed the page.
 ## Run a cap-film and fresh-air comparison

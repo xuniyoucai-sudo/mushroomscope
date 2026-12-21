@@ -253,7 +253,7 @@ Compare the pale round-pored underside here with the [violet-toothed polypore gu
 2. U.S. Department of Agriculture. [FoodData Central](https://fdc.nal.usda.gov/). Food-composition reference; values vary by sample and preparation.
 3. Penn State Extension. [Mushroom Food Safety](https://extension.psu.edu/forage-and-food-crops/mushrooms/food-safety). Production hygiene and preventive-control context.
 4. Schoch CL, et al. [NCBI Taxonomy: a comprehensive update on curation, resources and tools](https://pubmed.ncbi.nlm.nih.gov/32761142/). *Database (Oxford).* 2020.
-5. U.S. Food and Drug Administration. [Selecting and Serving Produce Safely](https://www.fda.gov/consumers/consumer-updates/selecting-and-serving-produce-safely). General produce handling guidance.
+5. U.S. Food and Drug Administration. [Selecting and Serving Produce Safely](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely). General produce handling guidance.
 6. U.S. Department of Agriculture Forest Service. [Field Guide to Common Macrofungi in Eastern Forests and Their Ecosystem Functions](https://www.fs.usda.gov/nrs/pubs/gtr/gtr_nrs79.pdf). Species morphology, hardwood white-rot ecology, and inedibility context.
 7. National Cancer Institute. [Medicinal Mushrooms (PDQ): Turkey Tail and PSK](https://www.cancer.gov/about-cancer/treatment/cam/patient/mushrooms-pdq). Preparation-specific clinical and regulatory context.
 8. Pilkington K, et al. [*Coriolus (Trametes) versicolor* during colorectal cancer treatment](https://pubmed.ncbi.nlm.nih.gov/36445793/). *Cochrane Database of Systematic Reviews.* 2022. Certainty and intervention-boundary evidence.

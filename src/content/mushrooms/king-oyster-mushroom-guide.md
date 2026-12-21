@@ -217,6 +217,6 @@ Define the target before judging success. A restaurant may value uniform stem pl
 2. U.S. Department of Agriculture. [FoodData Central](https://fdc.nal.usda.gov/). Matched food-composition records whose form and serving basis must be checked before comparison.
 3. Penn State Extension. [Mushroom Food Safety](https://extension.psu.edu/forage-and-food-crops/mushrooms/food-safety). Hygiene and preventive-control principles relevant to supplemented-substrate production.
 4. Zervakis GI, et al. [A reappraisal of the *Pleurotus eryngii* complex](https://doi.org/10.1007/s00294-001-0226-2). Host-linked and geographic variation underlying the complex concept.
-5. U.S. Food and Drug Administration. [Selecting and Serving Produce Safely](https://www.fda.gov/consumers/consumer-updates/selecting-and-serving-produce-safely). Handling and recall context for cultivated food products.
+5. U.S. Food and Drug Administration. [Selecting and Serving Produce Safely](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely). Handling and recall context for cultivated food products.
 
 *Substantive update: September 16, 2026. Added crop-shape batch variables, flush economics, matched product-form nutrition interpretation, and clearer separation between food and extract evidence. Editorial review only; no named clinician or mycologist reviewed this page.*
