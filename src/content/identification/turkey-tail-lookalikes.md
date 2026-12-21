@@ -5,15 +5,15 @@ keywords: ["turkey tail lookalikes","Trametes versicolor identification"]
 category: identification
 author: "MushroomScope Editorial Team"
 publishDate: 2026-07-31
-updatedDate: 2026-12-16
-revisionSummary: "Added a blinded underside visibility gate, replicated pore-density transects, failed-image denominator, and smooth-surface negative control."
+updatedDate: 2026-12-21
+revisionSummary: "Replaced AI specimen imagery with a source-backed text concept diagram for safer observation and response."
 draft: false
 featured: false
 relatedEntries: ["mushrooms/turkey-tail-mushroom-guide", "identification/mushroom-pore-surface-guide", "identification/mushroom-photo-checklist", "mushrooms/artists-conk-mushroom-guide"]
 sources:
   - title: "MushroomExpert — Trametes versicolor"
     url: "https://www.mushroomexpert.com/trametes_versicolor.html"
-  - title: "MushroomExpert — False turkey tail (Stereum)"
+  - title: "Gary Emberger — False turkey tail (Stereum; North American placeholder name)"
     url: "https://mushroomexpert.com/fungionwood/crust%20and%20parchment/species%20pages/Stereum%20ostrea.htm"
   - title: "GBIF — Trametes versicolor"
     url: "https://www.gbif.org/species/2548311"
@@ -23,12 +23,12 @@ sources:
     url: "https://www.gbif.org/species/2513764"
   - title: "NAMA — Mushroom Poisoning Syndromes"
     url: "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
-coverImage: "../../assets/identification/turkey-tail-lookalikes-editorial-v2.png"
-coverAlt: "Original editorial illustration supporting turkey tail lookalikes: a structure-first comparison without serving as identification evidence"
-imageCredit: "Original MushroomScope AI-assisted editorial image"
-imageSource: "MushroomScope editorial production"
-imageLicense: "Original work; all rights reserved"
-imageNote: "AI-assisted editorial comparison, not a field photograph, voucher, or identification evidence."
+coverImage: "../../assets/identification/turkey-tail-underside-evidence-chart.png"
+coverAlt: "Text concept diagram showing underside documentation, unresolved photos and local identification."
+imageCredit: "Original MushroomScope text and geometry diagram"
+imageSource: "MushroomScope reproducible diagram source: scripts/create-evidence-diagrams.mjs"
+imageLicense: "Original MushroomScope diagram; all rights reserved"
+imageNote: "Original concept diagram created from the cited safety guidance; contains no specimen photograph or species depiction and cannot establish identity or edibility."
 reviewStatus: editorial
 faq:
   - question: "What turkey tail evidence matters most??"

@@ -6,19 +6,14 @@ category: health
 author: "MushroomScope Editorial Team"
 publishDate: 2026-07-31
 updatedDate: 2026-12-21
-revisionSummary: "Linked the actual fungal anatomy and measurement methodology to the product comparison."
+revisionSummary: "Clarified the product-composition FAQ and added a hypothetical serving-mass calculation."
 draft: false
 featured: false
 relatedEntries: ["health/mushroom-supplements-guide", "health/mushroom-beta-glucans", "health/lion-s-mane-benefits-evidence"]
 evidenceLevel: moderate
 reviewStatus: editorial
 reviewDate: 2026-09-22
-coverImage: "../../assets/health/fruiting-body-vs-mycelium.jpg"
-coverAlt: "Mushroom fruiting bodies beside a jar of cultivated mycelium"
-imageCredit: "Original MushroomScope editorial illustration"
-imageNote: "Original editorial illustration; visual context is not evidence of a medical benefit."
-imageSource: "MushroomScope editorial production"
-imageLicense: "Original work; all rights reserved"
+coverOmissionReason: nonessential-rights-unverified
 sources:
   - title: "USDA FoodData Central"
     url: "https://fdc.nal.usda.gov/"
@@ -31,12 +26,12 @@ sources:
   - title: "McCleary and Draga — Measurement of beta-glucan in mushrooms and mycelial products"
     url: "https://pubmed.ncbi.nlm.nih.gov/26957216/"
 faq:
-  - question: "Does fruiting body vs. mycelium: understanding mushroom products prove a medical benefit?"
+  - question: "Does using a fruiting body instead of mycelium prove a medical benefit?"
     answer: "No. Nutrient data, traditional use, laboratory experiments, observational studies, and clinical trials answer different questions and cannot be treated as equivalent."
   - question: "Can a mushroom supplement replace treatment?"
     answer: "No. Do not delay diagnosis or replace prescribed care. Discuss supplement use with a qualified clinician who knows your conditions and medicines."
   - question: "How can product claims be evaluated?"
-    answer: "Check the scientific species, plant or fungal part, preparation, dose, independent identity and contaminant testing, study population, and measured outcome."
+    answer: "Check the scientific species, fungal part, preparation, dose, independent identity and contaminant testing, study population, and measured outcome."
 evidenceSummary: "Evidence must be interpreted in the specific context of product composition and transparent labeling; broad treatment claims are not supported by food composition or preliminary research alone."
 medicalDisclaimer: "Educational information only. This page does not diagnose, treat, or replace individualized medical care."
 ---
@@ -87,7 +82,7 @@ Terms such as “full spectrum,” “organic,” “wildcrafted,” “clinical
 
 ## Evaluate laboratory documentation
 
-A useful certificate of analysis identifies the exact product and lot, laboratory, test date, methods, specifications, and results. Identity testing should be appropriate to processed fungi; microscopy may work for recognizable powder structures, while chemical profiles or DNA methods have different strengths and limitations. DNA can be degraded by extraction and cannot quantify every ingredient in a mixture.
+A useful certificate of analysis identifies the exact product and lot, laboratory, test date, methods, specifications, and results. For example, a hypothetical label stating 20% beta-glucan in 500 mg finished powder corresponds to 100 mg per serving on that same reporting basis. It does not establish species identity or a clinical dose; the assay and exact lot must match. Identity testing should be appropriate to processed fungi; microscopy may work for recognizable powder structures, while chemical profiles or DNA methods have different strengths and limitations. DNA can be degraded by extraction and cannot quantify every ingredient in a mixture.
 
 Contaminant testing may include heavy metals, microbial limits, pesticides, residual solvents, or mycotoxins depending on the material and jurisdiction. “Third-party tested” without laboratory, method, lot, and result is not enough to reproduce the claim. A certificate hosted only as an editable image deserves the same scrutiny as any other marketing document.
 

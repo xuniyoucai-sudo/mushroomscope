@@ -6,18 +6,13 @@ category: health
 author: "MushroomScope Editorial Team"
 publishDate: 2026-09-24
 updatedDate: 2026-12-21
-revisionSummary: "Linked a specific immune-marker trial and documented glucose-lowering and anticoagulant interaction concerns."
+revisionSummary: "Linked the primary 2026 bread trial, clarified strain-specific outcomes and repaired section structure."
 draft: false
 featured: false
 evidenceLevel: preliminary
 reviewStatus: editorial
 reviewDate: 2026-09-24
-coverImage: "../../assets/health/maitake-benefits-evidence-editorial-v2.png"
-coverAlt: "Original evidence-review editorial image for maitake mushroom benefits: food, extracts, and evidence"
-imageCredit: "Original MushroomScope AI-assisted editorial image"
-imageSource: "MushroomScope editorial production"
-imageLicense: "Original work; all rights reserved"
-imageNote: "Editorial context only; the image is not evidence of a health benefit or product endorsement."
+coverOmissionReason: nonessential-rights-unverified
 relatedEntries: ["mushrooms/maitake-mushroom-guide","health/mushroom-supplements-guide","health/mushroom-nutrition-guide"]
 sources:
   - title: "Maitake systematic review"
@@ -28,6 +23,8 @@ sources:
     url: "https://www.fda.gov/consumers/consumer-updates/fda-101-dietary-supplements"
   - title: "Deng et al. — Phase I/II maitake polysaccharide extract trial"
     url: "https://pubmed.ncbi.nlm.nih.gov/19253021/"
+  - title: "2026 randomized trial of two maitake strains in bread in healthy older Japanese adults"
+    url: "https://www.jstage.jst.go.jp/article/jnsv/72/2/72_163/_article"
   - title: "Memorial Sloan Kettering — Maitake"
     url: "https://www.mskcc.org/cancer-care/integrative-medicine/herbs/maitake"
 faq:
@@ -95,23 +92,19 @@ Culinary maitake may cause allergy or digestive symptoms in susceptible people. 
 
 A useful decision begins with a measurable goal and the best established way to address it. Record the exact product, lot, ingredients, daily exposure, start date, medicines, and baseline symptoms. Decide what would count as no benefit and which symptoms mean stop. Do not change several products simultaneously or replace prescribed care. This process reduces ambiguity; it does not make an unproven intervention effective.
 
-## A reader's evidence worksheet
-
 ## Food intake and supplement exposure are different decisions
 
 A shopper choosing fresh maitake is making an ordinary food decision. The useful questions concern freshness, storage, cooking, allergy, the complete recipe, and whether the food supports an adequate diet. A person considering capsules for a disease-related goal is making a different decision involving concentrated exposure, uncertain efficacy, manufacturing quality, interactions, and the possibility of delaying established care. Putting both under the word benefits hides the change in risk. This article therefore does not use culinary familiarity to reassure readers about extracts.
 
 Serving size also prevents exaggerated comparisons. A dry-weight laboratory value may be reported for material from which most water has been removed, whereas a plated serving is fresh or cooked and includes substantial water. Extraction ratios introduce another denominator. Neither a large dry-weight number nor a ratio such as 10:1 states how much of a relevant compound reaches human tissues. The underlying input, extraction yield, marker method, and actual serving are needed before the number becomes interpretable.
 
-The 2026 randomized bread study in healthy older Japanese adults is a useful example of narrow inference: it tested two specified maitake strains incorporated as 50 grams of mushroom in bread, in a defined population and time frame, with cognitive outcomes. It should be read with its methods, funding affiliations, multiplicity, effect sizes, and need for replication visible. It does not establish that an unidentified capsule treats dementia, that every maitake strain has the same effect, or that people with cognitive symptoms should self-treat rather than seek assessment.
+A [2026 randomized double-blind 18-week bread study](https://www.jstage.jst.go.jp/article/jnsv/72/2/72_163/_article) examined 47 healthy Japanese adults aged 60 or older. Bread contained 50 g of one of two maitake strains or no maitake. The Y10M group improved on the Japanese Montreal Cognitive Assessment compared with placebo; the C5304 group did not. This small, strain-specific result is a cognitive test finding, not evidence of dementia prevention. It should be read with its methods, funding affiliations, multiplicity, effect sizes, and need for replication visible. It does not establish that an unidentified capsule treats dementia, that every maitake strain has the same effect, or that people with cognitive symptoms should self-treat rather than seek assessment.
 
 For nutrition, evaluate maitake beside foods actually eaten in its place. Adding it to a vegetable-and-bean dish may increase variety and texture; frying it heavily or covering it with salty sauce changes the nutritional result. Vitamin D content can vary with light exposure and product handling, so a generic table cannot guarantee the amount in a package. The sound conclusion is modest: maitake is a versatile edible mushroom with food value and interesting research, while clinical promises remain preparation- and outcome-specific.
 
 Maitake claim audit: write the claim in one sentence without words such as supports, boosts, detoxifies, or wellness. Name the exact outcome and time frame. Then record the study design, participant number, comparison group, attrition, preparation, dose, funding, and absolute result. Separate statistical significance from clinical importance. If the paper studies a concentrated ingredient while the claim concerns cooked food, mark that as an indirect comparison. If it studies a surrogate marker while advertising promises disease prevention, mark that as an outcome mismatch. Uncertainty should remain visible rather than being converted into a recommendation.
 
 Maitake product matching: photograph the full label and retain its lot number. Compare every ingredient with the paper rather than matching only the mushroom name. Ask what the control received and whether participants could guess their assignment. Look for preregistration and whether the reported primary outcome matches the registered one. A single study can inform a decision, but reliability grows through consistent results, appropriate methods, clinically meaningful endpoints, and independent replication.
-
-## Frequently asked questions
 
 ## Publication boundary for maitake claims
 
@@ -120,6 +113,8 @@ A publication-ready summary must say what maitake research has not shown. It has
 The same caution applies to mechanistic terms such as D-fraction, proteoglucan, polysaccharide, and beta-glucan. These names may describe broad classes, branded preparations, or incompletely characterized mixtures depending on the paper. A chemical label is not a clinical indication. Authors should report the actual preparation and assay, and consumer pages should not combine favorable results from chemically different materials into one implied treatment effect.
 
 Maitake remains worthwhile to study. Future trials can improve the picture by authenticating material, publishing composition, preregistering outcomes, recruiting adequate samples, using credible controls, tracking adverse events, and replicating results independently. Until then, food enjoyment and nutritional contribution are the firmest context; therapeutic language should remain explicitly preliminary.
+
+## Frequently asked questions
 
 ### Is maitake proven to treat cancer?
 

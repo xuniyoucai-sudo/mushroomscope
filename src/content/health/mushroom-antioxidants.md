@@ -7,18 +7,13 @@ category: health
 author: "MushroomScope Editorial Team"
 publishDate: 2026-09-24
 updatedDate: 2026-12-21
-revisionSummary: "Added the original food-composition study supporting the glutathione and ergothioneine discussion."
+revisionSummary: "Added the primary study’s dry-mass concentration ranges and repaired FAQ structure."
 draft: false
 featured: false
 evidenceLevel: preliminary
 reviewStatus: editorial
 reviewDate: 2026-09-24
-coverImage: "../../assets/health/mushroom-antioxidants-editorial-v2.png"
-coverAlt: "Original evidence-review editorial image for antioxidants in mushrooms: ergothioneine, glutathione, and evidence"
-imageCredit: "Original MushroomScope AI-assisted editorial image"
-imageSource: "MushroomScope editorial production"
-imageLicense: "Original work; all rights reserved"
-imageNote: "Editorial context only; the image is not evidence of a health benefit or product endorsement."
+coverOmissionReason: nonessential-rights-unverified
 relatedEntries: ["health/mushroom-nutrition-guide","health/cooked-vs-raw-mushrooms","health/mushroom-supplements-guide"]
 sources:
   - title: "Ergothioneine biology review"
@@ -27,6 +22,8 @@ sources:
     url: "https://pubmed.ncbi.nlm.nih.gov/33806754/"
   - title: "USDA FoodData Central"
     url: "https://fdc.nal.usda.gov/"
+  - title: "Penn State publication record — measured antioxidant concentration ranges"
+    url: "https://pure.psu.edu/en/publications/mushrooms-a-rich-source-of-the-antioxidants-ergothioneine-and-glu/"
   - title: "Kalaras et al. — Measured mushroom ergothioneine and glutathione"
     url: "https://doi.org/10.1016/j.foodchem.2017.04.109"
 faq:
@@ -56,7 +53,16 @@ Ergothioneine is a sulfur-containing amino-acid derivative made by certain micro
 
 ## Glutathione and other measured compounds
 
-Glutathione is part of cellular redox systems and is measured in some mushrooms. [Kalaras et al.](https://doi.org/10.1016/j.foodchem.2017.04.109) measured ergothioneine and glutathione in mushroom samples; it assessed composition, not disease incidence or treatment. Phenolic measurements and vitamin or mineral composition add other layers. These compounds differ in stability, absorption, metabolism, and quantity eaten. Adding their laboratory activities into a single antioxidant score obscures those differences. It also ignores the rest of the meal and the body’s regulated enzyme systems.
+Glutathione is part of cellular redox systems and is measured in some mushrooms. [Kalaras et al.](https://doi.org/10.1016/j.foodchem.2017.04.109) measured ergothioneine and glutathione in mushroom samples; it assessed composition, not disease incidence or treatment. The authors reported the following measured ranges across their samples (milligrams per gram of dry matter).
+
+| Compound | Observed minimum | Observed maximum |
+| --- | ---: | ---: |
+| Ergothioneine | 0.15 | 7.27 |
+| Glutathione | 0.11 | 2.41 |
+
+Source: [Penn State publication record for Kalaras et al. (2017)](https://pure.psu.edu/en/publications/mushrooms-a-rich-source-of-the-antioxidants-ergothioneine-and-glu/). These ranges are sample observations rather than universal species values. They cannot be read as fresh-serving amounts or therapeutic intake targets.
+
+ Phenolic measurements and vitamin or mineral composition add other layers. These compounds differ in stability, absorption, metabolism, and quantity eaten. Adding their laboratory activities into a single antioxidant score obscures those differences. It also ignores the rest of the meal and the body’s regulated enzyme systems.
 
 ### The comparison that matters
 
@@ -128,8 +134,6 @@ Antioxidant evidence audit: write the claim in one sentence without words such a
 
 Antioxidant product comparison: photograph the full label and retain its lot number. Compare every ingredient with the paper rather than matching only the mushroom name. Ask what the control received and whether participants could guess their assignment. Look for preregistration and whether the reported primary outcome matches the registered one. A single study can inform a decision, but reliability grows through consistent results, appropriate methods, clinically meaningful endpoints, and independent replication.
 
-## Frequently asked questions
-
 ## Why antioxidant deficiency is not diagnosed from a food ranking
 
 There is no clinical diagnosis of needing the mushroom with the highest antioxidant assay. Oxidative stress is a broad research concept measured with multiple biomarkers, many of which are sensitive to collection, storage, illness, exercise, and laboratory method. A seller cannot infer a personal deficiency from fatigue, aging, or an online questionnaire and then validate a product using a food-composition paper.
@@ -137,6 +141,8 @@ There is no clinical diagnosis of needing the mushroom with the highest antioxid
 Dose language should also distinguish adequacy from pharmacology. Eating a varied diet and testing a purified compound at a concentrated dose are separate research questions. A higher intake may reach a plateau, be metabolized, or produce effects not predicted by a test tube. Without dose-ranging human studies and meaningful outcomes, an optimal ergothioneine target cannot be derived merely by selecting the highest reported mushroom value.
 
 For editors, the safest verbs are contains, contributes, was associated with, or was tested, followed by the study type and limitation. Verbs such as prevents, protects, reverses, or detoxifies require substantially stronger outcome evidence. This language discipline preserves what is interesting about fungal chemistry without turning early science into a clinical promise.
+
+## Frequently asked questions
 
 ### Are mushrooms high in antioxidants?
 

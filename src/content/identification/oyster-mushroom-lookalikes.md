@@ -6,18 +6,24 @@ keywords: ["oyster mushroom lookalikes", "oyster mushroom identification", "mush
 category: identification
 author: "MushroomScope Editorial Team"
 publishDate: 2026-08-15
-updatedDate: 2026-12-18
-revisionSummary: "Added a coded microscopy handoff with host-blinded review, contamination controls, raw measurements, and explicit stop rules."
+updatedDate: 2026-12-21
+revisionSummary: "Replaced AI specimen imagery with a source-backed text concept diagram for safer observation and response."
 draft: false
 featured: false
 relatedEntries: ["mushrooms/oyster-mushroom-guide", "identification/how-to-identify-mushrooms", "identification/mushroom-gill-types"]
-coverImage: "../../assets/identification/oyster-mushroom-lookalikes-editorial-v2.jpg"
-coverAlt: "Pale oyster-like mushrooms and a contrasting brown shelf-like cluster on separate woodland logs"
-imageCredit: "Original MushroomScope editorial illustration"
-imageNote: "Original AI-generated comparison context only; do not use this image to identify or eat a wild mushroom."
+coverImage: "../../assets/identification/oyster-lookalike-evidence-chart.png"
+coverAlt: "Text concept diagram showing separate collections, underside observations and poison response."
+imageCredit: "Original MushroomScope text and geometry diagram"
+imageSource: "MushroomScope reproducible diagram source: scripts/create-evidence-diagrams.mjs"
+imageLicense: "Original MushroomScope diagram; all rights reserved"
+imageNote: "Original concept diagram created from the cited safety guidance; contains no specimen photograph or species depiction and cannot establish identity or edibility."
 sources:
   - title: "North American Mycological Association — Mushroom Poisoning Syndromes"
     url: "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
+  - title: "Montana State University — Collecting fungi and mushrooms for identification"
+    url: "https://urbanipm.montana.edu/resources/submitting-mushrooms.html"
+  - title: "Poison Control — Wild mushroom warning"
+    url: "https://www.poison.org/articles/wild-mushroom-warning"
   - title: "NCBI Taxonomy Browser"
     url: "https://www.ncbi.nlm.nih.gov/taxonomy"
   - title: "Global Biodiversity Information Facility — Species Search"

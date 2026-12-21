@@ -37,7 +37,7 @@ sources:
     url: "https://www.first-nature.com/fungi/amanita-phalloides.php"
 faq:
   - question: "What features suggest a death cap mushroom?"
-    answer: "A typical record combines an olive to yellow-green cap, white free gills, white spore deposit, a skirt-like ring, and a sack-like volva around the complete stem base in compatible host habitat."
+    answer: "Published accounts describe variable pale to olive caps, pale free gills, a white spore deposit, ring and sack-like volva. These are observation examples and cannot confirm or exclude the species."
   - question: "Can cooking destroy death cap toxins?"
     answer: "No. Ordinary cooking, drying, freezing, or soaking does not make Amanita phalloides safe to eat."
   - question: "How soon do death cap symptoms begin?"
@@ -61,7 +61,7 @@ identification:
   keyFeatures: ["Olive to yellow-green smooth cap", "White free crowded gills", "Skirt-like ring on white stem", "Sack-like volva around complete base"]
 appearance:
   cap: "Smooth and usually olive-green to yellow-green or bronze, sometimes very pale; convex when young and broadly expanded with age."
-  hymenium: "Crowded white gills that are free from the stem and remain pale at maturity."
+  hymenium: "Published field accounts describe free, crowded, pale gills; color can vary with age."
   stem: "White to faintly patterned, with a superior skirt-like ring and bulbous base enclosed by a white membranous volva."
   flesh: "White and not reliably staining; odor becomes unpleasant in old specimens but is not diagnostic."
   sporePrint: "White."
@@ -87,7 +87,7 @@ similarSpecies:
   - name: "Amanita section Phalloideae"
     differences: "Other deadly amanitas may be white or differently colored and require regional characters, microscopy, or DNA."
   - name: "Volvopluteus and Volvariella species"
-    differences: "Some have a volva but lack a ring and develop pink rather than white mature spores."
+    differences: "Potential volva-bearing lookalikes; regional expert determination is required. No safety inference from a single character."
 ---
 
 ## Treat a suspected death cap as an emergency
@@ -116,11 +116,11 @@ Cut one documented mature specimen lengthwise after exterior photographs. The fl
 
 ## Check white free gills, ring, and stem together
 
-The gills are crowded, white, and free from the stem, leaving a narrow gap at attachment. A partly closed cap can conceal that gap, so photograph a naturally mature specimen from multiple angles. Note gill color, spacing, edge, insect damage, and any bruising. Pink, brown, or rusty mature gills direct the comparison elsewhere, but white gills alone occur in many dangerous and harmless fungi.
+The gills are crowded, white, and free from the stem, leaving a narrow gap at attachment. A partly closed cap can conceal that gap, so photograph a naturally mature specimen from multiple angles. Note gill color, spacing, edge, insect damage, and any bruising. First Nature reports that aging gills may become cream or slightly pinkish, so do not use a color shift to exclude a deadly Amanita. Record the observed color without assigning a safety conclusion.
 
 The white stem is usually substantial and may show faint fibers or a subtle snakeskin pattern. A membranous skirt-like ring commonly hangs from the upper stem. Rain, insects, handling, or age can destroy it, so absence on one damaged specimen does not clear the collection. Record whether ring material remains attached to the cap margin or stem.
 
-A white spore deposit supports the *Amanita* hypothesis but cannot separate death cap from destroying angels or many other white-spored mushrooms. Make a print only from mature material, on contrasting surfaces, with the specimen number attached. Regional keys may require microscopic spore dimensions and amyloid reaction, work best performed by an experienced identifier.
+A white spore deposit supports the *Amanita* hypothesis but cannot separate death cap from destroying angels or many other white-spored mushrooms. Make a print only from mature material, on contrasting surfaces, with the specimen number attached. Regional specialist examination may require microscopy. This guide does not supply a microscopic determination rule.
 
 ## Use host trees and geography as evidence
 
@@ -138,13 +138,9 @@ Other amanitas may have a ring and basal veil remnants but differ in cap ornamen
 
 Buttons present a special risk because their gills, ring, and volva relationships remain hidden. A sliced button may resemble an edible puffball to an inexperienced collector, but the internal outline of a developing cap and gills is a danger signal. Never approve an immature white ball for food from an exterior photograph.
 
-## Separate pink-spored volva-bearing mushrooms
+## Record potential lookalikes without assigning edibility
 
-Some *Volvopluteus* and *Volvariella* species have a volva but normally lack a ring, and their mature gills and spore deposits become pink. Young gills can remain pale, so stage matters. Photograph mature specimens, check ring presence carefully, and make a labeled spore print when the regional key requests it.
-
-Edible *Agaricus* can also be confused by people who focus on cap shape. They lack a volva and develop pink to chocolate-brown gills and spores, but young buttons may hide gill color. Yellow staining, odor, habitat, and mature spores help divide *Agaricus* groups; none should be used to declare an ambiguous button safe.
-
-Greenish *Russula*, *Tricholoma*, and other woodland mushrooms can share cap color but differ in gills, stem texture, ring, base, and spores. The safest comparison table is regional and character based. If the stem base was cut off, the specimen is incomplete and unsuitable for a food decision.
+The cited First Nature account discusses *Agaricus* as a potential confusion and the MushroomExpert account describes shared veil structures in *Amanita*. Record the complete base, developmental stage, and mature spore deposit of each separately labelled specimen. A difference from the published description cannot exclude a lethal species, especially with damaged or immature material. The determination of regional lookalikes requires in-person expertise; this page does not provide a differential key.
 
 ## Understand delayed amatoxin illness
 

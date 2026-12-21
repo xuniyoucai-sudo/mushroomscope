@@ -6,22 +6,24 @@ keywords: ["poisonous mushroom warning signs", "mushroom poisoning safety", "wil
 category: identification
 author: "MushroomScope Editorial Team"
 publishDate: 2026-08-15
-updatedDate: 2026-12-18
-revisionSummary: "Added an evidence quarantine and a microscopy stop rule that prevents technical-looking results from becoming meal clearance."
+updatedDate: 2026-12-21
+revisionSummary: "Replaced AI specimen imagery with a source-backed text concept diagram for safer observation and response."
 draft: false
 featured: false
 relatedEntries: ["identification/mushroom-identification-safety-checklist", "identification/how-to-identify-mushrooms", "identification/false-morel-vs-morel"]
-coverImage: "../../assets/identification/poisonous-mushroom-warning-signs-editorial-v2.jpg"
-coverAlt: "Unidentified woodland mushrooms left in place beside a plain warning marker, notebook, and phone"
-imageCredit: "Original MushroomScope editorial illustration"
-imageNote: "Original AI-generated safety illustration; no pictured mushroom is identified as edible or poisonous."
+coverImage: "../../assets/identification/poisoning-response-evidence-chart.png"
+coverAlt: "Text concept diagram showing urgent contact, evidence preservation and delayed symptoms."
+imageCredit: "Original MushroomScope text and geometry diagram"
+imageSource: "MushroomScope reproducible diagram source: scripts/create-evidence-diagrams.mjs"
+imageLicense: "Original MushroomScope diagram; all rights reserved"
+imageNote: "Original concept diagram created from the cited safety guidance; contains no specimen photograph or species depiction and cannot establish identity or edibility."
 sources:
   - title: "North American Mycological Association — Mushroom Poisoning Syndromes"
     url: "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
   - title: "CDC — Poisoning Prevention"
     url: "https://www.cdc.gov/poisoning-prevention/"
-  - title: "Poison Control"
-    url: "https://www.poison.org/"
+  - title: "Poison Control — Wild mushroom warning"
+    url: "https://www.poison.org/articles/wild-mushroom-warning"
 faq:
   - question: "Are there simple warning signs for poisonous mushrooms?"
     answer: "No simple rule is reliable. Dangerous mushrooms can look ordinary, and edible-looking features cannot prove safety."

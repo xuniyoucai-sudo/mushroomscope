@@ -36,9 +36,9 @@ faq:
   - question: "Why is Galerina marginata called funeral bell or deadly Galerina?"
     answer: "It contains amatoxins associated with delayed, potentially fatal liver injury. The common names communicate hazard but do not identify a specimen."
   - question: "Where does funeral bell grow?"
-    answer: "It fruits on decaying wood, often conifer wood but also hardwood, as single mushrooms or small clusters. Buried wood can make fruit bodies appear soil-borne."
+    answer: "It fruits on decaying hardwood or conifer wood, alone or in clusters. Record any buried wood connection; apparent soil growth is not a determination."
   - question: "Does a rusty-brown spore print prove Galerina marginata?"
-    answer: "No. Many wood-growing mushrooms have brown spores. A regional expert may need cap and stem anatomy, veil evidence, spores, cystidia, clamp connections, substrate, and development."
+    answer: "No. Many wood-growing mushrooms have brown spores. A regional expert needs the complete material and context and may need microscopy. No single trait can distinguish a safe collection."
   - question: "Can cooking destroy funeral bell toxins?"
     answer: "No safe culinary treatment should be assumed. Suspected Galerina must not be eaten, tasted, mixed with edible collections, or used for home experiments."
   - question: "What should happen after a possible Galerina ingestion?"
@@ -56,12 +56,12 @@ appearance:
   flesh: "Thin and brownish, without a reliable field taste or odor test; tasting is inappropriate because the species is dangerously toxic."
   sporePrint: "Rusty brown to cinnamon brown."
 habitat:
-  summary: "A saprotroph on decaying logs, stumps, roots, chips, and buried wood, frequently coniferous but not restricted to conifers."
+  summary: "A saprotroph on decaying logs, stumps, roots, chips, and buried wood, including hardwood and conifer wood; relative frequency is regional."
   regions: ["Europe", "Asia", "North America", "other temperate records"]
   substrates: ["decaying conifer wood", "decaying hardwood", "stumps", "buried roots and woody debris"]
 season:
-  summary: "Fruiting is common from late summer through autumn and may extend into mild winter periods depending on rainfall, temperature, and wood moisture."
-  months: ["August", "September", "October", "November", "December"]
+  summary: "MushroomExpert reports year-round records, with spring and autumn more frequent in its temperate North American account. Local timing varies."
+  months: ["March", "April", "May", "September", "October", "November"]
 edibility:
   status: inedible
   notes: "Contains dangerous amatoxins and must not be consumed. Remote identification cannot clear any similar small brown mushroom for food."
@@ -75,13 +75,13 @@ growingDifficulty:
   notes: "It should not be cultivated outside legitimate controlled research; home culture would create an avoidable exposure and labeling hazard."
 similarSpecies:
   - name: "Sheathed woodtuft (Kuehneromyces mutabilis)"
-    differences: "An edible species in some traditions but dangerously similar; stem scale distribution, cap hygrophany, microscopy, and local expertise are required, so mixed clusters must be rejected."
+    differences: "A potentially confused wood-growing species. Do not attempt separation for food using this page; local expert examination is required."
   - name: "Sulfur tuft (Hypholoma fasciculare)"
     slug: "sulfur-tuft-mushroom-guide"
-    differences: "Usually more sulfur-yellow with greenish-yellow then dark purplish-brown gills, no persistent ring, and a bitter reputation; it is also not a safe fallback."
+    differences: "A potential wood-growing lookalike; do not infer safety from color or a ring."
   - name: "Honey fungus (Armillaria species)"
     slug: "honey-fungus-mushroom-guide"
-    differences: "Typically larger, pale-spored, and differently constructed, but young or weathered mixed collections still require every fruit body to be checked."
+    differences: "Potential mixed wood-growing collections require every fruit body to be examined by a qualified local identifier."
   - name: "Tubaria and other small brown wood fungi"
     differences: "May share brown caps and spores; microscopy and current regional keys often carry the separation."
 ---
@@ -96,7 +96,7 @@ This page explains how to document a suspected funeral bell and how to avoid mix
 
 Photograph the entire fruiting before removal. Include the log, stump, root, chip bed, or buried woody material and enough bark or wood grain to support a host description. A mushroom that appears to rise from soil may actually connect to a root or buried branch. Gently trace one stem base rather than declaring it terrestrial from the surface view.
 
-Record whether the wood is coniferous or broadleaf, standing or fallen, hard or heavily decayed, barked or bare. *G. marginata* is often associated with conifer wood but can occur on hardwood. Substrate therefore supports a determination without proving it. Note nearby cultivated logs, mulch, old lumber, and previous tree removal; all can create overlooked habitat.
+Record whether the wood is coniferous or broadleaf, standing or fallen, hard or heavily decayed, barked or bare. The cited MushroomExpert account reports both hardwood and conifer wood, with eastern cottonwood frequent in its Midwest observations. Substrate therefore supports a determination without proving it. Note nearby cultivated logs, mulch, old lumber, and previous tree removal; all can create overlooked habitat.
 
 Map each cluster separately. Different species can share one stump or appear interwoven. Never assume every cap in a harvested handful belongs to the specimen first examined.
 
@@ -138,7 +138,7 @@ The highest-risk comparison is often not a textbook side-by-side pair but a mixe
 
 Apply a one-unresolved-specimen rule: if any fruit body lacks a documented cap, gills, stem, base, substrate, and cluster identity, reject the entire food collection. Never trim away bases in the field. Never combine clusters in a basket. Do not accept “the edible species was more abundant” as a safety argument.
 
-Spore color is not a universal rescue. Honey fungus has pale spores, but a pale dusting on neighboring caps can come from mushrooms above them. Kuehneromyces also has brown spores. Sulfur tuft develops darker purplish-brown spores and different colors, yet it too can cause illness. Negative comparisons require mature, intact material and local expertise.
+Spore dust from one fruit body may fall on a neighboring cap. Keep separate deposits tied to individual specimens. A different color or missing ring cannot establish a safe identity; a mixed or unresolved collection must remain uneaten. This guide does not supply a differential key for edible wood-growing fungi.
 
 ## Understand the amatoxin timeline without waiting for it
 
@@ -185,7 +185,7 @@ Measure cap diameter and keep exposure and background constant. The useful recor
 
 The ring can be distinct, fragmentary, reduced to a fibrillose zone, or lost. Photograph the entire stem before handling, then rotate it through four views. Grade the observation as complete membranous ring, partial fragment, fibrillose zone, suspected stain, or absent/not observed. An insect-damaged gap or adhering wood fiber must not be upgraded to an annulus.
 
-Pair the grade with cap stage and gill color. A ringless-looking old specimen cannot safely be excluded from *Galerina marginata*, and a ring on another brown wood mushroom does not confirm it. Microscopy, especially mature spores and cystidial characters used by a current key, remains necessary.
+Pair the grade with cap stage and gill color. A ringless-looking old specimen cannot safely be excluded from *Galerina marginata*, and a ring on another brown wood mushroom does not confirm it. A qualified local identifier decides whether microscopy or other evidence is needed.
 
 ## Reconstruct mixed colonies before comparison
 

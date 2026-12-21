@@ -83,3 +83,24 @@ await chart('turkey-tail-clinical-evidence-chart','CLINICAL EVIDENCE • TURKEY 
   ['PSP and other extracts','Different preparations require separate evidence.'],
   ['Retail products and foraged material','No equivalence or self-treatment conclusion follows.'],
 ]),'Sources: NCI Medicinal Mushrooms PDQ; Fritz et al. systematic review');
+
+await chart('bolete-documentation-evidence-chart','FIELD SAFETY • CONCEPT DIAGRAM','Document a bolete','Observation only — no specimen photo',steps([
+  ['Record the underside and stem','Photograph pore surface, complete base, and habitat.'],
+  ['Time any staining observation','Record location and time; color alone cannot determine toxicity.'],
+  ['Keep the food decision separate','Do not eat an unresolved collection; seek qualified local help.'],
+]),'Sources: Michigan State E-2777; Montana State Schutter Diagnostic Lab','identification');
+await chart('oyster-lookalike-evidence-chart','FIELD SAFETY • CONCEPT DIAGRAM','Oyster-like mushrooms','Observation only — no specimen photo',steps([
+  ['Separate the collections','Record wood, attachment and underside for each labelled specimen.'],
+  ['Do not infer safety from shape','Shelf-like growth and color do not establish identity.'],
+  ['If an unknown mushroom was eaten','Contact poison control or emergency services promptly.'],
+]),'Sources: Montana State Schutter Diagnostic Lab; National Capital Poison Center','identification');
+await chart('poisoning-response-evidence-chart','FIELD SAFETY • CONCEPT DIAGRAM','Possible mushroom poisoning','Act promptly after possible ingestion',steps([
+  ['Seek help immediately','Contact poison control or emergency services; do not wait.'],
+  ['Keep evidence if it is safe','Retain specimens, leftovers, photos and exposure times.'],
+  ['Symptoms can be delayed','Apparent improvement does not establish recovery.'],
+]),'Sources: NAMA Mushroom Poisoning Syndromes; National Capital Poison Center','identification');
+await chart('turkey-tail-underside-evidence-chart','FIELD SAFETY • CONCEPT DIAGRAM','Zoned bracket observations','Observation only — no specimen photo',steps([
+  ['Record the fertile surface','Document pores or a smooth surface with a scale and light.'],
+  ['Retain unresolved photographs','A blurred underside or top color cannot establish identity.'],
+  ['Keep food and supplement decisions separate','Obtain qualified local identification; no visual clearance.'],
+]),'Sources: Michael Kuo, Trametes versicolor; Gary Emberger, Stereum ostrea','identification');

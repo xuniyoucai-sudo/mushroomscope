@@ -7,7 +7,7 @@ category: health
 author: "MushroomScope Editorial Team"
 publishDate: 2026-09-27
 updatedDate: 2026-12-21
-revisionSummary: "Corrected two mismatched PubMed citations and documented phase III null survival and dermatitis case-review evidence."
+revisionSummary: "Rechecked two lentinan oncology studies and shiitake dermatitis evidence, including cooked-food case reports."
 draft: false
 featured: false
 evidenceLevel: preliminary
@@ -16,15 +16,12 @@ reviewDate: 2026-10-05
 evidenceSummary: "Shiitake is a nutritious food; research on lentinan and other preparations is product- and route-specific and does not establish that food or retail supplements treat disease."
 medicalDisclaimer: "Educational information only. Editorial review; no named clinical expert reviewed this page. It does not diagnose, treat, or replace individualized care."
 relatedEntries: ["mushrooms/shiitake-mushroom-guide", "health/mushroom-nutrition-guide", "health/mushroom-supplements-guide"]
-coverImage: "../../assets/health/shiitake-health-benefits-editorial-v2.png"
-coverAlt: "Editorial still life of cooked and dried shiitake beside an evidence-review notebook"
-imageCredit: "Original MushroomScope AI-assisted editorial image"
-imageSource: "MushroomScope editorial production"
-imageLicense: "Original work; all rights reserved"
-imageNote: "Editorial illustration; not proof of identity, safety, efficacy, or a guaranteed health result."
+coverOmissionReason: nonessential-rights-unverified
 sources:
   - title: "USDA FoodData Central"
     url: "https://fdc.nal.usda.gov/"
+  - title: "NIH ODS — Vitamin D fact sheet"
+    url: "https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/"
   - title: "Lentinan meta-analysis"
     url: "https://pubmed.ncbi.nlm.nih.gov/19596954/"
   - title: "Shiitake dermatitis review"
@@ -74,7 +71,7 @@ When reading a claim, record the scientific name, fungal part, extraction method
 
 ## What lentinan cancer research can support
 
-Lentinan has been studied as an adjunct to conventional cancer treatment, especially in research conducted in East Asia. “Adjunct” is the controlling word: participants received it alongside established care in specific regimens, not as proof that cooked shiitake or an over-the-counter powder can treat cancer. Study designs, cancer types, background therapies, administration routes, and outcome reporting vary. The [Oba et al. patient-data meta-analysis](https://pubmed.ncbi.nlm.nih.gov/19596954/) pooled five advanced gastric cancer trials (650 participants). A subsequent [phase III S-1 trial](https://www.sciencedirect.com/science/article/pii/S0959804916322675) found no statistically significant overall survival advantage with added lentinan. Neither finding establishes a benefit from eating shiitake.
+Lentinan has been studied as an adjunct to conventional cancer treatment, especially in research conducted in East Asia. “Adjunct” is the controlling word: participants received it alongside established care in specific regimens, not as proof that cooked shiitake or an over-the-counter powder can treat cancer. Study designs, cancer types, background therapies, administration routes, and outcome reporting vary. The [Oba et al. patient-data meta-analysis](https://pubmed.ncbi.nlm.nih.gov/19596954/) pooled five advanced gastric cancer trials (650 participants). The pooled survival hazard ratio was 0.80 (95% CI 0.68–0.95). A later [phase III S-1 trial](https://www.sciencedirect.com/science/article/pii/S0959804916322675) randomized 309 patients. Median survival was 13.8 months with S-1 alone and 9.9 months with added lentinan (P = 0.208); time to treatment failure also favored S-1 alone. These different regimens and findings should be read together. Neither finding establishes a benefit from eating shiitake.
 
 These studies do not justify delaying surgery, radiation, chemotherapy, immunotherapy, hormonal therapy, or another prescribed treatment. They also do not establish a safe self-treatment dose. A person in cancer care should discuss any concentrated mushroom product with the oncology team because formulation uncertainty, adverse effects, liver or kidney function, bleeding risk, immune effects, and interactions can change the decision. Food used normally in meals is a separate question from high-dose extracts.
 
@@ -92,7 +89,7 @@ The editorial rule used here is to report the material, outcome, and uncertainty
 
 Shiitake dermatitis is a striking, intensely itchy eruption with linear or whip-like streaks. It is classically associated with eating raw or undercooked shiitake, although only a clinician can diagnose a rash and distinguish it from allergic, infectious, drug-related, or other causes. Onset can be delayed, so the mushroom meal may not be the first suspected exposure. A [2017 systematic review](https://pubmed.ncbi.nlm.nih.gov/28054338/) described 50 reported patients, mostly after raw or undercooked consumption; case reports cannot establish incidence.
 
-Thorough cooking is a sensible prevention step. It does not turn every reaction into a home-diagnosis problem, and it does not make a known allergy safe. Seek urgent medical care for breathing difficulty, facial or throat swelling, faintness, rapidly worsening symptoms, extensive blistering, mucosal involvement, or another severe reaction. For a less acute but persistent rash, document when shiitake was eaten, whether it was raw or cooked, when symptoms began, medicines and supplements used, and photographs over time for the clinician.
+Thorough cooking is a sensible precaution, but [MSKCC describes reports even after cooked shiitake](https://www.mskcc.org/cancer-care/integrative-medicine/herbs/shiitake-mushroom). It does not turn every reaction into a home-diagnosis problem, and it does not make a known allergy safe. Seek urgent medical care for breathing difficulty, facial or throat swelling, faintness, rapidly worsening symptoms, extensive blistering, mucosal involvement, or another severe reaction. For a less acute but persistent rash, document when shiitake was eaten, whether it was raw or cooked, when symptoms began, medicines and supplements used, and photographs over time for the clinician.
 
 Food allergy is separate from shiitake dermatitis. Occupational exposure to spores or processing dust is also different from eating cooked mushrooms. Keeping those exposure routes separate prevents a vivid case report from becoming an indiscriminate warning—or a genuine warning from being dismissed.
 

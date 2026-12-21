@@ -7,16 +7,13 @@ category: health
 author: "MushroomScope Editorial Team"
 publishDate: 2026-07-31
 updatedDate: 2026-12-21
-revisionSummary: "Corrected the acute crossover study attribution and made its null overall cognition and mood result explicit."
+revisionSummary: "Verified trial preparation, duration, sample size and null overall acute outcome."
 draft: false
 featured: false
 evidenceLevel: preliminary
 reviewStatus: editorial
 reviewDate: 2026-08-01
-coverImage: "../../assets/health/lion-s-mane-benefits-evidence.jpg"
-coverAlt: "Lion's mane mushroom beside scientific papers for an evidence review"
-imageCredit: "Original MushroomScope editorial illustration"
-imageNote: "Original editorial illustration; visual context is not evidence of a medical benefit."
+coverOmissionReason: nonessential-rights-unverified
 relatedEntries: ["mushrooms/lion-s-mane-mushroom-guide", "growing/grow-lion-s-mane-home", "health/mushroom-supplements-guide"]
 sources:
   - title: "Menon et al. — Hericium erinaceus systematic review (2025)"
@@ -64,7 +61,7 @@ Species identity also requires attention. A paper should state *Hericium erinace
 
 ### The small mild-cognitive-impairment trial
 
-The [Mori et al. double-blind trial](https://pubmed.ncbi.nlm.nih.gov/18844328/) randomized 30 Japanese adults with mild cognitive impairment to lion's mane or placebo. Cognitive scale scores improved during the intervention and declined after supplementation stopped. The study is a legitimate signal for more research, but its limitations constrain the conclusion.
+The [Mori et al. double-blind trial](https://pubmed.ncbi.nlm.nih.gov/18844328/) randomized 30 Japanese adults with mild cognitive impairment to lion's mane or placebo. The intervention lasted 16 weeks; scores on the Hasegawa dementia scale improved at weeks 8, 12 and 16 and fell during the four-week post-intervention observation. This was a defined dry-powder regimen, not ordinary culinary use. The study is a legitimate signal for more research, but its limitations constrain the conclusion.
 
 Thirty participants provide a fragile estimate, especially when a result has not been established through larger independent replications. A rating-scale difference is not the same as showing prevention of dementia, restoration of neurons, improved daily independence, or a durable effect after treatment. The participant group, preparation, dose, and study duration also limit generalization to healthy younger adults or to unrelated retail products.
 
@@ -72,7 +69,7 @@ The responsible summary is that one small trial reported a potentially interesti
 
 ### The acute crossover experiment
 
-The [Surendran et al. randomized crossover study](https://pubmed.ncbi.nlm.nih.gov/40276537/) tested a standardized fruiting-body extract in 18 healthy younger adults. It reported no significant overall cognitive or mood improvement at 90 minutes compared with placebo; one pegboard task improved. A crossover design lets each participant receive both intervention and control at different times, which can be efficient, but a sample of 18 remains very small. Acute testing cannot answer whether an effect persists for weeks or months, whether it changes disease risk, or whether daily use is safe over the long term.
+The [Surendran et al. randomized crossover study](https://pubmed.ncbi.nlm.nih.gov/40276537/) tested a standardized fruiting-body extract in 18 healthy younger adults. The studied single exposure was 3 g of a 10:1 fruiting-body extract, and it produced no significant overall cognitive or mood improvement at 90 minutes; one pegboard task improved. That trial exposure is reported for comparison only, not recommended as a dose. A crossover design lets each participant receive both intervention and control at different times, which can be efficient, but a sample of 18 remains very small. Acute testing cannot answer whether an effect persists for weeks or months, whether it changes disease risk, or whether daily use is safe over the long term.
 
 Small cognitive studies may use multiple tasks and time points. That makes preregistration, correction for multiple comparisons, and replication especially important. A favorable result on one task should not be converted into a sweeping promise of sharper memory or focus. The study authors' call for further chronic-supplementation research reflects that uncertainty.
 

@@ -6,15 +6,17 @@ keywords: ["bolete identification", "bolete pores", "blue staining bolete", "bol
 category: identification
 author: "MushroomScope Editorial Team"
 publishDate: 2026-08-14
-updatedDate: 2026-12-09
-revisionSummary: "Added a collection-number audit and split-collection handoff protocol so fresh bolete photographs, timed reactions, dried material, and later determinations remain traceable."
+updatedDate: 2026-12-21
+revisionSummary: "Replaced AI specimen imagery with a source-backed text concept diagram for safer observation and response."
 draft: false
 featured: false
 relatedEntries: ["identification/how-to-identify-mushrooms", "identification/mushroom-photo-checklist", "identification/mushroom-spore-colors"]
-coverImage: "../../assets/identification/bolete-identification-guide-v2.png"
-coverAlt: "Three pore-bearing bolete-like specimens documented beside a ruler, including a cut specimen showing blue staining"
-imageCredit: "Original AI-generated MushroomScope editorial image"
-imageNote: "Original AI-generated educational field-documentation scene; it cannot identify a specimen or establish edibility. The specimens are illustrative rather than field records."
+coverImage: "../../assets/identification/bolete-documentation-evidence-chart.png"
+coverAlt: "Text concept diagram covering underside, timed staining, intact base and qualified review."
+imageCredit: "Original MushroomScope text and geometry diagram"
+imageSource: "MushroomScope reproducible diagram source: scripts/create-evidence-diagrams.mjs"
+imageLicense: "Original MushroomScope diagram; all rights reserved"
+imageNote: "Original concept diagram created from the cited safety guidance; contains no specimen photograph or species depiction and cannot establish identity or edibility."
 sources:
   - title: "USDA Forest Service — Commercially Harvested Mushrooms of the Pacific Northwest"
     url: "https://www.fs.usda.gov/pnw/pubs/pnw_gtr309.pdf"

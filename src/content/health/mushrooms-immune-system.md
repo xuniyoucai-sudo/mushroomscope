@@ -7,17 +7,14 @@ category: health
 author: "MushroomScope Editorial Team"
 publishDate: 2026-08-15
 updatedDate: 2026-12-21
-revisionSummary: "Linked positive and null human immune-marker evidence without generalizing to prevention or treatment."
+revisionSummary: "Rechecked the randomized oral pilot and maitake immune-marker study to distinguish measured endpoints."
 draft: false
 featured: false
 relatedEntries: ["health/mushroom-beta-glucans", "health/mushroom-supplements-guide", "health/turkey-tail-benefits-evidence"]
 evidenceLevel: preliminary
 reviewStatus: editorial
 reviewDate: 2026-09-22
-coverImage: "../../assets/health/mushrooms-immune-system-editorial-v2.jpg"
-coverAlt: "Fresh shiitake and oyster mushrooms beside research notes and a magnifying glass on a naturally lit table"
-imageCredit: "Original MushroomScope editorial illustration"
-imageNote: "Original AI-generated editorial image illustrating evidence review; it is not evidence that mushrooms prevent or treat immune conditions."
+coverOmissionReason: nonessential-rights-unverified
 sources:
   - title: "FDA — Dietary Supplements"
     url: "https://www.fda.gov/food/dietary-supplements"
@@ -27,6 +24,8 @@ sources:
     url: "https://fdc.nal.usda.gov/"
   - title: "Systematic review — fungal beta-glucan randomized trials"
     url: "https://pubmed.ncbi.nlm.nih.gov/33876798/"
+  - title: "Deng et al. — Phase I/II maitake polysaccharide extract trial"
+    url: "https://pubmed.ncbi.nlm.nih.gov/19253021/"
   - title: "Randomized pilot — oral beta-glucan and innate immune responses"
     url: "https://pubmed.ncbi.nlm.nih.gov/25268806/"
 faq:
@@ -50,7 +49,7 @@ The cautious position is this: edible mushrooms can fit into a nutritious diet, 
 
 Research may examine whole mushrooms, hot-water extracts, purified polysaccharides, mycelium products, or combined formulas. Even when the common name is familiar, the studied material may not match a grocery-store serving or a capsule on a shelf.
 
-Beta-glucans are one major research topic. Their structure, solubility, dose, and source matter. A [systematic review of randomized fungal beta-glucan trials](https://pubmed.ncbi.nlm.nih.gov/33876798/) covered multiple preparations and clinical settings. A [separate small oral beta-glucan pilot](https://pubmed.ncbi.nlm.nih.gov/25268806/) found no improvement in the tested innate immune responses. The findings cannot establish that culinary mushrooms prevent infections. The [mushroom beta-glucans guide](/health/mushroom-beta-glucans/) explains why one label claim cannot stand in for measured identity and human outcomes.
+Beta-glucans are one major research topic. Their structure, solubility, dose, and source matter. A [systematic review of randomized fungal beta-glucan trials](https://pubmed.ncbi.nlm.nih.gov/33876798/) covered multiple preparations and clinical settings. A [separate randomized open-label pilot](https://pubmed.ncbi.nlm.nih.gov/25268806/) assigned 15 healthy men to beta-glucan (10) or control (5) for seven days and found no change in the measured cytokine or leukocyte microbicidal responses. A [phase I/II study of maitake extract](https://pubmed.ncbi.nlm.nih.gov/19253021/) in 34 women after initial breast cancer treatment found both increases and decreases in measured immune activity. These are different settings and neither establishes infection prevention. The findings cannot establish that culinary mushrooms prevent infections. The [mushroom beta-glucans guide](/health/mushroom-beta-glucans/) explains why one label claim cannot stand in for measured identity and human outcomes.
 
 ## Why "immune support" is too vague
 

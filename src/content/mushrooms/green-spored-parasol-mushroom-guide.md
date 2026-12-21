@@ -33,13 +33,13 @@ sources:
     url: "https://www.poisonsinfo.health.qld.gov.au/plants-and-mushrooms/green-spored-parasol-chlorophyllum-molybdites"
 faq:
   - question: "What is the most useful clue for green-spored parasol?"
-    answer: "A mature green-gray spore deposit is highly informative when paired with the scaly cap, free gills, ringed stem, complete base, lawn habitat, and regional key."
+    answer: "Queensland Poisons Information Centre describes greenish mature gills and a scaly cap. Document the complete specimen, but no observed combination establishes food safety."
   - question: "Is green-spored parasol poisonous?"
     answer: "Yes. Chlorophyllum molybdites is a frequent cause of gastrointestinal mushroom poisoning and should not be eaten."
   - question: "Can young gills look white?"
     answer: "Yes. Young gills can be pale and may become gray-green only as spores mature, so one immature specimen can conceal the most memorable character."
   - question: "Does it have a volva?"
-    answer: "No volva is expected, but the entire base must be excavated because a cut stem cannot safely exclude an Amanita or document the original attachment."
+    answer: "Observe the complete base where lawful and safe. A missing or incomplete base cannot exclude a dangerous Amanita."
   - question: "What should I do if a child or pet ate a lawn mushroom?"
     answer: "Contact the appropriate poison service or veterinarian promptly, keep a specimen and photographs, and do not wait for symptoms or an online identification."
 scientificName: "Chlorophyllum molybdites"
@@ -53,12 +53,12 @@ taxonomy:
   family: Agaricaceae
   genus: Chlorophyllum
 identification:
-  summary: "Large lawn mushroom with a pale cap broken into tan scales, free crowded gills, a prominent ring, no volva, and a mature gray-green spore deposit."
-  keyFeatures: ["Gray-green mature spore deposit", "Free crowded gills that darken greenish", "Pale cap with tan-brown scales", "Prominent ring and no volva"]
+  summary: "Large lawn mushroom with a pale cap broken into tan scales, free crowded gills, a prominent ring and a mature gray-green spore deposit in published descriptions."
+  keyFeatures: ["Gray-green mature spore deposit", "Free crowded gills that darken greenish", "Pale cap with tan-brown scales", "Prominent ring; document complete base"]
 appearance:
   cap: "Pale cream to whitish with tan or brown scales, initially rounded then broadly convex to nearly flat, often retaining a darker central disc."
   hymenium: "Crowded free gills, white when young and becoming gray-green to dull green as spores mature."
-  stem: "Tall, pale to tan, fibrous, enlarged toward the base, with a substantial ring but no volva."
+  stem: "Tall, pale to tan, fibrous, enlarged toward the base, with a substantial ring; document the complete base."
   flesh: "White, sometimes discoloring pinkish to reddish or brownish when cut, especially near the base."
   sporePrint: "Gray-green to dull green when mature."
 habitat:
@@ -81,9 +81,9 @@ growingDifficulty:
   notes: "Not a food crop; management and safety are the relevant concerns."
 similarSpecies:
   - name: "Macrolepiota procera"
-    differences: "True parasol typically has a snakeskin-patterned stem and white spores rather than a green-gray mature deposit."
+    differences: "Potential parasol-like lookalike; regional expert examination is required."
   - name: "Chlorophyllum rhacodes group"
-    differences: "Shaggy parasols produce white spores and often stain strongly, but regional species concepts and reactions vary."
+    differences: "Potential parasol-like lookalike with regional variation; no determination or safety conclusion from this page."
 ---
 
 ## Start with a mature spore record
@@ -122,9 +122,9 @@ A green-gray print strongly supports *C. molybdites* in the correct morphologica
 
 The stem is tall, fibrous, pale to tan, and commonly enlarged toward the base. A substantial ring remains after the partial veil tears; it may appear double-edged or movable on mature stems. Photograph its upper and lower surfaces because collapsed tissue can hide structure. Do not assume every loose ring belongs to a true parasol.
 
-Excavate the base with surrounding soil. Green-spored parasol does not have a volva, but “I did not see one” is meaningful only when the base is intact. Cutting a lawn mushroom at soil level can conceal the sac or rim essential for separating dangerous *Amanita*. A bulbous base by itself is not a volva.
+Excavate the base with surrounding soil. The cited field account does not describe a volva. Do not use apparent absence as an exclusion test; the base may be damaged or incomplete. Cutting a lawn mushroom at soil level can conceal the sac or rim essential for separating dangerous *Amanita*. A bulbous base by itself is not a volva.
 
-Record bruising at the base, stem ornament, internal texture, and any hollowing with age. A snakeskin-like zigzag pattern on the stem supports the true parasol comparison, whereas a relatively plain stem is more consistent with green-spored or shaggy parasols. Weathering can erase surface patterns, so absence is not absolute proof.
+Record bruising at the base, stem ornament and internal texture. Do not interpret a stem pattern as an edible-species determination; damaged or immature material requires expert examination.
 
 ## Lawn ecology and fairy rings
 
@@ -134,19 +134,15 @@ Map the arc or ring before collecting. Note irrigation, recent rain, mowing, com
 
 For management, remove fruit bodies promptly from places used by small children or pets, wearing gloves if desired and washing hands afterward. Dispose of them where they cannot be retrieved. Fungicide treatment is generally not a reliable or necessary identification response; reducing excess irrigation and thatch may alter fruiting but cannot guarantee elimination.
 
-## Separate true and shaggy parasols
+## Document parasol-like mushrooms without a food decision
 
-The true parasol, *Macrolepiota procera*, normally produces a white spore deposit and often has a conspicuous brown snakeskin pattern on the stem. Its cap scales, stature, and ring can overlap at a glance. Regional distribution matters, and common names may be applied loosely. A green mature print is a much stronger conflict than a superficial resemblance.
-
-Shaggy parasols in the *Chlorophyllum rhacodes* complex also produce white spores and often show strong orange-red staining when cut. Species boundaries, ring details, and bulb shape vary by region. Some people experience gastrointestinal reactions even from taxa described as edible, so group-level recognition does not equal meal approval.
-
-Large *Amanita* species introduce a higher-consequence error. They can have pale free gills, cap patches, a ring, and a bulbous base, but many have a volva or universal-veil remnants and white spores. Never use a lawn habitat or absent green color on an immature specimen to exclude them. Preserve the complete base.
+Several large lawn or woodland mushrooms may resemble parasols. The [Queensland Poisons Information Centre description](https://www.poisonsinfo.health.qld.gov.au/plants-and-mushrooms/green-spored-parasol-chlorophyllum-molybdites) describes immature white gills becoming greenish with spore maturity. Record each specimen's intact base and stage separately. A pale young cap, white-looking gills or a missing feature cannot exclude a dangerous species. This guide does not provide a differential key; consult a qualified local identifier for the complete collection.
 
 ## Poisoning risk and symptom response
 
 Green-spored parasol is associated with pronounced gastrointestinal poisoning. Nausea, vomiting, diarrhea, and abdominal pain can be intense and lead to dehydration. Onset is often within hours, but timing and severity vary. Cooking does not make an uncertain lawn mushroom safe.
 
-After suspected ingestion, contact the official poison service for the country or region. In the United States, Poison Control can provide immediate guidance; for pets, contact a veterinarian or animal poison service. Do not induce vomiting or give an improvised remedy unless directed by a professional.
+After any suspected ingestion, seek urgent medical attention and contact the official poison service for the country or region, as Queensland Poisons Information Centre advises. In the United States, Poison Control can provide immediate guidance; for pets, contact a veterinarian or animal poison service. Do not induce vomiting or give an improvised remedy unless directed by a professional.
 
 Keep a complete specimen if it can be collected safely, along with photographs of the patch and underside. Save cooked leftovers and note the time, estimated amount, preparation, symptoms, age and weight of the exposed person or animal, and relevant medical conditions. Emergency signs such as persistent vomiting, severe pain, confusion, weakness, breathing trouble, or reduced responsiveness require urgent care.
 

@@ -7,22 +7,25 @@ category: health
 author: "MushroomScope Editorial Team"
 publishDate: 2026-08-15
 updatedDate: 2026-12-21
-revisionSummary: "Replaced the inaccessible general fiber source with FDA dietary fiber education on digestion and fiber types."
+revisionSummary: "Added Monash mannitol evidence, NHS red flags and guidance against unsupervised allergy re-exposure."
 draft: false
 featured: false
 relatedEntries: ["health/mushroom-nutrition-guide", "health/mushroom-beta-glucans", "health/cooked-vs-raw-mushrooms"]
 evidenceLevel: preliminary
 reviewStatus: editorial
 reviewDate: 2026-08-15
-coverImage: "../../assets/health/mushrooms-gut-health-editorial-v2.jpg"
-coverAlt: "Cultivated mushrooms with barley, beans, leafy vegetables, and plain fermented food in a balanced meal-prep setting"
-imageCredit: "Original MushroomScope editorial illustration"
-imageNote: "Original AI-generated editorial image illustrating dietary context; it is not evidence that mushrooms prevent or treat digestive conditions."
+coverOmissionReason: nonessential-rights-unverified
 sources:
   - title: "USDA FoodData Central"
     url: "https://fdc.nal.usda.gov/"
   - title: "FDA — Dietary Fiber: Interactive Nutrition Facts Label"
     url: "https://www.accessdata.fda.gov/scripts/interactivenutritionfactslabel/assets/InteractiveNFL_DietaryFiber_October2021.pdf"
+  - title: "Monash University — What are polyols?"
+    url: "https://www.monashfodmap.com/blog/what-are-polyols/"
+  - title: "NHS — Bloating and warning signs"
+    url: "https://www.nhs.uk/symptoms/bloating/"
+  - title: "NCCIH — Using Dietary Supplements Wisely"
+    url: "https://www.nccih.nih.gov/health/using-dietary-supplements-wisely/"
   - title: "FDA — Dietary Supplements"
     url: "https://www.fda.gov/food/dietary-supplements"
 faq:
@@ -76,9 +79,11 @@ For practical eating, the better question is whether mushrooms help you build a 
 
 ## Tolerance and portion size
 
+[Monash University’s FODMAP guidance](https://www.monashfodmap.com/blog/what-are-polyols/) identifies mannitol, a sugar alcohol present in mushrooms, as one possible digestive symptom trigger. Amount and mushroom type matter; a FODMAP-related symptom is a different question from immune-mediated allergy. A dietitian can help interpret tolerance and avoid unnecessarily restrictive diets.
+
 Gut-friendly foods are still individual. A small serving of cooked mushrooms may be comfortable for one person and unpleasant for another. Texture, fat level, garlic, onion, wheat, dairy, or spicy sauces in the same meal can also be the true trigger, so avoid blaming or crediting the mushroom without looking at the whole dish.
 
-If you are experimenting, start with a modest portion of one familiar cultivated mushroom, cooked simply, and note your response. Do not introduce several new mushroom foods or supplements at once. People with persistent abdominal pain, blood in stool, unexplained weight loss, fever, or recurring severe symptoms should seek medical care rather than self-testing foods. Intentional weight questions require a different evidence frame; the [mushrooms and weight-management review](/health/mushrooms-weight-management/) focuses on substitution, energy density and realistic follow-up without presenting mushrooms as treatment.
+If you already tolerate a familiar cultivated mushroom, record a normal portion cooked simply rather than introducing several changes. Do not retry a food after a concerning allergic reaction without clinical advice. Do not introduce several new mushroom foods or supplements at once. [NHS guidance identifies bleeding, unintended weight loss and persistent bloating as reasons to seek care](https://www.nhs.uk/symptoms/bloating/). People with persistent abdominal pain, blood in stool, unexplained weight loss, fever, or recurring severe symptoms should seek medical care rather than self-testing foods. Intentional weight questions require a different evidence frame; the [mushrooms and weight-management review](/health/mushrooms-weight-management/) focuses on substitution, energy density and realistic follow-up without presenting mushrooms as treatment.
 
 ## Building a gut-aware mushroom meal
 

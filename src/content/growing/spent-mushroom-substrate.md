@@ -30,6 +30,8 @@ sources:
     url: "https://extension.psu.edu/spent-mushroom-substrate"
   - title: "Penn State — Practical Tips for Healthy Soil in a Home Garden"
     url: "https://extension.psu.edu/practical-tips-for-healthy-soil-in-a-home-garden"
+  - title: "Compositional Variation of Spent Mushroom Substrate During Cyclic Utilization and Its Environmental Impact"
+    url: "https://pubmed.ncbi.nlm.nih.gov/27078983/"
   - title: "Penn State — Spent Mushroom Substrate as a Soil Amendment in Turf"
     url: "https://extension.psu.edu/spent-mushroom-substrate-as-a-soil-amendment-in-turf"
 faq:
@@ -89,7 +91,7 @@ Apply a measured thin layer to one small bed and leave an adjacent strip untreat
 
 ## Soil amendment rates require context
 
-As a soil amendment, pH, electrical conductivity, soluble salts, nitrogen availability, maturity, and contaminants matter. Mushroom compost sold as a tested product is not equivalent to a fresh home block. High rates can harm salt-sensitive plants or temporarily alter nutrient availability. [Penn State’s spent substrate guidance](https://extension.psu.edu/spent-mushroom-substrate) reports substantial variation in composition and lower sodium in its weathered samples. Its [turf guidance](https://extension.psu.edu/spent-mushroom-substrate-as-a-soil-amendment-in-turf) recommends soluble salt testing when suitability is uncertain. These commercial compost observations cannot establish a safe rate for an arbitrary home straw or hardwood block. A soil or compost test is appropriate before broad agricultural use.
+As a soil amendment, pH, electrical conductivity, soluble salts, nitrogen availability, maturity, and contaminants matter. Mushroom compost sold as a tested product is not equivalent to a fresh home block. High rates can harm salt-sensitive plants or temporarily alter nutrient availability. [Penn State’s spent substrate guidance](https://extension.psu.edu/spent-mushroom-substrate) reports substantial variation in composition and lower sodium in its weathered samples. Its [turf guidance](https://extension.psu.edu/spent-mushroom-substrate-as-a-soil-amendment-in-turf) recommends soluble salt testing when suitability is uncertain. A [specific cyclic-reuse study](https://pubmed.ncbi.nlm.nih.gov/27078983/) found changes in nutrient composition and potential nitrogen and phosphorus leaching through its sampled materials. Its results are specific to those materials and conditions. These commercial compost observations cannot establish a safe rate for an arbitrary home straw or hardwood block. A soil or compost test is appropriate before broad agricultural use.
 
 ### Test the variables most likely to injure a crop
 

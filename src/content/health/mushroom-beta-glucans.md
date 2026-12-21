@@ -6,16 +6,13 @@ category: health
 author: "MushroomScope Editorial Team"
 publishDate: 2026-07-31
 updatedDate: 2026-12-21
-revisionSummary: "Linked the review and made a negative human immune-response result explicit."
+revisionSummary: "Rechecked the 34-trial review and null pilot; added the direct glucan assay method."
 draft: false
 featured: false
 evidenceLevel: moderate
 reviewStatus: editorial
 reviewDate: 2026-08-01
-coverImage: "../../assets/health/mushroom-beta-glucans.jpg"
-coverAlt: "Cultivated mushrooms beside a neutral molecular model representing beta-glucans"
-imageCredit: "Original MushroomScope editorial illustration"
-imageNote: "Original editorial illustration; visual context is not evidence of a medical benefit."
+coverOmissionReason: nonessential-rights-unverified
 relatedEntries: ["health/mushroom-supplements-guide", "health/turkey-tail-benefits-evidence", "mushrooms/oyster-mushroom-guide"]
 sources:
   - title: "Systematic review of randomized trials of fungal beta-glucans"
@@ -24,6 +21,8 @@ sources:
     url: "https://pubmed.ncbi.nlm.nih.gov/21087484/"
   - title: "Human pilot study of orally administered beta-glucan"
     url: "https://pubmed.ncbi.nlm.nih.gov/25268806/"
+  - title: "McCleary and Draga — Measurement of beta-glucan in mushrooms and mycelial products"
+    url: "https://pubmed.ncbi.nlm.nih.gov/26957216/"
   - title: "NIH Office of Dietary Supplements: quality testing and labels"
     url: "https://ods.od.nih.gov/HealthInformation/ODS_Frequently_Asked_Questions.aspx"
 faq:
@@ -104,7 +103,7 @@ There is also no general rule that more is better. Without a demonstrated dose-r
 
 ## Understand common assay limitations
 
-Product labels may report total glucans, alpha-glucans, beta-glucans, or total polysaccharides. These values depend on the analytical method, sample preparation, moisture basis, and calculation. Results from unlike methods should not be compared as if they were measured on one scale.
+Product labels may report total glucans, alpha-glucans, beta-glucans, or total polysaccharides. These values depend on the analytical method, sample preparation, moisture basis, and calculation. Results from unlike methods should not be compared as if they were measured on one scale. In [McCleary and Draga’s method](https://pubmed.ncbi.nlm.nih.gov/26957216/), acid hydrolysis measures total glucan and a separate alpha-glucan determination is subtracted. This analytical difference does not measure a clinical effect or authenticate species.
 
 Alpha-glucan can provide context about starch or related carbohydrate, particularly in products involving grain-grown mycelium, but it is not a complete authenticity test. A low alpha-glucan result does not prove the species, fungal part, absence of adulteration, or clinical equivalence.
 
