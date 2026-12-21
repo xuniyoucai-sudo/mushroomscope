@@ -9,16 +9,11 @@ updatedDate: 2026-10-28
 revisionSummary: "Added response-time testing, condensation recovery, cable-and-wireless fault separation, and a sensor replacement decision protocol."
 draft: false
 featured: false
-coverImage: "../../assets/growing/mushroom-grow-room-sensors-editorial-v2.png"
-coverAlt: "Original editorial image illustrating mushroom grow-room sensors: placement, calibration, and logs"
-imageCredit: "Original MushroomScope AI-assisted editorial image"
-imageSource: "MushroomScope editorial production"
-imageLicense: "Original work; all rights reserved"
-imageNote: "Editorial workflow illustration; not proof of sterility, calibration, identity, or guaranteed yield."
+coverOmissionReason: nonessential-rights-unverified
 relatedEntries: ["growing/mushroom-growing-temperature", "growing/mushroom-fruiting-conditions", "growing/mushroom-batch-records", "growing/mushroom-contamination-guide"]
 sources:
-  - title: "NIST Calibration Services"
-    url: "https://www.nist.gov/calibrations"
+  - title: "NIST — Metrological traceability"
+    url: "https://www.nist.gov/metrology/metrological-traceability"
   - title: "OSHA Carbon Dioxide"
     url: "https://www.osha.gov/chemicaldata/183"
   - title: "Cornell controlled-environment cultivation"
@@ -76,6 +71,8 @@ Carbon-dioxide concentration can differ sharply between a breathing cluster, a s
 ### Test ventilation response instead of trusting one number
 
 During commissioning, record concentration before exhaust starts, the time to respond after airflow begins, the lowest stable reading, and the rebound after exhaust stops. Repeat at a crop-zone point and a suspected stagnant point. A sensor that barely changes may be isolated from moving air, slow, or faulty; a sensor beside the inlet may understate crop exposure. This response test describes the installed system without inventing a universal carbon-dioxide target for every species and stage.
+
+The [OSHA carbon dioxide reference](https://www.osha.gov/chemicaldata/183) lists occupational limits, which concern worker exposure rather than a mushroom crop's fruiting target. A crop-control sensor and a crop-quality reading cannot establish safe occupancy. Commercial settings need appropriate workplace assessment and ventilation design; leave an area if a hazardous atmosphere is suspected.
 
 ## Temperature needs air and substrate context
 
@@ -159,7 +156,9 @@ Relative-humidity probes can drift or respond slowly after condensation. Keep th
 
 Carbon-dioxide concentration can differ sharply between a breathing cluster, a stagnant corner, and exhaust air. Mount a crop-control sensor where representative air moves past it without receiving a direct jet.
 
-### Temperature needs air and substrate context?
+#The [OSHA carbon dioxide reference](https://www.osha.gov/chemicaldata/183) lists occupational limits, which concern worker exposure rather than a mushroom crop's fruiting target. A crop-control sensor and a crop-quality reading cannot establish safe occupancy. Commercial settings need appropriate workplace assessment and ventilation design; leave an area if a hazardous atmosphere is suspected.
+
+## Temperature needs air and substrate context?
 
 Air temperature does not equal substrate core temperature. Colonizing blocks generate metabolic heat, and wet-bulb effects near fog can cool a probe.
 
@@ -167,6 +166,6 @@ Store calibration checks beside crop records, not in a separate notebook that lo
 
 ## References
 
-1. [NIST Calibration Services](https://www.nist.gov/calibrations)
+1. [NIST — Metrological traceability](https://www.nist.gov/metrology/metrological-traceability)
 2. [OSHA Carbon Dioxide](https://www.osha.gov/chemicaldata/183)
 3. [Cornell controlled-environment cultivation](https://smallfarms.cornell.edu/resources/methods-of-commercial-mushroom-cultivation-in-the-northeastern-united-states/2-seven-stages-of-cultivation/)

@@ -10,12 +10,7 @@ updatedDate: 2026-11-01
 revisionSummary: "Added dry-mass method validation, harvest-boundary reconciliation, and decision thresholds that prevent denominator drift across batches."
 draft: false
 featured: false
-coverImage: "../../assets/growing/mushroom-yield-biological-efficiency-editorial-v2.png"
-coverAlt: "Original editorial image illustrating mushroom yield and biological efficiency: calculate comparable batches"
-imageCredit: "Original MushroomScope AI-assisted editorial image"
-imageSource: "MushroomScope editorial production"
-imageLicense: "Original work; all rights reserved"
-imageNote: "Editorial workflow illustration; not proof of sterility, calibration, identity, or guaranteed yield."
+coverOmissionReason: nonessential-rights-unverified
 relatedEntries: ["growing/mushroom-batch-records", "growing/mushroom-strain-trial-design", "growing/mushroom-substrate-hydration", "growing/store-homegrown-mushrooms"]
 sources:
   - title: "Cornell harvest-to-market business planning"
@@ -57,6 +52,13 @@ Use:
 **BE (%) = fresh mushroom harvest mass ÷ dry substrate mass × 100**
 
 If 824 grams of fresh mushrooms are harvested from 916 grams of dry substrate ingredients, BE is 89.96 percent, normally reported as 90 percent with the unrounded values retained in the record. A value above 100 percent is possible because fresh mushrooms contain substantial water; it does not mean the system created matter or recovered every nutrient.
+
+| Illustrative denominator | Fresh harvest | Calculated BE |
+| --- | ---: | ---: |
+| 916 g dry substrate | 824 g | 89.96% |
+| 1,000 g dry substrate | 824 g | 82.4% |
+
+These are arithmetic examples, not observed trial results. If a substrate's dry mass is estimated using the wrong moisture value, the reported BE changes even with identical harvested mass.
 
 BE is most useful for cultivated saprotrophs grown on defined materials. Fresh mass per bed area, usable yield per labor hour, crop value per room-day, or dry mushroom yield may answer other operational questions. State the metric instead of using “yield” as though it had one universal denominator.
 

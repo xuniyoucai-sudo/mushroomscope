@@ -17,6 +17,7 @@ const commonFields = (image: () => z.ZodType<ImageMetadata>, category: (typeof c
   updatedDate: z.coerce.date().optional(),
   revisionSummary: z.string().min(20).max(240).optional(),
   coverImage: image().optional(),
+  coverOmissionReason: z.literal("nonessential-rights-unverified").optional(),
   coverAlt: z.string().optional(),
   imageCredit: z.string().optional(),
   imageNote: z.string().optional(),
@@ -46,7 +47,19 @@ const requireForPublication = (data: Record<string, unknown>, ctx: z.RefinementC
 };
 
 const requireEditorialBasics = (data: Record<string, unknown>, ctx: z.RefinementCtx) => {
-  requireForPublication(data, ctx, ['coverImage', 'coverAlt', 'imageCredit', 'imageNote', 'relatedEntries', 'sources', 'faq']);
+  requireForPublication(data, ctx, ['relatedEntries', 'sources', 'faq']);
+  if (data.draft === false && data.coverOmissionReason) {
+    // Explicit opt-in for text-first guidance only. Species, identification and
+    // recipes retain the full image requirements, including existing safety gates.
+    if (!['growing', 'health'].includes(String(data.category))) {
+      ctx.addIssue({ code: 'custom', path: ['coverOmissionReason'], message: 'Cover omission is limited to text-first growing and health guides' });
+    }
+    for (const field of ['coverImage', 'coverAlt', 'imageCredit', 'imageNote', 'imageSourceUrl', 'imageLicenseUrl', 'imageLicense']) {
+      if (data[field] !== undefined) ctx.addIssue({ code: 'custom', path: [field], message: 'Remove image metadata when the cover is omitted' });
+    }
+  } else {
+    requireForPublication(data, ctx, ['coverImage', 'coverAlt', 'imageCredit', 'imageNote']);
+  }
   if (data.draft === false && Array.isArray(data.sources) && data.sources.length < 3) {
     ctx.addIssue({ code: 'custom', path: ['sources'], message: 'At least three sources are required before publication' });
   }

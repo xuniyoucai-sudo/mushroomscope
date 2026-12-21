@@ -10,18 +10,13 @@ updatedDate: 2026-10-28
 revisionSummary: "Added inoculum-lot nesting, contamination competing-risk accounting, sequential stopping rules, and a post-trial transfer check across rooms and seasons."
 draft: false
 featured: false
-coverImage: "../../assets/growing/mushroom-strain-trial-editorial-v2.png"
-coverAlt: "Original editorial image of two groups of oyster mushroom blocks arranged for a small comparative strain trial"
-imageCredit: "Original MushroomScope AI-assisted editorial image"
-imageSource: "MushroomScope editorial production"
-imageLicense: "Original work; all rights reserved"
-imageNote: "Editorial trial scene; visible crop differences are illustrative and do not establish strain performance or experimental results."
+coverOmissionReason: nonessential-rights-unverified
 relatedEntries: ["growing/mushroom-batch-records", "growing/mushroom-substrate-guide", "growing/mushroom-grain-spawn-guide", "growing/mushroom-growing-temperature"]
 sources:
   - title: "Cornell Small Farms — The Science of DIY Mushroom Substrates"
     url: "https://smallfarms.cornell.edu/2025/04/the-science-of-diy-mushroom-substrates/"
-  - title: "NIST/SEMATECH e-Handbook — Design of Experiments"
-    url: "https://www.itl.nist.gov/div898/handbook/pri/pri.htm"
+  - title: "NIST/SEMATECH e-Handbook — Experimental design glossary"
+    url: "https://www.itl.nist.gov/div898/handbook/pri/section7/pri7.htm"
   - title: "Penn State Extension — Mushroom production and harvesting"
     url: "https://extension.psu.edu/forage-and-food-crops/mushrooms/production-and-harvesting"
 faq:
@@ -46,7 +41,7 @@ contaminationRisks: [{ name: "Culture identity or starting material differs", pr
 steps: [{ title: "Write one decision question", instruction: "Define the crop, production system, response variables, practical decision size, and conclusion the trial can support." }, { title: "Standardize starting material", instruction: "Verify culture identity and use comparable generation, inoculum, substrate batch, bag size, and processing." }, { title: "Randomize replicated blocks", instruction: "Assign labeled units across known rack, airflow, and time gradients without grouping a strain in one favored position." }, { title: "Measure by predefined rules", instruction: "Record yield, time, quality, labor, failure, and environmental context without changing definitions after seeing outcomes." }, { title: "Repeat before scale-up", instruction: "Report uncertainty and operational constraints, repeat an independent batch, then test the candidate in a limited production pilot." }]
 ---
 
-A strain trial asks whether a culture performs differently under a defined production system. It does not ask which strain is universally “best.” A strain that excels on one substrate, bag size, temperature pattern, or harvest standard may behave differently after any of those conditions change. Good trial design makes the local question narrow enough to answer and the record complete enough to reveal alternative explanations.
+A strain trial asks whether a culture performs differently under a defined production system. It does not ask which strain is universally “best.” A strain that excels on one substrate, bag size, temperature pattern, or harvest standard may behave differently after any of those conditions change. Good trial design makes the local question narrow enough to answer and the record complete enough to reveal alternative explanations. The [NIST experimental-design glossary](https://www.itl.nist.gov/div898/handbook/pri/section7/pri7.htm) explains randomization, blocking and replication as ways to control bias and estimate variation; apply them to actual independent production units.
 
 This guide applies experimental-design principles to practical mushroom cultivation. It does not supply a universal culture, recipe, temperature, or inoculation rate. Use authenticated legal cultures, follow supplier and equipment instructions, and keep food safety and worker safety requirements outside the competition. A trial never justifies selling suspect product or relaxing a validated sanitation control.
 
@@ -185,7 +180,7 @@ Report failures and predefined exclusions separately; removing inconvenient outc
 ## References
 
 1. [Cornell Small Farms — The Science of DIY Mushroom Substrates](https://smallfarms.cornell.edu/2025/04/the-science-of-diy-mushroom-substrates/)
-2. [NIST/SEMATECH e-Handbook — Design of Experiments](https://www.itl.nist.gov/div898/handbook/pri/pri.htm)
+2. [NIST/SEMATECH e-Handbook — Experimental design glossary](https://www.itl.nist.gov/div898/handbook/pri/section7/pri7.htm)
 3. [Penn State Extension — Mushroom production and harvesting](https://extension.psu.edu/forage-and-food-crops/mushrooms/production-and-harvesting)
 
 These sources support mushroom-production context and general experimental-design principles; they do not prove that any named culture will outperform another. MushroomScope has not had this trial-design draft reviewed by a named statistician or cultivation professional. Seek qualified design help before making a costly decision from a small experiment, and report exploratory results as exploratory.

@@ -37,8 +37,14 @@ for (const file of files) {
   const faqCount = (frontmatter.match(/^\s+- question:/gm) ?? []).length;
   if (faqCount < 3) errors.push(`${relative(root, file)}: published entries require at least three FAQs`);
   if (!/^## References\s*$/m.test(body)) errors.push(`${relative(root, file)}: published entries require a visible References section`);
-  if (!/^coverImage:\s*.+$/m.test(frontmatter)) errors.push(`${relative(root, file)}: published entries require a local coverImage`);
-  if (!/^coverAlt:\s*"?.{12,}/m.test(frontmatter)) errors.push(`${relative(root, file)}: published entries require descriptive coverAlt text`);
+  const coverOmission = /^coverOmissionReason:\s*["']?nonessential-rights-unverified["']?\s*$/m.test(frontmatter);
+  if (coverOmission) {
+    if (!/^(growing|health)\//.test(relative(root, file).replace(/\\/g, '/'))) errors.push(`${relative(root, file)}: cover omission is limited to growing and health guides`);
+    if (/^(?:coverImage|coverAlt|imageCredit|imageNote|imageSource|imageSourceUrl|imageLicense|imageLicenseUrl):/m.test(frontmatter)) errors.push(`${relative(root, file)}: remove image metadata when omitting the cover`);
+  } else {
+    if (!/^coverImage:\s*.+$/m.test(frontmatter)) errors.push(`${relative(root, file)}: published entries require a local coverImage`);
+    if (!/^coverAlt:\s*"?.{12,}/m.test(frontmatter)) errors.push(`${relative(root, file)}: published entries require descriptive coverAlt text`);
+  }
   const relatedMatch = frontmatter.match(/^relatedEntries:\s*\[(.+)\]\s*$/m);
   if (!relatedMatch) errors.push(`${relative(root, file)}: published entries require explicit relatedEntries`);
 }

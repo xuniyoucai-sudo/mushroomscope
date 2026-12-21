@@ -10,14 +10,11 @@ updatedDate: 2026-10-15
 revisionSummary: "Added a genealogy checksum, sensor-excursion attribution rules, and a mock recall scored by completeness and elapsed time."
 draft: false
 featured: false
-coverImage: "../../assets/growing/mushroom-batch-records-editorial-v2.png"
-coverAlt: "Original editorial image of labeled oyster mushroom production bags beside a blank batch record and scanner"
-imageCredit: "Original MushroomScope AI-assisted editorial image"
-imageSource: "MushroomScope editorial production"
-imageLicense: "Original work; all rights reserved"
-imageNote: "Editorial traceability scene; blank tags and records do not represent certification, inspection, or a validated production system."
+coverOmissionReason: nonessential-rights-unverified
 relatedEntries: ["growing/mushroom-grain-spawn-guide", "growing/mushroom-substrate-guide", "growing/mushroom-contamination-guide", "growing/mushroom-fruiting-conditions"]
 sources:
+  - title: "FDA — Food Traceability List"
+    url: "https://www.fda.gov/food/food-safety-modernization-act-fsma/food-traceability-list"
   - title: "Cornell Small Farms — Harvest to Market Guide"
     url: "https://smallfarms.cornell.edu/resources/harvest-to-market-guide/"
   - title: "FDA — Traceability Rule overview"
@@ -107,6 +104,19 @@ Blank, zero, not applicable, and not measured are different states. A blank may 
 A deviation record should name the requirement or expected range, actual condition, affected scope, immediate containment, investigation, disposition, corrective action, owner, and verification date. Avoid closing a deviation with “monitor” unless the record identifies what will be monitored, for how long, and what outcome will trigger action. One contaminated bag may require local disposal; repeated failures sharing a spawn or equipment lot may justify broader isolation.
 
 Corrective action is not the same as editing the SOP. Verify whether the change reduced recurrence without creating a new problem. Preserve unsuccessful actions because they prevent the team from repeating a plausible but ineffective fix.
+
+## Worked traceability check
+
+This is a fictional example showing how a record can reconcile a split, with no claim about actual farm production.
+
+| Record | Parent | Quantity | Disposition |
+| --- | --- | ---: | --- |
+| Mix M01 | Ingredient lots A and B | 10.0 kg wet | Split into bags |
+| Bag lot B01 | M01 | 4.8 kg wet | Rack 1 |
+| Bag lot B02 | M01 | 5.0 kg wet | Rack 2 |
+| retained sample | M01 | 0.2 kg wet | Hold for review |
+
+The recorded child amounts sum to 10.0 kg. A hypothetical recall of ingredient A would require finding both bag lots and the retained sample, then identifying all linked harvest lots. The [FDA Food Traceability List](https://www.fda.gov/food/food-safety-modernization-act-fsma/food-traceability-list) identifies foods subject to additional federal records requirements; ordinary fresh mushrooms are not separately listed. Check the actual product, ingredients and applicable requirements rather than assuming this worksheet establishes legal compliance.
 
 ## Audit traceability with a mock reconstruction
 
