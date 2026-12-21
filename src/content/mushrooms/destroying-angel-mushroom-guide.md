@@ -32,11 +32,11 @@ sources:
     url: "https://www.gbif.org/species/5452051"
 faq:
   - question: "What is a destroying angel mushroom?"
-    answer: "The name covers several deadly white Amanita species rather than one worldwide species. They commonly combine a white cap, free white gills, white spore deposit, skirtlike ring, and bulb enclosed by a saclike volva near compatible trees."
+    answer: "The name covers several deadly white Amanita species in different regions. They commonly combine a white cap, free white gills, white spore deposit, skirtlike ring, and bulb enclosed by a saclike volva near compatible trees."
   - question: "Can a destroying angel lose its ring or volva?"
     answer: "Yes. Weather, animals, age, handling, and careless collection can damage veil structures. The volva may remain underground, which is why the complete base must be excavated and why one missing feature cannot establish safety."
   - question: "Are all white mushrooms destroying angels?"
-    answer: "No, but an unknown white-gilled mushroom must not be eaten. Agaricus, Leucoagaricus, Volvopluteus, and other groups differ in gill maturation, spore color, attachment, substrate, ring, and volva, yet partial specimens can be dangerously misleading."
+    answer: "No, but an unknown white-gilled mushroom must not be eaten. Several unrelated white-gilled mushrooms may look similar. Missing or damaged structures require specialist review; no web comparison can establish food safety."
   - question: "What makes destroying angels deadly?"
     answer: "They can contain amatoxins that inhibit RNA polymerase II and cause delayed gastrointestinal illness followed by severe liver injury. Apparent improvement can occur before organ failure, so symptoms require urgent medical evaluation."
   - question: "What should I do after possible ingestion?"
@@ -54,7 +54,7 @@ appearance:
   flesh: "White and not a reliable source of distinctive staining; odor can change with age and is not a safety test."
   sporePrint: "White."
 habitat:
-  summary: "Ectomycorrhizal with living hardwoods and sometimes conifers; fruits from soil or litter over roots rather than as a saprobe directly from a log."
+  summary: "The eastern A. bisporigera field account describes association with oaks and possibly other hardwoods; related taxa may have different regional host associations."
   regions: ["eastern North America for the A. bisporigera complex", "other regions with different white lethal Amanitas", "local species concepts requiring current keys"]
   substrates: ["hardwood forest soil", "mixed woodland litter", "tree root zones", "wooded lawns with host roots"]
 season:
@@ -72,14 +72,14 @@ growingDifficulty:
   level: expert
   notes: "These are ectomycorrhizal fungi associated with living tree roots, not home-cultivation species."
 similarSpecies:
-  - name: "Meadow and cultivated Agaricus species"
-    differences: "Gills mature pink to chocolate brown and the spore deposit is brown; a saclike volva is absent, but immature specimens can still look pale."
+  - name: "Agaricus species"
+    differences: "Some young specimens have pale gills. Mature features require specialist evaluation and cannot clear a mixed collection for food."
   - name: "Volvopluteus and Volvariella species"
-    differences: "May have a volva but lack a ring and develop pink gills and a pinkish spore deposit."
+    differences: "May superficially resemble pale Amanitas. An incomplete base or missing ring is unsafe as a distinction."
   - name: "White Leucoagaricus or Leucocoprinus species"
-    differences: "Can have free pale gills and a ring but lack the Amanita universal-veil sac at the complete base."
+    differences: "Pale gills and veil structures may be misleading on incomplete specimens. Seek regional specialist assessment."
   - name: "Other white Amanita species"
-    differences: "Some are also dangerously toxic, and species separation may require microscopy, chemistry, or DNA; failure to name one precisely does not reduce the hazard."
+    differences: "Some are also dangerously toxic. Species separation may require microscopy or DNA; uncertainty does not reduce the hazard."
 ---
 
 “Destroying angel” is a safety name for several white, amatoxin-containing *Amanita* species, not one mushroom distributed unchanged around the world. In eastern North America, *Amanita bisporigera* and related taxa are central to the concept; other continents and regions have different lethal white Amanitas. The practical field task is therefore twofold: recognize the high-risk architecture early, and avoid pretending that a photograph resolves the exact species.
@@ -96,15 +96,15 @@ Do not taste an unknown specimen, and do not accept “probably a parasol” or 
 
 The universal veil encloses the young Amanita. As the stem expands, the veil often remains as a white membranous cup or sac around the bulb. That structure may be entirely below the litter line. Dig a wide circle with a tool and lift the specimen with the surrounding soil; pulling the stem can leave the volva behind and create a dangerously incomplete specimen.
 
-Photograph the base before cleaning. Record whether the veil forms a free sac, adherent limb, rings, powdery fragments, or irregular patches. Measure the bulb and stem. A destroying-angel type generally shows a distinct saclike volva, unlike the concentric shaggy zones typical of fly agaric, but damaged or collapsed tissue can blur that distinction.
+Photograph the base before cleaning. Record whether the veil forms a free sac, adherent limb, rings, powdery fragments, or irregular patches. Measure the bulb and stem. A prominent saclike basal veil is documented in the eastern A. bisporigera account. Damage and incomplete collection can obscure it.
 
-One clean longitudinal section can reveal the bulb outline and whether a supposed “egg” contains an internal cap-and-stem mushroom. That check also helps separate Amanita buttons from puffballs, whose edible decisions require an entirely different and still cautious interior assessment.
+An intact young fruit body may hide its internal cap and stem inside a veil. Document a section only when safe and lawful; this guide cannot clear a supposed puffball for consumption.
 
 ## Check gill attachment and color development
 
 Turn the cap and photograph the gills square-on. Destroying-angel gills are crowded, white, and free or nearly free from the stem. Record short-gill tiers and any discoloration caused by dirt, age, insects, or handling. The gills do not mature to chocolate brown as they do in common *Agaricus* species.
 
-Gill color must be assessed across development. A very young *Agaricus* can have pale gills before they turn pink and brown, while old or stained white gills can appear cream. A spore deposit adds another independent character: deadly white Amanitas produce white spores, whereas *Agaricus* deposits are dark brown and *Volvopluteus* deposits are pinkish.
+Photograph gill color and developmental stage, and record any spore deposit separately. A color observation or a missing deposit cannot rule out a lethal mushroom.
 
 The [stem-features guide](/identification/mushroom-stem-features/) shows how to record ring and base together. A free-gilled white mushroom with an unseen base is not cleared by a familiar ring.
 
@@ -122,17 +122,13 @@ Record repeated fruiting locations over several visits. A mapped arc around an o
 
 Regional context is essential. “Destroying angel” in Europe, western North America, eastern North America, and Asia may refer to different species. Use current local literature, and let the identification stop at “white lethal *Amanita* group” when characters or expertise do not support a narrower name.
 
-## Separate lookalikes with independent character sets
+## Record lookalikes without using a remote exclusion key
 
-For *Agaricus*, look for gills changing from pale through pink to brown, a brown spore deposit, and absence of a universal-veil sac. Some toxic yellow-staining *Agaricus* add their own hazard, so identifying “not an Amanita” does not automatically mean edible.
-
-For *Volvopluteus* or *Volvariella*, a volva may be present, but a stem ring is absent and mature gills and spores become pink. White *Leucoagaricus* and *Leucocoprinus* can have free pale gills and a ring but lack a true saclike volva at the complete base. White *Tricholoma* species generally lack both ring and volva and have gills attached differently.
-
-These comparisons fail when the specimen is partial. A severed Amanita can appear to “lack” a volva; a young *Agaricus* can appear white-spored before a deposit is obtained; a damaged ring can disappear. Use at least three independent character systems—veil architecture, gill/spore development, and ecology—before even considering a genus-level conclusion.
+Several superficially similar groups include white or pale mushrooms. Missing veil tissue, immature gills and incomplete bases can obscure distinctions. A specialist may compare mature gills, spores, cap and base anatomy, and habitat. These observations cannot exclude a lethal species from a food collection. Keep any uncertain collection separate and unconsumed.
 
 ## Understand why amatoxin poisoning is an emergency
 
-Amatoxins inhibit RNA polymerase II and disrupt essential cellular function, with the liver particularly vulnerable. A dangerous feature of the syndrome is delayed onset: severe vomiting and diarrhea may begin hours after ingestion, and a period of apparent improvement can precede worsening liver injury. Waiting for symptoms or for symptoms to return can lose critical treatment time.
+Amatoxins inhibit RNA polymerase II and disrupt essential cellular function, with the liver particularly vulnerable. NAMA lists the eastern destroying angel group among amatoxin-containing species and describes a usual delay of 6–24 hours before gastrointestinal distress. Severe vomiting and diarrhea may begin hours after ingestion, and a period of apparent improvement can precede worsening liver injury. Waiting for symptoms or for symptoms to return can lose critical treatment time.
 
 Cooking, drying, freezing, soaking, alcohol, or folk tests must not be treated as reliable detoxification. Silver spoons, onion color, insect feeding, odor, and taste do not detect amatoxins. A single mixed fragment in a meal can matter.
 
@@ -161,13 +157,13 @@ Community reports should obscure precise coordinates when site protection calls 
 
 A poisoning investigation must consider more than the mushroom a collector intended to gather. Empty the remaining basket or container onto a clean surface and photograph every fragment from both sides. Group pieces by cap surface, gill color, stem tissue, ring remnants, and base material; do not assume all white fragments came from one species. Record whether trimming occurred outdoors, whether bases were discarded, and whether knives, cutting boards, pans, or storage bags also held the suspect collection.
 
-This reconstruction is for responders and identifiers, not a home clearance procedure. Keep suspect material away from food, children, and pets, and follow poison-control instructions for packaging. A positive name can help, but a delayed amatoxin-compatible exposure should receive urgent medical attention even when the remaining fragments cannot be identified to species. Conversely, a photograph of one harmless lookalike cannot prove that a different fragment was absent from the meal. The unit of safety is the complete exposure history, not the best-looking specimen saved afterward.
+This reconstruction is for responders and identifiers, not a home clearance procedure. Keep suspect material away from food, children, and pets, and follow poison-control instructions for packaging. A positive name can help, but any plausible amatoxin exposure should receive urgent medical attention even when the remaining fragments cannot be identified to species. Conversely, a photograph of one harmless lookalike cannot prove that a different fragment was absent from the meal. The unit of safety is the complete exposure history, not the best-looking specimen saved afterward.
 
 ## Keep pale death caps in the comparison set
 
 Not every deadly member of *Amanita* section Phalloideae is uniformly white. Pale forms of [death cap](/mushrooms/death-cap-mushroom-guide/) can overlap with destroying angels, while typical olive pigment may be weak after rain or hidden in a button. Preserve the complete volva, ring, mature gills, host context, and regional evidence; from a safety standpoint an unresolved deadly amanita requires the same emergency boundary.
 
-Dense ringless clusters with attached gills and truly conjoined bases require the separate [white domecap comparison](/mushrooms/white-domecap-mushroom-guide/), but that redirect is valid only after every white specimen has been excavated to exclude a volva or bulb.
+The [white domecap guide](/mushrooms/white-domecap-mushroom-guide/) covers a different observation topic. Missing a bulb or volva cannot exclude a lethal mushroom; an uncertain white collection must remain unconsumed.
 
 ## Source-linked evidence
 
@@ -177,7 +173,7 @@ The eastern North American account describes white fruit bodies, a stem ring and
 
 ## References
 
-1. CDC. [Amanita poisoning outbreak report](https://www.cdc.gov/mmwr/volumes/66/wr/mm6621a1.htm). Clinical course and public-health context.
+1. CDC. [Amanita poisoning outbreak report](https://www.cdc.gov/mmwr/volumes/66/wr/mm6621a1.htm). Clinical course and public-health context from death cap (A. phalloides) cases; this report does not establish species-specific outcomes for A. bisporigera.
 2. North American Mycological Association. [Mushroom poisoning syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Amatoxin syndrome and response context.
 3. Poison Control. [Wild mushroom warning](https://www.poison.org/articles/wild-mushroom-warning). Immediate exposure guidance.
 4. NCBI. [Taxonomy Browser: *Amanita bisporigera*](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Amanita+bisporigera). Nomenclatural checkpoint.

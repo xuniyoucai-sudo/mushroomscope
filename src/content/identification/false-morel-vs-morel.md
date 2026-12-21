@@ -15,6 +15,12 @@ coverAlt: "Morel-like mushroom evidence chart: document attachment and section, 
 imageCredit: "Original MushroomScope conceptual safety diagram"
 imageNote: "Original text and geometric diagram of an observation workflow. It contains no specimen image and provides no identification or eating clearance."
 sources:
+  - title: "Michigan DNR — Morel Mushroom Identification Tips"
+    url: "https://www.michigan.gov/dnr/things-to-do/morels/morel-identification"
+  - title: "MushroomExpert — Verpa bohemica"
+    url: "https://www.mushroomexpert.com/verpa_bohemica.html"
+  - title: "MushroomExpert — Morchella punctipes and half-free morels"
+    url: "https://www.mushroomexpert.com/morchella_punctipes.html"
   - title: "CDC — Public health foraging guidance (2026)"
     url: "https://www.cdc.gov/chemical-radiological-surveillance/media/pdfs/2026/04/PCPHCoP-Newsletter-Foraging-508.pdf"
   - title: "CDC MMWR — Outbreak Linked to Morel Mushroom Exposure, Montana, 2023"
@@ -26,7 +32,7 @@ sources:
   - title: "Global Biodiversity Information Facility — Species Search"
     url: "https://www.gbif.org/species/search"
 faq:
-  - question: "Can false morel vs. morel: identification and safety confirm that a mushroom is edible?"
+  - question: "Can cap and stem comparisons confirm that a wild mushroom is edible?"
     answer: "No. This guide organizes observations only. Never eat a wild mushroom unless a qualified local expert has examined the complete specimen in person."
   - question: "Is one photograph enough for identification?"
     answer: "No. Photograph the cap, fertile surface, intact stem base, habitat, substrate, and several developmental stages, and record location and date."
@@ -36,11 +42,11 @@ faq:
     answer: "Do not rely on cooking, drying, or inherited preparation methods to make a suspected false morel safe. Toxicity can be serious and variable; leave it uneaten."
   - question: "Are true morels safe to eat raw?"
     answer: "No. CDC investigated serious illness linked to true morels and advises thorough cooking. Correct identity does not remove preparation, spoilage, contamination, or individual-reaction risks."
-cap: { shape: ["varies by taxon and age"], color: ["record in natural light"], surface: ["dry, moist, smooth, or textured"], size: "Measure cap width in millimeters." }
-stem: { shape: ["central, lateral, tapered, or absent"], color: ["record from apex to base"], surface: ["smooth, fibrous, scaly, or reticulate"], ring: "Record presence, position, structure, and persistence.", volva: "Excavate the complete base and record any universal-veil tissue." }
-gills: { attachment: ["free, attached, notched, or decurrent"], spacing: ["crowded, close, or distant"], color: ["record young and mature specimens"], notes: "Also consider pores, teeth, folds, or a smooth fertile surface." }
-spores: { printColor: ["record on light and dark nonabsorbent surfaces"], shape: ["microscopy may be required"], size: "Use calibrated microscopy when a key requires it." }
-habitat: { summary: "Habitat and substrate are identification characters, not background decoration.", substrates: ["soil", "leaf litter", "hardwood", "conifer wood"], associatedTrees: [], regions: ["Use a current local checklist"] }
+cap: { shape: ["pitted cap", "irregular folded or lobed cap"], color: ["variable by species and maturity"], surface: ["record pits, ridges and folds in profile"], size: "Record cap height and width on a numbered specimen." }
+stem: { shape: ["record lengthwise hollow, chambered or stuffed interior"], color: ["record actual stem color"], surface: ["record cap attachment and stem texture"], ring: "Not applicable to the comparison of these morel-like ascomycetes.", volva: "Not applicable to the comparison; preserve the complete base." }
+gills: { attachment: ["Not applicable: these morel-like fungi have no blade-like gills"], spacing: ["Not applicable"], color: ["Not applicable"], notes: "Document the cap fertile surface, not gill attachment." }
+spores: { printColor: ["Use regional species descriptions where needed"], shape: ["Specialist microscopy may be required"], size: "Species-specific; a single universal measurement is not applicable." }
+habitat: { summary: "Habitat supports a regional comparison of morel-like ascomycetes.", substrates: ["soil", "leaf litter", "disturbed ground", "regional post-fire sites"], associatedTrees: [], regions: ["Use a current local checklist"] }
 safetyNotice: "This educational guide cannot authenticate a wild mushroom or determine edibility. Seek qualified local, in-person confirmation."
 ---
 
@@ -78,9 +84,9 @@ Many *Gyromitra* have folded, lobed, or convoluted caps often described as brain
 
 ## Examine how the cap attaches to the stem
 
-In many true morels, cap tissue is attached to the stem along or near the lower edge, with no long skirt of cap hanging freely. Some *Morchella* groups have a small groove where cap and stem meet, so attachment language must be applied with a species-aware key.
+In many true morels, cap tissue is attached to the stem along or near the lower edge, with no long skirt of cap hanging freely. Some *Morchella* groups have a small groove at the joint; half-free morels such as *M. punctipes* and *M. populiphila* have a more substantial cap overhang and attachment near the middle of the cap. The [half-free morel account](https://www.mushroomexpert.com/morchella_punctipes.html) explains that geography and DNA can distinguish these two species. An attachment pattern cannot establish food safety.
 
-In *Verpa*, the cap is typically attached only at or near the top of the stem and hangs down like a thimble. A lengthwise section makes this easier to see than an exterior photograph. Some false-morel caps also have irregular attachment points or lobes fused to the stem in ways that do not match the simple diagrams repeated online.
+In *Verpa*, the cap is typically attached at or near the stem apex. See the [Verpa bohemica field account](https://www.mushroomexpert.com/verpa_bohemica.html) and [Michigan DNR comparison](https://www.michigan.gov/dnr/things-to-do/morels/morel-identification). A lengthwise section makes this easier to see than an exterior photograph. Some false-morel caps also have irregular attachment points or lobes fused to the stem in ways that do not match the simple diagrams repeated online.
 
 Do not pull the cap from the stem to test attachment; that destroys information. Slice a retained voucher vertically from cap tip through the complete stem base, photograph both halves, and record the attachment before the tissue dries.
 
@@ -141,7 +147,7 @@ Different countries and communities may have traditions involving particular fal
 
 “True morel” does not mean safe raw. CDC investigated a 2023 Montana restaurant outbreak in which 51 people reported gastrointestinal illness after dining; consumption of morels was strongly associated with illness, raw consumption had the stronger association, and severe outcomes occurred. The outbreak specimen was identified as a true morel, *Morchella sextelata*.
 
-CDC advises thorough cooking to reduce potential toxic effects. Correct identification also does not remove risks from spoilage, contamination, improper storage, individual sensitivity, or excessive portions. First-time consumers should not combine a new mushroom with alcohol or multiple unfamiliar foods in a way that makes a reaction difficult to interpret.
+CDC advises thorough cooking to reduce potential toxic effects. Correct identification also does not remove risks from spoilage, contamination, improper storage, individual sensitivity, or excessive portions. The study did not identify the causative toxin or establish a guaranteed safe preparation. Its specimens were cultivated imports, so even commercial provenance does not eliminate preparation risk.
 
 This is not a cooking guide or permission to consume a wild collection. In-person expert confirmation comes before preparation, and local public-health advice takes priority.
 

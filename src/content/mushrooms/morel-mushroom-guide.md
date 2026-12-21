@@ -20,6 +20,12 @@ imageNote: "One European species example within a broader genus guide; the photo
 imageSourceUrl: "https://www.inaturalist.org/observations/147105142"
 imageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
 sources:
+  - title: "MushroomExpert — Morchella punctipes and half-free morels"
+    url: "https://www.mushroomexpert.com/morchella_punctipes.html"
+  - title: "USDA Forest Service — Post-fire morels in Idaho and Montana, McFarlane et al. 2005"
+    url: "https://research.fs.usda.gov/treesearch/33858"
+  - title: "MushroomExpert — Verpa bohemica"
+    url: "https://www.mushroomexpert.com/verpa_bohemica.html"
   - title: "CDC MMWR — Montana morel-associated outbreak"
     url: "https://www.cdc.gov/mmwr/volumes/73/wr/mm7310a1.htm"
   - title: "Catalogue of Life — Morchella genus"
@@ -36,7 +42,7 @@ faq:
   - question: "Can a morel be identified from one photograph?"
     answer: "No. A photo may suggest a morel-like mushroom, but a responsible assessment needs the intact cap-to-stem attachment, a lengthwise section, habitat, region, developmental stage, and comparison with local expertise."
   - question: "What makes a true morel different from a false morel?"
-    answer: "True morels in Morchella have a pitted cap and a hollow interior. False-morel names cover several other fungi; wrinkled or brain-like lobes, a cap that hangs free from the stem, or irregular chambered tissue are warning signs rather than food approval."
+    answer: "True morels in Morchella have a pitted cap and a hollow interior. False-morel names cover several other fungi; wrinkled or brain-like lobes, a cap attached only near its apex, or irregular chambered tissue are reasons to stop. Some true half-free morels have a partial overhang; expert assessment is still essential."
   - question: "When do morels grow?"
     answer: "Morels are commonly spring-fruiting fungi, but timing shifts with latitude, elevation, weather, tree associations, burn history, and regional species. A calendar date alone cannot identify a mushroom."
   - question: "Are wild morels safe to eat?"
@@ -71,7 +77,7 @@ season:
   months: ["March", "April", "May", "June"]
 edibility:
   status: conditional
-  notes: "Food reputation applies only after qualified identification, appropriate handling, and adequate cooking. This page does not approve a wild mushroom for eating."
+  notes: "True morels can cause illness even when correctly identified. Qualified identification and thorough cooking are risk-reduction measures; this page does not approve any wild collection for eating."
 toxicity:
   level: high
   notes: "Morel-like collections can include toxic false morels. Even true morels have been associated with gastrointestinal illness when raw or lightly cooked; individual response and handling matter."
@@ -84,7 +90,7 @@ similarSpecies:
   - name: "Gyromitra species"
     differences: "Often have irregular, folded, lobed, or brain-like caps rather than the orderly pitted cap of a Morchella; some contain dangerous gyromitrin toxins."
   - name: "Verpa species"
-    differences: "May have a cap that hangs free from the stem like a skirt rather than being attached along the lower cap margin."
+    differences: "Often attached only near the cap apex. Some genuine half-free Morchella attach midway up the cap; uncertain attachments need specialist assessment."
 ---
 
 ## What this guide can and cannot do
@@ -101,7 +107,7 @@ Begin with the intact specimen and its setting. Photograph the group in place be
 
 For a learning record, make a clean lengthwise section through one representative specimen. A true morel has a hollow space running through the cap and stem. This is a useful check because many morel-like fungi have folded, chambered, or cottony internal tissue. It is still not enough on its own: weathered morels can be damaged or occupied by insects, and a single structural feature cannot rule out every regional lookalike.
 
-Describe the cap surface precisely. Pits are recessed hollows with ridges forming their borders; they do not look like loose flaps, rounded brain lobes, or random wrinkles. Note whether the lower cap margin is attached to the stem, where it is attached, and whether the specimen is mature, dried, rain-soaked, or broken. Morel colors range from pale cream and yellow-brown to dark brown or black, so color should never be the lead evidence.
+Describe the cap surface precisely. Pits are recessed hollows with ridges forming their borders; they do not look like loose flaps, rounded brain lobes, or random wrinkles. Record where the cap attaches to the stem, including any overhang, and whether the specimen is mature, dried, rain-soaked, or broken. Morel colors range from pale cream and yellow-brown to dark brown or black, so color should never be the lead evidence.
 
 Species-level names are especially difficult in *Morchella*. Taxonomy has changed as molecular work has clarified regional lineages, and the same market or field-guide name may be used differently in different places. GBIF treats *Morchella* as a genus in Morchellaceae; use that taxonomic starting point alongside a current local treatment rather than assuming that a name from another continent applies to a collection in hand.
 
@@ -115,17 +121,17 @@ This is also why a web image has limited value. A photo that looks like a morel 
 
 ## Treat false-morel features as stop signs
 
-The term “false morel” covers several morel-like fungi rather than one tidy species. Two groups deserve particular caution: *Gyromitra* species can have irregular, folded, lobed, or brain-like caps, while *Verpa* species may have a cap that hangs free from the stem like a skirt. Some features overlap with young, damaged, or unfamiliar mushrooms, which is exactly why uncertainty should halt a food decision rather than be argued away.
+The term “false morel” covers several morel-like fungi rather than one tidy species. Some genuine morels have a substantial cap overhang. The [half-free morel account](https://www.mushroomexpert.com/morchella_punctipes.html) describes two North American species with mid-cap attachment. A cap hanging from the apex only, as in [Verpa bohemica](https://www.mushroomexpert.com/verpa_bohemica.html), is a different pattern. None of these observations determines edibility by itself. Two groups deserve particular caution: *Gyromitra* species can have irregular, folded, lobed, or brain-like caps, while *Verpa* species may have a cap that hangs free from the stem like a skirt. Some features overlap with young, damaged, or unfamiliar mushrooms, which is exactly why uncertainty should halt a food decision rather than be argued away.
 
 Do not reduce the comparison to “hollow equals safe.” A lengthwise section is valuable, but cap structure, attachment, habitat, regional species, and expert review all belong in the same record. The Michigan DNR specifically warns that *Gyromitra* may contain gyromitrin, which is converted in the body to a toxic compound; the FDA likewise states that false morels are toxic and should not be consumed cooked or uncooked. Cooking is not an identification method and does not make a toxic lookalike safe.
 
-The site’s dedicated [false morel vs. morel comparison](/identification/false-morel-vs-morel/) explains the visual boundaries in more detail. Use it to formulate questions, not to overrule a contradiction in a real specimen. If the cap looks folded rather than pitted, if the cap hangs freely, if the cut surface is not plainly hollow, or if the habitat record is missing, keep the collection separate and seek local expertise.
+The site’s dedicated [false morel vs. morel comparison](/identification/false-morel-vs-morel/) explains the visual boundaries in more detail. Use it to formulate questions, not to overrule a contradiction in a real specimen. If the cap looks folded rather than pitted, if the attachment is unclear or only at the apex, if the cut surface is not plainly hollow, or if the habitat record is missing, keep the collection separate and seek local expertise.
 
 For a species-focused record of folded reddish *Gyromitra*, use the [false morel mushroom guide](/mushrooms/false-morel-mushroom-guide/). It maps cap lobes, complete sections, regional taxonomy, and exposure response without offering preparation advice.
 
 ## Keep food context conservative
 
-True morels have a long culinary reputation, but that reputation belongs to correctly identified, properly handled material; it does not transfer to a mushroom merely because it resembles a morel online. The FDA’s 2023 investigation of illnesses associated with morels describes gastrointestinal illness after raw or lightly cooked morels in a restaurant setting. The investigation does not justify a universal rule about every morel meal, but it is a practical reminder that identity, portion, preparation, storage, and individual tolerance all matter.
+True morels have a long culinary reputation, but that reputation belongs to correctly identified, properly handled material; it does not transfer to a mushroom merely because it resembles a morel online. A [CDC case-control investigation](https://www.cdc.gov/mmwr/volumes/73/wr/mm7310a1.htm) of a 2023 Montana restaurant outbreak documented 51 illnesses, three hospital admissions and two deaths. The implicated morels were cultivated imports. Uncooked servings had a stronger association with illness than at least partly heated servings, and laboratory testing did not identify the causative agent. The investigation does not justify a universal rule about every morel meal, but it is a practical reminder that identity, portion, preparation, storage, and individual tolerance all matter.
 
 For readers who have an authenticated edible mushroom and appropriate local guidance, use food-grade containers, keep it cool and clean, and do not eat raw or lightly cooked material. The University of Alaska Fairbanks Cooperative Extension notes both the importance of proper identification and the possibility of allergic or gastrointestinal reactions. Never sample a wild mushroom to test identity, and do not serve an uncertain collection to another person.
 
@@ -175,11 +181,13 @@ Make a full longitudinal cut from cap apex through the stem base. A typical more
 
 Post-fire morels can fruit in particular western forest systems, but a blackened landscape does not identify a mushroom. Record fire year, burn severity at the plot, elevation, tree community, soil disturbance, aspect, snowmelt timing, and whether fruit bodies arise inside or outside the burn edge. Orchard, floodplain, landscaped, and unburned forest morels occupy different ecological contexts.
 
-Avoid converting occurrence maps into collection permission. Fire closures, unstable trees, erosion, private land, and commercial-harvest rules can change access. Photograph and leave specimens when legal status is unclear.
+A 2005 Idaho and Montana [field study](https://research.fs.usda.gov/treesearch/33858) found the sampled gray morels in high-elevation spruce and fir forests burned the previous summer, mainly in moderately burned areas. That result concerns the study collections and does not establish a universal burn-site rule. Avoid converting occurrence maps into collection permission. Fire closures, unstable trees, erosion, private land, and commercial-harvest rules can change access. Photograph and leave specimens when legal status is unclear.
 
 ## Keep verified identity attached to preparation
 
-Morels have a culinary history, but raw or undercooked material can cause illness and individual reactions vary. Keep each lot traceable to the identification record, discard spoiled or contaminated specimens, cook thoroughly, and avoid serving a large first portion. Do not mix uncertain *Gyromitra*, *Verpa*, or other wrinkled fungi into a verified lot. If symptoms occur, preserve uncooked material, leftovers, photographs, and timing details for poison-control or medical responders.
+Morels have a culinary history, but raw or undercooked material can cause illness and individual reactions vary. Keep each lot traceable to the identification record, discard spoiled or contaminated specimens, cook thoroughly, and recognize that a smaller portion is no guarantee of safety. Do not mix uncertain *Gyromitra*, *Verpa*, or other wrinkled fungi into a verified lot. If unidentified mushrooms may have been eaten, seek poison-control advice promptly even before symptoms. Preserve uncooked material, leftovers, photographs and timing details.
+
+## References
 
 1. Global Biodiversity Information Facility. [*Morchella* taxon record](https://www.gbif.org/taxon/5V59). Taxonomic placement and current catalogue context.
 2. Michigan Department of Natural Resources. [Morel Mushroom Identification Tips](https://www.michigan.gov/dnr/things-to-do/morels/morel-identification). True-morel structure and false-morel warning signs.
@@ -187,13 +195,3 @@ Morels have a culinary history, but raw or undercooked material can cause illnes
 4. U.S. Food and Drug Administration. [Investigation of Illnesses: Morel Mushrooms (May 2023)](https://www.fda.gov/food/outbreaks-foodborne-illness/investigation-illnesses-morel-mushrooms-may-2023). Illness investigation and conservative wild-mushroom safety guidance.
 
 *Editorial review: August 23, 2026. Regional taxonomy, seasonality, land access, and poison-response contacts should be rechecked at every substantive update.*
-
-## Source-linked evidence
-
-In the 2023 Montana outbreak, investigators identified 51 illnesses, including three hospitalizations and two deaths. Illness was more strongly associated with raw morels than those at least partly cooked. The outbreak does not establish a preparation method that guarantees safety.
-
-[Source: CDC MMWR — Montana morel-associated outbreak](https://www.cdc.gov/mmwr/volumes/73/wr/mm7310a1.htm)
-
-## References
-
-- [CDC outbreak investigation, Montana, 2023](https://www.cdc.gov/mmwr/volumes/73/wr/mm7310a1.htm).

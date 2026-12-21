@@ -8,14 +8,27 @@ author: "MushroomScope Editorial Team"
 publishDate: 2026-09-09
 updatedDate: 2026-11-11
 revisionSummary: "Added a cap-orientation evaporation trial, stuffing-load geometry, and a matched cremini-portobello maturity comparison with explicit cooked-yield denominators."
-coverImage: "../../assets/species/portobello-mushroom-editorial-v2.png"
-coverAlt: "AI editorial image of three fresh mature portobello caps, including one showing dark brown gills, on a kitchen worktable"
-imageCredit: "Original AI editorial image created for MushroomScope"
-imageNote: "AI-generated food-editorial image; not a tested batch, nutrition measurement, or evidence for identifying wild Agaricus."
+coverImage: "../../assets/species/portobello-mushroom-photo-montreal-20261022.jpg"
+coverAlt: "Broad brown portobello caps in a labelled market display in Montreal"
+imageCredit: "Agaricus bisporus retail photograph by Imacat"
+imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Portobello_mushrooms_(Agaricus_bisporus)_at_March%C3%A9_Jean-Talon,_Montreal,_2026-10-22.jpg"
+imageLicense: "CC BY 4.0"
+imageLicenseUrl: "https://creativecommons.org/licenses/by/4.0/"
+imageNote: "Marché Jean-Talon retail display, October 22, 2026; market label and broad cap shape visible, underside hidden. The price is historical. Resized without cropping. The image provides no evidence for wild identification, actual nutrient measurements, or food condition."
 draft: false
 featured: false
 relatedEntries: ["mushrooms/cremini-mushroom-guide", "health/mushroom-nutrition-guide", "recipes/grilled-portobello-burgers"]
 sources:
+  - title: "Penn State Extension — Basic Procedures for Agaricus Mushroom Growing"
+    url: "https://extension.psu.edu/basic-procedures-for-agaricus-mushroom-growing"
+  - title: "Poison Control — Wild Mushroom Warning"
+    url: "https://www.poison.org/articles/wild-mushroom-warning"
+  - title: "MushroomExpert — Agaricus bisporus grocery specimens"
+    url: "https://www.mushroomexpert.com/agaricus_bisporus.html"
+  - title: "USDA SR28 — Portabella raw, NDB 11265"
+    url: "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg11.pdf#page=1018"
+  - title: "USDA FSIS — Safe reheating of leftovers"
+    url: "https://ask.fsis.usda.gov/article/How-do-I-reheat-leftovers-safely/"
   - title: "GBIF — Agaricus bisporus"
     url: "https://www.gbif.org/taxon/65M7Y"
   - title: "NCBI Taxonomy Browser — Agaricus bisporus"
@@ -25,7 +38,7 @@ sources:
   - title: "FDA — Selecting and Serving Produce Safely"
     url: "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
   - title: "USDA FSIS — Leftovers and Food Safety"
-    url: "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety"
+    url: "https://ask.fsis.usda.gov/article/How-do-I-handle-leftovers-safely/"
 faq:
   - question: "Are portobello and cremini different species?"
     answer: "No. Both are cultivated Agaricus bisporus. Cremini are harvested with smaller closed or partly closed brown caps; portobello mature until the cap expands and dark gills are exposed."
@@ -100,7 +113,7 @@ Small superficial cracks or fibrous scales can occur as caps expand and dry. The
 
 ## Clean without soaking
 
-Brush loose casing away or wipe with a damp towel. If visible soil requires rinsing, use brief running water and dry promptly. Submerging caps lets surfaces and gill cavities retain more water that must later evaporate.
+Brush away loose casing, rinse the mushrooms briefly under running water before preparation, and dry promptly. Submerging caps lets surfaces and gill cavities retain more water that must later evaporate.
 
 Cleaning does not sterilize produce. Keep raw packaging away from ready-to-eat foods, wash hands and tools, and follow FDA produce guidance. Do not apply soap or household disinfectants to food mushrooms.
 
@@ -144,7 +157,7 @@ Salt timing is a culinary variable, not a safety rule. Early salt distributes se
 
 Plain portobello is water-rich and low in energy density, contributing some protein, fiber, B vitamins, minerals, and other compounds. Values depend on raw versus cooked state, cap and stem inclusion, production, database entry, and serving weight. Use USDA FoodData Central for the closest item.
 
-The [mushroom nutrition guide](/health/mushroom-nutrition-guide/) separates food evidence from supplement claims. Portobello is not a concentrated protein food comparable with meat gram for gram. In a burger, bun, cheese, sauces, oil, and salty seasonings may contribute more calories, saturated fat, or sodium than the cap.
+The [USDA SR28 raw portabella record, NDB 11265](https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg11.pdf#page=1018), reports 22 kcal, 2.11 g protein and 1.3 g fiber per 100 g edible raw weight. For a hypothetical 150 g trimmed raw cap, multiplication by 1.5 gives 33 kcal, approximately 3.17 g protein and 1.95 g fiber before cooking or added ingredients. Use your own measured raw weight for the calculation. The [mushroom nutrition guide](/health/mushroom-nutrition-guide/) separates food evidence from supplement claims. Portobello is not a concentrated protein food comparable with meat gram for gram. In a burger, bun, cheese, sauces, oil, and salty seasonings may contribute more calories, saturated fat, or sodium than the cap.
 
 Vitamin D needs special care. Mushrooms can form vitamin D2 after ultraviolet exposure, but content varies. Do not assume every brown cap is UV-treated; check the label or a matched database entry.
 
@@ -160,23 +173,23 @@ Refrigerate fresh portobello in packaging that limits condensation without crush
 
 Do not wash far in advance unless mushrooms can be dried and used promptly. Discard slimy, sour-smelling, moldy, or collapsing caps. Cooking is not a salvage method for spoilage.
 
-Refrigerate cooked leftovers promptly in shallow covered containers. USDA FSIS generally advises using refrigerated leftovers within three to four days and reheating appropriately. Warm only the portion needed.
+Refrigerate cooked leftovers promptly in shallow covered containers at 40°F (4°C) or colder. USDA FSIS advises refrigeration within two hours, or within one hour above 90°F (32°C), and use within three to four days. Reheat leftovers to 165°F (74°C) throughout.
 
 ## Commercial identity does not transfer to the wild
 
 Retail portobello comes through a cultivated food chain. A wild brown mushroom with darkening free gills and a ring may be another *Agaricus*, including species associated with illness. Odor, staining, complete base, habitat, gill development, spore deposit, and region matter.
 
-Never use the generated cover, packaging, or cap diameter to clear a wild collection. If illness is suspected, contact emergency services or a poison center and preserve uncooked material, packaging, photographs, and meal details.
+Do not use the market photograph, packaging, or cap diameter to clear a wild collection. If an unidentified mushroom may have been eaten, contact a poison center or emergency services promptly even before symptoms, and preserve uncooked material, packaging, photographs and meal details.
 
 ## Make cooking records reproducible
 
 Record package weight, cap number, diameter, whether stems or gills were retained, cleaning, marinade amount, pan or grill setup, turning points, and cooked yield. “One package” is not reproducible because packages and caps vary.
 
-Use endpoints: surface browned, thickest portion tender, pooled liquid evaporated or drained, and filling hot throughout. These travel better than promising every cap finishes at one fixed minute.
+Use endpoints: surface browned, thickest portion tender, and pooled liquid evaporated or drained. For perishable fillings follow the applicable safe internal temperature and verify it with a food thermometer. These travel better than promising every cap finishes at one fixed minute.
 
 ## Commercial cultivation is more than letting cremini grow larger
 
-The mature cap comes from a managed *Agaricus* production system. Growers prepare and condition compost, introduce authenticated spawn, apply a casing layer, manage pinning and climate, and schedule harvests for a target market stage. Holding selected mushrooms longer allows caps to expand, but humidity, temperature, carbon dioxide, irrigation, disease pressure, and handling still affect quality.
+The [Penn State production outline](https://extension.psu.edu/basic-procedures-for-agaricus-mushroom-growing) describes a managed *Agaricus* production system. Growers prepare and condition compost, introduce authenticated spawn, apply a casing layer, manage pinning and climate, and schedule harvests for a target market stage. Holding selected mushrooms longer allows caps to expand, but humidity, temperature, carbon dioxide, irrigation, disease pressure, and handling still affect quality.
 
 This makes portobello an expert rather than beginner crop in the site taxonomy. A household kit must be followed according to its supplier; it should not be improvised from wild tissue or treated like an oyster block. Unexpected molds, insects, sour odor, slime, or unplanned mushrooms are reasons to isolate the unit and follow disposal guidance, not to harvest around the problem.
 
@@ -204,7 +217,7 @@ The distinction also clarifies sustainability comparisons. Yield, substrate inpu
 
 This guide received editorial review only. No named dietitian, chef, grower, or clinician reviewed it, and it makes no treatment claim. Check nutrition against a current matched USDA entry and the actual recipe.
 
-The cover is an original AI editorial image showing the mature commercial stage. It is not a tested batch, nutrient analysis, farm record, or wild-identification reference.
+The cover documents a labelled Montreal market display with broad mature brown caps. It does not show the underside or establish harvest date, storage conditions or nutrient composition.
 
 ## Run a cap-moisture cooking trial
 
@@ -217,8 +230,6 @@ The trial supports recipe decisions without turning texture into nutrition mytho
 ## Separate retail maturity from wild identification
 
 The portobello label belongs to a traceable cultivated production chain. Its open cap and dark gills show maturity within *Agaricus bisporus* cultivation; they are not a field key. Wild material requires an intact base, odor, staining, gill development, spores, habitat, regional comparisons, and expert review.
-
-## References
 
 ## Test cap orientation with matched cooking pairs
 
@@ -236,12 +247,14 @@ Keep food-safety decisions independent of geometry. Perishable fillings need tim
 
 To compare cremini and portobello fairly, buy traceable mushrooms from the same producer and date when possible. Record raw whole mass, trimmed mass, cap-to-stem ratio, exposed-gill area and cooked mass under one method. Express salt, oil and nutrients per 100 grams of edible raw material and per actual cooked serving; do not mix those denominators.
 
-The result describes a batch and production stage, not a biological law. Strain, compost, water content, storage and cap opening all contribute. This matched design protects the separate intent of the [cremini guide](/mushrooms/cremini-mushroom-guide/): a young brown market stage rather than a competing species page.
+The result describes a batch and production stage, not a biological law. Strain, compost, water content, storage and cap opening all contribute. The [cremini guide](/mushrooms/cremini-mushroom-guide/) covers the young brown market stage and raw food-composition comparison.
+
+## References
 
 1. GBIF. [*Agaricus bisporus* taxon record](https://www.gbif.org/taxon/65M7Y). Classification and cultivated-name context.
 2. NCBI. [*A. bisporus* taxonomy query](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Agaricus+bisporus). Independent lineage checkpoint.
 3. USDA. [FoodData Central](https://fdc.nal.usda.gov/). Nutrient records for matched raw or cooked products and serving weights.
 4. FDA. [Selecting and Serving Produce Safely](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely). Cleaning, refrigeration, and cross-contamination guidance.
-5. USDA FSIS. [Leftovers and Food Safety](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety). Cooling, storage, and reheating guidance.
+5. USDA FSIS. [Leftovers and Food Safety](https://ask.fsis.usda.gov/article/How-do-I-handle-leftovers-safely/). Cooling, storage, and reheating guidance.
 
 *Editorial status: reviewed by the MushroomScope editorial team on August 30, 2026; no named dietitian, chef, grower, or clinician independently validated this guide.*
