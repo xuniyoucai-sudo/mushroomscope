@@ -6,7 +6,7 @@ keywords: ["parasol mushroom", "Macrolepiota procera", "parasol mushroom identif
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-08-21
-updatedDate: 2026-10-08
+updatedDate: 2026-12-21
 revisionSummary: "Added regional range limits, quantitative stem-pattern records, mature-spore controls, and lawn exposure mapping."
 draft: false
 featured: false
@@ -87,7 +87,7 @@ similarSpecies:
 
 ## Identification overview
 
-Very large umbrella-like cap with brown scales, free pale gills, and a tall snakeskin-patterned stem with a movable ring. Crowded white free gills. Tall hollow stem with brown zigzag pattern and a thick movable ring. White, soft in the cap and fibrous in the stem. Observe several ages because rain, drying, insects, and decomposition can alter color and texture. Photograph the undisturbed growth, upper surface, fertile surface, complete attachment, and a lengthwise section. A white spore deposit is supporting evidence, never a species verdict. Coarse scales, a plainer stem and orange-red cut flesh instead require the separate [shaggy parasol comparison](/mushrooms/shaggy-parasol-mushroom-guide/).
+Very large umbrella-like cap with brown scales, free pale gills, and a tall snakeskin-patterned stem with a movable ring. Crowded white free gills. Tall hollow stem with brown zigzag pattern and a thick movable ring. White, soft in the cap and fibrous in the stem. Photograph the stem pattern at three heights and the ring before moving it. Pair a mature deposit with the underside of the same specimen; reject food clearance if the complete base or dangerous green-spored parasol comparison remains unresolved. Coarse scales, a plainer stem and orange-red cut flesh instead require the separate [shaggy parasol comparison](/mushrooms/shaggy-parasol-mushroom-guide/).
 
 ## Habitat and season
 

@@ -6,7 +6,7 @@ keywords: ["matsutake", "Tricholoma matsutake", "matsutake identification"]
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-08-24
-updatedDate: 2026-10-29
+updatedDate: 2026-12-21
 revisionSummary: "Added a shiro-edge field transect, aroma-blind comparison, host-root evidence scale, and harvest-pressure monitoring protocol."
 draft: false
 featured: false
@@ -38,7 +38,7 @@ faq:
   - question: "Where does Matsutake grow?"
     answer: "A mycorrhizal forest species associated with pines and other hosts. Regional records and host associations should be checked before applying this summary to a local collection."
   - question: "What is the spore print of Matsutake?"
-    answer: "The expected deposit is white., but print color overlaps among fungi and cannot confirm this species by itself."
+    answer: "The expected deposit is white, but print color overlaps among fungi and cannot confirm this species by itself."
   - question: "Can Matsutake be cultivated at home?"
     answer: "It is not a simple beginner crop; use authenticated commercial material and species-specific professional guidance rather than wild tissue."
 scientificName: "Tricholoma matsutake"
@@ -87,7 +87,7 @@ similarSpecies:
 
 ## Identification overview
 
-White firm mushrooms with brown fibrous scales, a partial veil, and a strong spicy-aromatic odor. White notched gills may spot brown with age. Solid white stem with a ring zone and brown fibers below. Dense white flesh with a distinctive but subjective aroma. Observe several ages because rain, drying, insects, and decomposition can alter color and texture. Photograph the undisturbed growth, upper surface, fertile surface, complete attachment, and a lengthwise section. A white. spore deposit is supporting evidence, never a species verdict.
+White firm mushrooms with brown fibrous scales, a partial veil, and a strong spicy-aromatic odor. White notched gills may spot brown with age. Solid white stem with a ring zone and brown fibers below. Dense white flesh with a distinctive but subjective aroma. Document the complete base, ring zone and notched gill junction on the same specimen. Map nearby trees without assuming the nearest tree is its host; regional species concepts and dangerous pale lookalikes require specialist confirmation.
 
 ## Habitat and season
 

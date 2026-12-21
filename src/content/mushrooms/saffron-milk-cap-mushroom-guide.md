@@ -6,7 +6,7 @@ keywords: ["saffron milk cap", "Lactarius deliciosus", "saffron milk cap identif
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-08-20
-updatedDate: 2026-11-30
+updatedDate: 2026-12-21
 revisionSummary: "Added a host-confidence transect, matched latex timing controls, and evidence boundaries for introduced pine landscapes."
 draft: false
 featured: false
@@ -81,7 +81,7 @@ similarSpecies:
 
 ## Identification overview
 
-Orange zoned caps and gills exude orange latex and often stain green with handling or age. Orange decurrent gills release colored latex when cut. Short orange stem with shallow darker pits. Brittle orange flesh producing carrot-orange latex. Observe several ages because rain, drying, insects, and decomposition can alter color and texture. Photograph the undisturbed growth, upper surface, fertile surface, complete attachment, and a lengthwise section. A pale cream spore deposit is supporting evidence, never a species verdict.
+Orange zoned caps and gills exude orange latex and often stain green with handling or age. Orange decurrent gills release colored latex when cut. Short orange stem with shallow darker pits. Brittle orange flesh producing carrot-orange latex. Record latex at fresh damaged gills before drying, keeping initial orange pigment and later change in separate timed observations. Document stem pits and pine context independently; green staining alone cannot establish identity ([First Nature field account](https://www.first-nature.com/fungi/lactarius-deliciosus.php)).
 
 ## Habitat and season
 

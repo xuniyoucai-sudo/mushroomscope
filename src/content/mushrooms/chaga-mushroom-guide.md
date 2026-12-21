@@ -6,7 +6,7 @@ keywords: ["chaga", "Inonotus obliquus", "chaga identification"]
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-08-18
-updatedDate: 2026-11-30
+updatedDate: 2026-12-21
 revisionSummary: "Added a host-certificate workflow, conk-to-fruit-body lifecycle record, harvest-impact accounting, and product-lot evidence boundary."
 draft: false
 featured: false
@@ -81,7 +81,7 @@ similarSpecies:
 
 ## Identification overview
 
-A sterile black cracked conk with a rusty-brown interior, usually on living birch; the true fruit body forms later under bark. The harvested conk has no visible gills or pores; it is not the sexual fruit body. No stem; the sterile mass erupts through bark. Hard black exterior with corky orange-brown internal tissue. Observe several ages because rain, drying, insects, and decomposition can alter color and texture. Photograph the undisturbed growth, upper surface, fertile surface, complete attachment, and a lengthwise section. A yellowish deposit from the rare fruit body is supporting evidence, never a species verdict.
+A sterile black cracked conk with a rusty-brown interior, usually on living birch; the true fruit body forms later under bark. The harvested conk has no visible gills or pores; it is not the sexual fruit body. No stem; the sterile mass erupts through bark. Hard black exterior with corky orange-brown internal tissue. Record host and sterile mass without stripping bark. Label any suspected fertile structure separately; a spore print from the sterile conk is inappropriate. Chaga powder has been associated with serious oxalate-related kidney injury in case reports; field identity cannot establish safe use or treatment benefit ([MSK clinical evidence summary](https://www.mskcc.org/cancer-care/integrative-medicine/herbs/chaga-mushroom)).
 
 ## Habitat and season
 

@@ -6,7 +6,7 @@ keywords: ["pioppino", "Cyclocybe aegerita", "pioppino identification"]
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-08-27
-updatedDate: 2026-10-29
+updatedDate: 2026-12-21
 revisionSummary: "Added cap-crack moisture tracking, ring persistence across development, hardwood attachment mapping, and a cooked-yield browning trial."
 draft: false
 featured: false
@@ -85,7 +85,7 @@ similarSpecies:
 
 ## Identification overview
 
-Tan to brown convex caps, pale gills, and clustered pale stems with a ring. Crowded pale gills darken toward tobacco brown as spores mature. Slender to firm, pale, ringed stems often arising in clusters. White, firm flesh with a mild nutty aroma. Observe several ages because rain, drying, insects, and decomposition can alter color and texture. Photograph the undisturbed growth, upper surface, fertile surface, complete attachment, and a lengthwise section. A brown. spore deposit is supporting evidence, never a species verdict.
+Tan to brown convex caps, pale gills, and clustered pale stems with a ring. Crowded pale gills darken toward tobacco brown as spores mature. Slender to firm, pale, ringed stems often arising in clusters. White, firm flesh with a mild nutty aroma. Document gill maturation separately from ring persistence in young and expanded caps from the same numbered cluster. A brown deposit overlaps unrelated wood fungi; preserve attachment and provenance for review.
 
 ## Habitat and season
 

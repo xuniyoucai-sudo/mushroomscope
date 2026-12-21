@@ -6,7 +6,7 @@ keywords: ["beech mushroom", "Hypsizygus marmoreus", "beech mushroom identificat
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-08-24
-updatedDate: 2026-10-29
+updatedDate: 2026-12-21
 revisionSummary: "Added a bottle-neck cluster measurement, cap-color product boundary, cold-room transition trial, and batch-specific harvest quality record."
 draft: false
 featured: false
@@ -38,7 +38,7 @@ faq:
   - question: "Where does Beech mushroom grow?"
     answer: "A hardwood-decaying species cultivated in bottles or bags. Regional records and host associations should be checked before applying this summary to a local collection."
   - question: "What is the spore print of Beech mushroom?"
-    answer: "The expected deposit is white., but print color overlaps among fungi and cannot confirm this species by itself."
+    answer: "The expected deposit is white, but print color overlaps among fungi and cannot confirm this species by itself."
   - question: "Can Beech mushroom be cultivated at home?"
     answer: "It is not a simple beginner crop; use authenticated commercial material and species-specific professional guidance rather than wild tissue."
 scientificName: "Hypsizygus marmoreus"
@@ -87,7 +87,7 @@ similarSpecies:
 
 ## Identification overview
 
-Dense cultivated clusters of small brown or white caps on long pale stems. White to cream attached gills. Firm pale stems, usually elongated in cultivated clusters. White, crisp flesh with a mild flavor and slight bitterness when raw. Observe several ages because rain, drying, insects, and decomposition can alter color and texture. Photograph the undisturbed growth, upper surface, fertile surface, complete attachment, and a lengthwise section. A white. spore deposit is supporting evidence, never a species verdict.
+Dense cultivated clusters of small brown or white caps on long pale stems. White to cream attached gills. Firm pale stems, usually elongated in cultivated clusters. White, crisp flesh with a mild flavor and slight bitterness when raw. Record cap diameter and stem length in an intact labeled cultivated cluster. Compare brown and white cultivated forms through supplier identity and growth conditions, since pale wild clusters cannot be authenticated by market resemblance.
 
 ## Habitat and season
 

@@ -6,7 +6,7 @@ keywords: ["birch polypore", "Fomitopsis betulina", "birch polypore identificati
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-08-18
-updatedDate: 2026-11-30
+updatedDate: 2026-12-21
 revisionSummary: "Replaced generic templates with verified birch-host evidence, annual tube-layer measurements, brown-rot interpretation, bracket-development geometry, and a clear arboricultural boundary."
 draft: false
 featured: false
@@ -81,7 +81,7 @@ similarSpecies:
 
 ## Identification overview
 
-Smooth pale brown to gray kidney-shaped brackets found almost exclusively on birch. White pore surface with small round pores. Short lateral attachment or no distinct stem. White, corky, and increasingly tough with age. Observe several ages because rain, drying, insects, and decomposition can alter color and texture. Photograph the undisturbed growth, upper surface, fertile surface, complete attachment, and a lengthwise section. A white spore deposit is supporting evidence, never a species verdict.
+Smooth pale brown to gray kidney-shaped brackets found almost exclusively on birch. White pore surface with small round pores. Short lateral attachment or no distinct stem. White, corky, and increasingly tough with age. Photograph the bracket from above and below alongside independent birch host evidence. Note lateral attachment and pore condition separately from upper color; a detached bracket cannot establish its original host.
 
 ## Habitat and season
 

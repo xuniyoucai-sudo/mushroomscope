@@ -5,7 +5,7 @@ keywords: ["mushroom stem features: rings, volvas, texture, and base", "mushroom
 category: identification
 author: "MushroomScope Editorial Team"
 publishDate: 2026-07-31
-updatedDate: 2026-12-14
+updatedDate: 2026-12-21
 revisionSummary: "Added a paired longitudinal-section protocol for distinguishing natural stem interiors from damage while preserving complete-base evidence."
 draft: false
 featured: false
@@ -46,11 +46,11 @@ Photograph the stem while it is still attached, including the angle at which it 
 
 ## What to examine
 
-- **ring or veil remnants:** Record the feature in plain language, add a measurement or photograph, and note variation among specimens.
-- **volva or basal bulb:** Record the feature in plain language, add a measurement or photograph, and note variation among specimens.
-- **solid or hollow interior:** Record the feature in plain language, add a measurement or photograph, and note variation among specimens.
-- **surface ornamentation:** Record the feature in plain language, add a measurement or photograph, and note variation among specimens.
-- **attachment to substrate:** Record the feature in plain language, add a measurement or photograph, and note variation among specimens.
+- **ring or veil remnants:** Photograph ring from both sides and retain a separate immature veil image where visible.
+- **volva or basal bulb:** Record complete basal shape before cleaning; a broken base remains unknown.
+- **solid or hollow interior:** Where authorized, section lengthwise and record cavity continuity and damage.
+- **surface ornamentation:** Record surface pattern at top, middle and base without rubbing fragile ornament.
+- **attachment to substrate:** Photograph the point of emergence before detaching and distinguish direct substrate from surrounding vegetation.
 
 Stem characters change at different rates. A fragile ring can collapse within hours, a cortina can become only a rusty fibrillose zone after spores fall, and a solid young stem may become chambered with age or insects. Record young and mature specimens separately and distinguish “not visible” from “absent.” Regional keys often depend on combinations—base architecture, veil type, surface ornament, flesh, and spore color—not a single silhouette.
 

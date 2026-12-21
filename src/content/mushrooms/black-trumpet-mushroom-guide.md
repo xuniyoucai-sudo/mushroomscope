@@ -6,7 +6,7 @@ keywords: ["black trumpet", "Craterellus cornucopioides", "black trumpet identif
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-08-22
-updatedDate: 2026-11-28
+updatedDate: 2026-12-21
 draft: false
 featured: false
 coverImage: "../../assets/species/black-trumpet-mushroom-editorial-v2.png"
@@ -82,7 +82,7 @@ similarSpecies:
 
 ## Identification overview
 
-Dark gray to black, thin, hollow funnels with a wavy margin and no true gills. Smooth to faintly wrinkled outer fertile surface; the inner funnel is darker. Tapered hollow base continuous with the cap. Thin, flexible, gray-black flesh with a strong aroma when dried. Observe several ages because rain, drying, insects, and decomposition can alter color and texture. Photograph the undisturbed growth, upper surface, fertile surface, complete attachment, and a lengthwise section. A white to pale cream spore deposit is supporting evidence, never a species verdict.
+Dark gray to black, thin, hollow funnels with a wavy margin and no true gills. Smooth to faintly wrinkled outer fertile surface; the inner funnel is darker. Tapered hollow base continuous with the cap. Thin, flexible, gray-black flesh with a strong aroma when dried. Photograph both the inner funnel and outer fertile surface of one intact specimen. Record hollow-base continuity separately from dark pigment; dark funnels with true blades or incompatible attachment require a different comparison.
 
 ## Habitat and season
 

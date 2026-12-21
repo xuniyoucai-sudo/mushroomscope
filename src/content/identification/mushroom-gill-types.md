@@ -5,7 +5,7 @@ keywords: ["mushroom gill types: attachment, spacing, and color", "mushroom iden
 category: identification
 author: "MushroomScope Editorial Team"
 publishDate: 2026-07-31
-updatedDate: 2026-12-15
+updatedDate: 2026-12-21
 revisionSummary: "Added a junction-quality gate, explicit attachment measurements, and a blinded repeat-review handoff to the dedicated attachment protocol."
 draft: false
 featured: false
@@ -50,11 +50,11 @@ Gill terminology is useful only when attached to a specimen record. Photograph t
 
 ## What to examine
 
-- **attachment to the stem:** Record the feature in plain language, add a measurement or photograph, and note variation among specimens.
-- **spacing and thickness:** Record the feature in plain language, add a measurement or photograph, and note variation among specimens.
-- **forking or cross-veins:** Record the feature in plain language, add a measurement or photograph, and note variation among specimens.
-- **color at maturity:** Record the feature in plain language, add a measurement or photograph, and note variation among specimens.
-- **bruising or latex:** Record the feature in plain language, add a measurement or photograph, and note variation among specimens.
+- **attachment to the stem:** Photograph the intact junction in profile.
+- **spacing and thickness:** Count complete blades across a measured arc and record short blades separately.
+- **forking or cross-veins:** Map branching and bridges in a close underside photograph, noting any tears.
+- **color at maturity:** Label age and lighting beside the underside photograph and deposit.
+- **bruising or latex:** Document untouched tissue first, then record the location and timing of change.
 
 Attachment can change in appearance as a cap opens: a narrowly attached young gill may look notched later, while a torn stem can leave false gaps. Photograph the junction at the same angle across ages and describe what is actually visible before selecting a glossary term. Gill color and spacing also shift as spores mature or tissue dries, so pair the attachment record with substrate, veil remnants, spore deposit, flesh changes, and a regional key.
 

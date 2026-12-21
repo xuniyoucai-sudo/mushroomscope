@@ -46,11 +46,11 @@ Begin with a site frame wide enough to show canopy, ground layer, slope, and the
 
 ## What to examine
 
-- **hardwood or conifer association:** Record the feature in plain language, add a measurement or photograph, and note variation among specimens.
-- **living or dead wood:** Record the feature in plain language, add a measurement or photograph, and note variation among specimens.
-- **soil, litter, dung, or moss:** Record the feature in plain language, add a measurement or photograph, and note variation among specimens.
-- **single, clustered, or shelf-like growth:** Record the feature in plain language, add a measurement or photograph, and note variation among specimens.
-- **region and elevation:** Record the feature in plain language, add a measurement or photograph, and note variation among specimens.
+- **hardwood or conifer association:** Record identifiable tree evidence separately from nearby trunks.
+- **living or dead wood:** Photograph bark, decay condition and actual emergence point.
+- **soil, litter, dung, or moss:** Describe surface layer and underlying contact separately; mark hidden connections unresolved.
+- **single, clustered, or shelf-like growth:** Map connected clusters and isolated caps with the same scale and station code.
+- **region and elevation:** State coordinate precision and elevation source; protect sensitive sites.
 
 Treat each ecological claim as a confidence statement. “On oak” requires wood or roots that were independently identified as oak; “beneath probable oak” is a different, weaker observation. Rain-darkened bark, buried landscaping timber, mixed roots, and transported wood chips commonly create false certainty. A regional key can use habitat to narrow candidates only when the substrate record is as careful as the mushroom record.
 

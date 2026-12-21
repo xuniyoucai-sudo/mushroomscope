@@ -6,7 +6,7 @@ keywords: ["velvet shank", "Flammulina velutipes", "velvet shank identification"
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-08-19
-updatedDate: 2026-10-21
+updatedDate: 2026-12-21
 revisionSummary: "Added freeze-thaw cohort tracking, stem-texture measurements, and a mixed-stump exclusion protocol for brown-spored lookalikes."
 draft: false
 featured: false
@@ -81,7 +81,7 @@ similarSpecies:
 
 ## Identification overview
 
-Orange-brown sticky caps, pale gills, and stems that darken to velvety brown-black toward the base. Pale cream, attached gills. Tough stem, pale above and dark velvety below, without a ring. Pale thin flesh; wild form differs strongly from cultivated enoki. Observe several ages because rain, drying, insects, and decomposition can alter color and texture. Photograph the undisturbed growth, upper surface, fertile surface, complete attachment, and a lengthwise section. A white spore deposit is supporting evidence, never a species verdict.
+Orange-brown sticky caps, pale gills, and stems that darken to velvety brown-black toward the base. Pale cream, attached gills. Tough stem, pale above and dark velvety below, without a ring. Pale thin flesh; wild form differs strongly from cultivated enoki. Preserve the dark stem base and photograph the transition from pale upper tissue to velvety lower tissue. Keep brown-spored wood fungi in the comparison set; winter fruiting alone cannot establish food safety.
 
 ## Habitat and season
 

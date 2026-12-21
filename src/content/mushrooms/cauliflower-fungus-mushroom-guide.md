@@ -6,7 +6,7 @@ keywords: ["cauliflower fungus", "Sparassis crispa", "cauliflower fungus identif
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-08-22
-updatedDate: 2026-11-25
+updatedDate: 2026-12-21
 draft: false
 featured: false
 coverImage: "../../assets/species/cauliflower-fungus-editorial-v2.png"
@@ -82,7 +82,7 @@ similarSpecies:
 
 ## Identification overview
 
-A large cream to ochre mass of flattened, tightly curled, leaf-like branches. The fertile surface covers both sides of the flattened lobes rather than forming gills. A short buried base branches repeatedly into the visible mass. White to cream, brittle-tender when young and tougher with age. Observe several ages because rain, drying, insects, and decomposition can alter color and texture. Photograph the undisturbed growth, upper surface, fertile surface, complete attachment, and a lengthwise section. A white to pale cream spore deposit is supporting evidence, never a species verdict.
+A large cream to ochre mass of flattened, tightly curled, leaf-like branches. The fertile surface covers both sides of the flattened lobes rather than forming gills. A short buried base branches repeatedly into the visible mass. White to cream, brittle-tender when young and tougher with age. Trace flattened lobes toward the common base. Record lobe width, edge curling and damaged or discolored regions separately, then compare the host evidence and branch architecture rather than relying on the silhouette.
 
 ## Habitat and season
 

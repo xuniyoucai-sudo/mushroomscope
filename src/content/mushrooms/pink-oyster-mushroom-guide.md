@@ -6,7 +6,7 @@ keywords: ["pink oyster mushroom", "Pleurotus djamor", "pink oyster mushroom ide
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-08-25
-updatedDate: 2026-11-28
+updatedDate: 2026-12-21
 draft: false
 featured: false
 coverImage: "../../assets/species/pink-oyster-mushroom-editorial-v2.jpg"
@@ -86,7 +86,7 @@ similarSpecies:
 
 ## Identification overview
 
-Vivid pink fan-shaped caps form dense shelves, with pinkish decurrent gills and short lateral stems. The flesh is pale pink, tender, and quick to fade after harvest. Observe several ages because rain, drying, insects, and decomposition can alter color and texture. Photograph the undisturbed growth, upper surface, fertile surface, complete attachment, and a lengthwise section. A white to pale-pinkish spore deposit is supporting evidence, never a species verdict.
+Vivid pink fan-shaped caps form dense shelves, with pinkish decurrent gills and short lateral stems. The flesh is pale pink, tender, and quick to fade after harvest. For a labeled cultivated cluster, record supplier, batch and cap pigment before and after storage. Map attachment and gill descent on an intact shelf; fading pink color cannot authenticate wild material.
 
 The pink color is memorable but not a stand-alone character. Cultivated strains range from pale blush to saturated coral, while heat, light, age, handling, and cooking can mute the pigment. Mature caps often flatten and develop wavy margins. The gills should radiate from beneath the cap and run down the short, off-center attachment in the decurrent pattern typical of oyster mushrooms. A cluster with ordinary central stems, free gills, a ring, a volva, or a uniformly hairy orange cap does not fit this account.
 

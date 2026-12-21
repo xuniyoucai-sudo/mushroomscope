@@ -5,7 +5,7 @@ keywords: ["chanterelle vs. jack-o-lantern mushrooms: key differences", "mushroo
 category: identification
 author: "MushroomScope Editorial Team"
 publishDate: 2026-07-31
-updatedDate: 2026-09-27
+updatedDate: 2026-12-21
 draft: false
 featured: false
 relatedEntries: ["identification/how-to-identify-mushrooms", "identification/mushroom-gill-types", "identification/mushroom-identification-safety-checklist"]
@@ -45,11 +45,11 @@ Start by preserving the relationship between every orange fruit body and its sub
 
 ## What to examine
 
-- **blunt forked ridges:** Record the feature in plain language, add a measurement or photograph, and note variation among specimens.
-- **true blade-like gills:** Record the feature in plain language, add a measurement or photograph, and note variation among specimens.
-- **clustered wood growth:** Record the feature in plain language, add a measurement or photograph, and note variation among specimens.
-- **interior flesh color:** Record the feature in plain language, add a measurement or photograph, and note variation among specimens.
-- **local expert confirmation:** Record the feature in plain language, add a measurement or photograph, and note variation among specimens.
+- **blunt forked ridges:** Trace ridge branching in a shallow-angle underside photograph.
+- **true blade-like gills:** Record whether thin blades meet the stem independently in profile.
+- **clustered wood growth:** Document actual wood or soil attachment before disturbance; buried wood can obscure the connection.
+- **interior flesh color:** If a lawful section is made, record interior color separately from cap pigment.
+- **local expert confirmation:** Keep identity unresolved if the complete base or underside is missing; obtain local expert review.
 
 Treat orange color as low-weight evidence. Diffuse daylight, rain, fading, phone white balance, and exposure can make both groups appear yellower or redder. Give more weight to the underside: blunt, branching folds continuous with cap flesh support a chanterelle hypothesis, while numerous thin, sharp, separable blades support *Omphalotus*. If substrate, underside, or the cut interior contradicts the color impression, keep the record unresolved and use a current regional key.
 

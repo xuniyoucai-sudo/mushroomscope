@@ -5,7 +5,7 @@ keywords: ["mushroom photography checklist for identification", "mushroom identi
 category: identification
 author: "MushroomScope Editorial Team"
 publishDate: 2026-07-31
-updatedDate: 2026-12-08
+updatedDate: 2026-12-21
 revisionSummary: "Added paired relocation and detail frames for repeat visits, with a rule for retaining uncertain matches."
 draft: false
 featured: false
@@ -50,11 +50,11 @@ Start with provenance: location, date, weather, habitat, substrate, nearby plant
 
 ## What to examine
 
-- **overall habit:** Record the feature in plain language, add a measurement or photograph, and note variation among specimens.
-- **cap surface and margin:** Record the feature in plain language, add a measurement or photograph, and note variation among specimens.
-- **underside and attachment:** Record the feature in plain language, add a measurement or photograph, and note variation among specimens.
-- **excavated stem base:** Record the feature in plain language, add a measurement or photograph, and note variation among specimens.
-- **habitat and scale:** Record the feature in plain language, add a measurement or photograph, and note variation among specimens.
+- **overall habit:** Include the intact group, scale and collection code before moving material.
+- **cap surface and margin:** Capture top and profile views with the margin in focus.
+- **underside and attachment:** Make a second lateral close-up of the stem junction.
+- **excavated stem base:** Where lawful, expose the complete base without cutting away tissue; identify missing parts.
+- **habitat and scale:** Photograph actual substrate contact and use a ruler in the specimen plane.
 
 Color changes with light, moisture, age, and camera processing. Shape changes during expansion. A single “matching” character has little value when ecology, fertile surface, stem base, or spore deposit conflicts. Use current regional keys because possible species differ by continent and habitat.
 

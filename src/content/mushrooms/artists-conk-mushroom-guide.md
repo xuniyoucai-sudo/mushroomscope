@@ -6,7 +6,7 @@ keywords: ["artist’s conk", "Ganoderma applanatum", "artist’s conk identific
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-08-24
-updatedDate: 2026-11-25
+updatedDate: 2026-12-21
 draft: false
 featured: false
 coverImage: "../../assets/species/artists-conk-mushroom-editorial-v2.png"
@@ -35,7 +35,7 @@ faq:
   - question: "Where does Artist’s conk grow?"
     answer: "A widespread decomposer and pathogen on dead or weakened hardwood. Regional records and host associations should be checked before applying this summary to a local collection."
   - question: "What is the spore print of Artist’s conk?"
-    answer: "The expected deposit is brown., but print color overlaps among fungi and cannot confirm this species by itself."
+    answer: "The expected deposit is brown, but print color overlaps among fungi and cannot confirm this species by itself."
   - question: "Can Artist’s conk be cultivated at home?"
     answer: "It is not a simple beginner crop; use authenticated commercial material and species-specific professional guidance rather than wild tissue."
 scientificName: "Ganoderma applanatum"
@@ -84,7 +84,7 @@ similarSpecies:
 
 ## Identification overview
 
-Large perennial shelf brackets with a dull brown crust and a white pore surface that bruises brown. Tiny white pores mark brown when scratched, inspiring the common name. Stem absent; attached broadly to hardwood. Corky to woody brown flesh. Observe several ages because rain, drying, insects, and decomposition can alter color and texture. Photograph the undisturbed growth, upper surface, fertile surface, complete attachment, and a lengthwise section. A brown. spore deposit is supporting evidence, never a species verdict.
+Large perennial shelf brackets with a dull brown crust and a white pore surface that bruises brown. Tiny white pores mark brown when scratched, inspiring the common name. Stem absent; attached broadly to hardwood. Corky to woody brown flesh. On a fresh pore margin, photograph existing surface color and natural marks. Record successive growth margins and broad attachment; brown discoloration and perennial tube layers support comparison without resolving species ([First Nature field account](https://www.first-nature.com/fungi/ganoderma-applanatum.php)).
 
 ## Habitat and season
 
