@@ -12,12 +12,14 @@ relatedEntries: ["identification/mushroom-photo-checklist", "identification/mush
 coverImage: "../../assets/identification/mushroom-odor-identification-v2.png"
 coverAlt: "An unidentified brown mushroom, a matching collected specimen, and a closed field notebook on a damp forest floor"
 imageCredit: "Original MushroomScope AI-generated editorial image"
-imageNote: "AI-generated field-note context only; it does not encourage close inhalation, identify the specimen, or establish edibility. Licensed for MushroomScope editorial use."
+imageNote: "AI-generated field-note context only; it does not encourage close inhalation, identify the specimen, or establish edibility. Historical MushroomScope AI editorial production; source image rights review remains pending."
 sources:
+  - title: "MushroomExpert — The genus Amanita"
+    url: "https://www.mushroomexpert.com/amanita.html"
   - title: "Iowa State University Extension — Tips for Collecting and Identifying Mushrooms"
     url: "https://yardandgarden.extension.iastate.edu/how-to/tips-collecting-and-identifying-mushrooms"
   - title: "University of Florida IFAS Extension — Stinkhorn Mushrooms"
-    url: "https://ask.ifas.ufl.edu/publication/PP345"
+    url: "https://ask.ifas.ufl.edu/publication/pp345"
   - title: "CDC — Accidental Poisonous Mushroom Ingestions, United States, 2016–2018"
     url: "https://www.cdc.gov/mmwr/volumes/70/wr/mm7010a1.htm"
   - title: "Oregon Health Authority — Mushroom Safety"
@@ -43,7 +45,7 @@ Odor can be one of the field characters that narrows a key, especially when it i
 
 For example, the University of Florida documents the strong carrion- or dung-like odor of stinkhorns. That observation may be useful only when it agrees with the entire fruit body and habitat. The same smell does not transfer to every pale, orange, or brown mushroom, and a pleasant smell does not indicate safety.
 
-Never taste an unknown mushroom, use odor as a food-safety test, or consume a specimen because an online match seems convincing. The CDC advises that wild mushrooms should not be eaten unless identified by an expert; public-health agencies also warn that cooking does not make a poisonous mushroom safe.
+[MushroomExpert’s Amanita genus treatment](https://www.mushroomexpert.com/amanita.html) specifically cautions that tasting amanitas is dangerous even where odor offers supporting information. Never taste an unknown mushroom, use odor as a food-safety test, or consume a specimen because an online match seems convincing. The CDC advises that wild mushrooms should not be eaten unless identified by an expert; public-health agencies also warn that cooking does not make a poisonous mushroom safe.
 
 ## A conservative way to make the observation
 
@@ -158,6 +160,6 @@ Compare the records at the level they actually support. Agreement on “faint, e
 Link the check to a measurement record rather than a species claim. The [field measurement guide](/identification/mushroom-field-measurement-guide/) provides a collection-number template for specimen condition, elapsed time, and independent anatomical evidence. Odor may help test a hypothesis, but it cannot rescue missing measurements, an incomplete base, unknown substrate, or a contradictory spore deposit.
 
 1. [Iowa State University Extension — Tips for Collecting and Identifying Mushrooms](https://yardandgarden.extension.iastate.edu/how-to/tips-collecting-and-identifying-mushrooms)
-2. [University of Florida IFAS Extension — Stinkhorn Mushrooms](https://ask.ifas.ufl.edu/publication/PP345)
+2. [University of Florida IFAS Extension — Stinkhorn Mushrooms](https://ask.ifas.ufl.edu/publication/pp345)
 3. [CDC — Accidental Poisonous Mushroom Ingestions, United States, 2016–2018](https://www.cdc.gov/mmwr/volumes/70/wr/mm7010a1.htm)
 4. [Oregon Health Authority — Mushroom Safety](https://www.oregon.gov/oha/ph/diseasesconditions/communicabledisease/pages/fs-mushroom-safety.aspx)

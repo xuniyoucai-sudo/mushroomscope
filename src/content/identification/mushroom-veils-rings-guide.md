@@ -17,6 +17,8 @@ imageSource: "MushroomScope editorial production"
 imageLicense: "Original work; all rights reserved"
 imageNote: "AI-assisted visual comparison; not a field photograph, species identification, or edibility claim."
 sources:
+  - title: "MushroomExpert — The genus Amanita"
+    url: "https://www.mushroomexpert.com/amanita.html"
   - title: "British Mycological Society — Fungi Identification"
     url: "https://www.britmycolsoc.org.uk/field_mycology/identification"
   - title: "USDA Forest Service — Celebrating Wildflowers: Fungi"
@@ -50,7 +52,7 @@ Mushroom veils protect immature tissues and then tear as the fruit body expands.
 
 The useful question is therefore not simply “does it have a ring?” Ask what tissue was connected, where it broke, how it changed, and which developmental stages support that interpretation. Photograph unopened and opened fruit bodies from the same colony when possible. Preserve the whole base. Combine veil evidence with gill or pore structure, spore deposit, substrate, associated trees, geography, and a current key.
 
-Neither a ring nor its absence determines edibility. Deadly *Amanita* species can bear rings and volvas; many unrelated mushrooms also have rings; weather can remove normally persistent tissue. This guide organizes observation and cannot certify a wild mushroom for food.
+[MushroomExpert’s Amanita treatment](https://www.mushroomexpert.com/amanita.html) describes different basal veil remnants and absence of rings in the *Amanita vaginata* group. Neither a ring nor its absence determines edibility. Deadly *Amanita* species can bear rings and volvas; many unrelated mushrooms also have rings; weather can remove normally persistent tissue. This guide organizes observation and cannot certify a wild mushroom for food.
 
 ## Distinguish partial and universal veils
 

@@ -17,6 +17,8 @@ imageLicense: "Original work; all rights reserved"
 imageNote: "AI-generated habitat context, not a field photograph or identification evidence."
 relatedEntries: ["mushrooms/maitake-mushroom-guide", "mushrooms/berkeleys-polypore-guide", "identification/mushroom-bruising-reactions", "identification/mushroom-pore-surface-guide"]
 sources:
+  - title: "Catalogue of Life — Meripilus sumstinei"
+    url: "https://www.catalogueoflife.org/data/taxon/72ZWY"
   - title: "GBIF — Meripilus sumstinei"
     url: "https://www.gbif.org/taxon/72ZWY"
   - title: "Missouri Department of Conservation — Hen of the Woods"
@@ -204,6 +206,10 @@ GBIF supports the accepted-name and geographic checkpoint. Missouri Department o
 The 1536 × 1024 cover is an original AI-assisted editorial image. It was opened beside the site's maitake and dryad's saddle references and checked for a large root-zone rosette, localized rather than universal blackening, visible pores, realistic woodland light, restrained color, sharp natural texture, clean crop, and absence of text, watermark or logo. The dark marks deliberately illustrate a reaction concept; they do not establish diagnostic timing.
 
 Record the boundary between bruised gray tissue and truly blackened tissue at fixed intervals rather than relying on memory. A photograph at cutting, ten minutes, and one hour separates an immediate handling mark from the progressive dark reaction that gives this polypore its common name.
+
+## Catalogue record
+
+The [Catalogue of Life checklist record](https://www.catalogueoflife.org/data/taxon/72ZWY) uses the same taxon identifier as the GBIF record and provides an alternate direct taxonomic source. It confirms the accepted name *Meripilus sumstinei*; it does not identify a photographed specimen.
 
 ## References
 

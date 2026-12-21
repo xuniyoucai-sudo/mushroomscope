@@ -17,6 +17,10 @@ imageSource: "MushroomScope editorial production"
 imageLicense: "Original work; all rights reserved"
 imageNote: "Visual context only; not evidence for identifying or eating a wild specimen."
 sources:
+  - title: "Iowa State University Extension — Tips for Collecting and Identifying Mushrooms"
+    url: "https://yardandgarden.extension.iastate.edu/how-to/tips-collecting-and-identifying-mushrooms"
+  - title: "MushroomExpert — The genus Amanita"
+    url: "https://www.mushroomexpert.com/amanita.html"
   - title: "NCBI Taxonomy Browser"
     url: "https://www.ncbi.nlm.nih.gov/taxonomy"
   - title: "Global Biodiversity Information Facility — Species Search"
@@ -139,7 +143,7 @@ Carry the specimen letter into every filename and comparison row. Do not attach 
 
 Carry the numbered stem record into the [species encyclopedia](/mushrooms/) and pair it with the relevant [identification guides](/identification/). A useful comparison keeps one cap, underside, stem, base, and spore record linked; borrowing a base from a second collection creates a character combination that no real specimen possessed.
 
-Stem features organize a hypothesis but cannot establish food safety. Never eat a wild mushroom based on a ring, volva, hollow stem, color change, or online image match. Seek a qualified local expert who can inspect the complete fresh collection, and keep uncertainty explicit when decisive tissue is absent.
+[Iowa State Extension](https://yardandgarden.extension.iastate.edu/how-to/tips-collecting-and-identifying-mushrooms) describes retaining the intact base for identification. [MushroomExpert’s Amanita treatment](https://www.mushroomexpert.com/amanita.html) describes variable basal veil forms and ring absence. Stem features organize a hypothesis but cannot establish food safety. Never eat a wild mushroom based on a ring, volva, hollow stem, color change, or online image match. Seek a qualified local expert who can inspect the complete fresh collection, and keep uncertainty explicit when decisive tissue is absent.
 
 ## A complete-stem case study
 

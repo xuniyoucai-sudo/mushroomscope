@@ -16,6 +16,8 @@ imageCredit: "Original MushroomScope AI-generated editorial illustration"
 imageNote: "Visual context only; this AI-generated illustration is not identification evidence or a specimen record."
 relatedEntries: ["identification/false-morel-vs-morel", "identification/how-to-identify-mushrooms", "identification/mushroom-identification-safety-checklist", "identification/mushroom-habitat-identification"]
 sources:
+  - title: "Catalogue of Life — Morchella genus"
+    url: "https://www.catalogueoflife.org/data/taxon/5V59"
   - title: "GBIF — Morchella"
     url: "https://www.gbif.org/taxon/5V59"
   - title: "Michigan DNR — Morel Mushroom Identification Tips"
@@ -152,6 +154,10 @@ Some morel species or regional lineages are associated with burn settings, but a
 ### Can I grow a morel from a wild mushroom?
 
 Do not use an unverified wild collection as food or cultivation material. Morel cultivation is specialized, and a successful method depends on an authenticated organism and a species- or strain-specific protocol. This guide does not offer a home-growing recipe.
+
+## Catalogue record
+
+The [Catalogue of Life checklist record](https://www.catalogueoflife.org/data/taxon/5V59) uses the same taxon identifier as the GBIF record and provides an alternate direct taxonomic source. It confirms the genus only; the morel species within a collection require distinct evidence.
 
 ## References
 

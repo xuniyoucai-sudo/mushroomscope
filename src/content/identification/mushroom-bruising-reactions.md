@@ -17,10 +17,12 @@ imageNote: "Original AI-assisted editorial comparison; depicted reaction areas a
 reviewStatus: editorial
 relatedEntries: ["identification/mushroom-photo-checklist", "identification/bolete-identification-guide", "identification/mushroom-identification-safety-checklist", "identification/how-to-identify-mushrooms"]
 sources:
+  - title: "West Virginia DNR — Mushrooms of West Virginia"
+    url: "https://wvdnr.gov/wp-content/uploads/2021/05/mushrooms-of-WV.pdf"
   - title: "North American Mycological Association — Mushroom Poisoning Syndromes"
     url: "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
-  - title: "PubMed — Fungal pigments and secondary metabolites review"
-    url: "https://pubmed.ncbi.nlm.nih.gov/28493020/"
+  - title: "Fungal variegatic acid and site-specific generation of reactive oxygen species"
+    url: "https://academic.oup.com/jimb/article/44/3/329/5995795"
   - title: "U.S. Health Resources and Services Administration — Poison Help"
     url: "https://poisonhelp.hrsa.gov/"
 faq:
@@ -84,7 +86,7 @@ Reddish, pink, brown, or black changes occur in other groups and through decay. 
 
 ## Why color cannot determine edibility
 
-Edibility cannot be inferred from presence or absence of bruising. Similar-looking taxa may share a reaction, members of one named complex may vary, and specimen condition can suppress a change. Never taste an unknown mushroom to “confirm” a stain, and do not apply bleach, alcohol, or other household chemicals. Chemical spot tests used in specialist keys require specified reagents, concentrations, tissues, controls, and safety procedures; improvising a reagent creates noise and exposure risk.
+The [West Virginia Division of Natural Resources guide](https://wvdnr.gov/wp-content/uploads/2021/05/mushrooms-of-WV.pdf) explains that blue staining in boletes does not distinguish edible and poisonous species. Edibility cannot be inferred from presence or absence of bruising. Similar-looking taxa may share a reaction, members of one named complex may vary, and specimen condition can suppress a change. Never taste an unknown mushroom to “confirm” a stain, and do not apply bleach, alcohol, or other household chemicals. Chemical spot tests used in specialist keys require specified reagents, concentrations, tissues, controls, and safety procedures; improvising a reagent creates noise and exposure risk.
 
 Identification also does not establish that a specimen is wholesome. Age, microbial spoilage, environmental contamination, allergy, and local collection rules are separate questions. Cooking does not correct a mistaken identification or neutralize every toxin.
 
@@ -109,7 +111,7 @@ Do not edit color selectively or increase saturation to make a faint reaction pe
 
 ## What the chemistry can and cannot tell you
 
-Cell damage can expose compounds to oxygen and enzymes, producing colored oxidation products. The compounds and pathways differ across fungal lineages; “oxidation” is a mechanism category, not a species diagnosis. The PubMed-indexed review cited below discusses pigment and secondary-metabolite chemistry, but laboratory chemistry cannot be assigned to a field specimen from color alone.
+Cell damage can expose compounds to oxygen and enzymes, producing colored oxidation products. The compounds and pathways differ across fungal lineages; “oxidation” is a mechanism category, not a species diagnosis. The [variegatic-acid study](https://academic.oup.com/jimb/article/44/3/329/5995795) describes the pigment involved in blueing after damage in many *Boletus* and *Suillus* species; the mechanism cannot be inferred for an unidentified specimen from color alone.
 
 Temperature, water content, tissue age, oxygen exposure, and injury severity can affect an observed reaction. That is why repeatable handling and timing are more defensible than comparing two unrelated internet photographs. Species identification still rests on the full taxonomic evidence appropriate to the group.
 
@@ -164,7 +166,7 @@ When damaged gills release liquid, use the [mushroom latex field guide](/identif
 ## References
 
 1. [North American Mycological Association — Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Used for conservative poisoning-response boundaries, not field identification.
-2. [PubMed — Fungal pigments and secondary metabolites review](https://pubmed.ncbi.nlm.nih.gov/28493020/). Used for the general chemistry context; a review cannot assign chemistry or identity to a photograph.
+2. [Fungal variegatic acid and site-specific generation of reactive oxygen species](https://academic.oup.com/jimb/article/44/3/329/5995795). Supports the limited variegatic-acid chemistry example; the study cannot assign chemistry or identity to a photograph.
 3. [U.S. Health Resources and Services Administration — Poison Help](https://poisonhelp.hrsa.gov/). Used for the U.S. poison-center contact pathway.
 
 *Editorial review: September 23, 2026. The timed-observation protocol, group-specific boundaries, emergency language, source roles, and image limitations were checked. No named expert reviewed this page.*

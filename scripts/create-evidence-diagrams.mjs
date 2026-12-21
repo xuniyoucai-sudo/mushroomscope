@@ -68,3 +68,8 @@ await chart('cooked-raw-mushroom-yield-chart','ILLUSTRATIVE MASS BALANCE','Compa
   ['180 g cooked batch','Yield factor = 180 / 300 = 0.60.'],
   ['100 g cooked portion','Represents about 167 g starting mass; retention varies.'],
 ]),'Example arithmetic only; not a measured nutrient retention study');
+await chart('mushroom-identification-observation-chart','FIELD SAFETY • CONCEPT DIAGRAM','Build an observation record','Observation only — no specimen photo',steps([
+  ['Before moving the specimen','Document habitat, substrate, grouping, date and scale.'],
+  ['Keep the complete material','Record underside, stem base and missing characteristics.'],
+  ['Verify with local expertise','Photographs and apps cannot establish food safety.'],
+]),'Sources: Kentucky Forestry FORFS 24-10; Montana State Schutter Lab','identification');

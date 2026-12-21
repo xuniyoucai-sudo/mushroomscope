@@ -15,6 +15,14 @@ coverAlt: "Mushroom caps and a set of spore prints in contrasting colors"
 imageCredit: "MushroomScope AI-generated editorial illustration"
 imageNote: "Visual context only; not evidence for identifying or eating a wild specimen."
 sources:
+  - title: "CDC — Amanita mushroom poisonings Northern California"
+    url: "https://www.cdc.gov/mmwr/volumes/75/wr/mm7520a2.htm"
+  - title: "MushroomExpert — The genus Amanita"
+    url: "https://www.mushroomexpert.com/amanita.html"
+  - title: "Iowa State University Extension — Tips for Collecting and Identifying Mushrooms"
+    url: "https://yardandgarden.extension.iastate.edu/how-to/tips-collecting-and-identifying-mushrooms"
+  - title: "MushroomExpert — Making Spore Prints"
+    url: "https://www.mushroomexpert.com/spore_print.html"
   - title: "NCBI Taxonomy Browser"
     url: "https://www.ncbi.nlm.nih.gov/taxonomy"
   - title: "Global Biodiversity Information Facility — Species Search"
@@ -42,7 +50,7 @@ safetyNotice: "This educational guide cannot authenticate a wild mushroom or det
 
 ## What a spore print can and cannot tell you
 
-A spore print is a visible mass of microscopic spores released from a mushroom's fertile surface. Its color can separate broad groups and provide a useful checkpoint in an identification key. It does not identify a species by itself, and it never establishes edibility.
+As described in [MushroomExpert’s spore-print method](https://www.mushroomexpert.com/spore_print.html), a spore print is a visible mass of microscopic spores released from a mushroom's fertile surface. Its color can separate broad groups and provide a useful checkpoint in an identification key. It does not identify a species by itself, and it never establishes edibility.
 
 Many unrelated mushrooms produce deposits described with the same broad word—white, brown, pink, or black. Conversely, field guides may distinguish subtle shades such as rusty brown, tobacco brown, purplish brown, salmon, cream, or lilac-gray. Those distinctions are useful only when the print is dense, clean, viewed under controlled light, and interpreted within the relevant species group.
 
@@ -91,7 +99,7 @@ For a woodland example, the [amethyst deceiver guide](/mushrooms/amethyst-deceiv
 
 White deposits are easiest to see over the dark half of the surface. Dense white spores may appear chalky, while a thin layer can look translucent or gray because the background shows through. Cream or pale yellow tones should be judged from a sufficiently heavy deposit, not from a few scattered particles.
 
-Numerous genera produce pale prints, including both edible and toxic species. A white print cannot separate a cultivated-looking mushroom from a dangerous wild lookalike. Combine it with gill attachment, veil structures, stem base, habitat, and a regional key.
+The [Amanita genus treatment](https://www.mushroomexpert.com/amanita.html) describes typically pale gills and white spore prints; [CDC documented serious amatoxin poisoning](https://www.cdc.gov/mmwr/volumes/75/wr/mm7520a2.htm) from some foraged Amanita species. Numerous genera produce pale prints, including both edible and toxic species. A white print cannot separate a cultivated-looking mushroom from a dangerous wild lookalike. Combine it with gill attachment, veil structures, stem base, habitat, and a regional key.
 
 Photograph pale prints without direct flash. Specular glare can wash out cream and make texture look like color.
 
