@@ -5,8 +5,8 @@ keywords: ["reishi clinical evidence", "Ganoderma lucidum systematic review", "r
 category: health
 author: "MushroomScope Editorial Team"
 publishDate: 2026-07-31
-updatedDate: 2026-10-11
-revisionSummary: "Added outcome-level evidence grading, an intervention equivalence record, oncology communication boundaries, and a correction-ready claim ledger without implying clinical review."
+updatedDate: 2026-12-21
+revisionSummary: "Specified very-low-certainty trial findings and linked the liver injury and interaction discussion to clinical references."
 draft: false
 featured: false
 evidenceLevel: preliminary
@@ -19,11 +19,15 @@ imageNote: "Original editorial illustration; visual context is not evidence of a
 relatedEntries: ["mushrooms/reishi-mushroom-guide", "health/mushroom-supplements-guide", "health/mushroom-beta-glucans"]
 sources:
   - title: "Cochrane — Ganoderma lucidum for cancer treatment"
-    url: "https://pubmed.ncbi.nlm.nih.gov/27045603/"
+    url: "https://www.cochrane.org/evidence/CD007731_g-lucidum-reishi-mushroom-cancer-treatment"
   - title: "GRADE-assessed meta-analysis of Ganoderma clinical trials"
     url: "https://pubmed.ncbi.nlm.nih.gov/40510787/"
   - title: "FDA 101 — Dietary Supplements"
     url: "https://www.fda.gov/consumers/consumer-updates/fda-101-dietary-supplements"
+  - title: "NIH LiverTox — Lingzhi, Reishi"
+    url: "https://www.ncbi.nlm.nih.gov/books/NBK609014/"
+  - title: "Memorial Sloan Kettering — Reishi Mushroom"
+    url: "https://www.mskcc.org/cancer-care/integrative-medicine/herbs/reishi-mushroom"
 faq:
   - question: "Is reishi proven to treat cancer?"
     answer: "No. A Cochrane review found that available trials did not justify using Ganoderma as first-line cancer treatment, and long-term survival evidence was inadequate."
@@ -45,7 +49,7 @@ medicalDisclaimer: "Educational information only. This page does not diagnose, t
 
 Traditional use, chemical analysis, and laboratory activity are valid subjects of study, but none establishes that reishi prevents or treats disease in people. The most defensible reading of the current evidence is narrower: a limited number of human trials have investigated particular *Ganoderma* preparations, often in small or clinically diverse groups, and the results do not justify broad treatment claims.
 
-The Cochrane review of *Ganoderma lucidum* in cancer care is especially important because cancer claims carry serious consequences. Its included trials had methodological limitations, did not establish a long-term survival benefit, and did not support using Ganoderma as first-line cancer treatment. A change in an immune-cell count or a short-term response measure cannot substitute for outcomes such as survival, disease progression, symptoms, quality of life, and well-characterized harms.
+The [Cochrane review](https://www.cochrane.org/evidence/CD007731_g-lucidum-reishi-mushroom-cancer-treatment) of *Ganoderma lucidum* in cancer care is especially important because cancer claims carry serious consequences. Its included trials had methodological limitations, did not establish a long-term survival benefit, and did not support using Ganoderma as first-line cancer treatment. A change in an immune-cell count or a short-term response measure cannot substitute for outcomes such as survival, disease progression, symptoms, quality of life, and well-characterized harms.
 
 This page therefore does not provide a “best reishi dose” or recommend a brand. It explains how to distinguish preliminary research from a clinically established benefit and how to reduce avoidable risk when evaluating a product.
 
@@ -71,7 +75,7 @@ Follow-up length also changes what a study can show. A short trial may detect a 
 
 Systematic reviews and meta-analyses can summarize a scattered literature, but their conclusions depend on the studies they include. Later pooled analyses combine different populations, products, doses, durations, and outcomes. Statistical pooling may produce a precise-looking number while the clinical question remains unclear.
 
-The GRADE-assessed review listed in the references is useful because it evaluates certainty rather than merely reporting whether a combined result crosses a significance threshold. Low-certainty evidence means future, better research could materially change the estimate. It should be communicated as uncertainty, not converted into a confident consumer promise.
+The [2025 GRADE-assessed review](https://pubmed.ncbi.nlm.nih.gov/40510787/) pooled 17 randomized trials with 971 participants. Across the trials it found no statistically significant effects on blood pressure, fasting glucose, blood lipids or inflammatory markers. The authors rated certainty very low for every outcome, including the modest observed changes in BMI and heart rate. Those findings do not establish a consumer treatment benefit.
 
 A statistically detectable difference is also not automatically a meaningful difference. Small changes in BMI, heart rate, a laboratory value, or an immune measure must be interpreted in context: Was the change large enough to matter? Was it consistent? Was the outcome prespecified? Did participants feel or function better? Were harms collected with equal care?
 
@@ -111,7 +115,7 @@ Independent certification can verify particular manufacturing or testing require
 
 ## Safety, interactions, and when to stop
 
-Published safety data are less complete than many advertisements imply. Gastrointestinal symptoms, dry mouth, rash, or other reactions may occur, and concentrated products create exposures unlike an occasional food. Case reports and clinical concern about liver injury make new symptoms such as dark urine, yellowing skin or eyes, marked fatigue, persistent vomiting, or right-upper abdominal pain reasons to stop the product and seek medical assessment promptly.
+Published safety data are less complete than many advertisements imply. Gastrointestinal symptoms, dry mouth, rash, or other reactions may occur, and concentrated products create exposures unlike an occasional food. [NIH LiverTox](https://www.ncbi.nlm.nih.gov/books/NBK609014/) describes rare reports of liver injury, often with uncertain attribution. [Memorial Sloan Kettering](https://www.mskcc.org/cancer-care/integrative-medicine/herbs/reishi-mushroom) also summarizes reported adverse effects and potential bleeding risk. These reports make new symptoms such as dark urine, yellowing skin or eyes, marked fatigue, persistent vomiting, or right-upper abdominal pain reasons to stop the product and seek medical assessment promptly.
 
 People with mushroom allergy should avoid experimentation. Anyone who is pregnant or breastfeeding, is a child, is preparing for surgery, has liver or kidney disease, has a bleeding disorder, has an immune or autoimmune condition, or takes prescription medicines should obtain individualized advice before use. Potential concern is particularly relevant around anticoagulant or antiplatelet medicines and therapies that intentionally alter immune function, but a general webpage cannot determine an individual interaction.
 
@@ -163,6 +167,8 @@ Readers should focus on four questions: What exact preparation was tested? In wh
 
 ## References
 
-1. [Cochrane review: Ganoderma for cancer treatment](https://pubmed.ncbi.nlm.nih.gov/27045603/)
+1. [Cochrane review: Ganoderma for cancer treatment](https://www.cochrane.org/evidence/CD007731_g-lucidum-reishi-mushroom-cancer-treatment)
 2. [GRADE-assessed systematic review and meta-analysis](https://pubmed.ncbi.nlm.nih.gov/40510787/)
 3. [FDA 101: Dietary Supplements](https://www.fda.gov/consumers/consumer-updates/fda-101-dietary-supplements)
+4. [NIH LiverTox — Lingzhi, Reishi](https://www.ncbi.nlm.nih.gov/books/NBK609014/)
+5. [Memorial Sloan Kettering — Reishi Mushroom](https://www.mskcc.org/cancer-care/integrative-medicine/herbs/reishi-mushroom)

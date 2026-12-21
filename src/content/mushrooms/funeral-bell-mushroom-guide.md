@@ -6,17 +6,19 @@ keywords: ["funeral bell mushroom", "Galerina marginata", "deadly galerina", "fu
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-10-14
-updatedDate: 2026-11-12
-revisionSummary: "Added a cap-hygrophany time series, annulus-zone evidence grading, and mixed-cluster reconstruction for deadly Galerina records."
-coverImage: "../../assets/species/funeral-bell-editorial-v2.png"
-coverAlt: "Original AI editorial image of small brown funeral bell mushrooms clustered on mossy decaying conifer wood with cap, gill, and ring-zone views"
-imageCredit: "Original MushroomScope AI editorial image"
-imageSource: "MushroomScope editorial production"
-imageLicense: "Original work; all rights reserved"
-imageNote: "AI-generated habitat context, not a field photograph, specimen record, or identification proof."
+updatedDate: 2026-12-21
+revisionSummary: "Replaced the generated cover with a documented, openly licensed field photograph and clarified its identification limits."
+coverImage: "../../assets/species/funeral-bell-field-photo.jpg"
+coverAlt: "A golden-brown Galerina marginata fruit body with a stem ring on moss"
+imageCredit: "Field photograph of Galerina marginata by Matej Frančeškin"
+imageSource: "https://commons.wikimedia.org/wiki/File:GalrinaMarginata.jpg"
+imageLicense: "CC BY 4.0"
+imageNote: "Field photograph from iNaturalist observation 220044284, Slovenia, 2 June 2024. The cap and ring are visible; gill and microscopic characters need separate examination. Resized for web display. Never use a photo alone for identification."
 draft: false
 featured: false
 relatedEntries: ["identification/poisonous-mushroom-warning-signs", "identification/mushroom-veils-rings-guide", "identification/how-to-make-spore-print", "mushrooms/honey-fungus-mushroom-guide"]
+imageSourceUrl: "https://commons.wikimedia.org/wiki/File:GalrinaMarginata.jpg"
+imageLicenseUrl: "https://creativecommons.org/licenses/by/4.0/"
 sources:
   - title: "GBIF — Galerina marginata"
     url: "https://www.gbif.org/species/2522439"

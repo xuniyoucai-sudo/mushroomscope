@@ -6,8 +6,8 @@ keywords: ["vitamin D in mushrooms", "UV treated mushrooms vitamin D2", "mushroo
 category: health
 author: "MushroomScope Editorial Team"
 publishDate: 2026-07-31
-updatedDate: 2026-11-08
-revisionSummary: "Clarified UV-treated product evidence, separated label interpretation from health outcomes, tightened safety language, and aligned key claims with primary sources."
+updatedDate: 2026-12-21
+revisionSummary: "Linked the UV-treated mushroom trial directly and specified its population, preparation, comparator and duration."
 draft: false
 featured: false
 relatedEntries: ["health/mushroom-nutrition-guide", "health/mushroom-supplements-guide", "mushrooms/cremini-mushroom-guide"]
@@ -16,8 +16,8 @@ reviewStatus: editorial
 reviewDate: 2026-08-04
 coverImage: "../../assets/health/mushrooms-vitamin-d.jpg"
 coverAlt: "Cultivated button mushrooms shown before and during controlled ultraviolet exposure"
-imageCredit: "Original MushroomScope editorial illustration"
-imageNote: "Original editorial illustration; visual context is not evidence of a medical benefit."
+imageCredit: "Original MushroomScope AI-generated editorial illustration"
+imageNote: "AI-generated conceptual illustration of a UV-exposure comparison. The pictured device and samples are fictional; no treatment protocol, measured vitamin D content or medical benefit is established."
 sources:
   - title: "NIH Office of Dietary Supplements — Vitamin D: Health Professional Fact Sheet"
     url: "https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/"
@@ -50,11 +50,11 @@ For everyday meal planning, use the label on the package you bought. For a healt
 
 Mushrooms contain ergosterol, which can be converted to vitamin D2 after appropriate UV exposure. That is why an untreated retail mushroom and a UV-treated version of the same general type may have very different vitamin D values. USDA research on UV-exposed portabellas found wide lot-to-lot variation, which is a useful warning against assigning one fixed number to all “vitamin D mushrooms.”
 
-The form matters, too. UV-treated mushrooms are generally a food source of vitamin D2 (ergocalciferol), while foods and supplements may supply different vitamin-D forms. The NIH Office of Dietary Supplements discusses vitamin D2 and D3 together in dietary guidance. This page does not rank one product as right for every person; it explains how to decide whether the food in hand has a stated, relevant amount.
+The form matters, too. UV-treated mushrooms are generally a food source of vitamin D2 (ergocalciferol), while foods and supplements may supply different vitamin-D forms. The [NIH Office of Dietary Supplements](https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/) discusses vitamin D2 and D3 together in dietary guidance. This page does not rank one product as right for every person; it explains how to decide whether the food in hand has a stated, relevant amount.
 
 ## What the human evidence supports—and does not
 
-A small randomized controlled trial in adults with low baseline 25-hydroxyvitamin D tested UV-B-irradiated button mushrooms against comparator groups over five weeks. It is useful evidence that vitamin D2 from a specifically UV-treated mushroom preparation can be bioavailable. It is not evidence that every fresh mushroom, powder, extract, or recipe will have the same amount or effect.
+A [randomized controlled trial](https://pubmed.ncbi.nlm.nih.gov/21540874/) enrolled 26 young adults with low baseline 25-hydroxyvitamin D. It compared a vitamin-D2-enhanced mushroom soup with a vitamin D2 supplement and placebo over five weeks. It is useful evidence that vitamin D2 from a specifically UV-treated mushroom preparation can be bioavailable. It is not evidence that every fresh mushroom, powder, extract, or recipe will have the same amount or effect.
 
 That boundary matters. The trial involved a defined preparation, a defined dose, a short duration, and a small group of participants. It did not establish a home UV protocol, replace clinical assessment, or prove that a person with a medical condition should self-manage vitamin D with mushrooms. A food can contribute a nutrient without becoming a treatment.
 

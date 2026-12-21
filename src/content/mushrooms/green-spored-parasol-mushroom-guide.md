@@ -6,18 +6,20 @@ keywords: ["green-spored parasol", "Chlorophyllum molybdites", "green spore mush
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-10-18
-updatedDate: 2026-11-22
+updatedDate: 2026-12-21
 reviewStatus: editorial
-revisionSummary: "Added a two-surface mature-print control, lawn-stage census, and child-and-pet exposure map that separate green-spore evidence from immature white gills and management decisions."
+revisionSummary: "Replaced the generated cover with a documented, openly licensed field photograph and clarified its identification limits."
 draft: false
 featured: false
-coverImage: "../../assets/species/green-spored-parasol-editorial.png"
-coverAlt: "Green-spored parasol mushrooms in wet lawn grass, with a mature cap showing free pale gills and a stem ring"
-imageCredit: "Original AI-generated MushroomScope editorial image"
-imageNote: "AI-generated editorial context showing intended structural features; not a specimen record or identification evidence."
-imageSource: "MushroomScope editorial production"
-imageLicense: "Original work; all rights reserved"
+coverImage: "../../assets/species/green-spored-parasol-field-photo.jpg"
+coverAlt: "A young green-spored parasol mushroom with a white scaly cap in grass"
+imageCredit: "Field photograph of Chlorophyllum molybdites by Jade Fortnash (buggybuddy)"
+imageNote: "Field photograph from iNaturalist observation 137367924. This young specimen does not show a mature green spore deposit. Resized for web display. Never use a photo alone for identification."
+imageSource: "https://www.inaturalist.org/photos/234599615"
+imageLicense: "CC0 1.0"
 relatedEntries: ["mushrooms/parasol-mushroom-guide", "mushrooms/shaggy-parasol-mushroom-guide", "identification/poisonous-mushroom-warning-signs"]
+imageSourceUrl: "https://www.inaturalist.org/photos/234599615"
+imageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
 sources:
   - title: "MushroomExpert — Chlorophyllum molybdites"
     url: "https://www.mushroomexpert.com/chlorophyllum_molybdites.html"

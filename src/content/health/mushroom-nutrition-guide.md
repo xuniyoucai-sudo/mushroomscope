@@ -5,8 +5,8 @@ keywords: ["mushroom nutrition: calories, protein, fiber, and vitamins", "mushro
 category: health
 author: "MushroomScope Editorial Team"
 publishDate: 2026-07-31
-updatedDate: 2026-12-06
-revisionSummary: "Added USDA white button and portobello reference servings alongside per-100-gram values."
+updatedDate: 2026-12-21
+revisionSummary: "Verified raw and cooked reference serving data against USDA SR28, linked food handling and label guidance, and clarified that the illustration contains no measured values."
 draft: false
 featured: false
 relatedEntries: ["health/cooked-vs-raw-mushrooms", "health/mushrooms-vitamin-d", "health/mushroom-supplements-guide", "health/mushrooms-gut-health"]
@@ -16,18 +16,22 @@ reviewDate: 2026-08-01
 coverImage: "../../assets/health/mushroom-nutrition-guide.jpg"
 coverAlt: "Assorted cultivated mushrooms arranged for a nutrition overview"
 imageCredit: "Original MushroomScope AI-generated editorial illustration"
-imageNote: "Original AI-generated editorial illustration; visual context only and not evidence of a medical benefit."
+imageNote: "AI-generated conceptual illustration. The scale reading, labels and pictured ingredients are fictional visual context and do not document a nutrition measurement or medical benefit."
 sources:
   - title: "USDA SR28 — Mushrooms, white, raw (NDB 11260)"
     url: "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg11.pdf#page=1046"
   - title: "USDA SR28 — Mushrooms, portabella, raw (NDB 11265)"
     url: "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg11.pdf#page=1018"
-  - title: "FDA — Dietary Supplements"
-    url: "https://www.fda.gov/food/dietary-supplements"
+  - title: "FDA 101 — Dietary Supplements"
+    url: "https://www.fda.gov/consumers/consumer-updates/fda-101-dietary-supplements"
   - title: "NIH Office of Dietary Supplements — Vitamin D"
     url: "https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/"
   - title: "USDA FoodData Central — Release notes"
     url: "https://fdc.nal.usda.gov/log/"
+  - title: "FDA — Selecting and Serving Produce Safely"
+    url: "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
+  - title: "FDA — Understanding and Using the Nutrition Facts Label"
+    url: "https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label"
 faq:
   - question: "Do mushroom nutrient values prove a medical benefit?"
     answer: "No. Nutrient data, traditional use, laboratory experiments, observational studies, and clinical trials answer different questions and cannot be treated as equivalent."
@@ -101,7 +105,7 @@ This distinction also prevents a category error in product marketing. A capsule,
 
 “Fiber in mushrooms” is not a single fixed number. Before comparing two products, first identify whether each is fresh, cooked, dried, powdered, or combined with other ingredients. A dried powder has much less water per spoonful than fresh mushrooms, so a weight-for-weight comparison can look dramatic while describing very different portions of food. A prepared soup, snack, or supplement blend may also obtain much of its fiber from grains, legumes, added fibers, or other ingredients rather than from mushrooms alone.
 
-Use the Nutrition Facts or Supplement Facts panel for the item in hand, including its stated serving size, and use a FoodData Central entry only as broader context for a comparable food and preparation state. Compare total dietary fiber on like-for-like portions, then consider the meal around it. A food can contribute fiber without making a disease-prevention or treatment claim true. This distinction is especially important where a product label shifts from a nutrient statement to promises about digestion, blood sugar, weight, or immunity. The evidence boundaries differ: the [mushrooms and blood sugar guide](/health/mushrooms-blood-sugar/) evaluates meal-level glucose claims, while the [mushrooms and weight management guide](/health/mushrooms-weight-management/) evaluates energy-density and substitution claims.
+Use the [Nutrition Facts](https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label) or Supplement Facts panel for the item in hand, including its stated serving size, and use a FoodData Central entry only as broader context for a comparable food and preparation state. Compare total dietary fiber on like-for-like portions, then consider the meal around it. A food can contribute fiber without making a disease-prevention or treatment claim true. This distinction is especially important where a product label shifts from a nutrient statement to promises about digestion, blood sugar, weight, or immunity. The evidence boundaries differ: the [mushrooms and blood sugar guide](/health/mushrooms-blood-sugar/) evaluates meal-level glucose claims, while the [mushrooms and weight management guide](/health/mushrooms-weight-management/) evaluates energy-density and substitution claims.
 
 For ordinary meals, adding an identified culinary mushroom can be one way to vary texture and ingredients alongside other fiber-containing foods. For a powder or extract, the relevant questions change: what exactly is the material, how much is served, what else is in the product, and what evidence applies to that exact preparation? The [mushroom supplements guide](/health/mushroom-supplements-guide/) explains why those products should not be treated as interchangeable with a grocery-store mushroom.
 
@@ -123,7 +127,7 @@ This approach also prevents an easy comparison error: a smaller cooked weight ma
 
 Cooking can change texture, digestibility, water content, and the way a serving fits into a meal. It can also change the apparent concentration of nutrients when values are compared by weight. That is one reason a raw database entry should not be casually compared with a cooked restaurant portion. Our [cooked vs. raw mushrooms](/health/cooked-vs-raw-mushrooms/) guide covers preparation questions without promising that one method cures or prevents disease.
 
-Storage and handling matter too. Buy identified culinary mushrooms from a reputable seller, refrigerate them as appropriate for the product, and discard food that is visibly spoiled or has an off odor. Nutrition is not a reason to eat a wild mushroom that has not been reliably identified. A food-composition entry describes an analyzed food; it is not an identification key and cannot establish that a foraged specimen is edible.
+Storage and handling matter too. Buy identified culinary mushrooms from a reputable seller, follow the [FDA produce handling guidance](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely), and refrigerate or discard food according to its storage instructions. Appearance and odor alone cannot establish food safety. Nutrition is not a reason to eat a wild mushroom that has not been reliably identified. A food-composition entry describes an analyzed food; it is not an identification key and cannot establish that a foraged specimen is edible.
 
 ## Food, UV-treated foods, and supplements are different materials
 
@@ -131,7 +135,7 @@ The word “mushroom” can appear on a grocery label, a powder, a beverage, a c
 
 For a supplement, start with the Supplement Facts panel and the full ingredient list. Look for the stated species, the material used (for example, fruiting body, mycelium, or an extract), the amount per serving, and any other active ingredients. If a company makes a specific nutrient or health claim, look for the exact product, population, dose, comparison, and measured outcome—not just a study on a different species or laboratory preparation. The [mushroom supplements guide](/health/mushroom-supplements-guide/) offers a more detailed evidence-and-label checklist.
 
-The FDA explains that dietary supplements are regulated differently from conventional foods and approved drugs. Market availability is not the same as premarket proof of effectiveness. A vague “immune,” “focus,” or “wellness” promise should not be read as a diagnosis, treatment plan, or assurance that the product is appropriate alongside medicines.
+The [FDA explains](https://www.fda.gov/consumers/consumer-updates/fda-101-dietary-supplements) that dietary supplements are regulated differently from conventional foods and approved drugs. Market availability is not the same as premarket proof of effectiveness. A vague “immune,” “focus,” or “wellness” promise should not be read as a diagnosis, treatment plan, or assurance that the product is appropriate alongside medicines.
 
 ## A practical shopping and meal workflow
 
@@ -190,6 +194,6 @@ When FoodData Central offers several records, save the record identifier, descri
 ## References
 
 1. [USDA FoodData Central](https://fdc.nal.usda.gov/)
-2. [FDA — Dietary Supplements](https://www.fda.gov/food/dietary-supplements)
+2. [FDA 101 — Dietary Supplements](https://www.fda.gov/consumers/consumer-updates/fda-101-dietary-supplements)
 3. [NIH Office of Dietary Supplements — Vitamin D](https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/)
 4. [USDA FoodData Central — Release notes](https://fdc.nal.usda.gov/log/)

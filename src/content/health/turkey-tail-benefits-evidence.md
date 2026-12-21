@@ -5,8 +5,8 @@ keywords: ["turkey tail clinical research", "Trametes versicolor PSK", "turkey t
 category: health
 author: "MushroomScope Editorial Team"
 publishDate: 2026-07-31
-updatedDate: 2026-10-19
-revisionSummary: "Added an absolute-effect extraction protocol, modern-regimen compatibility review, adverse-event attribution plan, and explicit stop rules for product decisions."
+updatedDate: 2026-12-21
+revisionSummary: "Linked the oncology intervention and clinical-review claims directly to the NCI summary and original research review."
 draft: false
 featured: false
 evidenceLevel: preliminary
@@ -23,7 +23,7 @@ sources:
   - title: "National Cancer Institute — Mushrooms (PDQ®): Turkey Tail and PSK"
     url: "https://www.cancer.gov/about-cancer/treatment/cam/patient/mushrooms-pdq"
   - title: "Fritz et al. — Polysaccharide K and Coriolus versicolor extracts for lung cancer: a systematic review"
-    url: "https://pubmed.ncbi.nlm.nih.gov/25784670/"
+    url: "https://journals.sagepub.com/doi/full/10.1177/1534735415572883"
   - title: "Medicinal Mushroom Supplements in Cancer: A Systematic Review of Clinical Studies"
     url: "https://pubmed.ncbi.nlm.nih.gov/36995535/"
   - title: "FDA — Dietary Supplements"
@@ -49,7 +49,7 @@ medicalDisclaimer: "Educational information only. This page does not diagnose, t
 
 Turkey tail is the common name for *Trametes versicolor* (also called *Coriolus versicolor* in some research). It is easy to lose the most important detail in discussions of this mushroom: clinical papers often study a **named manufactured preparation** in a defined oncology setting, alongside standard care. They do not automatically describe a culinary serving, a tea, a whole dried bracket, a foraged specimen, or every retail product labeled “turkey tail.”
 
-The National Cancer Institute’s PDQ summary distinguishes turkey tail from polysaccharide-K (PSK) and discusses the clinical literature in its product and treatment context. This page follows that boundary. It does not recommend turkey tail for cancer or any other condition, and it does not convert laboratory activity or a supplement label into a medical claim.
+The [National Cancer Institute’s PDQ summary](https://www.cancer.gov/about-cancer/treatment/cam/patient/mushrooms-pdq) distinguishes turkey tail from polysaccharide-K (PSK) and discusses the clinical literature in its product and treatment context. This page follows that boundary. It does not recommend turkey tail for cancer or any other condition, and it does not convert laboratory activity or a supplement label into a medical claim.
 
 ## First identify what the study actually tested
 
@@ -67,7 +67,7 @@ PSK and PSP are often mentioned together, but they should not be treated as inte
 
 ## What clinical reviews can—and cannot—tell us
 
-Systematic reviews can summarize a body of research, but their usefulness depends on the studies they include. The lung-cancer review by Fritz and colleagues found clinical and preclinical studies of PSK and *Coriolus* extracts, while also calling for larger, more rigorous randomized trials. A more recent review of medicinal-mushroom clinical studies describes frequent limitations such as small samples, nonrandomized designs, different preparations, and outcomes that cannot be cleanly pooled.
+Systematic reviews can summarize a body of research, but their usefulness depends on the studies they include. The [lung-cancer review by Fritz and colleagues](https://journals.sagepub.com/doi/full/10.1177/1534735415572883) found clinical and preclinical studies of PSK and *Coriolus* extracts, while also calling for larger, more rigorous randomized trials. A [2023 review of medicinal-mushroom clinical studies](https://pubmed.ncbi.nlm.nih.gov/36995535/) describes frequent limitations such as small samples, nonrandomized designs, different preparations, and outcomes that cannot be cleanly pooled.
 
 Those limits matter. A promising result for a named intervention in one diagnosis, alongside one conventional regimen, does not establish that a consumer product prevents recurrence, treats cancer, improves immunity in healthy people, or is safe with a different treatment. It also cannot tell a person whether a product purchased today contains the same material studied years ago.
 
@@ -203,7 +203,7 @@ Do not stop and restart the product informally to prove causation. Rechallenge c
 ## References
 
 1. [National Cancer Institute — Mushrooms (PDQ®): Turkey Tail and PSK](https://www.cancer.gov/about-cancer/treatment/cam/patient/mushrooms-pdq)
-2. [Fritz et al. — Polysaccharide K and *Coriolus versicolor* extracts for lung cancer: a systematic review](https://pubmed.ncbi.nlm.nih.gov/25784670/)
+2. [Fritz et al. — Polysaccharide K and *Coriolus versicolor* extracts for lung cancer: a systematic review](https://journals.sagepub.com/doi/full/10.1177/1534735415572883)
 3. [Medicinal Mushroom Supplements in Cancer: A Systematic Review of Clinical Studies](https://pubmed.ncbi.nlm.nih.gov/36995535/)
 4. [FDA — Dietary Supplements](https://www.fda.gov/food/dietary-supplements)
 5. [FDA — Instructions for Completing Form FDA 3500](https://www.fda.gov/safety/medwatch-forms-fda-safety-reporting/instructions-completing-form-fda-3500)

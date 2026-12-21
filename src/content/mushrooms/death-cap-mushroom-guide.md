@@ -6,18 +6,20 @@ keywords: ["death cap mushroom", "Amanita phalloides", "death cap identification
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-10-17
-updatedDate: 2026-11-08
+updatedDate: 2026-12-21
 reviewStatus: editorial
-revisionSummary: "Original safety guide with whole-base documentation, developmental-stage comparison, host ecology, amatoxin evidence limits, and urgent exposure response."
+revisionSummary: "Replaced the generated cover with a documented, openly licensed field photograph and clarified its identification limits."
 draft: false
 featured: false
-coverImage: "../../assets/species/death-cap-editorial.png"
-coverAlt: "Olive-green death cap mushrooms at button and mature stages with white gills, skirt rings, and sack-like volvas visible"
-imageCredit: "Original AI-generated MushroomScope editorial image"
-imageNote: "AI-generated editorial context showing intended structural features; not a specimen record or identification evidence."
-imageSource: "MushroomScope editorial production"
-imageLicense: "Original work; all rights reserved"
+coverImage: "../../assets/species/death-cap-field-photo.jpg"
+coverAlt: "A field photograph of a death cap cap viewed from above among leaf litter"
+imageCredit: "Field photograph of Amanita phalloides by Eli Madmartigan (elimadmartigan)"
+imageNote: "Photograph from iNaturalist observation 59494819, France, 13 September 2020. Cap view only; the gills, ring and complete base cannot be assessed from this image. Resized for web display. Never use a photo alone for identification."
+imageSource: "https://commons.wikimedia.org/wiki/File:Amanita_phalloides_95057837.jpg"
+imageLicense: "CC0 1.0"
 relatedEntries: ["identification/amanita-identification-guide", "mushrooms/destroying-angel-mushroom-guide", "identification/mushroom-veils-rings-guide"]
+imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Amanita_phalloides_95057837.jpg"
+imageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
 sources:
   - title: "GBIF — Amanita phalloides"
     url: "https://www.gbif.org/species/5240344"
