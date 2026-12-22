@@ -5,12 +5,14 @@ description: "Use a copyable mushroom survey field log to track route coverage, 
 keywords: ["mushroom survey field log", "fungi survey template", "mushroom monitoring record"]
 category: identification
 publishDate: 2026-12-08
+updatedDate: 2026-12-23
+revisionSummary: "Added a route-version reconciliation table, denominator audit, and export checks for repeat surveys."
 draft: false
 coverImage: "../../assets/identification/mushroom-seasons-field-notes.png"
 coverAlt: "Illustrated notebook and ruler alongside woodland mushroom scenes in four seasons"
 imageCredit: "Original MushroomScope editorial illustration generated with OpenAI image tools"
 imageNote: "Existing seasonal field-notes illustration reused for context. It does not depict verified survey records or establish edibility."
-relatedEntries: ["identification/mushroom-season-guide", "identification/mushroom-photo-checklist", "identification/mushroom-habitat-identification"]
+relatedEntries: ["identification/mushroom-season-guide", "identification/mushroom-observation-data-dictionary", "identification/mushroom-habitat-identification"]
 cap: { shape: ["record visible profile"], color: ["record in consistent light"], surface: ["record wetness and texture"], size: "Include a scale in repeat photographs where practical." }
 stem: { shape: ["record visible outline or absence"], color: ["record visible variation"], surface: ["record visible texture"], ring: "Record present, absent, or obscured.", volva: "Record visible basal structures and mark obscured bases as unresolved." }
 gills: { attachment: ["record where visible"], spacing: ["record where visible"], color: ["describe in neutral light"], notes: "Record pores, ridges, teeth, or other surfaces separately from true gills." }
@@ -87,11 +89,28 @@ Before summarizing, choose which question you are counting. “How many visits i
 
 ## Compare only the coverage you can defend
 
+Before calculating a detection rate, build a denominator table. Give each planned station one row per visit and assign exactly one outcome: completed search, partial search, not searched, or excluded under a rule written before review. Record active minutes, observers, surfaces examined, visibility limits, and route version. The denominator for a stated result is the count or effort of completed comparable searches—not every date in the calendar and not only visits with photographs.
+
+| Visit | Planned stations | Completed | Partial | Not searched | Active search minutes | Comparable version? |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| V01 | 6 | 6 | 0 | 0 | 42 | Yes, route v1 |
+| V02 | 6 | 4 | 1 | 1 | 31 | Partial; report separately |
+
+Reconcile totals before publishing. Completed, partial, and unsearched station counts should sum to the planned stations after documented exclusions. Every observation must point to a completed or explicitly partial station, and every image or collection code must point to an observation. A detection attached to an `unsearched` station is a relationship error that needs correction, not a reason to change the station silently.
+
+When a route changes, retain both geometries. Create a crosswalk listing unchanged, split, combined, added, removed, and inaccessible stations. Compare only the defensible overlap, or report each route version separately. Do not backfill old visits for newly added ground.
+
 End the survey with a short accounting of route version, completed visits, partly covered segments, observations still awaiting review, and the time span. Retain the original names beside any later revisions so a reviewer can see what changed. Keep qualified identifications separate from tentative field labels.
 
 As an example, a log might report that a fixed segment was searched on five visits, with visible fruit bodies on two visits and one additional visit where the trail was closed. Report two detections across the five completed searches and list the closure separately. If leaf litter increased or an observer changed, carry that context into the summary.
 
 Keep exact coordinates and originals in a private record when locations are sensitive. Public copies can omit location clues in filenames, embedded metadata, landmarks, and neighboring observations. Review the platform's location settings before sharing. Use the log for observation and review. Never use a sighting, photograph, or survey result to decide whether to eat a wild mushroom. Seek qualified local, in-person identification before consumption.
+
+## Audit the export
+
+Freeze a read-only snapshot of the raw log, dictionary version, route map version, exclusions, and validation output before analysis. Confirm that exported dates retain their timezone, identifiers remain text, leading zeros survive, units have not moved into numeric cells, and missing-data codes were not converted to blanks. Count unique events, stations, occurrences, images, and collections before and after export.
+
+Keep corrections append-only where practical: old value, new value, reason, editor, and timestamp. A normalized substrate or later determination belongs beside the raw observation rather than replacing it. The [observation data dictionary](/identification/mushroom-observation-data-dictionary/) supplies the matching field definitions and evidence-state codes.
 
 ## References
 

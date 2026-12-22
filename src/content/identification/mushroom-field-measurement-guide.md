@@ -6,11 +6,11 @@ keywords: ["mushroom measurements", "mushroom field notes", "measure mushroom ca
 category: identification
 author: "MushroomScope Editorial Team"
 publishDate: 2026-12-10
-updatedDate: 2026-12-21
-revisionSummary: "Added a station-level calibration audit for repeat surveys and a stop rule for incomparable measurements."
+updatedDate: 2026-12-23
+revisionSummary: "Added replicate disagreement handling, conversion provenance, and a measurement-table reconciliation audit."
 draft: false
 featured: false
-relatedEntries: ["identification/mushroom-photo-checklist", "identification/mushroom-bruising-reactions", "identification/mushroom-voucher-specimen-guide"]
+relatedEntries: ["identification/mushroom-observation-data-dictionary", "identification/mushroom-bruising-reactions", "identification/mushroom-voucher-specimen-guide"]
 coverImage: "../../assets/identification/mushroom-voucher-specimen-editorial.png"
 coverAlt: "Numbered mushroom specimen record beside a scale, notebook, packet, and dried specimen"
 imageCredit: "Original MushroomScope editorial illustration generated with OpenAI image tools"
@@ -138,6 +138,16 @@ When measurements feed a repeat route or transect, treat each station as a separ
 Carry a calibration check forward only for the stated tool and session. A phone change, dropped caliper, wet scale, observer change, or new photographic distance starts a new check. Preserve failed checks in the route record so an apparently unusual size distribution is not mistaken for a biological difference.
 
 Use an explicit comparability field for each station: `same method`, `documented method change`, or `not comparable`. A changed cap endpoint, fresh-versus-dried condition, estimated distant size, or broken base can be useful descriptive evidence, but it must not enter a cross-station numeric summary as though it were collected identically. The [transect survey protocol](/identification/mushroom-transect-survey-guide/) links those station decisions to search effort, detections, and completed negative visits.
+
+## Reconcile the measurement table before interpretation
+
+Keep one row per structure and replicate rather than overwriting an earlier reading. Store collection code, specimen code, structure, endpoint definition, raw value, original unit, normalized value, tool, observer, fresh or dried state, timestamp, and evidence image. A summary range should be generated from those eligible rows and remain traceable back to them.
+
+If two observers disagree, recheck the endpoint and tool before averaging. Preserve both readings, record the resolution, and exclude a value only under a stated rule such as broken tissue, wrong specimen code, or scale outside the image plane. Disagreement is evidence about method repeatability; it should not disappear because one value better matches an expected identification.
+
+For imports, retain conversion provenance. A source entry of `2 cm` can map to `20 mm`, with the original value, unit, factor, software or editor, and dictionary version recorded. Do not create extra precision. Reject ambiguous text such as `2-3` until its unit and meaning—range, two replicates, or uncertainty—are resolved.
+
+Before publishing a summary, reconcile the number of eligible raw rows, excluded rows, specimens, and developmental stages. Confirm every measurement points to an existing collection and that every reported unit agrees with the field definition. The [observation data dictionary](/identification/mushroom-observation-data-dictionary/) provides a versioned template for these fields and missing-data states.
 
 ## References
 
