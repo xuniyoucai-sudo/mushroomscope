@@ -5,8 +5,8 @@ keywords: ["mushroom photography checklist for identification", "mushroom identi
 category: identification
 author: "MushroomScope Editorial Team"
 publishDate: 2026-07-31
-updatedDate: 2026-12-22
-revisionSummary: "Added an image manifest, color controls, and an uncertainty handoff that prevent mixed-collection evidence."
+updatedDate: 2026-12-24
+revisionSummary: "Added frame-level acceptance checks, failure codes, and a handoff that links photographs to validation-ready observation records."
 draft: false
 featured: false
 relatedEntries: ["identification/how-to-identify-mushrooms", "identification/mushroom-habitat-identification", "identification/mushroom-identification-safety-checklist"]
@@ -166,6 +166,24 @@ For suspected poisoning, contact emergency services or a poison center immediate
 Continue with the [species encyclopedia](/mushrooms/) and other [identification guides](/identification/). These pages are educational and intentionally conservative.
 
 Before any foraging decision, use the [identification safety checklist](/identification/mushroom-identification-safety-checklist/) and seek a qualified local expert who can examine the complete fresh collection. No photograph set, including one that follows this checklist perfectly, confirms edibility.
+
+## Run a frame-level acceptance check
+
+Review the set while the specimen and site are still available. Do not score only whether a filename exists; test whether each frame answers its intended question. A habitat frame should show actual substrate contact, an underside frame should show the fertile surface and stem junction in focus, and a base frame should show whether the base is complete or damaged.
+
+Assign a result to every required view: `usable`, `usable-with-limitation`, `failed`, `not-attempted`, or `not-applicable`. Add a short failure code such as `blur`, `glare`, `occluded`, `cropped-base`, `scale-off-plane`, `mixed-light`, or `collection-mismatch`. This distinguishes a deliberate negative observation from an image that cannot support a conclusion.
+
+Check the sequence for identity continuity. The field code, substrate, specimen count, damage, and distinctive marks should agree from habitat through close-up frames. If continuity is uncertain, split the images into separate candidate collections rather than building one composite mushroom from the best feature in each photograph.
+
+Retake failures in this order when possible: complete base, fertile-surface attachment, habitat contact, scale, neutral-light color, then supplementary details. Record that a retake occurred; do not silently replace the original. A later frame may show handling changes, drying, bruising, or damage that were absent in situ.
+
+## Package the images for a data-quality handoff
+
+Export a manifest with one row per file: collection code, image identifier, original filename, file hash, capture time, view type, subject count, acceptance state, limitation, and whether the public copy was cropped or color adjusted. Keep the untouched original and label derivatives. A hash can establish file identity, but it does not prove that the subject was identified correctly.
+
+Link the manifest to the occurrence rather than placing a species name in every filename. A proposed name can change; the evidence identity should not. When a reviewer returns a determination, store it as a new event with the evidence examined and missing discriminators, not as a replacement for field notes.
+
+Before publishing, generalize sensitive coordinates and remove metadata that exposes private or protected sites while retaining the authorized private record. Then run the [observation data validation checklist](/identification/mushroom-observation-data-validation-checklist/) to test identifiers, relationships, dates, evidence states, measurements, taxonomy, duplicates, and export integrity.
 
 ## References
 

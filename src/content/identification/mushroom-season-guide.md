@@ -6,8 +6,8 @@ keywords: ["mushroom season guide", "when do mushrooms grow", "mushroom fruiting
 category: identification
 author: "MushroomScope Editorial Team"
 publishDate: 2026-08-04
-updatedDate: 2026-12-08
-revisionSummary: "Added a rule for bracketing first detection and testing whether earlier searches can support the lower bound."
+updatedDate: 2026-12-24
+revisionSummary: "Added comparable revisit rules, detection denominators, and a worked phenology summary that keeps weather and search effort separate."
 draft: false
 featured: false
 relatedEntries: ["identification/mushroom-habitat-identification", "identification/mushroom-photo-checklist", "identification/how-to-identify-mushrooms"]
@@ -132,6 +132,26 @@ Keep the original image files rather than only compressed social-media copies. P
 Separate public sharing from the private research record. Exact coordinates may expose private land, sensitive species, or heavily visited sites. A qualified reviewer can receive location details through an appropriate channel without publishing them globally. Record landowner permission and collection status, because a photograph taken in place and a removed specimen may be governed differently.
 
 At the end of a season, summarize what was actually observed: number of visits, date range, habitats checked, and unresolved specimens. Do not convert a small personal sample into claims about a whole region. The best outcome is a clearer plan for the next observation period and a set of specimens whose evidence can be assessed independently.
+
+## Build comparable revisit windows
+
+Choose a visit window that the project can actually sustain, such as one morning each week, and document deviations. Record route, observers, minutes searched, visible distance, lighting, ground cover, and portions skipped. A ten-minute roadside stop and a two-hour transect are both observations, but they are not equal sampling units.
+
+Keep weather context separate from visit effort. Cite the station or device for temperature and precipitation, its distance from the site, the accumulation window, and whether the value is measured or estimated. “Three days after rain” is not reproducible unless the rain source, date range, and amount are available. Site moisture observed in the field remains a separate character.
+
+Define the denominator before comparing periods. Useful denominators include completed visits, fully searched stations, route-kilometers, or person-minutes. Report partial visits and closures rather than dropping them. If dense leaves concealed half a plot, the event can remain in the log while being excluded from a fully searched-station rate with a stated reason.
+
+Do not use photographs as a count unless the counting rule is fixed. A cluster can be counted as one occurrence, several fruit bodies, or an occupied substrate unit; each supports a different question. Store the raw count and rule together, and avoid switching rules when abundance rises.
+
+## Produce a bounded phenology summary
+
+Suppose a route was fully searched on four dates: September 5, 12, 19, and 26. A marked log had no target fruit body observed on the first two visits, three photographed on September 19, and seven on September 26. The defensible summary is: “first documented detection September 19, bracketed by a completed negative search on September 12; present on two of four completed visits.”
+
+It is not defensible to say the fungus began fruiting on September 13. The fruit bodies could have appeared and disappeared between visits, and detection depends on visibility. If the log was partly hidden on September 12, remove the lower bound and report September 19 only as first documented detection.
+
+For year-to-year comparison, show the visit schedule and coverage beside the result. A two-week shift in first detection may reflect weather, missed visits, changed concealment, a different counting rule, or biology. Keep those explanations as alternatives until the records distinguish them.
+
+Validate the final visit table with the [observation data validation checklist](/identification/mushroom-observation-data-validation-checklist/). That check catches duplicated events, impossible chronology, missing-state errors, broken image links, and summaries whose denominators do not reconcile with detail rows.
 
 ## Avoid these seasonal shortcuts
 
