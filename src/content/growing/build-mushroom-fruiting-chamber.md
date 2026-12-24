@@ -6,17 +6,12 @@ keywords: ["mushroom fruiting chamber", "simple fruiting chamber", "home mushroo
 category: growing
 author: "MushroomScope Editorial Team"
 publishDate: 2026-08-15
-updatedDate: 2026-12-13
-revisionSummary: "Added a nine-point empty-chamber mapping protocol, sensor swap test, recovery timing, acceptance bands, and documented crop-placement decision."
+updatedDate: 2026-12-25
+revisionSummary: "Check the tray before running a loaded chamber and record refill or drainage events."
 draft: false
+coverOmissionReason: nonessential-rights-unverified
 featured: false
 relatedEntries: ["growing/mushroom-fruiting-conditions", "growing/grow-oyster-mushrooms-home", "growing/mushroom-growing-troubleshooting"]
-coverImage: "../../assets/growing/build-mushroom-fruiting-chamber-editorial-v2.jpg"
-coverAlt: "Clear tote fruiting chamber with filtered air holes, moist perlite, oyster mushroom blocks, and a hygrometer"
-imageCredit: "Original MushroomScope editorial illustration"
-imageSource: "MushroomScope editorial production"
-imageLicense: "Original work; all rights reserved"
-imageNote: "Original AI-generated educational image; the setup is illustrative, not a universal fruiting prescription."
 sources:
   - title: "Cornell Small Farms — Specialty Mushroom Cultivation"
     url: "https://smallfarms.cornell.edu/projects/mushrooms/"
@@ -153,13 +148,9 @@ If the same problem repeats across batches, compare the records before buying mo
 
 ## Harvest and post-harvest handling
 
-A chamber guide should include the food side of the process. Harvest only normal-looking mushrooms from a known, healthy, authenticated culture. Use clean hands or clean tools. Place harvested mushrooms into a clean food-safe container, not onto the chamber lid or a dirty table. Refrigerate promptly and label the harvest date if you are not cooking immediately.
+A chamber guide should include the food side of the process. Harvest only normal-looking mushrooms from a known, healthy, authenticated culture. Follow the supplier's maturity cues, avoid soaking the harvest, and use clean hands or clean tools. Place harvested mushrooms into a clean food-safe container, not onto the chamber lid or a dirty table. Refrigerate promptly and label the harvest date if you are not cooking immediately.
 
 Do not taste mushrooms from a suspect block to "see if they are okay." Do not trim away odd areas and eat the rest. Food safety decisions should be conservative because contamination and misidentification cannot be solved by optimism.
-
-## Harvest boundary
-
-Harvest only normal-looking mushrooms from the authenticated culture using supplier maturity cues. Use clean hands or tools, avoid soaking the harvest, and refrigerate culinary mushrooms promptly. Do not taste mushrooms from a suspect block.
 
 ## Frequently asked questions
 
@@ -190,6 +181,12 @@ If multiple sensors are used, swap their positions for one complete cycle. A hig
 Measure recovery after one standardized door opening: record the stable pre-opening value, opening duration, lowest or highest excursion, and time to return to the predeclared acceptance band. Repeat without changing fan, vent, or water settings. Long or inconsistent recovery is a reason to revise the routine before adding living material, not a reason to make several simultaneous adjustments.
 
 Choose the block position from the map and supplier requirements, then document why that zone was accepted. Keep electrical connections outside wet areas, avoid household dampness, and stop if water reaches powered equipment. Once an authenticated block is introduced, follow the supplier's guidance and change one supported variable at a time. The [home oyster block guide](/growing/grow-oyster-mushrooms-home/) shows how to compare two documented positions without turning crop appearance into a remote diagnosis.
+
+## Check the tray before running a loaded chamber
+
+With the chamber empty and unpowered, check that the tray is seated level and can be removed without tipping water toward the enclosure's openings or the surrounding room. Confirm that its starting level is visible and that the collection area can be inspected without moving powered components. If removal drips onto shelving or into an inaccessible space, adjust the layout while everything is dry before commissioning the chamber.
+
+During a normal empty commissioning cycle, record the tray level midway and at the end, along with any measured removal. Include the tray's starting water if it was not dry. Look for a drip path from the lid that misses the tray. A tray that stays nearly dry while the shelf wets is a capture problem; fix the path before interpreting the tank's drawdown or adding a block. If water approaches electrical components, stop and avoid touching wet equipment. Use the [fruiting chamber water log](/growing/mushroom-fruiting-chamber-water-log/) to record a complete cycle and mark any unmeasured spill or tray emptying.
 
 ## References
 

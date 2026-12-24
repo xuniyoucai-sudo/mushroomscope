@@ -6,16 +6,15 @@ keywords: ["mushroom fruiting conditions", "mushroom humidity and fresh air", "m
 category: growing
 author: "MushroomScope Editorial Team"
 publishDate: 2026-07-31
-updatedDate: 2026-08-24
-revisionSummary: "Added stronger onward links to fruiting chamber and coffee-ground growing pages for the new weekend content cluster."
+updatedDate: 2026-12-25
+revisionSummary: "Separate crop-zone readings from room moisture and record refill or drainage events."
 draft: false
+coverOmissionReason: nonessential-rights-unverified
 featured: false
 relatedEntries: ["growing/grow-oyster-mushrooms-home", "growing/mushroom-growing-temperature", "growing/mushroom-growing-troubleshooting", "growing/when-to-harvest-mushrooms"]
-coverImage: "../../assets/growing/mushroom-fruiting-conditions.jpg"
-coverAlt: "Indoor oyster mushroom fruiting room with humidity and ventilation equipment"
-imageCredit: "Original MushroomScope editorial illustration"
-imageNote: "Original educational illustration; equipment shown is not a universal setpoint chart or a food-safety assessment. Follow authenticated culture and supplier-specific instructions."
 sources:
+  - title: "US EPA — A Brief Guide to Mold, Moisture and Your Home"
+    url: "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home"
   - title: "Cornell Small Farms — Specialty Mushroom Cultivation"
     url: "https://smallfarms.cornell.edu/projects/mushrooms/"
   - title: "Cornell Small Farms — Seven Stages of Cultivation"
@@ -105,6 +104,12 @@ If the supplier does not specify a light program, do not invent one from another
 Room air, the surface of a block, and the interior of an active substrate are different observations. Stage also changes the question: a colonization recommendation is not necessarily a fruiting recommendation. Use the supplier’s range for the exact named culture and log the measurement location and time. The [batch-log temperature guide](/growing/mushroom-growing-temperature/) explains why one generic temperature chart can hide those differences.
 
 Avoid rapid swings as a casual troubleshooting tactic. For a healthy batch, change one environmental input only when it is supported by the supplier’s instructions, then wait long enough to observe the crop before changing something else.
+
+## Separate crop-zone readings from room moisture
+
+A room sensor and a chamber sensor answer different questions. At the beginning and end of one normal cycle, record both temperatures and humidity readings with timestamps. Write down where water is visible: lid, catch tray, fruiting face, or outside wall. A wet wall and a dry-looking crop face can occur together because they occupy different locations. A wet sensor is a reason to flag its reading and follow the device instructions before interpreting the next measurement.
+
+Treat the room as a separate constraint. If condensation appears on a window or water escapes the chamber, record the affected surface, stop the trial and address the source of dampness. Do not compensate for a damp room by sealing the fruiting chamber. If the room stays dry but the crop reading drifts when a vent or door opens, record that event and compare the next undisturbed cycle under the same supplier-supported settings. The [fruiting chamber water log](/growing/mushroom-fruiting-chamber-water-log/) distinguishes refill and drainage events from a change in the crop's environment.
 
 ## A conservative adjustment sequence
 
