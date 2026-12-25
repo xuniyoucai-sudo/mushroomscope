@@ -6,14 +6,12 @@ keywords: ["mushroom growing troubleshooting", "mushroom grow logbook", "oyster 
 category: growing
 author: "MushroomScope Editorial Team"
 publishDate: 2026-07-31
-updatedDate: 2026-08-24
+updatedDate: 2026-12-26
+revisionSummary: "Separate an equipment observation from a sensor reading."
 draft: false
+coverOmissionReason: nonessential-rights-unverified
 featured: false
 relatedEntries: ["growing/mushroom-fruiting-conditions", "growing/mushroom-contamination-guide", "growing/when-to-harvest-mushrooms"]
-coverImage: "../../assets/growing/mushroom-growing-troubleshooting.jpg"
-coverAlt: "Cultivated mushroom blocks displaying different fruiting outcomes"
-imageCredit: "Original MushroomScope editorial illustration"
-imageNote: "Educational visual only; follow the documented instructions for your authenticated culture and growing system."
 sources:
   - title: "Cornell Small Farms — Specialty Mushroom Cultivation"
     url: "https://smallfarms.cornell.edu/projects/mushrooms/"
@@ -156,6 +154,12 @@ For a home kitchen, the FDA advises refrigerating perishable food promptly and k
 Contact the culture supplier when the batch label, documented target range, or expected timeline is unclear. Send the batch log, photos from the same angle, substrate information, dates, and the one change you already tested. That gives support staff evidence they can act on without encouraging trial-and-error changes.
 
 For repeated failures, begin the next batch with a cleanable, easier-to-monitor setup and a ready-to-fruit block or authenticated spawn. Keep the old record. A failed batch with a clear timeline is more useful than a successful batch whose conditions cannot be reproduced.
+
+## Separate a monitoring outage from a growing problem
+
+When a dashboard goes blank, inspect the evidence available for each channel before choosing a fix. A controller demand for ventilation, a physical observation of the fan, and a crop-zone reading each describe a different part of the system. If only the logger stopped reporting, a setting change introduces another variable while leaving the original gap unresolved.
+
+Compare independent observations of the same shelf and stage. If the available reading was taken next to the door, keep its location visible. If the only values are before and after a gap, mark the interval indeterminate and keep it out of the before-and-after comparison. Start a fresh comparison window after the logger and relevant equipment are verified. Use the [grow room data gap worksheet](/growing/mushroom-grow-room-data-gaps/) to preserve the incomplete interval and attach it to the affected batch. Existing isolation and disposal boundaries apply independently.
 
 ## References
 
