@@ -5,16 +5,11 @@ keywords: ["mushroom grow room sanitation","clean mushroom grow room","mushroom 
 category: growing
 author: "MushroomScope Editorial Team"
 publishDate: 2026-09-18
-updatedDate: 2026-11-06
-revisionSummary: "Added airflow-state verification, tool-family segregation, and a timed dry-release protocol tied to the original failed location."
+updatedDate: 2026-12-27
+revisionSummary: "Added a location-specific reinspection checklist and room handover criteria for wet cleaning."
 draft: false
 featured: false
-coverImage: "../../assets/growing/mushroom-grow-room-sanitation-editorial-v2.png"
-coverAlt: "Original editorial image illustrating mushroom grow-room sanitation: clean, sanitize, verify"
-imageCredit: "Original MushroomScope AI-assisted editorial image"
-imageSource: "MushroomScope editorial production"
-imageLicense: "Original work; all rights reserved"
-imageNote: "Editorial workflow illustration; not proof of sterility, calibration, identity, or guaranteed yield."
+coverOmissionReason: nonessential-rights-unverified
 relatedEntries: ["growing/mushroom-contamination-guide", "growing/mushroom-batch-records", "growing/mushroom-grow-room-sensors", "growing/mushroom-grain-spawn-guide"]
 sources:
   - title: "Penn State post-crop sanitation"
@@ -196,6 +191,14 @@ Audit storage after the shift. A clean tool resting bristles-down in pooled wate
 Corrective action must return to the exact failed location. Mark it on the room map, repair or clean the cause, allow the label-required contact and drying sequence, then repeat the same verification method at that site plus defined adjacent sites. A pass on a convenient stainless panel cannot substitute for a failed drain lip, caster housing, or cracked joint.
 
 Add a delayed check after normal airflow and traffic resume. Release criteria should state who reviews the record, which affected crop or material remains on hold, and what evidence closes the hold. If the site fails again, escalate to physical repair, traffic redesign, or removal of the niche rather than repeating chemical application indefinitely. Keep the initial failure, corrective action, repeat results, and final disposition in one record.
+
+## Hand back the cleaned room with a location record
+
+Mark each surface or tool that failed the first inspection with its location and the observed condition. A finding such as water under rack R2 is easier to recheck than a room-wide note that drying failed. Record the corrective action and recheck the same location under the room's normal operating state. If an adjacent cart path can carry moisture back across the zone boundary, include that path in the recheck.
+
+Keep the cleaning record attached to the [grow-room handover worksheet](/growing/mushroom-grow-room-handover/). The receiving operator needs the current restriction, the location of the original finding, and the next review time. Where the applicable sanitation program calls for environmental testing, use that program's sampling and release criteria. A visual inspection documents what could be seen at the checked locations.
+
+If a small room has only one operator, log the corrective action and make the reinspection a separate timed entry. Keep the earlier failed result visible so a repeated problem can be traced to a drain, route or equipment change.
 
 ## References
 

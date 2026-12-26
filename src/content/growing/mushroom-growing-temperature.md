@@ -6,15 +6,12 @@ keywords: ["mushroom growing temperatures", "mushroom incubation temperature", "
 category: growing
 author: "MushroomScope Editorial Team"
 publishDate: 2026-08-07
-updatedDate: 2026-11-14
-revisionSummary: "Added probe-response mapping, block-core versus room-air lag analysis, and a matched single-variable temperature trial with explicit stop rules."
+updatedDate: 2026-12-27
+revisionSummary: "Added a post-change comparison method that preserves probe location, stage and observation duration."
 draft: false
 featured: false
+coverOmissionReason: nonessential-rights-unverified
 relatedEntries: ["growing/mushroom-fruiting-conditions", "growing/mushroom-growing-troubleshooting", "growing/mushroom-contamination-guide", "growing/mushroom-substrate-guide"]
-coverImage: "../../assets/growing/mushroom-growing-temperature-batch-log.png"
-coverAlt: "Oyster mushrooms fruiting from a white grow block beside a probe thermometer, hygrometer, and batch notebook"
-imageCredit: "Original MushroomScope editorial illustration, generated with OpenAI image tools"
-imageNote: "Illustrative only. The blank instruments and notebook do not prescribe a temperature, humidity target, or safe-to-eat judgment."
 sources:
   - title: "Cornell Small Farms — Seven Stages of Cultivation"
     url: "https://smallfarms.cornell.edu/resources/methods-of-commercial-mushroom-cultivation-in-the-northeastern-united-states/2-seven-stages-of-cultivation/"
@@ -140,6 +137,14 @@ Do not average unrelated blocks into one reassuring number. Report the median an
 When two authenticated, visibly healthy units from the same batch are available, assign one as the supplier-standard control and make one modest, supplier-supported placement or air-temperature change to the other. Keep substrate, container, light, watering, fresh-air schedule and observation times the same. Record colonization appearance, pin timing, abnormal signs, harvest mass and discarded material.
 
 Stop the comparison if either unit develops unexplained color, slime, odor, insects or wet uncolonized zones. Isolation and the [contamination guide](/growing/mushroom-contamination-guide/) then take priority. A matched trial can show which setting worked better for this culture and room; it does not manufacture a universal temperature chart.
+
+## Compare temperatures after changing the room layout
+
+Keep one checked air probe at a fixed reference location during the change. A second probe can move with the rack. Record both location codes and the time of the move. When only the moving probe changes, compare the new shelf with the fixed reference before assuming the whole room warmed. If the fixed probe also moves, close the previous comparison and start a fresh baseline.
+
+For a practical check, take paired readings at the same points in a normal operating cycle. Record whether doors had been open and whether the fans had returned to their normal state. Compare air readings with air readings, and compare block-core readings only among comparable blocks and insertion points. A room average can mask one loaded shelf with a different pattern.
+
+Record the raw pairs and the decision in the [grow-room handover worksheet](/growing/mushroom-grow-room-handover/). If the two snapshots cover different crop stages or different operating states, label the comparison incomplete. Keep the supplier’s crop-stage guidance and the existing process for suspect blocks in force while you investigate.
 
 ## References
 
