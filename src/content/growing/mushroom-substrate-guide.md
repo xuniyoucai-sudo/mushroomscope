@@ -6,15 +6,12 @@ keywords: ["mushroom substrate guide", "mushroom growing substrate", "mushroom s
 category: growing
 author: "MushroomScope Editorial Team"
 publishDate: 2026-07-31
-updatedDate: 2026-08-24
-revisionSummary: "Reframed the page as a species-to-method decision guide with a production-system matrix, traceability checklist, outdoor-bed boundary, and clearer safety links."
+updatedDate: 2026-12-28
+revisionSummary: "Added a lot-change decision workflow and a link to the companion worksheet."
 draft: false
 featured: false
+coverOmissionReason: nonessential-rights-unverified
 relatedEntries: ["growing/mushroom-growing-beginners", "growing/outdoor-mushroom-bed", "growing/sterilize-mushroom-substrate", "growing/store-homegrown-mushrooms"]
-coverImage: "../../assets/growing/mushroom-substrate-guide.jpg"
-coverAlt: "Clean arrangement of straw, hardwood pellets, sawdust, and logs used as mushroom substrates"
-imageCredit: "Original MushroomScope editorial illustration"
-imageNote: "Original educational illustration; material appearance alone does not identify a culture, prove that a method is suitable, or establish food safety."
 sources:
   - title: "Cornell Small Farms — Specialty Mushroom Cultivation"
     url: "https://smallfarms.cornell.edu/projects/mushrooms/"
@@ -158,6 +155,12 @@ Review yield and contamination by substrate batch before changing the recipe. A 
 For a new material, obtain a specification or trustworthy source description. Record species of wood or crop residue, particle size, moisture on receipt, storage conditions, and any supplement. If the origin or treatment history cannot be established, do not use it for culinary production.
 
 Species changes the meaning of a substrate choice. The [Beech mushroom guide](/mushrooms/beech-mushroom-guide/) follows hardwood-sawdust bottle geometry and cold transition records, while the [Pioppino guide](/mushrooms/pioppino-mushroom-guide/) links hardwood attachment, veil development and batch-specific surface drying.
+
+## Check a replacement lot against the original method
+
+Write down the specification that justified your first purchase. For a documented sawdust-block method this might include the stated wood source, particle grade and whether the product contains additives. Keep the supplier’s original description with the batch record. When a replacement arrives, compare the identifiers on the packages and the current product specification. The commercial product name alone cannot establish whether any of those inputs changed.
+
+If a required specification is missing, ask the supplier to confirm it and keep the material separate while you wait. If both lots meet the documented method and the remaining question is consistency, the [substrate lot change worksheet](/growing/mushroom-substrate-lot-change/) shows how to compare the delivery with a retained reference. If the material itself no longer matches the method, revisit system selection before planning any comparison.
 
 ## References
 

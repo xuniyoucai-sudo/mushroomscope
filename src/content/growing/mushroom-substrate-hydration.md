@@ -5,16 +5,11 @@ keywords: ["mushroom substrate hydration","substrate field capacity","mushroom s
 category: growing
 author: "MushroomScope Editorial Team"
 publishDate: 2026-09-22
-updatedDate: 2026-10-27
-revisionSummary: "Added a substrate-specific drying-method validation and a mass-balance workflow for water redistribution through rest, filling, and cooling."
+updatedDate: 2026-12-28
+revisionSummary: "Added a lot-change decision workflow and a link to the companion worksheet."
 draft: false
 featured: false
-coverImage: "../../assets/growing/mushroom-substrate-hydration-editorial-v2.png"
-coverAlt: "Original editorial image for mushroom substrate hydration: moisture without lost airspace"
-imageCredit: "Original MushroomScope AI-assisted editorial image"
-imageSource: "MushroomScope editorial production"
-imageLicense: "Original work; all rights reserved"
-imageNote: "Editorial illustration; not proof of identity, safety, efficacy, or a guaranteed cultivation result."
+coverOmissionReason: nonessential-rights-unverified
 reviewStatus: editorial
 relatedEntries: ["growing/mushroom-substrate-guide", "growing/mushroom-batch-records", "growing/mushroom-contamination-guide", "growing/sterilize-mushroom-substrate"]
 targetSpecies: ["oyster mushrooms", "shiitake", "lion's mane"]
@@ -167,6 +162,12 @@ Compare the selected method with a trusted reference on the same substrate when 
 Water can move after the mixer stops. At planned times, sample the upper, central, edge, and bottom zones or weigh mapped bags from early, middle, and late filling. Record rest duration, ambient conditions, drain configuration, and whether fines settle. After heat treatment, inspect the same bag positions for condensation, pooling, dry edges, and mass change only after units have reached the defined cooled state.
 
 Use a simple mass-balance ledger: incoming ingredient water, added water, drainage loss, representative treatment gain or loss, and unexplained difference. The ledger cannot show microscale airspace, but it identifies stages where water leaves, enters, or redistributes. If later bags are consistently wetter, test fill order or rest-time controls before lowering water for the entire recipe. If load-edge bags lose more mass, examine load geometry and barrier integrity before calling the substrate formulation wrong.
+
+## Correct the bookkeeping when incoming moisture changes
+
+Two deliveries can have the same as-delivered mass and different dry-solids mass. Suppose a checked method measures an illustrative 2.00 kg sample lot at 8% moisture on a wet basis. That mass contains 1.84 kg of dry material and 0.16 kg of water. To match 1.84 kg of dry material using a delivery measured at 12% moisture, the equivalent incoming mass is 1.84 ÷ 0.88 = approximately 2.09 kg, containing about 0.25 kg of water. When both deliveries are within the documented method, that difference of about 0.09 kg belongs in the incoming-water column before calculating any water addition. The percentages here are arithmetic examples.
+
+Record the measured mass and moisture basis for each lot. Compare separate labeled samples taken at the same elapsed rest and drain times if a particle-grade change could also affect drainage. If the wet-mass difference remains unexplained, keep the measurements separate and recheck ingredient records. The [substrate lot change worksheet](/growing/mushroom-substrate-lot-change/) connects those measurements to the supplier documents and affected batch IDs.
 
 ## Frequently asked questions
 
