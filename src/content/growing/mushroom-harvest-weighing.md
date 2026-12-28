@@ -24,7 +24,7 @@ faq:
   - question: "What if the packing weights do not reconcile?"
     answer: "Check tray identity, tare, units, missing transfers and weigh times. Leave any unexplained difference visible in the log."
 targetSpecies: ["cultivated culinary mushrooms", "oyster mushrooms", "shiitake"]
-difficulty: beginner
+difficulty: easy
 methods: ["container tare", "net harvest weight", "repacking reconciliation"]
 substrates: ["supplier-prepared fruiting blocks"]
 conditions: { colonizationTemperature: "Follow guidance for the named culture.", fruitingTemperature: "Keep harvest and cooling timestamps.", humidity: "Use the same container configuration for a tare and its loaded reading.", light: "Keep batch and tray labels legible.", freshAir: "Use the scale in an appropriate stable location according to its instructions." }
