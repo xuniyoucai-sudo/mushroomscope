@@ -6,16 +6,11 @@ keywords: ["mushroom second flush", "mushroom flush management", "when to retire
 category: growing
 author: "MushroomScope Editorial Team"
 publishDate: 2026-09-16
-updatedDate: 2026-10-27
-revisionSummary: "Added a paired second-flush trial, original-cohort denominators, and separate biological and room-capacity decision lines."
+updatedDate: 2026-12-29
+revisionSummary: "Added an early-closure reporting method for censored second-flush trials."
 draft: false
 featured: false
-coverImage: "../../assets/growing/mushroom-flush-management-editorial-v2.png"
-coverAlt: "Original editorial image showing oyster mushroom blocks at rest, pinning, and mature later-flush stages"
-imageCredit: "Original MushroomScope AI-assisted editorial image"
-imageSource: "MushroomScope editorial production"
-imageLicense: "Original work; all rights reserved"
-imageNote: "Editorial stage illustration; block appearance alone cannot establish safety, contamination status, or a universal re-fruiting schedule."
+coverOmissionReason: nonessential-rights-unverified
 relatedEntries: ["growing/when-to-harvest-mushrooms", "growing/store-homegrown-mushrooms", "growing/mushroom-contamination-guide", "growing/mushroom-fruiting-conditions"]
 sources:
   - title: "Penn State Extension — Mushroom production and harvesting"
@@ -165,6 +160,12 @@ Later flushes often have fewer remaining resources and different water balance, 
 ### When should a block be retired?
 
 Retire it according to predefined safety, quality, time, space, and economic criteria rather than waiting indefinitely for another mushroom.
+
+## Report a second-flush trial when the room closes early
+
+Suppose eight blocks entered a second-flush trial that was scheduled to end Friday. The room was shut Wednesday. Four blocks produced 0.80 kg in total by Wednesday, one was removed on Tuesday, and three remained with no harvest recorded. Report 0.80 kg from eight enrolled blocks **through Wednesday**, or 100 g per enrolled block observed to date. Preserve the removal reason and mark the remaining observation window as incomplete. The three blocks with no harvest through Wednesday have unknown full-window yields.
+
+If another cohort was observed through Friday, calculate a Wednesday subtotal from its time-stamped records before making a same-window comparison. Label differences in trial start dates, and compare elapsed observation time. The [harvest weighing worksheet](/growing/mushroom-harvest-weighing/) helps trace each subtotal back to a unique weighing event. Contamination and food-safety dispositions remain separate from yield accounting.
 
 ## References
 

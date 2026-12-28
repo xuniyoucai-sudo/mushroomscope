@@ -5,15 +5,12 @@ keywords: ["when to harvest cultivated mushrooms", "mushroom cultivation", "home
 category: growing
 author: "MushroomScope Editorial Team"
 publishDate: 2026-07-31
-updatedDate: 2026-10-15
-revisionSummary: "Added a cluster maturity index, destructive shelf-life sampling, and a saleable-yield comparison that separates gross mass from quality."
+updatedDate: 2026-12-29
+revisionSummary: "Added a split-harvest and cooling record for mixed-maturity clusters."
 draft: false
 featured: false
+coverOmissionReason: nonessential-rights-unverified
 relatedEntries: ["growing/mushroom-fruiting-conditions", "growing/grow-oyster-mushrooms-home", "growing/grow-shiitake-logs"]
-coverImage: "../../assets/growing/when-to-harvest-mushrooms.jpg"
-coverAlt: "Oyster mushroom clusters shown at three stages of harvest readiness"
-imageCredit: "Original MushroomScope editorial illustration"
-imageNote: "Original educational illustration; follow authenticated culture and supplier-specific instructions."
 sources:
   - title: "Cornell Small Farms — Specialty Mushroom Cultivation"
     url: "https://smallfarms.cornell.edu/projects/mushrooms/"
@@ -202,6 +199,12 @@ Keep cooling delay separate from storage duration. A cluster held warm for two h
 A later harvest may weigh more because caps expanded or retained water, yet create more trimming, fragility, spores, or short shelf life. Calculate saleable yield as accepted packed mass divided by harvested mass, and report the rejection reasons. Pair it with labor minutes per kilogram and the proportion of packages still acceptable at the declared assessment time.
 
 Use matched blocks across rack positions and more than one flush. If first and second flushes differ, preserve flush number as a factor instead of averaging it away. Record the full decision in the [batch-record guide](/growing/mushroom-batch-records/) and use the [flush-management framework](/growing/mushroom-flush-management/) before deciding that a heavier but lower-quality stage is economically better.
+
+## Record a split harvest from the same block
+
+If only some clusters are ready, record the picking time and block ID for each pass. Give each tray a separate label, even if both trays will be stored in the same refrigerator. Record the time each tray enters cooling. For example, a tray picked at 08:10 and cooled at 08:25 has a 15-minute handling interval. A later pass at 10:40 that enters cooling at 11:05 has a 25-minute interval. Using the first tray's cooling time for the entire block hides the second tray's delay.
+
+At the next inspection, use the original block ID to connect the later pick with its maturity observation. If the tray contains harvests from multiple blocks, retain the individual weighings before pooling. The [harvest weighing worksheet](/growing/mushroom-harvest-weighing/) shows how to record a first weighing and subsequent transfers without counting a tray twice. A timing record supports traceability and does not clear a suspect harvest.
 
 ## References
 
