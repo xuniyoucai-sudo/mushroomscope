@@ -6,16 +6,11 @@ keywords: ["mushroom pinning conditions","mushroom primordia","initiate mushroom
 category: growing
 author: "MushroomScope Editorial Team"
 publishDate: 2026-09-18
-updatedDate: 2026-11-13
-revisionSummary: "Added a shelf-zone pinning map, matched intervention clock, and abort-versus-late-emergence cohort method for diagnosing initiation failures."
+updatedDate: 2026-12-30
+revisionSummary: "Count accessible fruiting faces before comparing shelves."
 draft: false
 featured: false
-coverImage: "../../assets/growing/mushroom-pinning-conditions-editorial-v2.png"
-coverAlt: "Original editorial image for mushroom pinning conditions: humidity, air, light, and timing"
-imageCredit: "Original MushroomScope AI-assisted editorial image"
-imageSource: "MushroomScope editorial production"
-imageLicense: "Original work; all rights reserved"
-imageNote: "Editorial illustration; not proof of identity, safety, efficacy, or a guaranteed cultivation result."
+coverOmissionReason: nonessential-rights-unverified
 relatedEntries: ["growing/mushroom-fruiting-conditions", "growing/mushroom-grow-room-sensors", "growing/mushroom-batch-records", "growing/mushroom-contamination-guide"]
 sources:
   - title: "Cornell seven stages of cultivation"
@@ -195,6 +190,12 @@ Avoid daily reactive changes. A humidity adjustment followed hours later by an a
 Mark a fixed 30 × 30 mm crop-surface area and photograph it from the same distance under the same light at each observation. Count new primordia, enlarging pins, unchanged points, shriveled points, and contaminated or mechanically damaged tissue. A block that forms primordia late has a different failure path from one that forms many pins and then loses them.
 
 Report both time to first primordia and survival to a predefined size. This prevents a treatment that creates many transient pins from being called successful. Pair the count with surface moisture, local air movement, block mass change, and harvest outcome so initiation and later crop quality are not confused.
+
+## Count accessible fruiting faces before comparing shelves
+
+Keep a separate status for each intended fruiting face when tallying pinning. Mark it as visible, hidden from observation, physically obstructed, or removed before the check. A hidden face should stay in the cohort log as an unknown rather than enter the no-pins count. Record the reason and timing of any removal so later checks use the same cohort history.
+
+For example, if six out of ten assigned faces have visible pins, two visible faces have none and two faces cannot be seen, record six of eight observable faces with pins and two of ten assigned faces unobserved. A shelf with better access may otherwise look biologically stronger simply because more faces were visible. Use the [fruiting rack capacity worksheet](/growing/mushroom-fruiting-rack-capacity/) to review access before selecting a new cohort. Keep the original status entries if you redesign the rack.
 
 ## References
 

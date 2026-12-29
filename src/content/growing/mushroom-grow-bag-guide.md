@@ -5,15 +5,12 @@ keywords: ["mushroom grow bags: selection, filling, and fruiting", "mushroom cul
 category: growing
 author: "MushroomScope Editorial Team"
 publishDate: 2026-07-31
-updatedDate: 2026-10-27
-revisionSummary: "Added a lot-level seal and filter challenge plus an opening-event ledger that separates barrier defects from intentional crop exposure."
+updatedDate: 2026-12-30
+revisionSummary: "Plan bag orientation before loading the rack."
 draft: false
 featured: false
+coverOmissionReason: nonessential-rights-unverified
 relatedEntries: ["growing/mushroom-growing-beginners", "growing/mushroom-contamination-guide", "growing/mushroom-fruiting-conditions"]
-coverImage: "../../assets/growing/mushroom-grow-bag-guide.jpg"
-coverAlt: "Mushroom grow bags shown at colonization, pinning, and fruiting stages"
-imageCredit: "Original MushroomScope editorial illustration"
-imageNote: "Original educational illustration; follow authenticated culture and supplier-specific instructions."
 sources:
   - title: "Cornell Small Farms — Specialty Mushroom Cultivation"
     url: "https://smallfarms.cornell.edu/projects/mushrooms/"
@@ -254,6 +251,12 @@ Compare defect rates by bag lot, sealer position, load zone, and operator, alway
 Add an event ledger for each deliberate opening: inoculation access, seal closure, fruiting cut, harvest enlargement, and retirement damage. Photograph the bag before and after each event with a ruler. Record tool identity, cleaning step, opening dimensions, room, date, operator, and whether exposed substrate later dried, pooled water, pinned, or developed suspect growth.
 
 This ledger separates a barrier failure from an intentional exposure. If contamination repeatedly starts at a fruiting slit, compare slit timing, blade handling, airflow, condensation, and block maturity before blaming the filter. If it begins at sealed top folds before fruiting, examine fill contamination, seal geometry, and clean-side handling. The method adds causal discipline without claiming that a visible starting point alone identifies an organism or failure route.
+
+## Plan bag orientation before loading the rack
+
+Draw the fruiting face and the route the bag takes during removal on the same shelf sketch. A side-cut bag needs its open face clear of the next bag, while a top-opening format needs vertical space to develop and come off the shelf. Test removal on a representative shelf with adjacent positions occupied. If you have to turn an opened bag into a neighboring cluster to get it out, assign that position a different orientation or remove it from the load plan.
+
+Record the bag format, opening direction, shelf level, and any position that fails the removal test. Use the [fruiting rack capacity worksheet](/growing/mushroom-fruiting-rack-capacity/) to turn that observed restriction into a slot count. Recheck the rack if bag folds or the mature cluster project farther than they did in the trial.
 
 ## References
 
