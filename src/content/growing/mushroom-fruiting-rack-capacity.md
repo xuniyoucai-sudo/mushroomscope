@@ -14,6 +14,8 @@ sources:
     url: "https://smallfarms.cornell.edu/resources/indoor-production/"
   - title: "Cornell Small Farms — Seven Stages of Cultivation"
     url: "https://smallfarms.cornell.edu/resources/methods-of-commercial-mushroom-cultivation-in-the-northeastern-united-states/2-seven-stages-of-cultivation/"
+  - title: "UAF Cooperative Extension — Controlling the Greenhouse Environment"
+    url: "https://www.uaf.edu/ces/publications/database/gardening/controlling-greenhouse-environment.php"
 faq:
   - question: "Can I calculate fruiting capacity from the size of an unopened bag?"
     answer: "Measure the usable shelf run and the space needed by the opened block, growing cluster, and harvest access. Verify the proposed layout with a small load before relying on it."
@@ -62,7 +64,7 @@ The top shelf has three slots. Pooling its 74 and 46 cm runs would yield four on
 
 ## Verify the layout under crop load
 
-Start with enough ready blocks to represent the planned orientations. Check whether the bags can be inserted and removed without moving a neighbor, whether the mature crop stays out of access paths, and whether each label stays visible. Compare representative crop-zone readings under the partial load. For missed or uneven initiation see the [pinning guide](/growing/mushroom-pinning-conditions/). Crop-zone observations can flag a layout for follow-up, while worker exposure and equipment safety require their own established procedures.
+Start with enough ready blocks to represent the planned orientations. Check whether the bags can be inserted and removed without moving a neighbor, whether the mature crop stays out of access paths, and whether each label stays visible. Compare representative crop-zone readings under the partial load. Place monitoring probes near the crop and away from a direct draft when the goal is a representative reading. For missed or uneven initiation see the [pinning guide](/growing/mushroom-pinning-conditions/). Crop-zone observations can flag a layout for follow-up, while worker exposure and equipment safety require their own established procedures.
 
 Record the scan date, shelf and position, bag orientation, occupancy, blocked access, and the next proposed change. Recheck after a larger routine load or any change in block format, shelf height, or opening direction. The smallest applicable limit controls the plan. Follow the rack manufacturer's loading requirements and the facility's access, sanitation, and safety rules throughout.
 
@@ -70,3 +72,4 @@ Record the scan date, shelf and position, bag orientation, occupancy, blocked ac
 
 - [Cornell Small Farms — Indoor Production](https://smallfarms.cornell.edu/resources/indoor-production/) describes environmental management in indoor fruiting spaces.
 - [Cornell Small Farms — Seven Stages of Cultivation](https://smallfarms.cornell.edu/resources/methods-of-commercial-mushroom-cultivation-in-the-northeastern-united-states/2-seven-stages-of-cultivation/) discusses species-dependent bag openings and the interaction of fresh air with humidity and temperature.
+- [UAF Cooperative Extension — Controlling the Greenhouse Environment](https://www.uaf.edu/ces/publications/database/gardening/controlling-greenhouse-environment.php) explains representative sensor placement near the crop and away from direct equipment influence for greenhouse monitoring. The placement principle informs this check, while the rack layout and example dimensions are editorial.
