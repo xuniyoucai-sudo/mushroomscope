@@ -6,15 +6,12 @@ keywords: ["grow oyster mushrooms at home", "oyster mushroom fruiting block", "o
 category: growing
 author: "MushroomScope Editorial Team"
 publishDate: 2026-07-31
-updatedDate: 2026-12-13
-revisionSummary: "Added a matched two-zone airflow trial with fixed observation points, blinded photo review, stop rules, and a failure-inclusive harvest comparison."
+updatedDate: 2026-12-31
+revisionSummary: "Added a pre-pick tray allocation and block-to-refrigerator handoff."
 draft: false
 featured: false
+coverOmissionReason: nonessential-rights-unverified
 relatedEntries: ["mushrooms/oyster-mushroom-guide", "growing/mushroom-fruiting-conditions", "growing/when-to-harvest-mushrooms", "growing/store-homegrown-mushrooms", "growing/mushroom-grain-spawn-guide"]
-coverImage: "../../assets/growing/grow-oyster-mushrooms-home.jpg"
-coverAlt: "Clusters of cultivated oyster mushrooms growing from a home fruiting block"
-imageCredit: "Original MushroomScope editorial illustration"
-imageNote: "Original educational illustration; it depicts a cultivated fruiting block and does not identify wild mushrooms or replace the specific supplier instructions for a culture."
 sources:
   - title: "Cornell Small Farms — Producing Specialty Mushrooms: Outdoor vs. Indoor Systems"
     url: "https://smallfarms.cornell.edu/2019/04/producing-specialty-mushrooms-outdoor-vs-indoor-systems/"
@@ -167,6 +164,10 @@ Before fruiting, photograph each block, record mass if the supplier permits non-
 Hide the block label on duplicate photo sets and ask a second reviewer to score the predeclared visual fields. Keep the first scores and disagreements. Do not increase misting in one zone to compensate for a suspected airflow effect, because that creates a second difference. Stop normal observation and isolate a block if it develops unexpected growth, slime, persistent foul odor, pests, leakage, or unclear identity; never keep a questionable crop in the comparison merely to complete the table.
 
 At harvest, follow each block's supplier cue and record fresh mass only for normal, accepted clusters. Use the original number of blocks as the denominator: excluded or failed blocks remain in the result with their reason rather than disappearing from the comparison. Report first-flush mass, days to first pins, days to accepted harvest, the planned observations, and every deviation. A one-pair result can improve the next setup, but it cannot establish a general optimum for oyster mushrooms.
+
+## Decide which trays will be picked before the first cut
+
+Before picking, count how many labeled trays will fit on the clean refrigerator shelves without crowding. Allocate each tray to a block ID and record the first pick on that tray. If two trays from the same block are moved separately, note both transfer times. This keeps the original oyster block and harvest record connected to each tray. Use the [harvest cooling log](/growing/mushroom-harvest-cooling-log/) to reconcile the trays before the next flush.
 
 ## References
 

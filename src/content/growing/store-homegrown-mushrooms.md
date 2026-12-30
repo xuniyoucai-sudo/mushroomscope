@@ -5,14 +5,11 @@ keywords: ["how to store homegrown mushrooms", "store mushrooms after harvest", 
 category: growing
 author: "MushroomScope Editorial Team"
 publishDate: 2026-08-09
-updatedDate: 2026-08-24
+updatedDate: 2026-12-31
 draft: false
 featured: false
+coverOmissionReason: nonessential-rights-unverified
 relatedEntries: ["growing/when-to-harvest-mushrooms", "growing/mushroom-growing-troubleshooting", "growing/mushroom-contamination-guide"]
-coverImage: "../../assets/growing/store-homegrown-mushrooms-v2.png"
-coverAlt: "Cultivated oyster mushroom cluster in a shallow paper tray beside a clean harvest knife and open refrigerator"
-imageCredit: "Original AI-generated MushroomScope editorial image"
-imageNote: "Original AI-generated post-harvest scene. It does not establish species identity, storage history, refrigerator temperature, or edibility."
 sources:
   - title: "FDA — Selecting and Serving Produce Safely"
     url: "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
@@ -141,6 +138,10 @@ One short label prevents a lot of guesswork. Record the culture or product label
 The record also keeps storage separate from cultivation troubleshooting. If the crop formed poorly, revisit [mushroom-growing troubleshooting](/growing/mushroom-growing-troubleshooting/) and the [harvest guide](/growing/when-to-harvest-mushrooms/) with the supplier's strain-specific information. Do not change a culture's fruiting settings based on a refrigerator-storage issue.
 
 When sound cultivated mushrooms are intentionally preserved for short refrigerated service, the [quick pickled mushroom method](/recipes/pickled-mushrooms/) records vinegar strength, retained brine and cooling without presenting the jar as shelf-stable canning.
+
+## Distinguish refrigerator movement from a missing cold history
+
+A tray that moves between two shelves in the same working refrigerator can keep its original entry time. Record the move as a new location with its own timestamp. If a tray leaves refrigeration and returns, record both events. For example, a tray logged into shelf A at 08:20 and moved to shelf B inside the same refrigerator at 08:45 has one entry time and two shelf locations. Finding a tray at 08:45 with no entry record leaves its earlier handling unknown. Do not use its current appearance or a later reading to clear a questionable batch. The [harvest cooling log](/growing/mushroom-harvest-cooling-log/) uses separate entries to preserve the transfer history.
 
 ## References
 
