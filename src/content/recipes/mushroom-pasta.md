@@ -14,6 +14,7 @@ coverImage: "../../assets/recipes/mushroom-pasta-method.webp"
 coverAlt: "Method diagram showing browned cremini, cream and adding Parmesan off heat"
 imageCredit: "MushroomScope Editorial Team"
 imageSource: "Original MushroomScope method diagram"
+imageNote: "Original editorial diagram of the recipe method or worksheet steps."
 imageLicense: "Original work; all rights reserved"
 relatedEntries: ["mushrooms/cremini-mushroom-guide", "recipes/mushroom-risotto", "recipes/creamy-mushroom-soup"]
 sources:
@@ -21,8 +22,8 @@ sources:
     url: "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
   - title: "FDA — Are You Storing Food Safely?"
     url: "https://www.fda.gov/consumers/consumer-updates/are-you-storing-food-safely"
-  - title: "USDA FSIS — Leftovers and Food Safety"
-    url: "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety"
+  - title: "USDA FSIS — Reheating Leftovers Safely"
+    url: "https://ask.fsis.usda.gov/article/How-do-I-reheat-leftovers-safely/"
 faq:
   - question: "Which mushrooms work best for creamy mushroom pasta?"
     answer: "Use cultivated cremini mushrooms from a reputable food supplier. Do not substitute an unidentified wild mushroom."
@@ -67,10 +68,10 @@ Use labeled cultivated mushrooms from a food supplier. Cooking cannot make an un
 
 Refrigerate leftovers in shallow containers within two hours, or within one hour above 90°F (32°C). Keep the refrigerator at or below 40°F (4°C). Reheat portions to 165°F (74°C) throughout and discard leftovers with an unsafe or unknown holding history. If wild or unidentified mushrooms may have been eaten, contact local poison control or emergency services promptly.
 
-See the [FDA produce handling guide](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely) and [USDA leftover guidance](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety).
+See the [FDA produce handling guide](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely) and [USDA reheating guidance](https://ask.fsis.usda.gov/article/How-do-I-reheat-leftovers-safely/).
 
 ## References
 
 - [FDA — Selecting and Serving Produce Safely](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely)
 - [FDA — Are You Storing Food Safely?](https://www.fda.gov/consumers/consumer-updates/are-you-storing-food-safely)
-- [USDA FSIS — Leftovers and Food Safety](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety)
+- [USDA FSIS — Reheating Leftovers Safely](https://ask.fsis.usda.gov/article/How-do-I-reheat-leftovers-safely/)
