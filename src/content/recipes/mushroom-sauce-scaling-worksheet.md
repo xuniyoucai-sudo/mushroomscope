@@ -1,0 +1,66 @@
+---
+title: "Mushroom Sauce Scaling Worksheet"
+seoTitle: "Mushroom Sauce Scaling Worksheet for Pasta and Stroganoff"
+description: "Scale mushroom sauce by portions, estimate skillet batches, and record stock reduction and finishing liquid."
+keywords: ["scale mushroom sauce", "mushroom pasta sauce portions", "stroganoff sauce scaling"]
+category: recipes
+author: "MushroomScope Editorial Team"
+publishDate: 2027-01-01
+updatedDate: 2027-01-01
+draft: false
+featured: false
+coverImage: "../../assets/recipes/mushroom-sauce-scaling-worksheet-method.webp"
+coverAlt: "Worksheet diagram showing portion scaling, skillet batches and stock reduction"
+imageCredit: "MushroomScope Editorial Team"
+imageSource: "Original MushroomScope method diagram"
+imageLicense: "Original work; all rights reserved"
+relatedEntries: ["recipes/mushroom-pasta", "recipes/vegan-mushroom-stroganoff"]
+sources:
+  - title: "FDA — Selecting and Serving Produce Safely"
+    url: "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
+  - title: "FDA — Are You Storing Food Safely?"
+    url: "https://www.fda.gov/consumers/consumer-updates/are-you-storing-food-safely"
+  - title: "USDA FSIS — Leftovers and Food Safety"
+    url: "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety"
+faq:
+  - question: "How do I double mushroom sauce?"
+    answer: "Double the ingredients by weight or volume and brown the mushrooms in as many batches as the skillet needs."
+  - question: "Should I double the simmer time?"
+    answer: "Use the target volume after reduction. Pan shape and heat affect how fast the stock evaporates."
+  - question: "How much pasta water should I add?"
+    answer: "Add a tablespoon at a time while tossing and record the total used."
+---
+
+When a four-serving mushroom sauce becomes dinner for seven, multiply the ingredients by 1.75. Skillet batches and finishing liquid need their own measurements. Copy the table below for the pan and cream you actually use.
+
+## Calculate portions and skillet batches
+
+Divide the desired servings by the original servings. Multiply the dry pasta mass, sliced mushroom mass, and main sauce ingredients by that factor. For batch count, divide the new mushroom mass by the amount your skillet holds in a loose layer and round up.
+
+| Measure | Original | Planned | Actual |
+| --- | ---: | ---: | ---: |
+| Servings | | | |
+| Dry noodles or pasta (g) | | | |
+| Sliced mushrooms (g) | | | |
+| Loose skillet load (g) | | | |
+| Browning batches | | | |
+| Stock before reduction (ml) | | | |
+| Stock after reduction (ml) | | | |
+| Cream (ml) | | | |
+| Water added to finish (ml) | | | |
+
+## Worked example for seven servings
+
+These are planning numbers for [vegan mushroom stroganoff](/recipes/vegan-mushroom-stroganoff/). A four-serving batch uses 450 g mushrooms, 300 g noodles, 500 ml stock, and 180 ml plant cream. Seven servings plan for about 790 g mushrooms, 525 g noodles, 875 ml stock, and 315 ml cream. A skillet that holds 225 g mushrooms in a loose layer needs four browning batches because three batches only handle 675 g.
+
+If the smaller recipe takes 500 ml stock down to about 250 ml, the larger batch aims for about 440 ml before cream. Measure the reduction by volume or compare against a level marked using clean water in the empty pan. Evaporation time varies with pan width and burner setting. Record any last-minute water addition separately. For [creamy Parmesan pasta](/recipes/mushroom-pasta/), leave the stock rows empty and record the actual pasta water used after tossing.
+
+## Use the record on the next cook
+
+If the finished sauce was too salty, record the stock brand and how far you reduced it. If there was too little sauce per bowl, record the sauce volume actually served and the number of bowls it covered. Change one variable on the next cook so the result is easier to interpret. Use store-bought cultivated mushrooms and follow [FDA produce handling](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely) and [USDA leftover guidance](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety) when scaling the batch.
+
+## References
+
+- [FDA — Selecting and Serving Produce Safely](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely)
+- [FDA — Are You Storing Food Safely?](https://www.fda.gov/consumers/consumer-updates/are-you-storing-food-safely)
+- [USDA FSIS — Leftovers and Food Safety](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety)
