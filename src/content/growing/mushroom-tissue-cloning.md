@@ -6,7 +6,7 @@ keywords: ["mushroom tissue cloning","clone mushroom to agar","mushroom inner ti
 category: growing
 author: "MushroomScope Editorial Team"
 publishDate: 2026-09-22
-updatedDate: 2026-10-17
+updatedDate: 2027-01-01
 revisionSummary: "Added donor-tissue geometry controls, paired plate attribution, sector-transfer decision rules, and a contamination-cause ledger."
 draft: false
 featured: false
@@ -22,6 +22,8 @@ equipment: ["sterile agar plates", "sterile scalpel or forceps", "validated clea
 contaminationRisks: [{ name: "Exterior organisms enter with the donor", prevention: "Tear the fruit body open and sample a tiny untouched internal fragment." }, { name: "Repeated transfers hide identity and lineage errors", prevention: "Use unique IDs and preserve every parent-child relationship in the culture record." }]
 steps: [{ title: "Document the donor", instruction: "Record source, species label, strain or lot, substrate, flush, maturity, and harvest time." }, { title: "Prepare before opening", instruction: "Label plates, arrange sterile tools, and establish a clean-to-dirty workflow." }, { title: "Expose inner tissue", instruction: "Tear rather than cut through the exterior and sample untouched firm tissue." }, { title: "Observe and transfer", instruction: "Move a clean leading margin to new agar without treating appearance as proof of purity." }, { title: "Verify performance", instruction: "Test a traceable master in a small matched production trial." }]
 sources:
+  - title: "UF/IFAS — Oyster Mushroom Mother Cultures and Spawn"
+    url: "https://ask.ifas.ufl.edu/publication/SS663"
   - title: "Cornell seven stages of cultivation"
     url: "https://smallfarms.cornell.edu/resources/methods-of-commercial-mushroom-cultivation-in-the-northeastern-united-states/2-seven-stages-of-cultivation/"
   - title: "CDC steam sterilization"
@@ -84,7 +86,7 @@ Lift the lid only enough to place the fragment near the agar center, without tou
 
 ## Incubate sealed plates and observe sectors
 
-Incubate under the species and laboratory protocol, away from food and living spaces where possible. Observe through the sealed plate. Photograph growth at fixed intervals and note bacterial sheen, colored sporulation, satellites, irregular margins, or unexpected odors without opening. Mycelium appearance alone cannot verify purity or species.
+Incubate under the species and laboratory protocol, away from food and living spaces where possible. Observe through the sealed plate. Photograph the documented cultivated mushroom culture through the sealed plate. If you see unexpected growth or a compromised seal, quarantine the plate without opening or smelling it. Mycelium appearance alone cannot verify purity or species.
 
 ### Read distance, texture, and timing together
 
@@ -94,9 +96,9 @@ Record first visible recovery and the distance from tissue to colony margin on a
 
 A leading-edge transfer may separate clean growth from a localized competitor, but repeated transfers can spread an unseen contaminant and consume time. Do not open heavily sporulating plates in the clean workspace. Establish discard criteria and move suspect cultures out sealed. A clean-looking plate is a candidate for further testing, not proof that downstream grain is safe.
 
-### Transfer from an interpretable leading edge
+### Retire a suspect plate
 
-When a clean-looking margin is well separated from a visible competitor, take a small piece from that margin to a new labeled plate. Do not cut through the contaminant or assume repeated transfer removes bacteria embedded with mycelium. If the plate is overrun, sporulating, or ambiguous, discard it through the lab's contained waste procedure and restart from a better donor. The [contamination guide](/growing/mushroom-contamination-guide/) supports triage without encouraging risky reopening.
+A visible competitor makes the plate unsuitable for a home food-mushroom workflow. Keep it closed, discard it through the applicable route and restart with a documented cultivated donor. If the plate is overrun, sporulating, or ambiguous, discard it through the lab's contained waste procedure and restart from a better donor. The [contamination guide](/growing/mushroom-contamination-guide/) supports triage without encouraging risky reopening.
 
 ## Preserve identity and performance records
 

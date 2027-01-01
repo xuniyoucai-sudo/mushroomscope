@@ -6,7 +6,7 @@ keywords: ["mushroom culture storage","store mushroom agar slants","mushroom cul
 category: growing
 author: "MushroomScope Editorial Team"
 publishDate: 2026-09-07
-updatedDate: 2026-10-25
+updatedDate: 2027-01-01
 draft: false
 featured: false
 relatedEntries: ["growing/mushroom-grain-spawn-guide", "growing/mushroom-contamination-guide", "growing/sterilize-mushroom-substrate"]
@@ -72,7 +72,7 @@ Refrigeration slows many cultures, but some fungi are injured by temperatures to
 
 Measure the storage space independently. Door openings, automatic defrost, shelf position, loading, room heat, power interruptions, and failing seals create excursions that a front-panel display may hide. Place a checked logger where samples actually sit, document alarm limits and contacts, and review both minimum and maximum readings. A single current reading cannot reconstruct a weekend failure.
 
-Do not confuse an ordinary freezer with cryopreservation. ATCC describes long-term preservation of many fungi below −130°C and emphasizes controlled preparation, cooling, monitoring, recovery, and cryogenic safety. Its technical document also notes that methods vary with sporulation and organism behavior. Those conditions require purpose-built equipment and trained handling; liquid nitrogen can cause severe cold injury, oxygen displacement, or vial hazards.
+Do not confuse an ordinary freezer with cryopreservation. ATCC’s professional preservation guidance describes specialized cryogenic collections. A commercial mushroom supplier’s documented storage instructions govern a household grow. Its technical document also notes that methods vary with sporulation and organism behavior. Those conditions require purpose-built equipment and trained handling; liquid nitrogen can cause severe cold injury, oxygen displacement, or vial hazards.
 
 Keep cultures out of food, medicine, and household storage. Institutional work must follow its biosafety, access, shipping, waste, and emergency rules. A culinary species is still a living laboratory culture that may carry an unknown contaminant.
 

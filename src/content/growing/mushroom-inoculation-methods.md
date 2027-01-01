@@ -5,7 +5,7 @@ keywords: ["mushroom inoculation methods","agar liquid culture grain spawn"]
 category: growing
 author: "MushroomScope Editorial Team"
 publishDate: 2026-09-21
-updatedDate: 2026-10-30
+updatedDate: 2027-01-01
 revisionSummary: "Rebuilt a repetitive comparison into a receiver-first decision matrix with measurable inoculum doses, release gates, lineage controls, and method-specific failure diagnosis."
 draft: false
 featured: false
@@ -24,7 +24,7 @@ sources:
   - title: "Cornell Small Farms mushroom cultivation resources"
     url: "https://smallfarms.cornell.edu/projects/mushrooms/"
   - title: "Penn State spawning to casing in commercial mushroom production"
-    url: "https://extension.psu.edu/spawning-to-casing-in-commercial-mushroom-production"
+    url: "https://extension.psu.edu/seeding-substrate-and-management-of-growing-agaricus-bisporus"
   - title: "CDC steam sterilization guidance"
     url: "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/steam-sterilization.html"
 faq:
@@ -97,13 +97,13 @@ Log colonization is measured over seasons, not by comparing it with a grain jar.
 
 ## Design a clean, traceable workflow
 
-Arrange work from cleanest and most valuable material toward dirtier tasks. Confirm that treated receivers have cooled to the validated range, inspect filters and seals, stage labels and sterile tools, and write the transfer plan before opening anything. Do not improvise an open flame around wet alcohol. A still-air box or filtered workstation reduces moving-air exposure only when its preparation and use are consistent; it does not rescue dirty inoculum or an inadequate substrate treatment.
+Arrange work from cleanest and most valuable material toward dirtier tasks. Confirm that treated receivers have cooled to the validated range, inspect filters and seals, stage labels and sterile tools, and write the transfer plan before opening anything. Do not improvise an open flame around wet alcohol. A still-air box or filtered workstation can reduce moving-air exposure during the described food-mushroom work when used as intended; it does not rescue dirty inoculum or an inadequate substrate treatment.
 
 Give every receiver a unique ID connected to inoculum lot, parent vessel, method, dose, operator, time, and treatment batch. Keep an uninoculated receiver from the same treatment load when diagnosing recurring failures. If that control fails, investigate treatment, sealing, cooling, or handling before blaming culture vigor. If only children of one donor fail, quarantine its siblings and review the lineage branch.
 
 ### Release, hold, and reject are different outcomes
 
-Write three outcomes before observation. Release means the receiver meets the expected recovery pattern and has no recorded rejection sign. Hold means evidence is incomplete—for example, a liquid-culture agar test has not matured or one sector needs another observation. Reject means the prewritten contamination or integrity threshold was crossed. Never open a suspect jar merely to smell it; isolate it and follow a disposal method appropriate to the container and local rules.
+Write three outcomes before observation. Release here means eligibility to continue an internal propagation trial for a documented cultivated food species. Visible recovery is insufficient for identity, food safety or sterility. Hold means evidence is incomplete—for example, a liquid-culture agar test has not matured or one sector needs another observation. Reject means the prewritten contamination or integrity threshold was crossed. Never open a suspect jar merely to smell it; isolate it and follow a disposal method appropriate to the container and local rules.
 
 ## Run a carrier comparison with one decision rule
 
@@ -142,5 +142,5 @@ Use plugs in recently cut, suitable logs according to the supplier's tree, spaci
 ## References
 
 - Cornell Small Farms. [Specialty mushroom cultivation resources](https://smallfarms.cornell.edu/projects/mushrooms/). Species, substrate, outdoor log, and production context.
-- Penn State Extension. [Spawning to casing in commercial mushroom production](https://extension.psu.edu/spawning-to-casing-in-commercial-mushroom-production). Commercial spawn handling and production sequence.
+- Penn State Extension. [Seeding substrate and management of commercial button mushrooms](https://extension.psu.edu/seeding-substrate-and-management-of-growing-agaricus-bisporus). Commercial spawn handling and production sequence.
 - Centers for Disease Control and Prevention. [Steam sterilization guidance](https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/steam-sterilization.html). Principles and limits of monitored steam processes; not a substitute for a validated food-production cycle.

@@ -5,7 +5,7 @@ keywords: ["Trametes versicolor","turkey tail","mushroom identification","mushro
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-07-31
-updatedDate: 2026-10-07
+updatedDate: 2027-01-01
 revisionSummary: "Added pore-density measurement, bracket cross-section records, substrate succession, and a strict separation between field identity and extract evidence."
 draft: false
 featured: false
@@ -41,7 +41,7 @@ faq:
   - question: "Can beginners grow it?"
     answer: "The database rates cultivation as moderate. Beginners should use authenticated spawn or a reputable ready-to-fruit block, follow the supplier's temperature and hygiene instructions, and discard cultures showing unexplained mold colors or foul odors."
   - question: "Does it have proven health benefits?"
-    answer: "It has nutritional or research interest, but that wording must not be converted into a treatment claim. Laboratory findings do not prove clinical benefit, and human evidence must match the exact species, preparation, dose, and outcome."
+    answer: "Human studies concern particular preparations and outcomes. The NCI describes a defined PSK product used alongside cancer treatment in Japan. That research does not establish a benefit for wild conks, home tea or retail powder."
   - question: "How should it be stored?"
     answer: "Refrigerate fresh cultivated mushrooms promptly in breathable food-safe packaging and use them while sound. Keep dried material sealed, dry, and away from heat. Follow local recall notices and discard spoiled or contaminated products."
 scientificName: "Trametes versicolor"
@@ -73,8 +73,8 @@ edibility:
   status: inedible
   notes: "Leathery and not used as an ordinary edible mushroom; commercial extracts and teas are separate products."
 toxicity:
-  level: low
-  notes: "Not known as an acute poisonous conk, but lookalike identity, contamination, allergy, extract interactions, and treatment claims require caution."
+  level: unknown
+  notes: "This species account does not establish the safety of ingestion. Products, preparations and individual treatment decisions need separate clinical evaluation."
 nutrition:
   summary: "Not eaten in a conventional serving; studied preparations contain protein-bound polysaccharides and other constituents, but chemical content depends on production and extraction."
 growingDifficulty:
@@ -202,11 +202,11 @@ Drying and extraction create new identities. A dried whole conk is not a standar
 
 ## Safety
 
-The conk is too leathery for normal eating. Supplements can cause digestive symptoms or allergy, and quality varies. People who are pregnant, breastfeeding, immunocompromised, awaiting transplantation, receiving chemotherapy, or taking immune-modifying drugs should seek clinical advice before use. Never stop or delay prescribed treatment. Confirm the fungus itself and the manufacturer’s testing; a common name and a photograph do not establish identity or purity.
+The USDA field guide treats these leathery brackets as inedible. The clinical evidence concerns named preparations and cannot establish the safety of a field collection or a retail supplement. People who are pregnant, breastfeeding, immunocompromised, awaiting transplantation, receiving chemotherapy, or taking immune-modifying drugs should seek clinical advice before use. Never stop or delay prescribed treatment. Confirm the fungus itself and the manufacturer’s testing; a common name and a photograph do not establish identity or purity.
 
-General food practice still applies: source cultivated mushrooms from reputable producers, transport them cool, wash hands and utensils, prevent contact with raw animal foods, and cook with clean equipment. Cooking can reduce microbial risk and improve digestibility, but it cannot make a poisonous species safe and may not destroy every toxin or environmental contaminant.
+Keep field collections away from food preparation and label them as observation material. Cooking cannot make a poisonous lookalike safe.
 
-Children, older adults, pregnant people, and immunocompromised individuals can face greater consequences from foodborne infection. Follow national and local recall advice. For severe vomiting, persistent diarrhea, confusion, jaundice, breathing difficulty, or symptoms after eating an unidentified wild mushroom, contact emergency services or a poison center immediately; do not wait for an online identification.
+If someone may have eaten an unidentified wild mushroom, [contact the local poison center promptly](https://www.poison.org/articles/wild-mushroom-warning), even without symptoms. For a medical emergency, call emergency services.
 
 
 For a side-by-side decision record, use the [structure-first turkey tail lookalikes guide](/identification/turkey-tail-lookalikes/) to compare the pore layer, bracket thickness, hair zones, host, and aging effects.
@@ -215,7 +215,7 @@ For a side-by-side decision record, use the [structure-first turkey tail lookali
 
 The lower surface carries more separating value than the colorful bands above it. Photograph a clean, mature underside beside a millimetre scale and count pore openings across several one-millimetre spans rather than estimating from memory. Repeat near the margin and closer to the attachment because pore visibility changes with age and angle. Record whether the surface is genuinely poroid, smooth, toothed, or maze-like and whether bruising or age has shifted it from white toward cream.
 
-A phone macro lens can distort the edge of the frame, so place the scale and central pore field on the same plane. Report the range you can actually resolve. “Several tiny round pores per millimetre” is stronger than a copied universal number when the image does not support exact counting. If pores cannot be seen, the record is incomplete no matter how convincing the concentric cap bands look.
+A phone macro lens can distort the edge of the frame, so place the scale and central pore field on the same plane. Report the range you can actually resolve. The [NC State Mycological Herbarium account](https://ncslg.cals.ncsu.edu/trametes-versicolor-l-lloyd/) describes circular to angular pores, four to five per millimetre in its account. Use this as a comparison and report only what your specimen or photograph resolves. If pores cannot be seen, the record is incomplete no matter how convincing the concentric cap bands look.
 
 ## Cut one bracket and document the tissue stack
 

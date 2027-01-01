@@ -5,7 +5,7 @@ keywords: ["mushroom substrate hydration","substrate field capacity","mushroom s
 category: growing
 author: "MushroomScope Editorial Team"
 publishDate: 2026-09-22
-updatedDate: 2026-12-28
+updatedDate: 2027-01-01
 revisionSummary: "Added a lot-change decision workflow and a link to the companion worksheet."
 draft: false
 featured: false
@@ -24,8 +24,8 @@ steps: [{ title: "Define the denominator", instruction: "Record dry ingredient m
 sources:
   - title: "Penn State substrate management"
     url: "https://extension.psu.edu/seeding-substrate-and-management-of-growing-agaricus-bisporus"
-  - title: "Cornell DIY substrates"
-    url: "https://smallfarms.cornell.edu/2025/04/the-science-of-diy-mushroom-substrates/"
+  - title: "Cornell Seven Stages of Cultivation"
+    url: "https://smallfarms.cornell.edu/resources/methods-of-commercial-mushroom-cultivation-in-the-northeastern-united-states/2-seven-stages-of-cultivation/"
   - title: "Penn State growing procedures"
     url: "https://extension.psu.edu/basic-procedures-for-agaricus-mushroom-growing"
 faq:
@@ -127,7 +127,7 @@ Document supplier and season changes. A new pellet lot, differently milled bran,
 
 ## Calculate wet basis and water-to-dry-solids separately
 
-Suppose 1,000 grams of an ingredient arrives at 10 percent moisture on a wet basis. It contains 900 grams of dry solids and 100 grams of water. Adding 1,350 grams of water produces 1,450 grams total water in a 2,350-gram mix. The resulting wet-basis moisture is 1,450 divided by 2,350, or about 61.7 percent. The water-to-dry-solids ratio is 1,450 divided by 900, or about 1.61 to 1. These two numbers describe the same mix with different denominators.
+For arithmetic only, assume 1,000 grams of material at a measured 10 percent wet-basis moisture. These numbers illustrate water accounting and give no target for inoculation. It contains 900 grams of dry solids and 100 grams of water. Adding 1,350 grams of water produces 1,450 grams total water in a 2,350-gram mix. The resulting wet-basis moisture is 1,450 divided by 2,350, or about 61.7 percent. The water-to-dry-solids ratio is 1,450 divided by 900, or about 1.61 to 1. These two numbers describe the same mix with different denominators.
 
 If the ingredient’s starting moisture is ignored, the calculation would use 1,350 grams of water and report about 57.4 percent. That four-point difference is not a biological mystery; it is a bookkeeping error. Record whether supplier moisture is measured, lot-specific, or estimated, and retain the unrounded masses so the calculation can be corrected later.
 
@@ -139,7 +139,7 @@ If the bottom sample is consistently wetter, investigate addition sequence, mixi
 
 ## Reconcile mass through heat treatment
 
-Weigh representative sealed units before and after pasteurization or sterilization using the same cooled, externally dry condition. A gain can indicate water entry or condensation retained by the container; a loss can indicate venting, leakage, or evaporation. Location within the treatment load may matter, so sample more than one position and preserve the load map.
+Compare representative units before treatment and after the containers have cooled, when permitted by the method. Measure in the same external condition; free water outside the container can bias the reading. A gain can indicate water entry or condensation retained by the container; a loss can indicate venting, leakage, or evaporation. Location within the treatment load may matter, so sample more than one position and preserve the load map.
 
 Do not infer internal moisture uniformity from total bag mass alone. Water can migrate and collect at a cool surface while the center remains different. Pair mass change with seal integrity, filter condition, visible pooling, and later colonization observations. Opening a processed nutrient bag to take a casual moisture sample changes its contamination risk and is not an acceptable rescue method.
 
@@ -194,5 +194,5 @@ Not necessarily. Room humidity limits surface drying but does not restore intern
 ## References
 
 1. [Penn State substrate management](https://extension.psu.edu/seeding-substrate-and-management-of-growing-agaricus-bisporus)
-2. [Cornell DIY substrates](https://smallfarms.cornell.edu/2025/04/the-science-of-diy-mushroom-substrates/)
+2. [Cornell Seven Stages of Cultivation](https://smallfarms.cornell.edu/resources/methods-of-commercial-mushroom-cultivation-in-the-northeastern-united-states/2-seven-stages-of-cultivation/)
 3. [Penn State growing procedures](https://extension.psu.edu/basic-procedures-for-agaricus-mushroom-growing)

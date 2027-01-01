@@ -6,11 +6,13 @@ keywords: ["pasteurize vs sterilize mushroom substrate", "mushroom substrate pas
 category: growing
 author: "MushroomScope Editorial Team"
 publishDate: 2026-08-05
-updatedDate: 2026-08-24
+updatedDate: 2027-01-01
 draft: false
 featured: false
 relatedEntries: ["growing/mushroom-substrate-guide", "growing/mushroom-grow-bag-guide", "growing/mushroom-contamination-guide"]
 sources:
+  - title: "CPSC Staff — Pressure Cooker Lid and Depressurization Safety"
+    url: "https://www.cpsc.gov/s3fs-public/CPSC-Staff-Letter-to-UL-1026_8-27-24.pdf#page=5"
   - title: "NCAT — Mushroom Cultivation"
     url: "https://www.ncat.org/publication/mushroom-cultivation/"
   - title: "Penn State Extension — Growing Mushrooms: Microbial Activity in Substrate"
@@ -44,7 +46,7 @@ coverOmissionReason: nonessential-rights-unverified
 
 Pasteurization and sterilization are different tools, not interchangeable badges of being “extra clean.” Pasteurization reduces competitor organisms in a suitable substrate; sterilization is used where a more controlled starting material is needed. The practical choice begins with the substrate, its nutrient level, the mushroom you plan to grow, and the level of clean handling you can actually maintain after treatment.
 
-For many home growers, the best first decision is even simpler: buy an authenticated ready-to-fruit block or follow one established method for one species. NCAT notes that low-nutrient straw can suit a heat-pasteurized oyster workflow, whereas supplemented sawdust and grain require full sterilization and more careful later handling. That distinction is more useful than copying a single temperature, time, or social-media recipe.
+For many home growers, the best first decision is even simpler: buy an authenticated ready-to-fruit block or follow one established method for one species. UF/IFAS documents a pasteurized wheat-straw workflow for oysters and a distinct preparation for grain spawn. Match each method to its intended substrate. That distinction is more useful than copying a single temperature, time, or social-media recipe.
 
 ## What each treatment is trying to do
 
@@ -87,7 +89,7 @@ The table describes decisions, not interchangeable recipes. Two methods using th
 
 A pressure canner or other pressure vessel introduces burn, steam, blockage, and equipment-failure hazards in addition to cultivation concerns. Use only equipment intended and rated for the process, read the current manufacturer manual, inspect the parts it identifies, and stay within its permitted load and operating instructions. A cooking pot, improvised sealed vessel, or modified appliance is not a substitute.
 
-Do not infer pressure from appearance or bypass locks, vents, gauges, weights, seals, or cool-down procedures. Keep children and pets away from the work area, use stable heat, and allow the vessel to depressurize exactly as its manufacturer directs. Opening or cooling it forcibly can cause severe injury and can also compromise the substrate containers.
+Do not infer pressure from appearance or bypass locks, vents, gauges, weights, seals, or cool-down procedures. Keep children and pets away from the work area, use stable heat, and allow the vessel to depressurize exactly as its manufacturer directs. The [CPSC pressure-cooker safety correspondence](https://www.cpsc.gov/s3fs-public/CPSC-Staff-Letter-to-UL-1026_8-27-24.pdf#page=5) highlights how a lid that is difficult to remove can indicate remaining pressure. Never force it open. A household cooking setting gives no assurance that a substrate process has been validated.
 
 Elevation, equipment design, package type, and load geometry can affect a validated process, which is another reason this page does not publish a universal cycle. If the cultivation method and equipment manual cannot be reconciled clearly, stop and obtain guidance from the equipment maker, culture supplier, or an appropriate extension resource.
 

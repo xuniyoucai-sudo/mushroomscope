@@ -6,12 +6,14 @@ keywords: ["mushroom liquid culture", "liquid culture recipe", "test mushroom li
 category: growing
 author: "MushroomScope Editorial Team"
 publishDate: 2026-09-09
-updatedDate: 2026-11-06
+updatedDate: 2027-01-01
 revisionSummary: "Added matched agar-release sampling, transfer-line carryover controls, and a quantitative recovery gate that keeps failed units in the denominator."
 draft: false
 featured: false
 relatedEntries: ["growing/mushroom-grain-spawn-guide", "growing/sterilize-mushroom-substrate", "growing/mushroom-contamination-guide"]
 sources:
+  - title: "Utah State University Extension — Electric Pressure Cookers"
+    url: "https://extension.usu.edu/preserve-the-harvest/research/electric-pressure-cookers-what-you-need-to-know"
   - title: "Cornell Small Farms — Indoor Production"
     url: "https://smallfarms.cornell.edu/resources/indoor-production/"
   - title: "Cornell Small Farms — Seven Stages of Cultivation"
@@ -111,13 +113,13 @@ Inspect ports, gaskets, lids, and jars for cracks or degraded material. Replace 
 
 ## Pressure steam is not ordinary boiling
 
-Nutrient broth must begin sterile because even a small surviving population can expand rapidly. Pressure steam reaches conditions not achieved by an open boiling pot. CDC material explains steam sterilization principles; home mushroom work should also follow the pressure-canner manufacturer's operating, venting, loading, cooling, and altitude instructions.
+For this cultivated food-mushroom workflow, use a trusted prepared culture and the exact documented media process. Clear broth and a completed pressure cycle cannot demonstrate sterility. Pressure steam reaches conditions not achieved by an open boiling pot. CDC explains steam sterilization in a health-care context. [Utah State Extension](https://extension.usu.edu/preserve-the-harvest/research/electric-pressure-cookers-what-you-need-to-know) distinguishes electric cooking devices from other pressure equipment. Use a unit rated for the named equipment, load and container in the cultivation method, and follow its manufacturer’s instructions.
 
 Do not copy a time from a video without matching jar volume, load, vessel, altitude, and validated process. This guide cannot certify a universal cycle. If the equipment documentation and chosen cultivation protocol conflict, stop and resolve that conflict before processing.
 
 ## Cool completely before inoculating
 
-After the cycle, allow pressure to return naturally and jars to cool fully. Forced cooling can damage glass or pull contaminated air through stressed seals. Warm broth may injure the desired culture and creates convection that complicates a still-air workspace.
+After the cycle, let the vessel depressurize and cool as its manufacturer directs. Never force the lid. Forced cooling can damage glass or pull contaminated air through stressed seals. Warm broth may injure the desired culture and creates convection that complicates a still-air workspace.
 
 Inspect cooled jars for cracks, leaks, displaced filters, unexpected loss of volume, or severe darkening. Keep at least one uninoculated control jar when practical. A control that later changes appearance signals a process or container problem independent of the inoculation source.
 

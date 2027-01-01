@@ -6,11 +6,13 @@ keywords: ["mushroom grain spawn", "how to use grain spawn", "buy mushroom spawn
 category: growing
 author: "MushroomScope Editorial Team"
 publishDate: 2026-08-11
-updatedDate: 2026-08-24
+updatedDate: 2027-01-01
 draft: false
 featured: false
 relatedEntries: ["growing/mushroom-substrate-guide", "growing/grow-oyster-mushrooms-home", "growing/mushroom-contamination-guide", "growing/mushroom-growing-beginners"]
 sources:
+  - title: "UF/IFAS — Oyster Mushroom Mother Cultures and Spawn"
+    url: "https://ask.ifas.ufl.edu/publication/SS663"
   - title: "Cornell Small Farms — The Three Sectors of the Specialty Mushroom Industry"
     url: "https://smallfarms.cornell.edu/2020/04/the-three-sectors-of-the-specialty-mushroom/"
   - title: "Cornell Small Farms — Producing Specialty Mushrooms: Outdoor vs. Indoor Systems"
@@ -98,13 +100,13 @@ Do not mix questionable spawn into a larger substrate to “see what happens,”
 
 Confirm species, strain, supplier, lot, production or best-use date, storage instructions, and the substrate for which it was sold. Photograph the sealed package on arrival. Grain should be colonized in the pattern expected by that supplier, without unexplained wet pockets, slime, swelling, insects, foul odor, or green, black, orange, or pink growth.
 
-Mycelium appearance differs by species and age. A fine culture is not automatically weak, and a very dense white mass is not proof of purity. If the filter, seal, or bag is damaged, isolate the package and contact the supplier before opening. Do not smell a suspect bag closely or open it in the clean work area.
+The [UF/IFAS oyster spawn guide](https://ask.ifas.ufl.edu/publication/SS663) describes grain as a carrier for a documented cultivated mushroom culture. Compare the sealed lot to the supplier’s expected growth pattern. A fine culture is not automatically weak, and a very dense white mass is not proof of purity. If the filter, seal, or bag is damaged, isolate the package and contact the supplier before opening. Do not smell a suspect bag closely or open it in the clean work area.
 
 ## Store spawn according to the supplier
 
 Some spawn is shipped for immediate use; other products tolerate a specified refrigerated period. Follow the exact label because temperature and shelf life vary by species and carrier. Do not freeze unless the supplier explicitly permits it, and do not leave a delivery in direct sun or a hot vehicle.
 
-Keep each lot separate and preserve its label. Rotation should use documented dates rather than memory. If spawn fruits inside the bag, becomes excessively wet, or passes its recommended window, ask the supplier whether it remains suitable instead of increasing the inoculation rate to compensate.
+Keep each lot separate and preserve its label. Rotation should use documented dates rather than memory. If spawn fruits inside the bag, becomes excessively wet, or passes its recommended window, hold that lot apart from usable spawn and ask the supplier for its disposition. Increasing the inoculation rate cannot resolve questionable storage or package integrity.
 
 ## Prepare a clean inoculation sequence
 

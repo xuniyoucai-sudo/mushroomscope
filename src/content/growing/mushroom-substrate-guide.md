@@ -6,13 +6,15 @@ keywords: ["mushroom substrate guide", "mushroom growing substrate", "mushroom s
 category: growing
 author: "MushroomScope Editorial Team"
 publishDate: 2026-07-31
-updatedDate: 2026-12-28
+updatedDate: 2027-01-01
 revisionSummary: "Added a lot-change decision workflow and a link to the companion worksheet."
 draft: false
 featured: false
 coverOmissionReason: nonessential-rights-unverified
 relatedEntries: ["growing/mushroom-growing-beginners", "growing/outdoor-mushroom-bed", "growing/sterilize-mushroom-substrate", "growing/store-homegrown-mushrooms"]
 sources:
+  - title: "Cornell Small Farms — Seven Stages of Cultivation"
+    url: "https://smallfarms.cornell.edu/resources/methods-of-commercial-mushroom-cultivation-in-the-northeastern-united-states/2-seven-stages-of-cultivation/"
   - title: "Cornell Small Farms — Specialty Mushroom Cultivation"
     url: "https://smallfarms.cornell.edu/projects/mushrooms/"
   - title: "Cornell Small Farms — Outdoor Production"
@@ -100,7 +102,7 @@ The companion [wine-cap species guide](/mushrooms/wine-cap-mushroom-guide/) expl
 
 ## Treat heat treatment as method-specific
 
-“Sterilize the substrate” is not an all-purpose instruction. Cornell notes that substrate preparation varies among chopping logs, preparing beds, pasteurizing straw, and mixing or sterilizing block materials. The appropriate treatment and cleanliness level depend on the culture, material, and documented system.
+“Sterilize the substrate” is not an all-purpose instruction. The [Cornell cultivation stages guide](https://smallfarms.cornell.edu/resources/methods-of-commercial-mushroom-cultivation-in-the-northeastern-united-states/2-seven-stages-of-cultivation/) describes different preparations for outdoor wood, straw and indoor blocks. The appropriate treatment and cleanliness level depend on the culture, material, and documented system.
 
 Follow the procedure that belongs to the chosen method. Do not improvise time, temperature, additives, or container handling based on a label like “hardwood” or “straw.” If your project specifically calls for substrate treatment, use the [sterilization versus pasteurization guide](/growing/sterilize-mushroom-substrate/) alongside the spawn supplier's instructions. If the source method is missing, that is a reason to pause the preparation step.
 
@@ -110,7 +112,7 @@ Hardwood sawdust and pellets are common for wood-decaying species such as lion's
 
 Straw is lower in nutrition and physically airy when chopped and hydrated correctly. It is often paired with oyster mushrooms and pasteurization-based workflows. Dirty, moldy, chemically treated, or repeatedly wet straw is unsuitable. Particle size affects packing and oxygen; long rigid stems create gaps, while material chopped too finely can compact.
 
-Logs are a long-duration outdoor substrate for species matched to the tree. Use freshly cut, healthy, untreated wood of a verified species and follow spawn-supplier timing. Dead, decayed, painted, pressure-treated, or unidentified landscaping wood should not enter food cultivation.
+Logs are a long-duration outdoor substrate for species matched to the tree. Use freshly cut, healthy, untreated wood of a verified species and follow spawn-supplier timing. Use freshly cut logs from sound trees for the documented log method. Exclude weathered deadfall, decayed, painted, treated or unidentified wood.
 
 Manure, compost, paper, coffee grounds, and agricultural by-products can support selected methods but require expertise about composition, contaminants, treatment, and local food rules. “Waste” is not automatically clean or sustainable. Beginners should use a documented single-source material rather than an uncontrolled mixture.
 

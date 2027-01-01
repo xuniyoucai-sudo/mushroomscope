@@ -5,13 +5,15 @@ keywords: ["mushroom grow bags: selection, filling, and fruiting", "mushroom cul
 category: growing
 author: "MushroomScope Editorial Team"
 publishDate: 2026-07-31
-updatedDate: 2026-12-30
+updatedDate: 2027-01-01
 revisionSummary: "Plan bag orientation before loading the rack."
 draft: false
 featured: false
 coverOmissionReason: nonessential-rights-unverified
 relatedEntries: ["growing/mushroom-growing-beginners", "growing/mushroom-contamination-guide", "growing/mushroom-fruiting-conditions"]
 sources:
+  - title: "CPSC Staff — Pressure Cooker Lid and Depressurization Safety"
+    url: "https://www.cpsc.gov/s3fs-public/CPSC-Staff-Letter-to-UL-1026_8-27-24.pdf#page=5"
   - title: "Cornell Small Farms — Specialty Mushroom Cultivation"
     url: "https://smallfarms.cornell.edu/projects/mushrooms/"
   - title: "Penn State Extension — Mushroom Food Safety"
@@ -102,9 +104,9 @@ Label bags before treatment with a heat-compatible code or use a system that rem
 
 Sterilizing supplemented bags involves hot pressurized steam. Use equipment rated for the load, read the manufacturer manual, inspect seals and vents, and never bypass safety devices. Large dense bags require a validated cycle that accounts for load geometry and heat penetration; a timer copied from a different bag size may be inadequate.
 
-Arrange bags so steam circulation and pressure equalization follow the method. Protect filter patches from direct wetting where required without blocking their intended function. Prevent bag film from contacting surfaces the equipment maker identifies as unsafe.
+Arrange bags so steam circulation and pressure equalization follow the method. Use only bags and accessories that the equipment and bag makers approve together. Keep vents and other safety features unobstructed throughout the process. Prevent bag film from contacting surfaces the equipment maker identifies as unsafe.
 
-Allow pressure to return to normal and the load to cool according to instructions before opening. Hot bags can tear, deform, or pull contaminated air through a compromised closure.
+Use the manufacturer’s specified indication that depressurization is complete, then follow its cooling and opening instructions. The [CPSC pressure-cooker safety correspondence](https://www.cpsc.gov/s3fs-public/CPSC-Staff-Letter-to-UL-1026_8-27-24.pdf#page=5) describes why an opening that resists must never be forced. Hot bags can tear, deform, or pull contaminated air through a compromised closure.
 
 ### Load geometry is part of the treatment
 
