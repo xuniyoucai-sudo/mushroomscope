@@ -16,12 +16,12 @@ imageSource: "Original locally rendered MushroomScope workflow diagram"
 imageLicense: "Original work; all rights reserved"
 imageNote: "Original text-only documentation diagram. It depicts no species and supplies no identification or edibility evidence."
 sources:
-  - title: "GBIF Data Quality Requirements"
-    url: "https://techdocs.gbif.org/en/data-publishing/data-quality-requirements"
+  - title: "GBIF Data Quality Recommendations"
+    url: "https://techdocs.gbif.org/en/data-publishing/data-quality-recommendations"
   - title: "Darwin Core Quick Reference Guide"
     url: "https://dwc.tdwg.org/terms/"
-  - title: "USGS Data Management"
-    url: "https://www.usgs.gov/data-management/data-management"
+  - title: "GBIF Data Validator"
+    url: "https://techdocs.gbif.org/en/tools/#data-validator"
 faq:
   - question: "What should a mushroom observation validator check first?"
     answer: "Check stable record identifiers and relationships first. A plausible date or species name is not useful when an image, specimen, measurement, and determination belong to different occurrences."
@@ -117,10 +117,12 @@ When mapping to Darwin Core or another exchange standard, document the local sou
 
 Release only when blocking errors are zero or explicitly waived by an authorized reviewer with a reason. Publish known limitations: geographic gaps, partial image coverage, unresolved determinations, incomplete sampling, or coordinate generalization. A warning-free file is not necessarily representative, and a representative-looking map is not necessarily well validated.
 
+For example, if occurrence `O-42` links to a photo whose field label says `O-24`, quarantine the association and retain both originals. The reviewer should compare the collection label and raw capture sequence before reassigning the image. A plausible species match is insufficient to repair the link.
+
 Pair this checklist with the [observation data dictionary](/identification/mushroom-observation-data-dictionary/) so every rule points to an agreed definition. Validation makes evidence easier to audit and reuse. It cannot replace missing specimen features, qualified determination, or food-safety judgment.
 
 ## References
 
-1. [GBIF Data Quality Requirements](https://techdocs.gbif.org/en/data-publishing/data-quality-requirements)
+1. [GBIF Data Quality Recommendations](https://techdocs.gbif.org/en/data-publishing/data-quality-recommendations)
 2. [Darwin Core Quick Reference Guide](https://dwc.tdwg.org/terms/)
-3. [USGS Data Management](https://www.usgs.gov/data-management/data-management)
+3. [GBIF Data Validator](https://techdocs.gbif.org/en/tools/#data-validator)

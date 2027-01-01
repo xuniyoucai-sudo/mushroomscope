@@ -18,10 +18,10 @@ imageNote: "Original text-only documentation diagram. It depicts no species and 
 sources:
   - title: "Darwin Core Quick Reference Guide"
     url: "https://dwc.tdwg.org/terms/"
-  - title: "GBIF Data Quality Requirements"
-    url: "https://techdocs.gbif.org/en/data-publishing/data-quality-requirements"
-  - title: "USGS Data Management"
-    url: "https://www.usgs.gov/data-management/data-management"
+  - title: "GBIF Data Quality Recommendations"
+    url: "https://techdocs.gbif.org/en/data-publishing/data-quality-recommendations"
+  - title: "GBIF Data Validator"
+    url: "https://techdocs.gbif.org/en/tools/#data-validator"
 faq:
   - question: "What is a mushroom observation data dictionary?"
     answer: "It is a versioned table defining each field, allowed value, unit, missing-data code, validation rule, and source used in a mushroom observation dataset."
@@ -95,10 +95,12 @@ Give the dictionary a version and effective date. Changes to definitions or voca
 
 Darwin Core provides widely used biodiversity terms, but a local project still needs to document how it applies them. Map local fields to external terms explicitly and record any loss of detail. Validate the export as a separate artifact; a successful spreadsheet import does not prove the published package preserves identifiers, dates, coordinates, evidence, or determination history.
 
+For example, one survey visit may create event `E-17`, occurrence `O-42`, and two photos linked to `O-42`. Record a later genus determination under its own identifier. Export the event and occurrence identifiers to Darwin Core where applicable, and keep the original photos and determination history in the linked project records.
+
 Pair this dictionary with the [survey field log](/identification/mushroom-survey-field-log/) for visit-level effort, the [field measurement guide](/identification/mushroom-field-measurement-guide/) for specimen values, and the [uncertainty log](/identification/mushroom-identification-uncertainty-log/) for versioned determinations. Standardization improves auditability. It does not turn an incomplete observation into a reliable identification or an edible specimen.
 
 ## References
 
 1. [Darwin Core Quick Reference Guide](https://dwc.tdwg.org/terms/)
-2. [GBIF Data Quality Requirements](https://techdocs.gbif.org/en/data-publishing/data-quality-requirements)
-3. [USGS Data Management](https://www.usgs.gov/data-management/data-management)
+2. [GBIF Data Quality Recommendations](https://techdocs.gbif.org/en/data-publishing/data-quality-recommendations)
+3. [GBIF Data Validator](https://techdocs.gbif.org/en/tools/#data-validator)
