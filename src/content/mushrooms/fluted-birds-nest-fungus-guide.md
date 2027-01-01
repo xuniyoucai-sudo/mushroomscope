@@ -6,14 +6,21 @@ keywords: ["fluted bird's nest fungus", "Cyathus striatus", "bird's nest fungus 
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-10-05
-coverImage: "../../assets/species/fluted-birds-nest-editorial-v2.png"
-coverAlt: "AI editorial image of tiny fluted bird's nest fungus cups with disk-like peridioles on decaying hardwood"
-imageCredit: "Original MushroomScope AI editorial image"
-imageNote: "Source: MushroomScope editorial production. Original work; all rights reserved. AI-generated macro habitat context, not a voucher photograph or identification evidence."
+updatedDate: 2027-01-01
+coverImage: "../../assets/species/fluted-birds-nest-fungus-guide-field-243032595.jpg"
+coverAlt: "Fluted open cups with pale gray peridioles and a shaggy closed cup on damp debris"
+imageCredit: "Guerric Haché"
+imageSource: "https://www.inaturalist.org/photos/243032595"
+imageSourceUrl: "https://www.inaturalist.org/photos/243032595"
+imageLicense: "CC0 1.0 Universal"
+imageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+imageNote: "iNaturalist observation 141815692, British Columbia, Canada, 12 November 2022. The close view shows inner fluting, pale gray peridioles and a closed shaggy cup. It does not verify the exact substrate or show the attachment cord."
 draft: false
 featured: false
 relatedEntries: ["mushrooms/puffball-mushroom-guide", "identification/mushroom-photo-checklist", "identification/mushroom-habitat-identification", "identification/mushroom-season-guide"]
 sources:
+  - title: "Naturalis Biodiversity Center — Cyathus striatus"
+    url: "https://mushrooms.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=100031"
   - title: "Molecular systematics of the bird’s nest fungi (Nidulariaceae)"
     url: "https://www.sciencedirect.com/science/article/pii/S1878614621000532"
   - title: "GBIF species search — Cyathus striatus"
@@ -166,7 +173,7 @@ Correct drainage, leaks, soil contact, and ventilation rather than applying fung
 
 The cups are tiny, tough, and ecologically valuable, with no meaningful culinary yield. Landscape substrate may also have unknown pesticide, animal-waste, or treated-wood history. This page does not recommend eating or brewing them.
 
-If someone consumes an unidentified fungus and develops symptoms, contact local emergency services or a poison center. Preserve photographs and material rather than guessing from the nest metaphor.
+If someone swallowed an unknown fungus, contact a poison center promptly even if symptoms have not started. Call emergency services for severe symptoms and preserve existing photos or leftovers if that does not delay care.
 
 ## Cultivation is an observation system, not a recipe
 
@@ -225,4 +232,4 @@ The cited multi-locus study recognizes Nidulariaceae as a monophyletic family. S
 3. [USDA Forest Service — Wood Handbook](https://www.fpl.fs.usda.gov/documnts/fplgtr/fpl_gtr190.pdf). Wood, decay, and moisture context; it does not diagnose a building from a fungus sighting.
 4. [NAMA — Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Conservative poisoning-response guidance, not a food recommendation.
 
-Editorial review completed October 5, 2026. Taxonomy, source URLs, image disclosure, and poison-response language were rechecked; no named mycologist, clinician, or building professional independently reviewed the page.
+Editorial review updated January 1, 2027. Taxonomy, source URLs, image disclosure, and poison-response language were rechecked; no named mycologist, clinician, or building professional independently reviewed the page.

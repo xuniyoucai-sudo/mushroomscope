@@ -33,7 +33,7 @@ faq:
   - question: "What are the little eggs inside common bird's nest fungus?"
     answer: "They are peridioles: spore-bearing packets rather than eggs or seeds. Rain splashes them from the cup, and a cord can help them catch nearby vegetation or debris."
   - question: "How does Crucibulum laeve differ from fluted bird's nest fungus?"
-    answer: "Mature Crucibulum laeve has a comparatively smooth inner cup wall and pale peridioles. Cyathus striatus has conspicuous vertical grooves inside a darker cup and commonly darker peridioles."
+    answer: "Mature Crucibulum laeve has a comparatively smooth inner cup wall and pale peridioles. Cyathus striatus has conspicuous vertical grooves inside the mature cup. Its peridioles can also be pale, so compare the wall texture."
   - question: "Why do young common bird's nest fungi look closed?"
     answer: "Young cups are covered by a temporary epiphragm and may have a shaggy yellow-brown exterior. The lid ruptures as the cup matures and exposes the peridioles."
   - question: "Where should I look for common bird's nest fungus?"
@@ -72,7 +72,7 @@ growingDifficulty:
   notes: "An ecological study organism rather than a routine edible crop; outdoor appearances on mulch should be documented rather than treated as cultivation advice."
 similarSpecies:
   - name: "Fluted bird's nest fungus (Cyathus striatus)"
-    differences: "Has strongly fluted vertical ridges inside the mature cup and typically darker peridioles; common bird's nest has a smoother tan interior and pale packets."
+    differences: "Has strongly fluted vertical ridges inside the mature cup while common bird's nest has a smoother interior; both may show pale packets."
   - name: "Dung-loving bird's nest (Cyathus stercoreus)"
     differences: "Often favors dung-rich material and has a different cup surface and microscopic profile; substrate alone is not decisive."
   - name: "Field bird's nest (Cyathus olla)"
@@ -115,7 +115,7 @@ Do not pour water into a cup for a dramatic video. Artificial streams differ fro
 
 ## Separate common and fluted bird's nests by a character set
 
-The strongest visible separation from fluted bird's nest is the combination of a smooth tan inner cup and pale peridioles. *C. striatus* normally shows distinct vertical ribs inside a darker, more strongly textured cup. Compare mature bodies; a closed juvenile does not expose the decisive inner wall.
+The shape of the mature inner wall is a clearer distinction than packet color. Both species can have pale peridioles. *C. striatus* normally shows distinct vertical ribs inside a darker, more strongly textured cup. Compare mature bodies; a closed juvenile does not expose the decisive inner wall.
 
 Other *Cyathus* species overlap in size and habitat. Cup flare, outer hairs, inner texture, peridiole color, tunics, cord structures, spore dimensions, and substrate all matter. A mulch bed can support more than one splash-cup fungus, so do not assume every cup in a wide photograph belongs to the closest specimen.
 

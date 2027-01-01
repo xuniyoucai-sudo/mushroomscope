@@ -6,18 +6,22 @@ keywords: ["dead man's fingers fungus", "Xylaria polymorpha", "Xylaria identific
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-10-03
-coverImage: "../../assets/species/dead-mans-fingers-editorial-v2.png"
-coverAlt: "AI editorial image of gray-tipped and black dead man's fingers stromata emerging from decaying hardwood"
-imageCredit: "Original MushroomScope AI editorial image"
-imageNote: "Source: MushroomScope editorial production. Original work; all rights reserved. AI-generated woodland context, not a voucher specimen or tree-risk diagnosis."
+coverImage: "../../assets/species/dead-mans-fingers-fungus-guide-field-384084551.jpg"
+coverAlt: "Dense cluster of blunt gray-coated stromata beside decaying wood"
+imageCredit: "Bethany Teigen"
+imageSource: "https://www.inaturalist.org/photos/384084551"
+imageSourceUrl: "https://www.inaturalist.org/photos/384084551"
+imageLicense: "CC0 1.0 Universal"
+imageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+imageNote: "iNaturalist observation 217134047, Pennsylvania, USA, 20 May 2024. The field view documents blunt club shapes and a pale young coating. A section and microscopy are needed to see the internal fertile structures."
 draft: false
-updatedDate: 2026-10-30
+updatedDate: 2027-01-01
 revisionSummary: "Published with developmental-stage, buried-wood, perithecial, microscopy, and tree-risk evidence boundaries."
-imageSource: "MushroomScope editorial production"
-imageLicense: "Original work; all rights reserved"
 featured: false
 relatedEntries: ["mushrooms/artists-conk-mushroom-guide", "mushrooms/tinder-fungus-mushroom-guide", "identification/mushroom-habitat-identification", "identification/mushroom-season-guide"]
 sources:
+  - title: "Missouri Department of Conservation — Dead Man’s Fingers"
+    url: "https://mdc.mo.gov/discover-nature/field-guide/dead-mans-fingers"
   - title: "GBIF — Xylaria polymorpha"
     url: "https://www.gbif.org/species/8956209"
   - title: "NCBI Taxonomy Browser — Xylaria polymorpha"
@@ -197,7 +201,7 @@ This page makes no supplement, wound-care, antimicrobial, cancer, or veterinary 
 
 Stromata are tough, wood-associated, and not presented as food. Substrate may include pollutants, treated wood, animal waste, or unknown landscape chemicals. Similar black clubs and unresolved species add further uncertainty.
 
-If ingestion causes symptoms, contact local emergency services or a poison center and retain specimens, photographs, timing, and exposure details.
+If someone swallowed an unknown fungus, contact a poison center promptly even if symptoms have not started. Call emergency services for severe symptoms. Keep any specimen and timing information if doing so does not delay care.
 
 ## Culture work requires verification
 
@@ -264,4 +268,4 @@ For rounded carbonaceous stromata rather than blunt fingers, use the [cramp ball
 3. U.S. Forest Products Laboratory. [Wood Handbook](https://www.fpl.fs.usda.gov/documnts/fplgtr/fpl_gtr190.pdf). Wood structure, strength, moisture, and defect boundaries relevant to tree-risk claims.
 4. North American Mycological Association. [Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Exposure-response context.
 
-*Editorial review: October 3, 2026. No named mycologist, clinician, chemist, or arborist reviewed this page; recheck regional species concepts and tree-risk wording before acting on a specimen or tree.*
+*Editorial review: January 1, 2027. No named mycologist, clinician, chemist, or arborist reviewed this page; recheck regional species concepts and tree-risk wording before acting on a specimen or tree.*
