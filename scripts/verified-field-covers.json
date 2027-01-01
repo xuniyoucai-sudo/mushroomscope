@@ -1,0 +1,346 @@
+{
+  "mushrooms/apricot-jelly-fungus-guide": {
+    "asset": "src/assets/species/apricot-jelly-fungus-guide-field-94629540.jpg",
+    "sha256": "f762cca695398198ceb01102c287fbf020ff426bb5d62c6fc9c3fb2b0760a17d",
+    "source": "https://www.inaturalist.org/photos/94629540",
+    "credit": "seakmus",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "mushrooms/artists-conk-mushroom-guide": {
+    "asset": "src/assets/species/artists-conk-mushroom-guide-field-96256484.jpg",
+    "sha256": "19ebc35624c49c44ceea3d56d30afc4e5d453989703d66a58b597830c9fe3302",
+    "source": "https://www.inaturalist.org/photos/96256484",
+    "credit": "Peter Gabler",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "mushrooms/beefsteak-fungus-guide": {
+    "asset": "src/assets/species/beefsteak-fungus-field-borthwood.jpg",
+    "sha256": "93e1573bae920fc36c53d2bfafacb8d47b6a428c3368713303843bf74a19732e",
+    "source": "https://commons.wikimedia.org/w/index.php?title=File:Beefsteak_fungus_(Fistulina_hepatica)_at_Borthwood_Lynch_(1).jpg&oldid=1271842699",
+    "credit": "Shlumble, Wikimedia Commons",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "mushrooms/birch-mazegill-guide": {
+    "asset": "src/assets/species/birch-mazegill-guide-field-53246655.jpg",
+    "sha256": "a13d284b816319a98285a5e42bf7d03aa806a5de22b16ac0b1c10ed81e618542",
+    "source": "https://www.inaturalist.org/photos/53246655",
+    "credit": "pynklynx",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "mushrooms/birch-polypore-mushroom-guide": {
+    "asset": "src/assets/species/birch-polypore-field-105607631.jpg",
+    "sha256": "0aa19f943fd5810f167cd15015e1638e2f6da5b7c78a07c00327260ac7ea1cd9",
+    "source": "https://commons.wikimedia.org/w/index.php?title=File:Fomitopsis_betulina_105607631.jpg&oldid=1095512836",
+    "credit": "Jens Ullenius (jensu), Wikimedia Commons and iNaturalist",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "mushrooms/bitter-oysterling-fungus-guide": {
+    "asset": "src/assets/species/bitter-oysterling-fungus-guide-field-243422425.jpg",
+    "sha256": "d6139537199150c96f3b15caebba8fbbafaa05c77f76629a699fec6f8c63b6fd",
+    "source": "https://www.inaturalist.org/photos/243422425",
+    "credit": "Garrett Taylor",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "mushrooms/bleeding-tooth-fungus-guide": {
+    "asset": "src/assets/species/bleeding-tooth-fungus-guide-field-98004391.jpg",
+    "sha256": "18b55cc38ca77485835093e0321271e3da99711640086a58411b875d40e33c6c",
+    "source": "https://commons.wikimedia.org/w/index.php?title=File:Hydnellum_peckii_98004391.jpg&oldid=1305905191",
+    "credit": "Randal",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "mushrooms/chaga-mushroom-guide": {
+    "asset": "src/assets/species/chaga-mushroom-guide-field-26620566.jpg",
+    "sha256": "306794ef153963d79aaf726466942a045f610550790b1306ce3c161b1b6dd994",
+    "source": "https://www.inaturalist.org/photos/26620566",
+    "credit": "Eric Vehe",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "mushrooms/chicken-of-the-woods-guide": {
+    "asset": "src/assets/species/chicken-of-the-woods-guide-field-431044176.jpg",
+    "sha256": "f65a7e258b8db97baa7676dab8e0d1bfadf6591d3706d1ff80a457ebc817e210",
+    "source": "https://commons.wikimedia.org/w/index.php?title=File:Laetiporus_sulphureus_431044176.jpg&oldid=1162940461",
+    "credit": "Matej Frančeškin",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "mushrooms/cinnabar-polypore-guide": {
+    "asset": "src/assets/species/cinnabar-polypore-guide-field-443630393.jpg",
+    "sha256": "0c8227e57457f20cc42252b9d5c9e5a28e74357f543ae0ba51139d42dd7ae506",
+    "source": "https://www.inaturalist.org/photos/443630393",
+    "credit": "Bethany Teigen",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "mushrooms/collared-earthstar-guide": {
+    "asset": "src/assets/species/collared-earthstar-guide-field-437092767.jpg",
+    "sha256": "b4fbd08fb6f7a9b23ea28e0b8765dc07089891206e9a71195de4826c1ea954a1",
+    "source": "https://www.inaturalist.org/photos/437092767",
+    "credit": "Sigrid Jakob",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "mushrooms/collared-parachute-mushroom-guide": {
+    "asset": "src/assets/species/collared-parachute-mushroom-guide-field-161704337.jpg",
+    "sha256": "c6661e9a98f8c00ec147e3a2fa3ebb6a5d18e0ed41e6f87d2bcc6603b535615d",
+    "source": "https://www.inaturalist.org/photos/161704337",
+    "credit": "T. Pedro Hafermann",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "mushrooms/common-birds-nest-fungus-guide": {
+    "asset": "src/assets/species/common-birds-nest-fungus-guide-field-433229641.jpg",
+    "sha256": "3dea56860f157f9ff3112ee8a2113870f5c776233ea2cdc82a903a65de1dab7f",
+    "source": "https://www.inaturalist.org/photos/433229641",
+    "credit": "Christine Braaten",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "mushrooms/common-puffball-mushroom-guide": {
+    "asset": "src/assets/species/common-puffball-mushroom-guide-field-259901624.jpg",
+    "sha256": "03f7db175d2867564d4b514f9132a5c61042a3b11ab0a47b039d9b0fd68bc800",
+    "source": "https://www.inaturalist.org/photos/259901624",
+    "credit": "AdventureLisa",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "mushrooms/common-stinkhorn-guide": {
+    "asset": "src/assets/species/common-stinkhorn-guide-field-95175765.jpg",
+    "sha256": "3d422e4304b2dfd8bf344f65576e3b28a6f0a4e6a74239fefc26492767220d41",
+    "source": "https://commons.wikimedia.org/w/index.php?title=File:Phallus_impudicus_95175765.jpg&oldid=1312173311",
+    "credit": "Tomas P.",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "mushrooms/coral-tooth-mushroom-guide": {
+    "asset": "src/assets/species/coral-tooth-mushroom-guide-field-165476383.jpg",
+    "sha256": "26b8ae3078eaaab4ed31ab99561d3a4fa7e23a341e5296d920c52e5c31029785",
+    "source": "https://www.inaturalist.org/photos/165476383",
+    "credit": "Piermario Maculan",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "mushrooms/crimped-gill-fungus-guide": {
+    "asset": "src/assets/species/crimped-gill-fungus-guide-field-445585777.jpg",
+    "sha256": "39de196352af67af67141f85c985f1d5e4d1a3b5272047bda091e37a519f7eac",
+    "source": "https://www.inaturalist.org/photos/445585777",
+    "credit": "Jean-Paul Boerekamps",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "mushrooms/dead-mans-fingers-fungus-guide": {
+    "asset": "src/assets/species/dead-mans-fingers-fungus-guide-field-384084551.jpg",
+    "sha256": "c0c243c72e36ca1c696acb0df6279a64927f3e585c44355305bc2f8e87025924",
+    "source": "https://www.inaturalist.org/photos/384084551",
+    "credit": "Bethany Teigen",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "mushrooms/devils-fingers-fungus-guide": {
+    "asset": "src/assets/species/devils-fingers-fungus-guide-field-107255893.jpg",
+    "sha256": "be494c9d2f45e3ca98e384458fbc980a728c266bb3df81badfe08dc5de2eb524",
+    "source": "https://www.inaturalist.org/photos/107255893",
+    "credit": "James Clow",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "mushrooms/dog-stinkhorn-guide": {
+    "asset": "src/assets/species/dog-stinkhorn-guide-field-243093500.jpg",
+    "sha256": "1d0cfca1c70ad059e2efaf81ea79963884a152309682c87ce5f6ea36d4e38809",
+    "source": "https://www.inaturalist.org/photos/243093500",
+    "credit": "Piermario Maculan",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "mushrooms/fluted-birds-nest-fungus-guide": {
+    "asset": "src/assets/species/fluted-birds-nest-fungus-guide-field-243032595.jpg",
+    "sha256": "f472390341ed693a80b2aad05cae126283798632e6ef35872486580fa9cc1c53",
+    "source": "https://www.inaturalist.org/photos/243032595",
+    "credit": "Guerric Haché",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "mushrooms/giant-puffball-mushroom-guide": {
+    "asset": "src/assets/species/giant-puffball-mushroom-guide-field-155491348.jpg",
+    "sha256": "4257f3c46305e031f85638c637f0c43534d7ac872a29c6aa18b335b7dd3ba03f",
+    "source": "https://www.inaturalist.org/photos/155491348",
+    "credit": "Nathan Rauh",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "mushrooms/glistening-inkcap-mushroom-guide": {
+    "asset": "src/assets/species/glistening-inkcap-mushroom-guide-field-105579956.jpg",
+    "sha256": "7529681e89ad882db13287c94b7b1eb236a8b66667548dad9858529a1fcb60c0",
+    "source": "https://commons.wikimedia.org/w/index.php?title=File:Coprinellus_micaceus_105579956.jpg&oldid=1034817462",
+    "credit": "Jens Ullenius",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "mushrooms/hairy-bracket-fungus-guide": {
+    "asset": "src/assets/species/hairy-bracket-fungus-guide-field-77414785.jpg",
+    "sha256": "1a3465c2ab67c09aabb63e22c19ae3645217f2049ca1afbc6b606ab0906c7a24",
+    "source": "https://commons.wikimedia.org/w/index.php?title=File:Trametes_hirsuta_77414785.jpg&oldid=1312173266",
+    "credit": "Tomas P.",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "mushrooms/horse-mushroom-guide": {
+    "asset": "src/assets/species/horse-mushroom-guide-field-308549981.jpg",
+    "sha256": "2e39a470cc5dd919e4b24ff720ac752e35116995b3ee984ab84a10fd007816c6",
+    "source": "https://www.inaturalist.org/photos/308549981",
+    "credit": "Morten Heegaard",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "mushrooms/jelly-ear-fungus-guide": {
+    "asset": "src/assets/species/jelly-ear-fungus-guide-field-61770562.jpg",
+    "sha256": "70a599125cb8455899ebd363d728df65ceba31cd602bec2048f0e11d886d53bd",
+    "source": "https://www.inaturalist.org/photos/61770562",
+    "credit": "T. Pedro Hafermann",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "mushrooms/leafy-brain-fungus-guide": {
+    "asset": "src/assets/species/leafy-brain-fungus-guide-field-54598531.jpg",
+    "sha256": "571541466761578365bf6542fe0fb74b0d48554cda81c32948087713c98da99d",
+    "source": "https://www.inaturalist.org/photos/54598531",
+    "credit": "Garrett Taylor",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "mushrooms/maitake-mushroom-guide": {
+    "asset": "src/assets/species/maitake-mushroom-guide-field-99085994.jpg",
+    "sha256": "d28f315a6b134f60f5dc813c30660ac3aa0c75d2f8f68f957600b4d9a1b1f051",
+    "source": "https://www.inaturalist.org/photos/99085994",
+    "credit": "Bethany Teigen",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "mushrooms/oak-bracket-fungus-guide": {
+    "asset": "src/assets/species/oak-bracket-fungus-guide-field-419102889.jpg",
+    "sha256": "4259ed7ddbbf90e8c334966e2d59dfef83564ef96494da65718235071dd54e41",
+    "source": "https://www.inaturalist.org/photos/419102889",
+    "credit": "Phillip Salzinger",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "mushrooms/orange-mock-oyster-mushroom-guide": {
+    "asset": "src/assets/species/orange-mock-oyster-mushroom-guide-field-59405991.jpg",
+    "sha256": "904f11d494f2759e586d9693e0c56d2eb4c9e2e6c6dce395b9786a6d085b8cfc",
+    "source": "https://www.inaturalist.org/photos/59405991",
+    "credit": "Alex Heyman",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "mushrooms/orange-peel-fungus-guide": {
+    "asset": "src/assets/species/orange-peel-fungus-guide-field-44697533.jpg",
+    "sha256": "5dd3bf01b428317aad94bf83e9432a3c9c65f07190f65aa48dbeb73d5093f213",
+    "source": "https://commons.wikimedia.org/w/index.php?title=File:Aleuria_aurantia_44697533.jpg&oldid=1030177904",
+    "credit": "hammondz",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "mushrooms/parasol-mushroom-guide": {
+    "asset": "src/assets/species/parasol-mushroom-guide-field-163436443.jpg",
+    "sha256": "cedc4ae9b63d4043ebb3fd91fedc39eba6f7445ccd30798f4e47aadfa0b54408",
+    "source": "https://www.inaturalist.org/photos/163436443",
+    "credit": "Jonathan Hughes",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "mushrooms/porcelain-fungus-guide": {
+    "asset": "src/assets/species/porcelain-fungus-guide-field-163849211.jpg",
+    "sha256": "8b150868fc50510d7601d541d68e1a15a53bf02d659a55f63b44e9ccadd21e45",
+    "source": "https://www.inaturalist.org/photos/163849211",
+    "credit": "Pieter Huybrechts",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "mushrooms/puffball-mushroom-guide": {
+    "asset": "src/assets/species/puffball-mushroom-guide-field-155491325.jpg",
+    "sha256": "6ee85a889410ca03b9d5fa9ec4999e7a3feb30cfc285851b7287868fa720a0c9",
+    "source": "https://www.inaturalist.org/photos/155491325",
+    "credit": "Nathan Rauh",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "mushrooms/red-belted-conk-fungus-guide": {
+    "asset": "src/assets/species/red-belted-conk-fungus-guide-field-601486998.jpg",
+    "sha256": "ba73131f294cb56569413de93bee87f8d4fa2e139610d149bb861efa73eaff55",
+    "source": "https://www.inaturalist.org/photos/601486998",
+    "credit": "Roland Godon",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "mushrooms/resinous-polypore-fungus-guide": {
+    "asset": "src/assets/species/resinous-polypore-fungus-guide-field-457059453.jpg",
+    "sha256": "1b629ab1d864df7545c77b77649502f9fd1104cb16e6f334573330f862e19042",
+    "source": "https://www.inaturalist.org/photos/457059453",
+    "credit": "Jeffrey Mcdavitt",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "mushrooms/silver-leaf-fungus-guide": {
+    "asset": "src/assets/species/silver-leaf-fungus-guide-field-103763768.jpg",
+    "sha256": "12c8f78b6a63430bb7bffe3ffde586a89c8a8d4c8b9befcb158765a80234b477",
+    "source": "https://www.inaturalist.org/photos/103763768",
+    "credit": "Thomas (amigolimax)",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "mushrooms/turkey-tail-mushroom-guide": {
+    "asset": "src/assets/species/turkey-tail-mushroom-guide-field-108623323.jpg",
+    "sha256": "d4ee372dc1db73198eb2b12d617bd19c63680cea479fd38bb4adfe1f6770eb5d",
+    "source": "https://commons.wikimedia.org/w/index.php?title=File:Trametes_versicolor_108623323.jpg&oldid=1098363499",
+    "credit": "jspittal",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "mushrooms/violet-toothed-polypore-guide": {
+    "asset": "src/assets/species/violet-toothed-polypore-guide-field-532483222.jpg",
+    "sha256": "041c9cd50460e082c5cf125aba7dcf7aa0ecfae0fecb5df8609cf0abc5a2a132",
+    "source": "https://www.inaturalist.org/photos/532483222",
+    "credit": "jonnas___",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "mushrooms/weeping-widow-mushroom-guide": {
+    "asset": "src/assets/species/weeping-widow-mushroom-guide-field-399391641.jpg",
+    "sha256": "f14b0d6ccad51bcd98a4902f440e187ec97654e7d0e90f219c3eeed78d4c9b27",
+    "source": "https://www.inaturalist.org/photos/399391641",
+    "credit": "Uilleam Uir",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "mushrooms/wine-cap-mushroom-guide": {
+    "asset": "src/assets/species/wine-cap-mushroom-guide-field-106162474.jpg",
+    "sha256": "66815ad204592cc5f0d023fdc42c12cec0448d5750486fd5491f0d4ed85a9487",
+    "source": "https://www.inaturalist.org/photos/106162474",
+    "credit": "georgiasteel",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "mushrooms/winter-polypore-fungus-guide": {
+    "asset": "src/assets/species/winter-polypore-fungus-guide-field-245993886.jpg",
+    "sha256": "03275de5c45d164374cb9f3ae58b60c8935429cc74be4162c4d316d7ea7f5a90",
+    "source": "https://www.inaturalist.org/photos/245993886",
+    "credit": "Thomas (amigolimax)",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "mushrooms/witchs-butter-fungus-guide": {
+    "asset": "src/assets/species/witchs-butter-fungus-guide-field-466584855.jpg",
+    "sha256": "396acb1a9f84447b94865f698bc4266890cb1a0c9394103c537ea7814bdb4b1a",
+    "source": "https://www.inaturalist.org/photos/466584855",
+    "credit": "Sim Elliott",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  }
+}

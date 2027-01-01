@@ -1,0 +1,25 @@
+{
+  "baseline": "e66ac1f0fdbdda243d29e79f7d745b2a3a0e7146",
+  "files": {
+    "scripts/mushroom-nutrition.test.mjs": "906c99e505817eecdf12de88dd75f570929ec9df809cd6219e33c7db4c1c813a",
+    "src/assets/health/mushroom-nutrition-data-chart.png": "984b2d4967785d3421c2b873618f3a97fcbaa9c26791e6a4bf1b339f555a8160",
+    "src/assets/identification/mushroom-cap-shapes.jpg": "46ee9f1f897f86a5ad52994fdf23609012bbdf2271f3d9aaa4ade973921ad050",
+    "src/assets/recipes/enoki-mushroom-tofu-soup-v2.png": "1d89ef8294988156d10700ae746d4842151aa11cb7e6d07eddd30131e122c908",
+    "src/assets/species/chanterelle-mushroom-photo-430849322.jpg": "a915e29b5b2ecdfba65b3230801af19ef49789e1df59f56020f71bb1f791538b",
+    "src/assets/species/enoki-mushroom.jpg": "ae08523f5de2cfe14bd51bb5e0bdb13022276f3467f191d925ae9d193d3935e2",
+    "src/assets/species/false-chanterelle-editorial.png": "bb5a530deacb86905e8e7561ea8877c473849c2f7351c6c7609a79d8a3cbd68d",
+    "src/assets/species/shiitake-mushroom.jpg": "0aaed2f87ac7e35e6147553510eaef5b70e5e24744e0db1962cc9193cf6c2c6e",
+    "src/components/CapProfileChart.astro": "02225c6e30bb4733cde9b55f868c7d828d552c9715286a0ef5c9ab1275048911",
+    "src/content/health/mushroom-nutrition-guide.md": "ee4b43fb662c50d30b01f71c4a1ced7e993121ebd653a0d3482eac567b35f789",
+    "src/content/identification/mushroom-cap-margin-guide.md": "cbd8dbf3ff73b778c27b82e6860cfc1ccf860c79d246987a34c616bb6ced589a",
+    "src/content/identification/mushroom-cap-shapes.md": "703e2eeb18c4c9eca96948679aca32c112eadfbc5d17d433c8e770f342b3f046",
+    "src/content/mushrooms/chanterelle-mushroom-guide.md": "362351070015bd3f21e5ac0b91c9edd8fe4771397f1d76b07bc8e27bf3b68cf7",
+    "src/content/mushrooms/enoki-mushroom-guide.md": "df63973b03b4a5e0dba07f6f61c5c4761c86d056e799e1aa39db5f3c09d5fc4c",
+    "src/content/mushrooms/false-chanterelle-mushroom-guide.md": "6572bb9e5cb4c205a3a00bfe6c415037b69f8b00630de68298e50459d01edd5d",
+    "src/content/mushrooms/shiitake-mushroom-guide.md": "ad101f798f55713a13b3a9204340867e892b8b641c5ad44ab826f906b50b902d",
+    "src/content/recipes/enoki-mushroom-tofu-soup.md": "8258115d8b273d9aa100d4bc6dfe4b2658ba4e69532ee4ead13326e1aa453928",
+    "src/lib/hubs.ts": "5b00c3d8a901626a254ffef00c7f0f41c9cb40caf615bef1cac311dc108e6c68",
+    "src/lib/mushroom-nutrition.mjs": "f615e72688d5566db1a94c972d2be34178af716fdb3efa445e9976acb03bc813",
+    "src/pages/hubs/[hub].astro": "7b2c6c49223567641ed4c4173b8fef36933122e9997be0b664b728ad6745c517"
+  }
+}

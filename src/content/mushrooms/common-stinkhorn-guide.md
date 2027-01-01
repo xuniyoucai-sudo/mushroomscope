@@ -154,7 +154,7 @@ A strong record combines site overview, mapped eggs and mature structures, one j
 
 Run a contradiction audit before choosing the name. A solid rather than porous stem, conventional gills, no gleba at any mature stage, absence of a volva, a slender colored *Mutinus*-type tip, or strongly colored egg tissue should redirect the comparison. Missing evidence is not a contradiction, but it must not be silently filled from a field guide.
 
-The cover is an original AI editorial image. It was checked beside Common Bonnet, Wrinkled Peach, and Scarlet Waxcap covers for natural woodland light, restrained color, complete base, plausible egg-to-mature staging, clear texture, crop, and absence of text or watermark. It illustrates which structures to record, not what a reader's specimen is.
+The field photograph shows a pale pitted cap, a porous white stem and torn basal tissue in woodland litter. It records an expanded specimen. Earlier stages and the original gleba coverage require separate observations.
 
 ## Run an egg-to-emergence timing record
 
