@@ -6,7 +6,7 @@ keywords: ["pink oyster mushroom", "Pleurotus djamor", "pink oyster mushroom ide
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-08-25
-updatedDate: 2026-12-21
+updatedDate: 2027-01-01
 draft: false
 featured: false
 relatedEntries: ["mushrooms/oyster-mushroom-guide", "growing/grow-oyster-mushrooms-home", "identification/oyster-mushroom-lookalikes", "growing/mushroom-substrate-guide"]
@@ -19,6 +19,8 @@ imageNote: "A Brazilian field observation; the image does not document a cultiva
 imageSourceUrl: "https://www.inaturalist.org/observations/139672993"
 imageLicenseUrl: "https://creativecommons.org/licenses/by/4.0/"
 sources:
+  - title: "University of Florida IFAS Extension — Oyster Mushrooms of Florida"
+    url: "https://ask.ifas.ufl.edu/publication/PP384"
   - title: "University of Florida IFAS — Oyster Mushrooms of Florida"
     url: "https://ask.ifas.ufl.edu/publication/PP384"
   - title: "GBIF — Pleurotus djamor"
@@ -28,7 +30,7 @@ sources:
   - title: "University of Florida IFAS — Grow Your Own Oyster Mushrooms"
     url: "https://ask.ifas.ufl.edu/publication/SS662"
   - title: "BioResources — Cultural Studies and Yield Attributes of Pink Oyster Mushroom"
-    url: "https://doi.org/10.15376/biores.19.1.1696-1706"
+    url: "https://bioresources.cnr.ncsu.edu/resources/cultural-studies-and-yield-attributes-of-pink-oyster-mushroom-pleurotus-djamor-in-west-bengal/"
   - title: "NAMA — Mushroom Poisoning Syndromes"
     url: "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
   - title: "FDA — Selecting and Serving Produce Safely"
@@ -94,7 +96,7 @@ Vivid pink fan-shaped caps form dense shelves, with pinkish decurrent gills and 
 
 The pink color is memorable but not a stand-alone character. Cultivated strains range from pale blush to saturated coral, while heat, light, age, handling, and cooking can mute the pigment. Mature caps often flatten and develop wavy margins. The gills should radiate from beneath the cap and run down the short, off-center attachment in the decurrent pattern typical of oyster mushrooms. A cluster with ordinary central stems, free gills, a ring, a volva, or a uniformly hairy orange cap does not fit this account.
 
-The name also needs a taxonomic boundary. NCBI records *Pleurotus djamor* in Pleurotaceae, while recent phylogenetic work treats the pink-capped *P. djamor* complex as a group in which morphology and geography do not always resolve every lineage. That matters most for wild records and cultures without traceable provenance. A retail grow kit labeled pink oyster supports a cultivation record, but its label is not proof that an unrelated wild collection belongs to the same species.
+The name also needs a taxonomic boundary. NCBI records *Pleurotus djamor* in Pleurotaceae, and the [IFAS species account](https://ask.ifas.ufl.edu/publication/PP384) documents how features overlap between oyster-like fungi. That matters most for wild records and cultures without traceable provenance. A retail grow kit labeled pink oyster supports a cultivation record, but its label is not proof that an unrelated wild collection belongs to the same species.
 
 ## Habitat and season
 
@@ -123,11 +125,11 @@ Other *Pleurotus* species can develop cream, tan, gray, yellow, or faintly pink 
 
 Pink oyster mushroom has a documented food-use context when the organism is correctly identified and the material is fresh, clean, and cooked. That reputation does not transfer to a wild specimen identified online. Individual allergy, gastrointestinal intolerance, spoilage, environmental contamination, and cross-contamination remain possible. Cooking does not make a poisonous species safe.
 
-If illness follows a pink or orange shelf-mushroom meal, contact the local poison center or emergency service promptly. Preserve uncooked clusters with their attachment, the grow-kit or retail label and lot number when applicable, trimmings, photographs, preparation details, and symptom timing. Report whether the material was wild, home-grown, or purchased; that provenance helps investigators distinguish misidentification from spoilage, allergy, or a contaminated batch.
+If an unidentified or suspect shelf mushroom may have been eaten, contact the local poison center promptly. For a medical emergency, contact emergency services. Preserve uncooked clusters with their attachment, the grow-kit or retail label and lot number when applicable, trimmings, photographs, preparation details, and symptom timing. Report whether the material was wild, home-grown, or purchased; that provenance helps investigators distinguish misidentification from spoilage, allergy, or a contaminated batch.
 
 For cultivated pink oysters, harvest quality changes quickly. Caps with dry, curled edges are past their best texture; surfaces that are slimy, leaking, sour-smelling, or visibly moldy are discard signals. Refrigerate promptly in breathable packaging and keep the mushrooms separate from raw meat. Their dramatic raw color commonly softens toward salmon, peach, or beige during cooking, so color loss is not evidence that the pan is unsafe or the strain was mislabeled.
 
-Use high heat and enough pan area to release moisture without steaming the whole batch. The texture can be more delicate than thick-stemmed king oysters, and thin edges brown first. A first-time eater should begin with a modest portion of a fully cooked, correctly sourced product because individual allergy or gastrointestinal intolerance remains possible.
+Use high heat and enough pan area to release moisture without steaming the whole batch. The texture can be more delicate than thick-stemmed king oysters, and thin edges brown first. Use a traceable cultivated product. Cooking cannot rule out an individual allergic reaction.
 
 ## Cultivation context
 
@@ -186,7 +188,7 @@ The extension account records variable cap color and descending gills in Pleurot
 1. Global Biodiversity Information Facility. [Pleurotus djamor species record](https://www.gbif.org/species/2526599). Taxonomic backbone and occurrence context.
 2. National Center for Biotechnology Information. [NCBI Taxonomy Browser: Pleurotus djamor](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=34470&mode=Info). Independent lineage and nomenclature checkpoint.
 3. University of Florida IFAS Extension. [Grow Your Own Oyster Mushrooms at Home](https://ask.ifas.ufl.edu/publication/SS662). Species color context and a home-scale oyster cultivation framework.
-4. Chowdhury G, Sharma R, Sarkar U. [Cultural Studies and Yield Attributes of Pink Oyster Mushroom](https://doi.org/10.15376/biores.19.1.1696-1706). *BioResources*. 2024;19(1):1696–1706. Culture, substrate, spawn-rate, and yield results for one tested system.
+4. Chowdhury G, Sharma R, Sarkar U. [Cultural Studies and Yield Attributes of Pink Oyster Mushroom](https://bioresources.cnr.ncsu.edu/resources/cultural-studies-and-yield-attributes-of-pink-oyster-mushroom-pleurotus-djamor-in-west-bengal/). *BioResources*. 2024;19(1):1696–1706. Culture, substrate, spawn-rate, and yield results for one tested system.
 5. North American Mycological Association. [Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Poisoning response and syndrome context.
 6. U.S. Food and Drug Administration. [Selecting and Serving Produce Safely](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely). General handling guidance for mushrooms used as food.
 

@@ -6,7 +6,7 @@ keywords: ["shaggy scalycap", "Pholiota squarrosa", "shaggy Pholiota identificat
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-10-19
-updatedDate: 2026-10-19
+updatedDate: 2027-01-01
 reviewStatus: editorial
 revisionSummary: "Original field guide emphasizing scale architecture, host records, spore evidence, regional Pholiota boundaries, and conservative food safety."
 draft: false
@@ -21,6 +21,8 @@ imageSourceUrl: "https://www.inaturalist.org/photos/335689950"
 imageLicense: "CC0 1.0"
 relatedEntries: ["mushrooms/nameko-mushroom-guide", "mushrooms/sulfur-tuft-mushroom-guide", "identification/how-to-make-spore-print"]
 sources:
+  - title: "USDA Forest Service — Eastern Forest Macrofungi Field Guide"
+    url: "https://www.nrs.fs.usda.gov/pubs/gtr/gtr_nrs79r.pdf#page=33"
   - title: "Natural History Museum — Pholiota squarrosa"
     url: "https://www.nhm.ac.uk/our-science/data/uk-species/taxon?tvk=NHMSYS0001493351"
   - title: "NCBI Taxonomy — Pholiota squarrosa"
@@ -33,7 +35,7 @@ faq:
   - question: "What identifies a shaggy scalycap?"
     answer: "A strong record combines clustered growth at wood or a tree base, dry projecting brown scales on an ochre cap and stem, attached gills maturing rusty brown, a ring zone, and a rusty-brown spore deposit."
   - question: "Is shaggy scalycap edible?"
-    answer: "Treat it as inedible. Reports of gastrointestinal illness and confusion with other clustered brown-spored fungi make it unsuitable for a food decision."
+    answer: "Treat it as inedible. The USDA field guide advises against eating it, and similar clustered brown-spored fungi can be difficult to separate."
   - question: "How does shaggy scalycap differ from nameko?"
     answer: "Nameko is cultivated for a conspicuously gelatinous cap surface, while shaggy scalycap is characterized by a dry surface with coarse projecting scales; regional Pholiota still require a full key."
   - question: "Does shaggy scalycap harm trees?"
@@ -68,10 +70,10 @@ season:
   months: ["August", "September", "October", "November"]
 edibility:
   status: inedible
-  notes: "Not recommended for food; adverse gastrointestinal reactions and difficult lookalikes create an avoid-consumption boundary."
+  notes: "The USDA Forest Service advises against eating this species."
 toxicity:
   level: moderate
-  notes: "Reported poisonings are mainly gastrointestinal; identity and individual reactions are uncertain enough that consumption is not advised."
+  notes: "Avoid consumption. The cited field guide does not establish a predictable reaction or safe preparation."
 nutrition:
   summary: "No culinary nutrition guidance is appropriate because this species is treated as inedible."
 growingDifficulty:
@@ -92,7 +94,7 @@ Shaggy scalycap, *Pholiota squarrosa*, is a conspicuous wood-associated mushroom
 
 Photograph the entire group before removing anything. Show whether stems arise separately, converge at a buried root, or emerge directly from exposed wood. Record living bark, a cut stump, buried landscaping wood, or a dead trunk rather than writing only “on the ground.” A cluster beside a tree can originate from roots below the soil. That distinction matters both for identification and for deciding whether a tree-health assessment is warranted.
 
-This guide is for documentation, not food approval. Older sources have disagreed about edibility, and illness has been reported. Similar clustered fungi include additional *Pholiota*, honey fungi, and other brown-spored groups. Treat an unresolved collection as inedible. If symptoms follow ingestion, contact a poison center or medical service promptly and preserve specimens and photographs.
+This guide is for documentation, not food approval. The USDA Forest Service advises against eating this species. Similar clustered fungi include additional *Pholiota*, honey fungi, and other brown-spored groups. Treat an unresolved collection as inedible. If symptoms follow ingestion, contact a poison center or medical service promptly and preserve specimens and photographs.
 
 ## Measure scale architecture before weather erases it
 
@@ -144,9 +146,9 @@ Other brown-spored clustered mushrooms include *Galerina*, some *Gymnopilus*, an
 
 ## Keep food and tree-risk decisions conservative
 
-Historical edibility labels for shaggy scalycap are inconsistent, while adverse gastrointestinal reactions have been reported. Preparation advice cannot correct an uncertain identification, an individual susceptibility, or a mislabeled older account. MushroomScope therefore treats the species as inedible and provides no cooking method. This is an evidence boundary, not a claim that every exposure has the same outcome.
+The [USDA Forest Service field guide](https://www.nrs.fs.usda.gov/pubs/gtr/gtr_nrs79r.pdf#page=33) lists shaggy scalycap as unsuitable for eating and describes the closely similar *P. squarrosoides*. Avoid eating it or using preparation as a substitute for identifying an unknown cluster.
 
-After possible ingestion, note the time, estimated quantity, preparation, number of diners, and symptom onset. Preserve raw pieces, cooked leftovers, and photographs without delaying care. Contact the relevant poison center or medical service; severe, persistent, delayed, or systemic symptoms require urgent evaluation. Do not induce vomiting or self-treat from a web page.
+After possible ingestion, note the time, estimated quantity, preparation, number of diners, and symptom onset. Preserve raw pieces, cooked leftovers, and photographs without delaying care. Contact the local poison center promptly for advice. For a medical emergency, contact emergency services. Do not induce vomiting or self-treat from a web page.
 
 For tree concerns, preserve a different evidence set: dated cluster photographs, tree species, recurrence, crown condition, cavities, site changes, and exact fruiting position. An arborist can integrate those observations with structural inspection. Removing fruit bodies may improve tidiness but does not demonstrate that decay has stopped.
 
@@ -175,7 +177,7 @@ A strong record combines clustered wood growth, dry projecting scales on cap and
 
 ### Is shaggy scalycap edible?
 
-Treat it as inedible. Confusing lookalikes and reported gastrointestinal illness make it unsuitable for a food decision.
+Treat it as inedible. The USDA Forest Service advises against eating it.
 
 ### How does it differ from nameko?
 

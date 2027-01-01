@@ -6,7 +6,7 @@ keywords: ["porcini mushrooms", "Boletus edulis", "porcini identification", "por
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-09-20
-updatedDate: 2026-12-04
+updatedDate: 2027-01-01
 revisionSummary: "Added host-evidence ranking, regional porcini-complex boundaries, measurable pore and stem records, and market-form checks for dried and frozen products."
 draft: false
 featured: false
@@ -20,6 +20,8 @@ imageNote: "The Spanish observation shows a brown cap, pale pores and thick stem
 imageSourceUrl: "https://www.inaturalist.org/observations/418975302"
 imageLicenseUrl: "https://creativecommons.org/licenses/by/4.0/"
 sources:
+  - title: "Molecular Ecology — Continental Population Divergence in Boletus edulis"
+    url: "https://pubmed.ncbi.nlm.nih.gov/36200167/"
   - title: "MushroomExpert — Boletus edulis"
     url: "https://www.mushroomexpert.com/boletus_edulis.html"
   - title: "GBIF — Boletus edulis"
@@ -142,7 +144,7 @@ Correctly sourced porcini are valued for savory aroma and textures that change w
 
 Cooking changes texture and reduces ordinary raw-produce risks but cannot repair misidentification. Inspect commercial mushrooms for insects, off odors, moisture damage, or mold. Keep dried material dry and follow package directions. Discard compromised product rather than trimming around uncertain growth.
 
-The [cooked-versus-raw guide](/health/cooked-vs-raw-mushrooms/) separates preparation from identification. An edible status also does not predict individual allergy or tolerance; first portions of a correctly identified food should be conservative.
+The [cooked-versus-raw guide](/health/cooked-vs-raw-mushrooms/) separates preparation from identification. Individual allergy or intolerance can occur with a correctly sourced food product.
 
 ## Nutrition requires a matched product
 
@@ -180,11 +182,11 @@ Give host evidence a confidence level. A fruit body emerging among exposed fine 
 
 Record cap width, stem height and widest diameter, pore color, pore density in a measured area, tube-layer depth in section, flesh color before and after cutting, and the distribution of reticulation. Young porcini often have a pale pore surface that changes toward yellow-olive with maturity; age therefore belongs beside every color description. Photograph the same specimen in shade and neutral light rather than relying on an oversaturated image.
 
-Reticulation is raised mesh-like tissue, not merely mottled pigment or cracks. State whether it is pale or dark relative to the stem and whether it covers the apex, upper half, or most of the stem. Combine this with bruising speed, taste only when a qualified identification protocol permits it, odor, and spore deposit. No single absent reaction proves *Boletus edulis*.
+Reticulation is raised mesh-like tissue, not merely mottled pigment or cracks. State whether it is pale or dark relative to the stem and whether it covers the apex, upper half, or most of the stem. Combine this with timed bruising observations and a labeled spore deposit. Never taste an unidentified bolete. No single absent reaction proves *Boletus edulis*.
 
 ## Treat the porcini complex as a regional identification boundary
 
-The culinary name porcini may encompass related members of the *Boletus edulis* complex. North American, European, and Asian collections cannot be assigned safely from a global photo montage or a package name. Regional keys may use host, cap surface, reticulation color, microscopic structures, and sequence data differently as taxonomy changes.
+The culinary name porcini may encompass related members of the *Boletus edulis* complex. North American, European, and Asian collections cannot be assigned safely from a global photo montage or a package name. Regional keys may use host, cap surface, reticulation color, microscopic structures, and sequence data differently as taxonomy changes. A [Northern Hemisphere population study](https://pubmed.ncbi.nlm.nih.gov/36200167/) found multiple sampled lineages in North America and one dominant sampled European lineage. These population results do not identify a specimen by appearance.
 
 Write the strongest defensible label. “A bolete consistent with the regional porcini group” is more accurate than a species-level declaration when microscopy, voucher comparison, or local expertise is missing. Record the key and geographic scope used. This makes later correction possible if a regional complex is revised without erasing the original field evidence.
 
@@ -196,7 +198,7 @@ Reject packages with moisture intrusion, insects, abnormal odor, damaged seals, 
 
 ## Emergency and editorial boundaries
 
-This page cannot confirm that a wild mushroom is edible. If illness follows consumption, contact local emergency services or a poison center promptly. Preserve uncooked pieces, trimmings, photographs, packaging, and meal timing. Do not wait for a webpage comparison.
+This page cannot confirm that a wild mushroom is edible. If someone may have eaten a poisonous or unidentified wild bolete, contact the local poison center promptly. For a medical emergency, contact emergency services. Preserve uncooked pieces, trimmings, photographs, packaging, and meal timing. Do not wait for a webpage comparison.
 
 The Spanish observation shows a brown cap, pale pores and thick stem; the complete stem network and microscopic characters are not documented. The linked community record is available for inspection. This draft received editorial review only; no named mycologist or clinician reviewed it.
 

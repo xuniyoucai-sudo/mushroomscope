@@ -5,7 +5,7 @@ keywords: ["chanterelle identification", "Cantharellus cibarius", "chanterelle l
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-08-02
-updatedDate: 2026-11-26
+updatedDate: 2027-01-01
 revisionSummary: "Added a specimen-linked ridge continuity audit, mixed-patch separation map, and region-bounded naming record for high-impression chanterelle queries."
 draft: false
 featured: false
@@ -19,6 +19,8 @@ imageNote: "The image shows underside ridges; the complete upper cap, substrate 
 imageSourceUrl: "https://www.inaturalist.org/observations/241726630"
 imageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
 sources:
+  - title: "University of Florida IFAS Extension — Common Chanterelles of Florida"
+    url: "https://ask.ifas.ufl.edu/publication/PP369"
   - title: "First Nature — Cantharellus cibarius"
     url: "https://www.first-nature.com/fungi/cantharellus-cibarius.php"
   - title: "GBIF — Cantharellus cibarius Fr."
@@ -139,7 +141,7 @@ Excavate the base carefully rather than snapping the stem at soil level. Photogr
 | Genus | *Cantharellus* |
 | Species | *Cantharellus cibarius* |
 
-Taxonomic databases are useful checkpoints, not substitutes for regional literature. GBIF and NCBI provide records under *C. cibarius*, while modern field treatments may divide older broad concepts into geographically distinct species. Preserve the name used by a source and check when the record was last reviewed.
+The [University of Florida IFAS Extension comparison](https://ask.ifas.ufl.edu/publication/PP369) distinguishes the European name from native Florida chanterelles and explains how the locally important jack-o-lantern looks different. GBIF and NCBI provide records under *C. cibarius*, while modern field treatments may divide older broad concepts into geographically distinct species. Preserve the name used by a source and check when the record was last reviewed.
 
 When a guide uses “chanterelle” broadly, determine whether it means the genus *Cantharellus*, a regional species complex, or *C. cibarius* in the strict sense. Do not transfer a European name to a North American collection solely because the cap and folds look similar. Location, host association, microscopic evidence, and current regional taxonomy may support a different name.
 
@@ -163,13 +165,13 @@ The [black trumpet guide](/mushrooms/black-trumpet-mushroom-guide/) treats a dar
 
 Use the dedicated [chanterelle versus jack-o-lantern comparison](/identification/chanterelle-vs-jack-o-lantern/) to build a side-by-side record. Do not score isolated traits and let a majority vote decide: a wood-growing cluster with true gills is contradictory evidence even if its cap color and general silhouette resemble a chanterelle. Likewise, a fruity odor is subjective and cannot cancel a structural mismatch.
 
-If anyone develops symptoms after eating a wild mushroom, contact the local poison center or emergency service promptly. Keep uncooked specimens, trimmings, photographs, and meal details for professional identification. Do not induce vomiting unless a medical professional instructs you to do so.
+If someone may have eaten a poisonous or unidentified wild mushroom, contact the local poison center promptly for advice even before symptoms appear. For a medical emergency, contact emergency services. Keep uncooked specimens, trimmings, photographs, and meal details for professional identification. Do not induce vomiting unless a medical professional instructs you to do so.
 
 ## Edibility and cooking
 
-Correctly identified chanterelles are established culinary mushrooms valued for a firm texture and aromatic flavor. Brush away soil, trim damaged tissue, inspect for insects, and keep the mushrooms refrigerated. Cook them thoroughly in a dry pan first if they release substantial moisture, then add fat or seasoning. Do not serve spoiled, slimy, moldy, roadside, chemically exposed, or uncertain specimens.
+For cooking, use chanterelles obtained from a traceable food supplier. Their firm texture and aroma are culinary qualities. Brush away soil, trim damaged tissue, inspect for insects, and keep the mushrooms refrigerated. Cook them thoroughly in a dry pan first if they release substantial moisture, then add fat or seasoning. Do not serve spoiled, slimy, moldy, roadside, chemically exposed, or uncertain specimens.
 
-First-time consumers should eat only a modest cooked portion because individual gastrointestinal intolerance can occur even with an established edible species. Cooking reduces ordinary microbial risk but cannot make a poisonous lookalike safe. Commercial cultivated mushrooms are a more controlled choice than an unverified wild collection.
+Individual intolerance can occur even with a known food species. Keep wild collections physically separate from ingredients for the meal. Cooking cannot make a poisonous lookalike safe.
 
 ## Nutrition and health context
 

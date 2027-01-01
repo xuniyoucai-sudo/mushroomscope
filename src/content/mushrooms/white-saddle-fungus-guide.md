@@ -6,7 +6,7 @@ keywords: ["white saddle fungus", "Helvella crispa", "white elfin saddle", "sadd
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-11-05
-updatedDate: 2026-11-27
+updatedDate: 2027-01-01
 revisionSummary: "Added rib-continuity measurements, lobe-contact reconstruction, and a hydration-controlled pale-Helvella comparison that preserves regional taxonomic uncertainty."
 draft: false
 featured: false
@@ -20,6 +20,8 @@ imageLicense: "CC0 1.0"
 imageNote: "iNaturalist observation 197646415, 2024-01-26, research-grade community identification. The view records the above-ground shape. The base, microscopy and matching regional characters are not visible. Resized for web. Independent specialist determination is unverified. Never use a photograph alone for identification or food clearance."
 relatedEntries: ["mushrooms/black-elfin-saddle-guide", "mushrooms/hares-ear-fungus-guide", "identification/mushroom-habitat-identification", "identification/mushroom-identification-safety-checklist"]
 sources:
+  - title: "ISPRA — Helvella crispa technical species account"
+    url: "https://www.isprambiente.gov.it/files2017/pubblicazioni/manuali-linee-guida/MLG_158_2017.pdf#page=168"
   - title: "GBIF species search — Helvella crispa"
     url: "https://www.gbif.org/species/search?q=Helvella%20crispa"
   - title: "NCBI Taxonomy Browser — Helvella crispa"
@@ -36,7 +38,7 @@ faq:
   - question: "Can a pale Helvella be identified from a photograph?"
     answer: "Not reliably in every region. Cap attachment, exterior texture, stem ribs, substrate, spores, maturity, and current regional taxonomy may all be needed."
   - question: "Is white saddle fungus edible after cooking?"
-    answer: "This guide does not recommend eating Helvella. Species limits can be difficult, reports of adverse effects exist, and cooking is not a substitute for verified identity or toxicology guidance."
+    answer: "This guide does not recommend eating Helvella. Italy’s ISPRA technical guide classifies white saddle as poisonous. Do not try to make a saddle fungus safe by cooking it."
   - question: "How does white saddle differ from black elfin saddle?"
     answer: "White saddle is pale with a strongly fluted pale stem, while dark saddle fungi have gray-brown to black caps and different stem and microscopic combinations; color alone is insufficient."
 scientificName: "Helvella crispa"
@@ -138,15 +140,15 @@ Thin saddle fungi deform rapidly after collection. Photograph diagnostic geometr
 
 ## Keep the food question separate
 
-Historical sources sometimes describe cooked use of *Helvella*, while toxicology discussions raise concerns about this genus and its relatives. Those two facts do not create a safe home procedure. Species concepts vary, individual collections are uncertain, and cooking instructions cannot be verified against an unidentified specimen.
+Italy’s [ISPRA technical account](https://www.isprambiente.gov.it/files2017/pubblicazioni/manuali-linee-guida/MLG_158_2017.pdf#page=168) classifies *Helvella crispa* as poisonous. Avoid eating it or using parboiling as a safety test. Where a specimen can only be assigned to *Helvella* with confidence, leave it at genus level.
 
-Do not taste a saddle fungus as an identification test. If ingestion has occurred and symptoms or uncertainty are present, contact local emergency services or a poison center and retain uncooked material, photographs, meal details, and timing. The [identification safety checklist](/identification/mushroom-identification-safety-checklist/) explains why web pages and images cannot clear wild mushrooms for eating.
+Do not taste a saddle fungus as an identification test. If someone may have eaten a saddle fungus, contact the local poison center promptly, even without symptoms. For a medical emergency, contact emergency services. Retain uncooked material, photographs, meal details, and timing without delaying care. The [identification safety checklist](/identification/mushroom-identification-safety-checklist/) explains why web pages and images cannot clear wild mushrooms for eating.
 
-## Audit the generated cover image correctly
+## What the field photograph documents
 
 The cover is a licensed field photograph from a community-reviewed observation. The view records the above-ground shape. The base, microscopy and matching regional characters are not visible.
 
-Use the image to understand which views a field record should include. Do not use its exact lobe count, rib pattern, scale, or color as a species standard. Real fruit bodies vary, and generated imagery cannot supply microscopic or regional evidence.
+Use the image to understand which views a field record should include. Do not use its exact lobe count, rib pattern, scale, or color as a species standard. Real fruit bodies vary. This photograph records the folded caps and ribbed stems, while a side and base view would help document their attachment.
 
 ## Map stem ribs through four rotations
 
