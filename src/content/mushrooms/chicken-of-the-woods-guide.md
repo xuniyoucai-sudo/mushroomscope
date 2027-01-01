@@ -6,7 +6,7 @@ keywords: ["chicken of the woods", "Laetiporus sulphureus", "chicken of the wood
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-08-23
-updatedDate: 2026-11-04
+updatedDate: 2027-01-01
 revisionSummary: "Added host-confidence mapping, pore-and-flesh aging measurements, regional species-complex limits, and collection-level food-risk separation."
 draft: false
 featured: false
@@ -20,6 +20,8 @@ imageLicenseUrl: "https://creativecommons.org/licenses/by/4.0/"
 imageNote: "iNaturalist observation 241824480, Slovenia, 15 September 2024. The image shows upper and lower color and attachment. The exact host and microscopic pore details are not resolved. Resized without altering the scene."
 relatedEntries: ["identification/how-to-identify-mushrooms", "identification/mushroom-identification-safety-checklist", "identification/mushroom-habitat-identification", "mushrooms/dryads-saddle-mushroom-guide"]
 sources:
+  - title: "NAMA — Summary of Mushroom Poisoning Reports, 2006–2017"
+    url: "https://namyco.org/wp-content/uploads/2023/08/2006-2017_Summary_of_Mushroom_Poisoning_Reports.pdf"
   - title: "Royal Botanic Gardens, Kew — Chicken of the Woods"
     url: "https://www.kew.org/read-and-watch/chicken-of-the-woods"
   - title: "GBIF — Laetiporus sulphureus"
@@ -119,9 +121,9 @@ Chicken of the woods has a documented food-use reputation, particularly when you
 
 Freshness is separate from identity. A correctly named fruit body may still be old, insect-damaged, waterlogged, contaminated, or spoiled. Young margins should be resilient and clean rather than chalky, sour-smelling, slimy, or riddled with larvae. Avoid roadside, chemically treated, and polluted sites. Keep different collections separate so that uncertain pieces do not enter a verified batch.
 
-Cook authenticated material thoroughly according to trusted local food guidance, and try only a small portion when individual tolerance is unknown. Stop if there is uncertainty about the host, species, freshness, or handling. Cooking cannot neutralize a toxic lookalike or repair spoiled material. The FDA’s general produce guidance supports clean hands, utensils, refrigeration, and separation from contamination, but it does not authenticate a wild mushroom.
+The [NAMA case summaries](https://namyco.org/wp-content/uploads/2023/08/2006-2017_Summary_of_Mushroom_Poisoning_Reports.pdf) describe illness reported after eating mushrooms identified as *Laetiporus*. The reports cannot establish how often it happens or a safe portion. Keep uncertain specimens out of food preparation. Cooking cannot neutralize a toxic lookalike or repair spoiled material.
 
-If symptoms follow mushroom consumption, contact local emergency services, a poison center, or a healthcare professional promptly. Preserve uncooked material, leftovers, photographs, collection location, preparation details, and timing. NAMA’s poisoning-syndrome resource explains why onset time and retained samples can help responders. Severe vomiting, persistent diarrhea, confusion, breathing difficulty, jaundice, seizure, or collapse requires urgent care.
+If someone may have eaten a poisonous or unidentified mushroom, [contact the local poison center promptly](https://www.poison.org/articles/wild-mushroom-warning) even before symptoms appear. For breathing difficulty, seizure, collapse or another emergency, call emergency services. Preserve uncooked material, leftovers, photographs, collection location, preparation details, and timing. NAMA’s poisoning-syndrome resource explains why onset time and retained samples can help responders. Severe vomiting, persistent diarrhea, confusion, breathing difficulty, jaundice, seizure, or collapse requires urgent care.
 
 ## Document age, condition, and season
 
@@ -187,7 +189,7 @@ Regional *Laetiporus* concepts matter because host and geography interact with m
 
 When lawful local expertise has confirmed material for food, keep each cluster linked to its tree, date, photographs, and identifier. Do not mix shelves from different hosts or sites in one container. Reject decayed, moldy, heavily insect-damaged, chemically exposed, roadside, or otherwise contaminated material even when the fungus name is secure. Identity, freshness, site condition, and personal tolerance are separate gates.
 
-Record raw mass, trimmed mass, cooking method, cooked mass, storage time, and the people served without turning a personal meal into a safety study. Adverse reactions have been reported with mushrooms sold under this common name, and a successful meal does not validate the identification of a later collection. Cooking is not a method for neutralizing an unknown lookalike. People with symptoms after ingestion should contact the relevant poison service or medical provider promptly and retain uncooked material, trimmings, leftovers, photographs, host notes, and timing information.
+Retain the original photograph and notes about the host, collection time and handling. If there has been a suspected exposure, keep uncooked material, trimmings and leftovers only when this can be done without delaying medical advice.
 
 This collection-level separation also improves ecological records. Several fruitings photographed on one log across time can show persistence and development; shelves from unrelated trees cannot be combined into one growth sequence. Give every observation a stable number so the host, morphology, images, measurements, and any expert determination remain connected.
 

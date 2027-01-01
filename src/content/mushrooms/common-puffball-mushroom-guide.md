@@ -6,7 +6,7 @@ keywords: ["common puffball", "Lycoperdon perlatum", "common puffball identifica
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-10-21
-updatedDate: 2026-11-24
+updatedDate: 2027-01-01
 revisionSummary: "Initial publication with surface, section, maturity, ecology, lookalike, and collection-record workflows."
 draft: false
 featured: false
@@ -20,6 +20,8 @@ imageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
 imageNote: "iNaturalist observation 150697287, South Africa, 4 March 2023. This angle shows the cap-like upper body, tapering base and surface spines. Internal anatomy, edible status and substrate attachment are not established by this photograph."
 relatedEntries: ["mushrooms/puffball-mushroom-guide", "mushrooms/giant-puffball-mushroom-guide", "mushrooms/common-earthball-fungus-guide", "identification/mushroom-habitat-identification"]
 sources:
+  - title: "CDC — Respiratory Illness Associated with Inhalation of Mushroom Spores"
+    url: "https://www.cdc.gov/Mmwr/preview/mmwrhtml/00032029.htm"
   - title: "Naturalis Biodiversity Center — Lycoperdon perlatum"
     url: "https://mushrooms.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=100019"
   - title: "GBIF — Lycoperdon perlatum"
@@ -65,7 +67,7 @@ edibility:
   status: conditional
   notes: "Some regions record food use only for correctly identified, uniformly white immature material; this page cannot clear any collection for consumption."
 toxicity:
-  level: low
+  level: unknown
   notes: "Misidentification, inhaled mature spores, spoilage, contamination, and individual reactions remain material risks."
 nutrition:
   summary: "No species-specific nutrient claim is made without a matched laboratory record, developmental stage, location, preparation, and serving basis."
@@ -111,7 +113,7 @@ Developmental change is not decay in every case, but it changes what can be meas
 
 ## Document the apical pore without making a spore cloud
 
-At maturity a small opening forms at the top. Raindrop impact, animal contact, or pressure changes can push spores through that pore. Observe it without squeezing fruit bodies toward faces or creating an artificial cloud. Mature spores can irritate airways, and inhaling concentrated spores has no identification value.
+At maturity a small opening forms at the top. Raindrop impact, animal contact, or pressure changes can push spores through that pore. Observe it without squeezing fruit bodies toward faces or creating an artificial cloud. The [CDC outbreak report](https://www.cdc.gov/Mmwr/preview/mmwrhtml/00032029.htm) links deliberate inhalation of common puffball spores to respiratory illness. Leave mature powdery fruit bodies in place.
 
 An apical pore supports a mature puffball record but is not exclusive to one species. Photograph its shape, surrounding surface, and the fruit body's relationship to the base. If microscopy is needed, record mounting method, calibration, number of spores measured, dimensions, ornamentation, and whether the sample came from the same numbered specimen.
 
@@ -141,7 +143,7 @@ The species is widely reported across temperate regions, but a map point has lim
 
 Some guides describe food use for young, correctly identified puffballs whose interiors are uniformly white. That history does not make “white inside” a sufficient test. Species identity, complete section, maturity, freshness, contamination, legal collection, preparation, and individual tolerance remain separate decisions. An online image or editorial illustration cannot evaluate them.
 
-Never use an old or powdery specimen as food, and avoid breathing the spores. Commercially sourced food and an independently confirmed wild collection are different evidence situations. If symptoms follow mushroom exposure, contact local emergency or poison services promptly and preserve uncooked material, trimmings, photographs, location, and meal timing.
+Never use an old or powdery specimen as food, and avoid breathing the spores. Commercially sourced food and an independently confirmed wild collection are different evidence situations. If someone may have eaten an unidentified mushroom, contact the local poison center promptly even before symptoms appear. Contact emergency services for serious symptoms, including difficulty breathing. Keep photographs and any safely retained food or specimen material without delaying care.
 
 ## Build a collection record that another person can audit
 
@@ -191,6 +193,6 @@ Section one legally collected representative from apex through the complete ster
 
 The grid is designed to catch local discoloration that a single central glance can miss. Uniform white internal tissue is only one checkpoint in a larger identification; any yellow, olive, brown, purple, patterned, chambered, gilled, or cap-like interior ends a casual food decision. The [general puffball guide](/mushrooms/puffball-mushroom-guide/) covers the enclosed-structure test, and the [earthball guide](/mushrooms/common-earthball-fungus-guide/) shows why a thick rind and darkening gleba belong on a different path.
 
-## Link the pore to measured spore release
+## Observe changes around the apical pore in place
 
-For a mature, non-food specimen, photograph the apical pore before disturbance. Place it over a clean dark card outdoors and use one gentle standardized compression while wearing appropriate protection and avoiding inhalation. Record the pore diameter, mass before and after, wind, and the deposit footprint. Do not generate airborne clouds for entertainment; mature spores are an exposure, not a visual identification trick.
+Photograph the intact pore without moving, shaking or compressing the puffball. Record the condition of the rim, close-range texture and recent weather, then revisit from the same angle after a naturally wet or dry period. The photographs document changes at the opening without dispersing spores on purpose.
