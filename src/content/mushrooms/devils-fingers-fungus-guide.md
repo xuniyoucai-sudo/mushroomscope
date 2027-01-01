@@ -6,16 +6,21 @@ keywords: ["devil's fingers fungus", "Clathrus archeri", "octopus stinkhorn", "r
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-11-24
+updatedDate: 2027-01-01
 draft: false
 featured: false
-coverImage: "../../assets/species/devils-fingers-editorial.png"
-coverAlt: "Original AI editorial image of devil's fingers fungus with six separate red arms, patchy olive gleba, a split white volva, and an unopened egg in woodland litter"
-imageCredit: "Original MushroomScope AI editorial image"
-imageSource: "OpenAI image generation, directed and reviewed by MushroomScope"
-imageLicense: "Original editorial asset; all rights reserved"
-imageNote: "AI-generated editorial context, not a voucher photograph, food clearance, or identification proof."
+coverImage: "../../assets/species/devils-fingers-fungus-guide-field-107255893.jpg"
+coverAlt: "Red expanding arms with patches of dark gleba among leaves"
+imageCredit: "James Clow"
+imageSource: "https://www.inaturalist.org/photos/107255893"
+imageSourceUrl: "https://www.inaturalist.org/photos/107255893"
+imageLicense: "CC0 1.0 Universal"
+imageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+imageNote: "iNaturalist observation 66522229, England, 13 December 2020. The frame shows red arms in an expanding stage with dark gleba. Temporarily touching tips do not document the final arrangement or a permanent lattice."
 relatedEntries: ["mushrooms/common-stinkhorn-guide", "mushrooms/dog-stinkhorn-guide", "identification/mushroom-habitat-identification"]
 sources:
+  - title: "Naturalis Biodiversity Center — Clathrus archeri"
+    url: "https://mushrooms.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/nsr_taxon.php?id=100039"
   - title: "NCBI Taxonomy Browser — Clathrus archeri"
     url: "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Clathrus+archeri"
   - title: "First Nature — Clathrus archeri"
@@ -58,7 +63,7 @@ edibility:
   status: inedible
   notes: "No food recommendation is made; egg-stage ambiguity and mature odor make experimentation inappropriate."
 toxicity:
-  level: low
+  level: unknown
   notes: "Not treated here as a food species; unknown ingestion or symptoms should be discussed with local poison or medical services."
 nutrition:
   summary: "No nutrition claims are made because this guide does not recommend consumption."
@@ -98,7 +103,7 @@ The egg is the highest-risk stage for casual food claims. Puffballs should have 
 
 Photograph a newly opened body from the side and directly above. Count the arms, measure their length and width at base and midpoint, and record whether tips are upright, arched, or touching the ground. Four to eight arms are a practical field expectation, but count is variable and damaged bodies can lose tissue.
 
-The structural question is whether the arms remain separate above a short shared base. Trace each arm visually to the split volva. In *Clathrus ruber*, branches reconnect to form a lattice; in devil's fingers, the mature outline is more like a star, hand, or octopus. A crowded or partly opened specimen may temporarily conceal that distinction, so revisit the same body after several hours if possible.
+The structural question is whether the arms remain separate above a short shared base. Trace each arm visually to the split volva. In *Clathrus ruber*, branches reconnect to form a lattice; in devil's fingers, the mature outline is more like a star, hand, or octopus. The tips can be joined during emergence. The detached tips of a fully expanded body help distinguish it from a permanent lattice.
 
 Use side light to show the porous, spongy surface without excessive sharpening. Record both inner and outer faces. Generated images and phone processing can exaggerate holes, color, and symmetry; actual specimens are often bent, torn, insect-visited, and unequal.
 
@@ -142,7 +147,7 @@ Submit unusual records to a regional fungal recording scheme with photographs of
 
 This guide does not recommend devil's fingers as food. The mature body is foul-smelling and easily contaminated by insects and substrate, while unopened eggs create a more consequential identification problem. Do not use appearance, odor, folklore, or a generated illustration to authorize ingestion.
 
-If someone has eaten an unknown fungus, preserve a sample and photographs, record time and amount, and contact local poison-control or medical services. Do not wait for a webpage to match symptoms and do not induce vomiting unless a qualified professional instructs it.
+If someone swallowed an unknown fungus, contact a poison center promptly. Call emergency services for severe symptoms, and gather existing photographs or material only if it does not delay care. Do not wait for a webpage to match symptoms and do not induce vomiting unless a qualified professional instructs it.
 
 ## Build a repeatable developmental record
 
@@ -152,7 +157,7 @@ Number files by specimen and time. Keep raw images, field notes, and edits disti
 
 ## Image provenance and limitations
 
-The 1536 × 1024 cover is an original AI-assisted editorial image. It was opened beside the site's Common Stinkhorn, Scarlet Waxcap, and Verdigris Agaric references and checked for a complete split volva, six free arms, localized olive gleba, an unopened egg, realistic damp litter, soft woodland light, restrained color, sharp central texture, and absence of text, logo, watermark, collage seams, or obvious malformed anatomy. It illustrates the field concept but is not a voucher image and must not be used to confirm a wild specimen.
+The field photograph shows expanding red arms with dark gleba. The [Naturalis species account](https://mushrooms.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/nsr_taxon.php?id=100039) describes the joined tips during emergence. This single frame cannot establish the age of the fungus or how the arms later separate.
 
 ## References
 

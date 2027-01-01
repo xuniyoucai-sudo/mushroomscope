@@ -6,17 +6,21 @@ keywords: ["jelly ear fungus", "Auricularia auricula-judae", "wood ear identific
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-11-11
-updatedDate: 2026-11-11
+updatedDate: 2027-01-01
 draft: false
 featured: false
-coverImage: "../../assets/species/jelly-ear-fungus-editorial.png"
-coverAlt: "Original AI editorial image of brown gelatinous jelly ear fungi attached to a wet fallen elder branch in temperate woodland"
-imageCredit: "Original MushroomScope AI editorial image"
-imageSource: "OpenAI image generation, directed and reviewed by MushroomScope"
-imageLicense: "Original editorial asset; all rights reserved"
-imageNote: "AI-generated habitat context, not a field photograph or identification evidence."
+coverImage: "../../assets/species/jelly-ear-fungus-guide-field-61770562.jpg"
+coverAlt: "A fine-textured brown ear-shaped lobe against moss and decaying wood"
+imageCredit: "T. Pedro Hafermann"
+imageSource: "https://www.inaturalist.org/photos/61770562"
+imageSourceUrl: "https://www.inaturalist.org/photos/61770562"
+imageLicense: "CC0 1.0 Universal"
+imageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+imageNote: "iNaturalist observation 38832338, Hesse, Germany, 19 February 2020. The cover documents the ear shape, fine outer texture and wood context. Neither host species nor microscopic identity can be confirmed from this angle."
 relatedEntries: ["mushrooms/wood-ear-mushroom-guide", "mushrooms/cloud-ear-mushroom-guide", "identification/mushroom-habitat-identification", "identification/how-to-identify-mushrooms"]
 sources:
+  - title: "Woodland Trust — Jelly Ear"
+    url: "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/fungi-and-lichens/jelly-ear"
   - title: "GBIF — Auricularia auricula-judae"
     url: "https://www.gbif.org/species/5249271"
   - title: "NCBI Taxonomy Browser — Auricularia auricula-judae"
@@ -60,7 +64,7 @@ edibility:
   status: conditional
   notes: "Auricularia has culinary use, but species identity, product provenance, pollution, spoilage, preparation, and individual reactions remain separate safety questions."
 toxicity:
-  level: low
+  level: unknown
   notes: "No classic severe toxin syndrome is asserted for authenticated material; wild misidentification and contaminated or spoiled collections remain material risks."
 nutrition:
   summary: "Commercial wood-ear products contain fiber and other constituents, but values cannot be transferred to an unverified wild fruit body or unmatched serving."
@@ -162,17 +166,15 @@ The general [identification workflow](/identification/how-to-identify-mushrooms/
 
 ## Respond conservatively to illness
 
-If illness follows consumption of a wild fungus, contact local emergency or poison-control services promptly. Retain photographs, leftovers, packaging, cooking details, amounts, and timing. Do not wait for an online name or induce vomiting unless a medical professional directs it.
+If someone swallowed an unknown wild fungus, contact a poison center promptly even if symptoms have not started. Call emergency services for severe symptoms. Retain photographs, leftovers, packaging, cooking details, amounts, and timing. Do not wait for an online name or induce vomiting unless a medical professional directs it.
 
 NAMA’s syndrome material supports communication and urgency, not diagnosis from this page. Any persistent or severe symptoms need qualified medical assessment.
 
 ## Image and evidence limits
 
-The cover is an original 1536×1024 RGB AI editorial image. It was checked against two site reference covers for natural light, woodland material, restrained color, depth of field, clear attachment, complete lobes, sharpness, and absence of text, logos, watermarks, stretching, and obvious malformed anatomy. It depicts plausible habitat context, not a collected voucher.
+The field photograph shows a fine-textured brown ear against decaying wood. It does not establish the tree species or exact identity within the jelly-ear group. Check both surfaces and link microscopy to the same specimen when a precise identification matters.
 
-GBIF and NCBI support name and lineage checkpoints. First Nature supplies a regional field account, and NAMA supports conservative poisoning communication. None can turn the illustration or a reader’s photograph into a verified identification.
-
-## References
+GBIF and NCBI support name and lineage checkpoints. First Nature supplies a regional field account, and NAMA supports conservative poisoning communication. The observations in the cover cannot replace a complete specimen record.
 
 ## Separate observation confidence from name confidence
 
@@ -186,4 +188,6 @@ A wet elder branch may carry several gelatinous fungi, crusts, molds, algae, and
 
 Mixed material is especially important for food safety and sequence work. A clean sequence from one fragment cannot authenticate every lobe in a basket, and a familiar ear shape does not make neighboring jelly tissue equivalent. Photograph the exact sampled point, sterilize tools between vouchers, and keep labels physically separate through drying and microscopy. This chain of evidence supports later correction without suggesting that a website can authorize consumption.
 
-See the linked GBIF, NCBI, First Nature, and NAMA sources listed above.
+## References
+
+The [Woodland Trust profile](https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/fungi-and-lichens/jelly-ear) documents the European woodland setting and the differences between the inner and outer faces. The listed regional and taxonomic sources address naming and distribution.

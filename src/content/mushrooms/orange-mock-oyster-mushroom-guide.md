@@ -1,23 +1,27 @@
 ---
 title: "Orange Mock Oyster: Hairy Caps, Orange Gills, and Wood"
 seoTitle: "Orange Mock Oyster Identification Guide"
-description: "Document orange mock oysters by hairy fan-shaped caps, orange gills, stemless hardwood attachment, odor, white spores, ecology, and oyster lookalikes."
+description: "Document orange mock oysters by hairy fan-shaped caps, orange gills, stemless hardwood attachment, odor, pale pinkish spore deposit, ecology, and oyster lookalikes."
 keywords: ["orange mock oyster", "Phyllotopsis nidulans", "orange oyster mushroom lookalike", "orange mock oyster identification"]
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-10-22
-updatedDate: 2026-10-22
+updatedDate: 2027-01-01
 revisionSummary: "Initial publication with cap-hair, gill, attachment, odor, spore, decay, and lookalike documentation workflows."
 draft: false
 featured: false
-coverImage: "../../assets/species/orange-mock-oyster-editorial.png"
-coverAlt: "Original AI editorial image of orange mock oyster mushrooms with hairy fan-shaped caps and crowded orange gills on a fallen hardwood log"
-imageCredit: "Original AI editorial illustration created for MushroomScope"
-imageSource: "MushroomScope editorial production"
-imageLicense: "Original work; all rights reserved"
-imageNote: "AI-generated editorial illustration; not a voucher photograph or sufficient evidence for identification or edibility."
+coverImage: "../../assets/species/orange-mock-oyster-mushroom-guide-field-59405991.jpg"
+coverAlt: "Orange fans with finely hairy caps and apricot gills attached to wood"
+imageCredit: "Alex Heyman"
+imageSource: "https://www.inaturalist.org/photos/59405991"
+imageSourceUrl: "https://www.inaturalist.org/photos/59405991"
+imageLicense: "CC0 1.0 Universal"
+imageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+imageNote: "iNaturalist observation 37469864, California, USA, 10 January 2020. The cover shows the felted caps, apricot gills and wood. Spore color, odor and the host tree require direct observation."
 relatedEntries: ["mushrooms/oyster-mushroom-guide", "identification/oyster-mushroom-lookalikes", "identification/mushroom-gill-types", "identification/how-to-make-spore-print"]
 sources:
+  - title: "University of British Columbia E-Flora BC — Phyllotopsis nidulans"
+    url: "https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?sciname=Phyllotopsis+nidulans"
   - title: "GBIF — Phyllotopsis nidulans"
     url: "https://www.gbif.org/taxon/4HD4D"
   - title: "NCBI Taxonomy Browser — Phyllotopsis nidulans"
@@ -32,7 +36,7 @@ faq:
   - question: "Does Phyllotopsis nidulans have a stem?"
     answer: "It is commonly stemless or has only a reduced eccentric attachment. Photograph the complete base because torn specimens can create a false stem."
   - question: "What color is the spore print?"
-    answer: "A sufficiently mature specimen is reported to produce a pale to white print; deposit color must be recorded separately from orange gill tissue."
+    answer: "A sufficiently mature specimen is reported to produce a pale pinkish or creamy peach print; deposit color must be recorded separately from orange gill tissue."
   - question: "Can color alone separate it from true oyster mushrooms?"
     answer: "No. Cap hairs, gill color, attachment, odor, wood, spore deposit, region, and maturity must agree; cultivated orange Pleurotus can also escape or appear outdoors."
   - question: "Is orange mock oyster edible?"
@@ -49,7 +53,7 @@ appearance:
   hymenium: "Crowded true gills radiate from the lateral attachment and are orange, apricot, or ochre rather than white."
   stem: "Usually absent or reduced to a short eccentric base integrated with the cap and attached directly to wood."
   flesh: "Thin to moderately fleshy, pale orange, toughening with age, and often reported with a strong cabbage-like or otherwise unpleasant odor."
-  sporePrint: "White to pale cream."
+  sporePrint: "Pale pinkish to apricot or creamy peach."
 habitat:
   summary: "A saprotrophic wood decomposer on dead deciduous wood, fallen trunks, logs, branches, and stumps, sometimes continuing into cool weather."
   regions: ["Europe", "North America", "temperate Asia", "other regions supported by verified collections"]
@@ -61,8 +65,8 @@ edibility:
   status: inedible
   notes: "Treated here as unsuitable for food because odor, tough texture, lookalike risk, and variable field accounts do not support a food recommendation."
 toxicity:
-  level: low
-  notes: "Low documented inherent toxicity does not establish edibility; misidentification, spoilage, contamination, and gastrointestinal reactions remain possible."
+  level: unknown
+  notes: "Keep unknown orange wood fungi out of food. Color and odor cannot exclude poisonous lookalikes."
 nutrition:
   summary: "No reliable serving-level nutrient values or culinary recommendation are asserted."
 growingDifficulty:
@@ -74,7 +78,7 @@ similarSpecies:
   - name: "Jack-o'-lantern (Omphalotus species)"
     differences: "Typically forms thicker stemmed clusters with orange gills, often from buried roots or wood, rather than thin hairy stemless fans."
   - name: "Crepidotus species"
-    differences: "Many are lateral and stemless on wood but tend to be paler or brownish and produce brown rather than white spore deposits."
+    differences: "Many are lateral and stemless on wood but tend to be paler or brownish and produce brown rather than the pale deposit described for orange mock oyster."
 ---
 
 Orange mock oyster earns its common name from architecture, not kinship. The fruit bodies project sideways from dead wood like oyster mushrooms, yet their caps are dry and finely hairy, their gills are orange, and fresh material may have a strong disagreeable odor. Those characters make a useful field hypothesis, but none should be used alone.
@@ -113,7 +117,7 @@ Do not inhale deeply from decayed material, taste the fungus, or treat a missing
 
 ## Make a pale-spore record without scraping gills
 
-A mature cap can be positioned gill-side down over both light and dark nonabsorbent surfaces while the base remains labeled. The expected deposit is white to pale cream. Orange gill fragments or condensed moisture can color a weak print, so inspect whether the material is loose powder with a radial pattern.
+A mature cap can be positioned gill-side down over both light and dark nonabsorbent surfaces while the base remains labeled. The expected deposit is pale pinkish to apricot or creamy peach. Orange gill fragments or condensed moisture can color a weak print, so inspect whether the material is loose powder with a radial pattern.
 
 Use the [spore-print method](/identification/how-to-make-spore-print/) and retain a piece for microscopy. A brown deposit strongly redirects the comparison toward *Crepidotus* or another brown-spored lateral fungus. A pale print still does not prove *Phyllotopsis*.
 
@@ -137,7 +141,7 @@ If an orange cluster has clear central stems or ambiguous buried attachment, kee
 
 ## Use a brown print to route toward Crepidotus
 
-Species of *Crepidotus* commonly form small lateral caps on wood with little or no stem. Some can be buff, orange-brown, or hairy enough to resemble an old mock oyster. Their spore deposits are brown rather than white, and microscopy often carries more weight than gross color.
+Species of *Crepidotus* commonly form small lateral caps on wood with little or no stem. Some can be buff, orange-brown, or hairy enough to resemble an old mock oyster. Their spore deposits are brown, and microscopy often carries more weight than gross color.
 
 Keep mature material. A young cap that has not deposited spores cannot support a negative conclusion, and an old wet cap may contaminate the print. Photograph all caps used so that a loose specimen cannot be reassigned after the fact.
 
@@ -161,7 +165,7 @@ Field sources vary in how they label this fungus, but odor, texture, uncertain i
 
 Cooking cannot repair an incorrect identification, remove every environmental contaminant, or make spoiled tissue sound. Do not taste a specimen to test the odor description.
 
-If illness follows ingestion of any wild orange mushroom, contact local poison-control or medical services. Preserve uncooked specimens, trimmings, meal remains, photographs, substrate details, amount, preparation, and symptom timing. Severe symptoms require emergency care, not an online vote.
+If someone swallowed an unknown wild mushroom, contact a poison center promptly even if symptoms have not started. Call emergency services for severe symptoms. Preserve uncooked specimens, trimmings, meal remains, photographs, substrate details, amount, preparation, and symptom timing. Severe symptoms require emergency care, not an online vote.
 
 ## Build an auditable wood-fungus record
 
@@ -177,7 +181,7 @@ This chain keeps cap surface, gills, spores, odor, and substrate attached to one
 
 ## Use the image as orientation, not evidence
 
-The cover is an original AI-generated editorial image. It was compared with existing natural-light species covers for realistic woodland color, restrained depth of field, readable top and underside surfaces, complete wood attachment, texture, sharpness, and absence of text or watermark. The rendered cap hairs and gills are illustrative, not measurable characters or proof of identity.
+The field photograph shows hairy orange fans beside exposed apricot gills. Other views in the same observation document the tops and wood. The [E-Flora BC description](https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?sciname=Phyllotopsis+nidulans) gives the range of pale pinkish and creamy peach spore deposits. A photograph of the gills does not show the color of the deposit.
 
 ## Frequently asked questions in context
 
@@ -202,4 +206,4 @@ For a smaller ochre fan with conventional crowded gills and a short lateral atta
 3. USDA Forest Service. [Field Guide to Common Macrofungi in Eastern Forests](https://www.fs.usda.gov/nrs/pubs/gtr/gtr_nrs79.pdf). Professional wood-decay and macrofungus field context.
 4. North American Mycological Association. [Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Conservative poisoning-response context.
 
-*Editorial review: October 22, 2026. This page has editorial review only and no named mycologist, toxicologist, or clinician review. Taxonomy, regional occurrence, lookalikes, and poison contacts should be checked again at each substantive update.*
+*Editorial review: January 1, 2027. This page has editorial review only and no named mycologist, toxicologist, or clinician review. Taxonomy, regional occurrence, lookalikes, and poison contacts should be checked again at each substantive update.*
