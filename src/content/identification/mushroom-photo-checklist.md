@@ -10,12 +10,12 @@ revisionSummary: "Added frame-level acceptance checks, failure codes, and a hand
 draft: false
 featured: false
 relatedEntries: ["identification/how-to-identify-mushrooms", "identification/mushroom-habitat-identification", "identification/mushroom-identification-safety-checklist"]
-coverImage: "../../assets/identification/mushroom-photo-checklist.jpg"
-coverAlt: "Mushroom photographed from multiple angles with scale and habitat context"
-imageCredit: "Original MushroomScope editorial illustration"
-imageSource: "MushroomScope editorial production"
+coverImage: "../../assets/identification/mushroom-field-evidence-method.webp"
+coverAlt: "Diagram showing how to label an observation, link photos and notes, and retain uncertainty"
+imageCredit: "MushroomScope Editorial Team"
+imageSource: "Original locally rendered MushroomScope workflow diagram"
 imageLicense: "Original work; all rights reserved"
-imageNote: "Visual context only; not evidence for identifying or eating a wild specimen."
+imageNote: "Original text-only documentation diagram. It depicts no species and supplies no identification or edibility evidence."
 sources:
   - title: "NCBI Taxonomy Browser"
     url: "https://www.ncbi.nlm.nih.gov/taxonomy"

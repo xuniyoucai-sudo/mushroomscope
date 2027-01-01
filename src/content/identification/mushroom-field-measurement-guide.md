@@ -18,8 +18,8 @@ imageSource: "Original locally rendered MushroomScope workflow diagram"
 imageLicense: "Original work; all rights reserved"
 imageNote: "Text-only workflow diagram for linking a specimen record to its evidence. It depicts no species and supplies no identification or edibility evidence."
 sources:
-  - title: "US Forest Service Research — Collecting and Describing Macrofungi"
-    url: "https://research.fs.usda.gov/treesearch/7111"
+  - title: "Queensland Herbarium — Collecting and Preserving Fungi Specimens"
+    url: "https://www.qld.gov.au/__data/assets/pdf_file/0032/67478/fungi-coll-manual.pdf"
   - title: "Iowa State University Extension — Tips for Collecting and Identifying Mushrooms"
     url: "https://yardandgarden.extension.iastate.edu/how-to/tips-collecting-and-identifying-mushrooms"
   - title: "USDA ARS — How to Prepare Specimens on Substrate"
@@ -152,6 +152,6 @@ Before publishing a summary, reconcile the number of eligible raw rows, excluded
 
 ## References
 
-1. [US Forest Service Research — Collecting and Describing Macrofungi](https://research.fs.usda.gov/treesearch/7111)
+1. [Queensland Herbarium — Collecting and Preserving Fungi Specimens](https://www.qld.gov.au/__data/assets/pdf_file/0032/67478/fungi-coll-manual.pdf)
 2. [Iowa State University Extension — Tips for Collecting and Identifying Mushrooms](https://yardandgarden.extension.iastate.edu/how-to/tips-collecting-and-identifying-mushrooms)
 3. [USDA ARS — How to Prepare Specimens on Substrate](https://www.ars.usda.gov/northeast-area/beltsville-md-barc/beltsville-agricultural-research-center/mycology-and-nematology-genetic-diversity-and-biology-laboratory/docs/us-national-fungus-collections-bpi/how-to-prepare-specimens-on-substrate/)

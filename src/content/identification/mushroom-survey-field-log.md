@@ -8,10 +8,10 @@ publishDate: 2026-12-08
 updatedDate: 2026-12-23
 revisionSummary: "Added a route-version reconciliation table, denominator audit, and export checks for repeat surveys."
 draft: false
-coverImage: "../../assets/identification/mushroom-seasons-field-notes.png"
-coverAlt: "Illustrated notebook and ruler alongside woodland mushroom scenes in four seasons"
-imageCredit: "Original MushroomScope editorial illustration generated with OpenAI image tools"
-imageNote: "Existing seasonal field-notes illustration reused for context. It does not depict verified survey records or establish edibility."
+coverImage: "../../assets/identification/mushroom-observation-audit-method.webp"
+coverAlt: "Diagram showing defined fields and units, explicit missing values, and checking evidence links"
+imageCredit: "MushroomScope Editorial Team"
+imageNote: "Original text-only documentation diagram. It depicts no species and supplies no identification or edibility evidence."
 relatedEntries: ["identification/mushroom-season-guide", "identification/mushroom-observation-data-dictionary", "identification/mushroom-habitat-identification"]
 cap: { shape: ["record visible profile"], color: ["record in consistent light"], surface: ["record wetness and texture"], size: "Include a scale in repeat photographs where practical." }
 stem: { shape: ["record visible outline or absence"], color: ["record visible variation"], surface: ["record visible texture"], ring: "Record present, absent, or obscured.", volva: "Record visible basal structures and mark obscured bases as unresolved." }

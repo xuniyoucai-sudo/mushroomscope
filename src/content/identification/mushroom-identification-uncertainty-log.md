@@ -9,12 +9,12 @@ publishDate: 2026-12-22
 draft: false
 featured: false
 relatedEntries: ["identification/mushroom-photo-checklist", "identification/mushroom-taxonomy-name-record-guide", "identification/mushroom-identification-safety-checklist"]
-coverImage: "../../assets/identification/mushroom-photo-checklist.jpg"
-coverAlt: "Editorial field record illustrating linked mushroom photographs and observation notes"
-imageCredit: "Original MushroomScope editorial illustration"
-imageSource: "MushroomScope editorial production"
+coverImage: "../../assets/identification/mushroom-field-evidence-method.webp"
+coverAlt: "Diagram showing how to label an observation, link photos and notes, and retain uncertainty"
+imageCredit: "MushroomScope Editorial Team"
+imageSource: "Original locally rendered MushroomScope workflow diagram"
 imageLicense: "Original work; all rights reserved"
-imageNote: "Existing editorial record illustration reused for documentation context; it is not a specimen photograph or identification result."
+imageNote: "Original text-only documentation diagram. It depicts no species and supplies no identification or edibility evidence."
 sources:
   - title: "GBIF — Data Quality Recommendations"
     url: "https://techdocs.gbif.org/en/data-publishing/data-quality-recommendations"

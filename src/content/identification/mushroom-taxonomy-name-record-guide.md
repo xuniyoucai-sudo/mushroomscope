@@ -11,12 +11,12 @@ revisionSummary: "Added concept-level reconciliation and a reproducible lookup l
 draft: false
 featured: false
 relatedEntries: ["identification/how-to-identify-mushrooms", "identification/mushroom-identification-safety-checklist", "identification/mushroom-voucher-specimen-guide"]
-coverImage: "../../assets/identification/mushroom-photo-checklist.jpg"
-coverAlt: "Editorial field record representing linked mushroom photographs, notes, and names"
-imageCredit: "Original MushroomScope editorial illustration"
-imageSource: "MushroomScope editorial production"
+coverImage: "../../assets/identification/mushroom-field-evidence-method.webp"
+coverAlt: "Diagram showing how to label an observation, link photos and notes, and retain uncertainty"
+imageCredit: "MushroomScope Editorial Team"
+imageSource: "Original locally rendered MushroomScope workflow diagram"
 imageLicense: "Original work; all rights reserved"
-imageNote: "Existing original editorial illustration reused for record context; it is not a specimen photograph or taxonomic evidence."
+imageNote: "Original text-only documentation diagram. It depicts no species and supplies no identification or edibility evidence."
 sources:
   - title: "NCBI Taxonomy Browser"
     url: "https://www.ncbi.nlm.nih.gov/taxonomy"

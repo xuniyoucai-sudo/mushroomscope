@@ -20,8 +20,8 @@ sources:
     url: "https://www.qld.gov.au/__data/assets/pdf_file/0032/67478/fungi-coll-manual.pdf"
   - title: "University of Kentucky Forestry — Photographing Mushrooms for Identification"
     url: "https://forestry.mgcafe.uky.edu/sites/forestry.ca.uky.edu/files/forfs%2024-10.pdf"
-  - title: "US Forest Service Research — Collecting and describing macrofungi"
-    url: "https://research.fs.usda.gov/treesearch/7111"
+  - title: "Iowa State University Extension — Tips for Collecting and Identifying Mushrooms"
+    url: "https://yardandgarden.extension.iastate.edu/how-to/tips-collecting-and-identifying-mushrooms"
   - title: "Poison Control — Wild Mushroom Warning"
     url: "https://www.poison.org/articles/wild-mushroom-warning"
 faq:
@@ -144,4 +144,4 @@ If an unknown mushroom may have been eaten, contact the appropriate poison cente
 
 ## References
 
-Queensland Herbarium and US Forest Service collection guidance support complete, labeled specimen descriptions and preservation. University of Kentucky guidance supports systematic views, habitat context, focus, and scale. Poison Control supports the conservative ingestion boundary. These sources inform the documentation workflow; none authenticates a photograph or grants food clearance.
+Queensland Herbarium and Iowa State Extension collection guidance support complete, labeled specimen descriptions and preservation. University of Kentucky guidance supports systematic views, habitat context, focus, and scale. Poison Control supports the conservative ingestion boundary. These sources inform the documentation workflow; none authenticates a photograph or grants food clearance.

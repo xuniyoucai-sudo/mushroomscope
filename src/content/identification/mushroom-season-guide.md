@@ -11,10 +11,10 @@ revisionSummary: "Added comparable revisit rules, detection denominators, and a 
 draft: false
 featured: false
 relatedEntries: ["identification/mushroom-habitat-identification", "identification/mushroom-photo-checklist", "identification/how-to-identify-mushrooms"]
-coverImage: "../../assets/identification/mushroom-seasons-field-notes.png"
-coverAlt: "Seasonal woodland scenes with a notebook and ruler: a spring morel-like mushroom, summer gilled mushroom, autumn bolete-like mushroom, and winter bracket fungi"
-imageCredit: "Original MushroomScope editorial illustration generated with OpenAI image tools"
-imageNote: "Illustrative seasonal context only. The depicted mushrooms are not identifications and the image must not be used to judge edibility."
+coverImage: "../../assets/identification/mushroom-observation-audit-method.webp"
+coverAlt: "Diagram showing defined fields and units, explicit missing values, and checking evidence links"
+imageCredit: "MushroomScope Editorial Team"
+imageNote: "Original text-only documentation diagram. It depicts no species and supplies no identification or edibility evidence."
 sources:
   - title: "US Forest Service Research — Collecting and Describing Macrofungi"
     url: "https://research.fs.usda.gov/treesearch/7111"

@@ -22,12 +22,12 @@ spores: { printColor: ["link any print to the same collection number"], shape: [
 habitat: { summary: "Record substrate, associated organisms, locality, date, and collecting permission with the voucher record.", substrates: ["soil", "leaf litter", "dead wood", "living wood"], regions: ["Follow local collecting and transport rules."] }
 safetyNotice: "A voucher can preserve evidence for review, but it does not establish edibility. Do not eat a wild mushroom without qualified local, in-person confirmation."
 sources:
-  - title: "US Forest Service Research — Collecting and Describing Macrofungi"
-    url: "https://research.fs.usda.gov/treesearch/7111"
+  - title: "Queensland Herbarium — Collecting and Preserving Fungi Specimens"
+    url: "https://www.qld.gov.au/__data/assets/pdf_file/0032/67478/fungi-coll-manual.pdf"
   - title: "USDA ARS — How to Prepare Specimens on Substrate"
     url: "https://www.ars.usda.gov/northeast-area/beltsville-md-barc/beltsville-agricultural-research-center/mycology-and-nematology-genetic-diversity-and-biology-laboratory/docs/us-national-fungus-collections-bpi/how-to-prepare-specimens-on-substrate/"
-  - title: "Royal Botanic Gardens, Kew — Access the Fungarium"
-    url: "https://www.kew.org/science/engage/accessing-our-science/access-our-collections/fungarium"
+  - title: "Iowa State University Extension — Tips for Collecting and Identifying Mushrooms"
+    url: "https://yardandgarden.extension.iastate.edu/how-to/tips-collecting-and-identifying-mushrooms"
 faq:
   - question: "What is a mushroom voucher specimen?"
     answer: "It is preserved physical material linked to a unique collection number, locality, date, collector, field observations, and usually fresh photographs so the record can be examined again."
@@ -39,7 +39,7 @@ faq:
 
 A mushroom voucher is a physical specimen preserved with enough context for later review. Its value comes from the link between the material, fresh-state observations, photographs, place, date, collector, and a stable collection number. A dried mushroom without that link may be impossible to interpret; a folder of attractive photographs without retained material cannot be re-examined microscopically or sampled later.
 
-This guide is for lawful, conservation-minded documentation and a planned handoff to a qualified local mycologist, herbarium, fungarium, university, extension service, or survey program. Contact the intended recipient before collecting for submission. The institution decides what it accepts, how material must be prepared, and which legal or locality records are required. Kew, for example, explicitly asks people not to send unsolicited specimens and notes that acquisition is governed by collection and international-transfer requirements.
+This guide is for lawful, conservation-minded documentation and a planned handoff to a qualified local mycologist, herbarium, fungarium, university, extension service, or survey program. Contact the intended recipient before collecting for submission. The institution decides what it accepts, how material must be prepared, and which legal or locality records are required. Ask whether it accepts unsolicited specimens before collecting or sending anything.
 
 ## Decide whether a voucher is appropriate
 
@@ -51,7 +51,7 @@ Keep food and documentation workflows separate. Never treat a specimen destined 
 
 ## Assign the collection number first
 
-Give every collection a unique identifier that will never be reused. A simple system can combine collector initials and a sequential number, such as `AB-0042`. The US Forest Service macrofungi guidance emphasizes consistent labels and a numerical catalogue because the collection number becomes the durable connection among specimen, notes, images, and later determinations.
+Give every collection a unique identifier that will never be reused. A simple system can combine collector initials and a sequential number, such as `AB-0042`. The Queensland Herbarium manual describes using a collecting number to link specimens to field notes and other records.
 
 Write the number on a field tag before the specimen moves from its location. Photograph the tag with the specimen, then repeat the number on the temporary container, drying tray or packet, final packet, notebook entry, and image filenames. If a collection is split for two specialists, record the split under the original number rather than silently inventing a second observation.
 
@@ -93,7 +93,7 @@ Prioritize fragile or rapidly changing material when returning from the field. R
 
 ## Dry only under an appropriate protocol
 
-The goal is thorough drying without charring, cooking, mixing, or losing the label. The US Forest Service macrofungi chapter describes airflow and controlled heat for many fleshy fungi, while USDA ARS notes that material on thin or woody substrates may be air-dried and that large fleshy fungi may require a dehydrator. These are institutional examples, not one universal temperature prescription.
+The goal is thorough drying without charring, cooking, mixing, or losing the label. The Queensland Herbarium manual describes drying fungi with warm, circulating air, while USDA ARS notes that material on thin or woody substrates may be air-dried and that large fleshy fungi may require a dehydrator. These are institutional examples, not one universal temperature prescription.
 
 Ask the receiving collection for its method before beginning. Large fleshy material may need to be split as instructed so the interior dries before it decays. Small or delicate material may need a paper packet on the drying tray so it does not pass through a screen or move into another collection. Never place an unlabeled fragment on a shared dryer.
 
@@ -105,7 +105,7 @@ After the material has cooled and equilibrated according to the receiving instru
 
 Include the agreed catalogue, photographs, notes, and preparation record. Preserve earlier tentative names rather than overwriting history. A later specialist determination should be added with the determiner, date, evidence level, and repository accession. That audit trail lets future reviewers understand whether a name came from a field guess, morphology, microscopy, or another method.
 
-Do not mail biological material until the recipient confirms the destination, packaging, carrier, and legal requirements. Rules can apply within a country as well as across borders. Kew's public guidance is a useful reminder that a scientifically interesting specimen is not automatically lawful or suitable to acquire.
+Do not mail biological material until the recipient confirms the destination, packaging, carrier, and legal requirements. Rules can apply within a country as well as across borders. Document the recipient’s instructions and applicable permits before arranging transport.
 
 ## Keep a destructive-sampling ledger
 
@@ -127,6 +127,6 @@ Use the [bolete identification guide](/identification/bolete-identification-guid
 
 ## References
 
-1. [US Forest Service Research — Collecting and Describing Macrofungi](https://research.fs.usda.gov/treesearch/7111)
+1. [Queensland Herbarium — Collecting and Preserving Fungi Specimens](https://www.qld.gov.au/__data/assets/pdf_file/0032/67478/fungi-coll-manual.pdf)
 2. [USDA ARS — How to Prepare Specimens on Substrate](https://www.ars.usda.gov/northeast-area/beltsville-md-barc/beltsville-agricultural-research-center/mycology-and-nematology-genetic-diversity-and-biology-laboratory/docs/us-national-fungus-collections-bpi/how-to-prepare-specimens-on-substrate/)
-3. [Royal Botanic Gardens, Kew — Access the Fungarium](https://www.kew.org/science/engage/accessing-our-science/access-our-collections/fungarium)
+3. [Iowa State University Extension — Tips for Collecting and Identifying Mushrooms](https://yardandgarden.extension.iastate.edu/how-to/tips-collecting-and-identifying-mushrooms)

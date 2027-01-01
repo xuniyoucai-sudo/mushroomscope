@@ -9,11 +9,12 @@ publishDate: 2026-12-23
 draft: false
 featured: false
 relatedEntries: ["identification/mushroom-survey-field-log", "identification/mushroom-field-measurement-guide", "identification/mushroom-identification-uncertainty-log"]
-coverImage: "../../assets/identification/mushroom-seasons-field-notes.png"
-coverAlt: "Editorial notebook, ruler, and seasonal mushroom observation scenes"
-imageCredit: "Original MushroomScope editorial illustration generated with OpenAI image tools"
-imageSource: "MushroomScope editorial production"
-imageNote: "Existing field-notes illustration reused for documentation context; it is not a specimen record or identification reference."
+coverImage: "../../assets/identification/mushroom-observation-audit-method.webp"
+coverAlt: "Diagram showing defined fields and units, explicit missing values, and checking evidence links"
+imageCredit: "MushroomScope Editorial Team"
+imageSource: "Original locally rendered MushroomScope workflow diagram"
+imageLicense: "Original work; all rights reserved"
+imageNote: "Original text-only documentation diagram. It depicts no species and supplies no identification or edibility evidence."
 sources:
   - title: "Darwin Core Quick Reference Guide"
     url: "https://dwc.tdwg.org/terms/"
