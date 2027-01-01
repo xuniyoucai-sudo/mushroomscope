@@ -6,11 +6,14 @@ keywords: ["split gill fungus", "Schizophyllum commune", "split gill mushroom id
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-10-04
-updatedDate: 2026-10-22
-revisionSummary: "Added lamella-edge aperture measurements, wet-dry movement controls, wood-surface microclimate mapping, and exposure-aware specimen handling."
+updatedDate: 2027-01-01
+revisionSummary: "Replaced indoor demonstrations with passive observation and linked the limited clinical context and photo provenance."
 coverImage: "../../assets/species/split-gill-fungus-guide-field-561542875.jpg"
 coverAlt: "Pale fan-shaped fungi attached to wood, with a visible underside"
-imageCredit: "iNaturalist field photo 561542875 · CC0 1.0"
+imageCredit: "iNaturalist field photo 561542875"
+imageSourceUrl: "https://www.inaturalist.org/photos/561542875"
+imageLicense: "CC0 1.0 Universal"
+imageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
 imageNote: "iNaturalist observation 311091821, 2025-09-02, research-grade community identification. The angle records fan shape and folded underside. It does not resolve all fine structures or microscopic characters. Resized for web. Independent specialist determination is unverified. Never use a photograph alone for identification or food clearance."
 draft: false
 featured: false
@@ -20,8 +23,10 @@ sources:
     url: "https://www.gbif.org/species/5241128"
   - title: "NCBI Taxonomy Browser — Schizophyllum commune"
     url: "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Schizophyllum+commune"
-  - title: "CDC — Fungal Diseases"
-    url: "https://www.cdc.gov/fungal/about/index.html"
+  - title: "USDA Forest Service — Common Split Gill field account"
+    url: "https://www.nrs.fs.usda.gov/pubs/gtr/gtr_nrs79r.pdf#page=39"
+  - title: "Adelaide University Mycology — Schizophyllum clinical context"
+    url: "https://mycology.adelaide.edu.au/fungal-descriptions-and-antifungal-susceptibility/schizophyllum-basidiomycota"
   - title: "NAMA — Mushroom Poisoning Syndromes"
     url: "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
 faq:
@@ -59,8 +64,8 @@ edibility:
   status: inedible
   notes: "Not recommended as food in this guide; texture, exposure, contamination, and medical case literature require a conservative boundary."
 toxicity:
-  level: moderate
-  notes: "The species is not framed as a classic poisonous mushroom, but respiratory and opportunistic infection concerns make deliberate exposure inappropriate."
+  level: unknown
+  notes: "Clinical reports concern occasional respiratory or opportunistic disease. Avoid deliberately disturbing spores."
 nutrition:
   summary: "No culinary serving or generalized nutrient profile is asserted."
 growingDifficulty:
@@ -99,7 +104,7 @@ Photograph across several hydration states without tearing the fruit body. The [
 
 ## Record rehydration as a reversible movement
 
-A dry fan becomes rigid and tightly curled. Rain or controlled humid conditions can restore flexibility. Measure dimensions and photograph the same marked fruit body rather than substituting different specimens.
+A dry fan becomes rigid and tightly curled. Natural rain can restore flexibility. Measure dimensions and photograph the same marked fruit body rather than substituting different specimens.
 
 Reopening is not proof that old tissue is healthy indefinitely. Weathering, microbes, insects, and ultraviolet exposure eventually damage the reproductive surface.
 
@@ -127,11 +132,9 @@ The [oyster lookalikes guide](/identification/oyster-mushroom-lookalikes/) provi
 
 A white print does not resolve all pale-spored fans. Record spores, basidia, hyphal clamps, and tissue where a regional key requires them.
 
-## Use microscopy and culture provenance
+## Keep laboratory observations tied to the field record
 
-Microscopy can evaluate spores and the characteristic construction of the fertile folds. If tissue is cultured, attach the isolate to a voucher and collection number. White mycelium from wood is not automatically *S. commune*.
-
-The species has an unusually complex mating system studied in genetics, but interesting biology does not make an unidentified plate safe to handle casually. Contain cultures and avoid aerosolizing spores.
+Where a formal determination requires microscopy, arrange examination through a qualified lab and keep the specimen ID linked to the photographs, wood and collection date. Passive field photography is enough to document the folding structures for many comparisons.
 
 ## Treat the global label carefully
 
@@ -147,7 +150,7 @@ People with asthma, chronic lung disease, immune compromise, or persistent respi
 
 ## Separate environmental presence from infection
 
-CDC guidance explains that fungal diseases depend on organism, exposure, route, and host factors. Medical literature has reported *Schizophyllum* in respiratory and other opportunistic contexts, but a woodland sighting does not mean an observer is infected.
+[Adelaide University’s clinical mycology overview](https://mycology.adelaide.edu.au/fungal-descriptions-and-antifungal-susceptibility/schizophyllum-basidiomycota) describes occasional sinus and allergic bronchopulmonary disease associated with this fungus. A woodland observation cannot establish a person’s diagnosis or exposure level.
 
 Conversely, symptoms cannot be diagnosed by comparing them with a species page. Clinical evaluation, sampling, and laboratory identification belong to qualified healthcare professionals.
 
@@ -171,21 +174,13 @@ Do not taste an unknown fan to separate it from oyster mushrooms. Cooking does n
 
 ## Respond appropriately to ingestion or symptoms
 
-If illness follows wild fungus consumption, contact local emergency services or a poison center and retain the material, photographs, timing, and preparation details. If persistent cough, wheeze, fever, or other concerning symptoms follow heavy fungal exposure, seek medical care.
+If someone may have eaten an unidentified wild fungus, call a poison center immediately, even without symptoms, and retain the material, photographs, timing, and preparation details. If persistent cough, wheeze, fever, or other concerning symptoms follow heavy fungal exposure, seek medical care.
 
 NAMA’s syndrome overview supports poisoning communication, while respiratory concerns require clinical evaluation rather than a mushroom-edibility chart.
 
-## Keep cultivation contained
+## Preserve the photographs before considering a voucher
 
-The species can colonize wood and may fruit under varied conditions, which makes it an interesting research organism but a poor candidate for casual open-air indoor production. Spores and tough persistent fruit bodies can escape a poorly controlled setup.
-
-Use authenticated strains, sealed labeled cultures, appropriate ventilation and disposal, and institutional biosafety guidance where applicable. Do not deliberately inoculate landscape trees or structural wood.
-
-## Preserve useful records without spreading spores
-
-Dry a small voucher in contained airflow and package it after it is fully dry. Clean work surfaces and avoid shaking dried material. Link photographs, substrate notes, microscope data, and identifiers to the same collection number.
-
-Most colonies can be documented without removal. Repeat images through a wet-dry cycle may provide more value than collecting many fans.
+Most colonies can be documented without removal. Mark photographs with the site, wood, orientation, date, and hydration state. If physical material is indispensable, ask the receiving herbarium how it accepts the material and avoid creating airborne spores.
 
 ## Distinguish persistence from repeated new growth
 
@@ -195,15 +190,15 @@ Record bark temperature and relative humidity only with sensor location and inst
 
 ## Evidence and image limits
 
-GBIF and NCBI support name and lineage checkpoints. CDC supports the boundary between environmental fungi and fungal disease, not a diagnosis from exposure. NAMA supports conservative poisoning response.
+GBIF and NCBI support name and lineage checkpoints. The Forest Service supports folding morphology and Adelaide University supports the clinical context. NAMA supports conservative poisoning response.
 
 The cover is a licensed field photograph from a community-reviewed observation. The angle records fan shape and folded underside. It does not resolve all fine structures or microscopic characters.
 
 ## Quantify the fold response instead of describing it vaguely
 
-A repeatable hydration record separates observation from impression. Select three numbered fans that remain attached to the same branch. Photograph each with a millimeter scale before rain or controlled humidification, then again at fixed intervals such as 15, 30, and 60 minutes. Record fan projection, margin angle, lamellar opening, mass only if a lawful detached voucher is used, and air temperature. Do not combine measurements from different fruit bodies into a false time series.
+A repeatable hydration record separates observation from impression. Select three numbered fans that remain attached to the same branch. Photograph each with a millimeter scale before and after natural rain, then again at fixed intervals such as 15, 30, and 60 minutes. Record fan projection, margin angle, lamellar opening, mass only if a lawful detached voucher is used, and air temperature. Do not combine measurements from different fruit bodies into a false time series.
 
-The useful result is not that the fungus “revived,” but which paired lamellar edges reopened, how quickly, and whether old damaged tissue behaved differently from fresh margins. Compare this architecture with the broader forked folds in the [crimped gill fungus guide](/mushrooms/crimped-gill-fungus-guide/). If a fan remains rigid, report its condition rather than forcing a species conclusion from an expected response. Preserve unedited images and label any controlled wetting so a later reader can separate field weather from a staged observation.
+The useful result is not that the fungus “revived,” but which paired lamellar edges reopened, how quickly, and whether old damaged tissue behaved differently from fresh margins. Compare this architecture with the broader forked folds in the [crimped gill fungus guide](/mushrooms/crimped-gill-fungus-guide/). If a fan remains rigid, report its condition rather than forcing a species conclusion from an expected response. Preserve unedited images and note when rain occurred.
 
 ## Frequently asked field questions
 
@@ -235,13 +230,9 @@ Repeat the measurement after a documented humidity change without forcing the ed
 
 Do not mistake the paired edges for two ordinary gills. Trace each structure back toward its origin and compare thin sections under magnification when a formal determination matters.
 
-## Run a wet-dry comparison with matched handling controls
+## Compare the same attached fans through natural weather
 
-Use three similar fruit bodies from the same attachment when collection is legal. Leave one in its field state, expose one to a controlled humid chamber without direct wetting, and expose one to the same container and handling time without added humidity. Photograph at fixed intervals with unchanged magnification, light, and orientation.
-
-Record mass, cap curvature, lamella-edge aperture, and surface texture. The dry-handling control reveals changes caused by warmth, container compression, or time rather than moisture. Rehydration is reversible movement of existing tissue, not proof of new growth or survival of the underlying mycelium.
-
-Because *Schizophyllum* produces abundant airborne spores, conduct only the minimum justified manipulation, keep containers closed outside imaging, and avoid aerosol-generating handling. People with respiratory vulnerability should not run indoor rehydration demonstrations.
+Photograph intact fans before and after a natural wet period without moving them. Use the same scale, angle and lighting, and record airflow, shade and whether the branch became wet. Keep an unchanged nearby viewpoint for comparison. Reopening records movement of existing tissue; it does not establish new growth.
 
 ## Map microclimate across one piece of wood
 
@@ -253,9 +244,7 @@ If the wood is part of a building or retained tree, species presence does not qu
 
 ## Separate specimen preservation from exposure control
 
-Photograph the colony and both cap surfaces outdoors before collecting. If a voucher is justified, take a minimal piece into a rigid labeled container without brushing, scraping, or blowing on the fertile surface. Dry it in equipment designed to contain or exhaust spores away from occupied rooms. Do not use a household food dehydrator that will later handle food.
-
-Label substrate, date, location precision, moisture state, and any microscopy. Clean tools and the work surface according to the field or laboratory protocol. Gloves reduce direct contact but do not control airborne particles; ventilation, containment, and minimized manipulation address a different exposure route.
+Photograph the colony and both cap surfaces outdoors without scraping, blowing on or shaking the fertile surface. Keep sporulating material out of occupied rooms. A receiving herbarium can explain whether its examination requires physical material.
 
 Clinical disease caused by *Schizophyllum* is uncommon and cannot be diagnosed from finding the fungus nearby. Persistent respiratory symptoms require medical assessment with relevant exposure history, not removal of one visible fruit body as proof of cause.
 
@@ -265,7 +254,8 @@ The [bitter oysterling field guide](/mushrooms/bitter-oysterling-fungus-guide/) 
 
 1. [GBIF — *Schizophyllum commune*](https://www.gbif.org/species/5241128). Taxonomic and occurrence context.
 2. [NCBI Taxonomy Browser — *Schizophyllum commune*](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Schizophyllum+commune). Lineage checkpoint.
-3. [CDC — Fungal Diseases](https://www.cdc.gov/fungal/about/index.html). General clinical boundary between environmental fungi and diagnosed fungal disease.
-4. [NAMA — Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Conservative poisoning-response context.
+3. [USDA Forest Service — Common Split Gill](https://www.nrs.fs.usda.gov/pubs/gtr/gtr_nrs79r.pdf#page=39). Folded structures and woodland ecology.
+4. [Adelaide University — Schizophyllum](https://mycology.adelaide.edu.au/fungal-descriptions-and-antifungal-susceptibility/schizophyllum-basidiomycota). Clinical associations and diagnosis context.
+5. [NAMA — Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Conservative poisoning-response context.
 
-*Editorial review: October 4, 2026. No named mycologist, pulmonologist, clinician, or occupational hygienist reviewed this page. Recheck taxonomy, clinical sources, regional keys, and safety language at substantive updates.*
+*Editorial review: January 1, 2027. No named mycologist, pulmonologist, clinician, or occupational hygienist reviewed this page. Recheck taxonomy, clinical sources, regional keys, and safety language at substantive updates.*

@@ -7,7 +7,7 @@ category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-08-18
 updatedDate: 2027-01-01
-revisionSummary: "Replaced the historical cover with a documented Swedish field photograph and described the limits of the side view."
+revisionSummary: "Verified birch host and brown-rot evidence, scoped the traditional-use discussion, and aligned emergency advice."
 draft: false
 featured: false
 coverImage: "../../assets/species/birch-polypore-field-105607631.jpg"
@@ -28,8 +28,12 @@ sources:
     url: "https://www.ncbi.nlm.nih.gov/taxonomy"
   - title: "NAMA — Mushroom Poisoning Syndromes"
     url: "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
-  - title: "FDA — Selecting and Serving Produce Safely"
-    url: "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
+  - title: "USDA Forest Products Laboratory — Biological properties of wood"
+    url: "https://www.fpl.fs.usda.gov/documnts/pdf2013/fpl_2013_ibach001.pdf#page=4"
+  - title: "University of British Columbia E-Flora BC — Birch polypore"
+    url: "https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?NoTransfer=1&sciname=Piptoporus+betulinus"
+  - title: "National Capital Poison Center — Wild mushroom warning"
+    url: "https://www.poison.org/articles/wild-mushroom-warning"
 faq:
   - question: "Can Birch polypore be identified from one photograph?"
     answer: "No. Identification requires the complete specimen, fertile surface, attachment, substrate, habitat, region, developmental stage, and sometimes microscopy or DNA."
@@ -71,8 +75,8 @@ edibility:
   status: inedible
   notes: "This database label is context, not remote clearance of a wild specimen; identity, preparation, spoilage, contamination, and individual reaction matter."
 toxicity:
-  level: none-known
-  notes: "Risk includes misidentification and individual reaction. Consult current local toxicology guidance before any food decision."
+  level: unknown
+  notes: "Traditional uses do not establish clinical safety. Do not consume an unidentified bracket."
 nutrition:
   summary: "No species-specific nutrient value is asserted without a matched laboratory record; composition varies with material, substrate, water content, maturity, and preparation."
 growingDifficulty:
@@ -108,7 +112,7 @@ When the fruit body has a clear slender stem and a shallowly depressed tan cap o
 
 Birch polypore is not treated here as a culinary mushroom. Do not taste it or infer safety from traditional use, tea marketing, or the absence of an obvious warning label. Individual allergy, gastrointestinal intolerance, spoilage, environmental contamination, and cross-contamination remain possible. Cooking does not make a poisonous species safe.
 
-For severe vomiting, persistent diarrhea, confusion, jaundice, breathing difficulty, or any symptoms after an unidentified wild mushroom, contact emergency services or a poison center promptly. Keep uncooked material, trimmings, photographs, and meal details for professional identification.
+If someone may have eaten an unidentified wild mushroom, call a poison center immediately, even without symptoms. Call emergency services if the person collapses, has a seizure, has trouble breathing, or cannot be awakened. Keep uncooked material, trimmings, photographs, and meal details for professional identification.
 
 ## Cultivation context
 
@@ -136,7 +140,7 @@ Measure projection from the wood, width across the bracket, and thickness at bot
 
 ## Connect brown rot to wood structure without overdiagnosing a tree
 
-Birch polypore causes brown rot: cellulose and hemicellulose are preferentially degraded while modified lignin remains, and advanced wood can become brown, brittle, and cubically cracked. That decay mechanism explains why a heavily colonized birch section may lose strength. It does not allow a web page to calculate failure probability from a mushroom photograph.
+The [University of British Columbia atlas](https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?NoTransfer=1&sciname=Piptoporus+betulinus) describes brown cubical rot on birch. The [USDA wood chemistry account](https://www.fpl.fs.usda.gov/documnts/pdf2013/fpl_2013_ibach001.pdf#page=4) describes the degradation of cellulose and hemicellulose, leaving modified lignin and brittle, cross-checked wood. That decay mechanism explains why a heavily colonized birch section may lose strength. It does not allow a web page to calculate failure probability from a mushroom photograph.
 
 For a standing tree near a path, building, or play area, record bracket height, number, trunk defects, lean, crown condition, recent storms, and the potential target zone, then consult a qualified arborist. Do not remove brackets as a “treatment”; they are fruit bodies of mycelium already within the wood. Cutting them off can also erase useful evidence before assessment.
 
@@ -213,6 +217,6 @@ The [Dryad's saddle guide](/mushrooms/dryads-saddle-mushroom-guide/) provides a 
 1. Global Biodiversity Information Facility. [Fomitopsis betulina species record](https://www.gbif.org/species/9819973). Taxonomic backbone and occurrence context.
 2. National Center for Biotechnology Information. [NCBI Taxonomy Browser](https://www.ncbi.nlm.nih.gov/taxonomy). Independent lineage and nomenclature checkpoint.
 3. North American Mycological Association. [Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Poisoning response and syndrome context.
-4. U.S. Food and Drug Administration. [Selecting and Serving Produce Safely](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely). General handling guidance for mushrooms used as food.
+4. National Capital Poison Center. [Wild mushroom warning](https://www.poison.org/articles/wild-mushroom-warning). Immediate response after suspected ingestion.
 
-*Substantive editorial update: October 4, 2026. Added host-verification, annual development, measurement, brown-rot mechanics, tree-risk boundaries, perennial-bracket separation, and evidence limits for traditional-use claims. No named mycologist, clinician, or arborist reviewed this page.*
+*Substantive editorial update: January 1, 2027. Verified host-verification, annual development, measurement, brown-rot mechanics, tree-risk boundaries, perennial-bracket separation, and evidence limits for traditional-use claims. No named mycologist, clinician, or arborist reviewed this page.*

@@ -6,6 +6,8 @@ keywords: ["shaggy parasol mushroom", "Chlorophyllum rhacodes", "shaggy parasol 
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-10-09
+updatedDate: 2027-01-01
+revisionSummary: "Grounded the green-spored comparison in extension guidance and aligned the structured food warning."
 coverImage: "../../assets/species/shaggy-parasol-field-773074579.jpg"
 coverAlt: "Overhead view of a pale mushroom cap with broad raised scales and a darker center"
 imageCredit: "iNaturalist contributor pilmar"
@@ -26,8 +28,12 @@ sources:
     url: "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
   - title: "Poison Control — Wild Mushroom Safety"
     url: "https://www.poison.org/articles/wild-mushroom-warning"
-  - title: "USDA Forest Service — Forest and Woodland Ecology Resources"
-    url: "https://research.fs.usda.gov/"
+  - title: "University of Florida IFAS Extension — Green-Spore Poison Parasol"
+    url: "https://ask.ifas.ufl.edu/publication/PP324"
+  - title: "University of British Columbia E-Flora BC — Shaggy parasol comparisons"
+    url: "https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?sciname=Chlorophyllum+brunneum"
+  - title: "First Nature — Chlorophyllum rhacodes"
+    url: "https://www.first-nature.com/fungi/chlorophyllum-rhacodes.php"
 faq:
   - question: "What separates a shaggy parasol from a true parasol?"
     answer: "Shaggy parasols usually have coarse uplifted cap scales, a relatively plain stem, and flesh that reddens or becomes orange when cut. A classic Macrolepiota procera has a more regular snakeskin stem pattern and usually lacks the same strong reddening."
@@ -59,7 +65,7 @@ season:
   summary: "Most records occur from late summer through autumn, shifting with rainfall, frost, irrigation, latitude, and elevation."
   months: ["August", "September", "October", "November"]
 edibility:
-  status: conditional
+  status: unknown
   notes: "Culinary reports do not establish safety. Taxonomic confusion and individual gastrointestinal reactions require conservative, local, in-person assessment."
 toxicity:
   level: moderate
@@ -117,13 +123,13 @@ Below the ring, the stem is pale or brownish and relatively plain to finely fibr
 
 Spore color is a central safety boundary. Place a mature cap, gills down, across white and dark nonabsorbent surfaces under a bowl. Keep the setup out of drafts and label it with the specimen number. A useful deposit should be thick enough to judge independently of the paper color.
 
-The rhacodes group produces a pale deposit. A distinct gray-green or green deposit is incompatible with that interpretation and raises *Chlorophyllum molybdites*. Young *C. molybdites* may still have white-looking gills, so inspecting an immature underside is not an adequate substitute. The site’s [spore-print method](/identification/how-to-make-spore-print/) explains how to avoid confusing condensation, substrate stains, and reflected light with spores.
+The rhacodes group produces a pale deposit. [University of Florida IFAS Extension](https://ask.ifas.ufl.edu/publication/PP324) documents pale young gills and green spores in mature green-spored parasols, which can resemble shaggy parasols when young. A distinct gray-green or green deposit is incompatible with that interpretation and raises *Chlorophyllum molybdites*. Young *C. molybdites* may still have white-looking gills, so inspecting an immature underside is not an adequate substitute. The site’s [spore-print method](/identification/how-to-make-spore-print/) explains how to avoid confusing condensation, substrate stains, and reflected light with spores.
 
 ## Separate the critical lookalikes
 
 ### Green-spored parasol
 
-*Chlorophyllum molybdites* can share a large scaled cap, free gills, ring, and lawn habitat. Its mature green spore deposit is the decisive field distinction, often accompanied by gray-green mature gills. The [green-spored parasol species guide](/mushrooms/green-spored-parasol-mushroom-guide/) documents a controlled print, developmental sequence, and exposure response. It is associated with substantial gastrointestinal illness. Never assume a lawn parasol is safe because the gills looked white when young.
+*Chlorophyllum molybdites* can share a large scaled cap, free gills, ring, and lawn habitat. A distinctly green mature spore deposit redirects the comparison away from the pale-spored group, often with gray-green mature gills. A missing or weak deposit cannot exclude it. The [green-spored parasol species guide](/mushrooms/green-spored-parasol-mushroom-guide/) documents a controlled print, developmental sequence, and exposure response. It is associated with substantial gastrointestinal illness. Never assume a lawn parasol is safe because the gills looked white when young.
 
 ### True parasol
 
@@ -145,7 +151,7 @@ Habitat changes risk even when it does not settle identity. Road verges, sprayed
 
 ## Use a specimen-level field workflow
 
-Assign every fruit body used in the comparison to one numbered collection. Capture the cap from above, gills from below, ring in profile, entire stem, excavated base, habitat, and timed section. Note odor without tasting. Add the spore deposit image and current regional key later without mixing photographs from another patch.
+Assign every fruit body used in the comparison to one numbered collection. Capture the cap from above, gills from below, ring in profile, entire stem, excavated base, habitat, and timed section. Note odor only if apparent during ordinary handling. Add the spore deposit image and current regional key later without mixing photographs from another patch.
 
 If microscopy is available, record spore measurements from mature material and note the mount medium and number measured. Microscopic data are most useful when tied to the photographed voucher. If it is not available, keep the conclusion at the level supported by macroscopic evidence.
 
@@ -153,7 +159,7 @@ If microscopy is available, record spore measurements from mature material and n
 
 Some shaggy parasols have a history of culinary use, but adverse gastrointestinal reactions are also reported, and names have shifted around the complex. A photograph cannot confirm identity, freshness, contamination, or individual tolerance. Avoid serving any uncertain wild mushroom, and do not use a small cooked portion as an identification experiment.
 
-If illness follows mushroom exposure, contact local emergency services or Poison Control promptly. Preserve uncooked specimens, cooked leftovers, photographs, location information, and timing. Do not wait for an online identification consensus before seeking medical advice.
+If someone may have eaten an unidentified wild specimen, call a poison center immediately, even without symptoms. Call emergency services if the person collapses, has a seizure, has trouble breathing, or cannot be awakened. Preserve uncooked specimens, cooked leftovers, photographs, location information, and timing. Do not wait for an online identification consensus before seeking medical advice.
 
 ## Identification checklist
 

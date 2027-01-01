@@ -7,7 +7,7 @@ category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-09-01
 updatedDate: 2027-01-01
-revisionSummary: "Replaced the historical illustration with a documented field photograph and aligned the page description with the brown-rot evidence."
+revisionSummary: "Verified the UK habitat and pore descriptions, linked the wood-decay source, and removed collection-to-cooking advice."
 coverImage: "../../assets/species/beefsteak-fungus-field-borthwood.jpg"
 coverAlt: "Reddish beefsteak fungus brackets projecting from a tree trunk at Borthwood Lynch"
 imageCredit: "Shlumble, Wikimedia Commons"
@@ -29,11 +29,11 @@ sources:
   - title: "NCBI Taxonomy Browser — Fistulina hepatica"
     url: "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Fistulina+hepatica"
   - title: "USDA Forest Products Laboratory — Wood Handbook"
-    url: "https://www.fpl.fs.usda.gov/documnts/fplgtr/fpl_gtr190.pdf"
+    url: "https://research.fs.usda.gov/download/treesearch/37418.pdf#page=4"
   - title: "NAMA — Mushroom Poisoning Syndromes"
     url: "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
-  - title: "FDA — Selecting and Serving Produce Safely"
-    url: "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
+  - title: "National Capital Poison Center — Wild mushroom warning"
+    url: "https://www.poison.org/articles/wild-mushroom-warning"
 faq:
   - question: "Why is Fistulina hepatica called beefsteak fungus?"
     answer: "Fresh brackets can be red, moist, and fibrous when cut, but the common name is a visual analogy and does not establish identity, edibility, or condition."
@@ -66,8 +66,8 @@ season:
   summary: "Most conspicuous from late summer into autumn in temperate records, with timing shifted by rainfall, host condition, latitude, and elevation."
   months: ["August", "September", "October", "November"]
 edibility:
-  status: conditional
-  notes: "Culinary use is reported for correctly identified young material, but a web page cannot approve a wild collection or determine freshness and contamination."
+  status: unknown
+  notes: "Culinary use is reported locally. This field account does not recommend collecting or preparing wild specimens for food."
 toxicity:
   level: unknown
   notes: "No broad toxicity label replaces identification, spoilage assessment, host-site contamination review, cooking, and individual reaction precautions."
@@ -93,7 +93,7 @@ This page treats *Fistulina hepatica* as a species account and tree-ecology guid
 
 Photograph the bracket before touching it. Include the trunk base, wound, cavity, stump surface, or exposed root from which it emerges. Record whether the host is alive, standing dead, or cut, and whether the fungus is attached to visible wood rather than soil over a buried root.
 
-Oak and sweet chestnut are especially important in much European literature, but “near an oak” is not host proof. Trace the bracket to bark or exposed wood and document leaves, buds, fruit, and bark characters independently. The [habitat identification guide](/identification/mushroom-habitat-identification/) gives a record structure that avoids assigning the nearest tree by assumption.
+The [Woodland Trust account](https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/fungi-and-lichens/beefsteak-fungus) documents the UK association with oak and brown rot; continental field records also include sweet chestnut, but “near an oak” is not host proof. Trace the bracket to bark or exposed wood and document leaves, buds, fruit, and bark characters independently. The [habitat identification guide](/identification/mushroom-habitat-identification/) gives a record structure that avoids assigning the nearest tree by assumption.
 
 ## Read the upper surface across ages
 
@@ -103,7 +103,7 @@ Measure width, projection, and thickness. Photograph a young and mature bracket 
 
 ## Confirm pores instead of relying on a red cap
 
-The fertile underside is pale cream to pinkish and covered with small round pores. In section, those pores lead into many short tubes. The tubes are notable because they remain comparatively distinct and can separate more readily than the tightly fused tube layer of many polypores.
+The [Naturalis species account](https://mushrooms.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=100636) describes a pale underside with minute pores and individual tubes. In section, those pores lead into many short tubes. The tubes are notable because they remain comparatively distinct and can separate more readily than the tightly fused tube layer of many polypores.
 
 Use a macro photograph with scale and side light. Record pore color, density, bruising, and whether the surface is damaged or insect grazed. Never infer pores from the outline of a distant field photograph. The underside is a required observation.
 
@@ -111,7 +111,7 @@ Use a macro photograph with scale and side light. Record pore color, density, br
 
 A longitudinal cut through young material can reveal thick pale fibrous flesh with red streaking and moisture. Reddish liquid may appear, reinforcing the beefsteak analogy. Record what actually happens rather than squeezing the fruit body until a dramatic result appears.
 
-The section also shows attachment depth and the relationship between flesh and tubes. Note odor without tasting. As specimens age, flesh can toughen, darken, sour, or host larvae. Those changes affect condition and can obscure useful characters.
+The section also shows attachment depth and the relationship between flesh and tubes. Note only incidental odor. As specimens age, flesh can toughen, darken, sour, or host larvae. Those changes affect condition and can obscure useful characters.
 
 ## Treat spore color as supporting evidence
 
@@ -159,7 +159,7 @@ The [identification safety checklist](/identification/mushroom-identification-sa
 
 Young beefsteak fungus has a culinary history in parts of its range and is often described as acidic. That statement cannot approve an individual bracket. Similar fungi, age, bacterial spoilage, pollutants, pesticide exposure, animal contamination, and personal sensitivity remain separate variables.
 
-Do not taste an unknown specimen to confirm sourness. If material has been identified in person by qualified local expertise and sourced legally from a clean site, use only fresh young portions, clean them under potable running water, refrigerate promptly, and cook thoroughly. Cooking is food handling, not an identification test and not a universal detoxification method.
+Do not taste an unknown specimen to confirm sourness. This guide is for field documentation; leave an unresolved bracket out of the kitchen.
 
 ## Respond conservatively to symptoms
 
@@ -175,7 +175,7 @@ Any experiment should use legally obtained authenticated material, contained dea
 
 ## Evidence and editorial limits
 
-GBIF and NCBI support the accepted-name and lineage checkpoints. Host and season statements are bounded to verified regional records. The USDA wood reference supports general material-property limits, not a diagnosis of a tree photographed online. NAMA and FDA support emergency communication and handling of already verified produce.
+GBIF and NCBI support the accepted-name and lineage checkpoints. Host and season statements are bounded to verified regional records. The USDA wood reference supports general material-property limits, not a diagnosis of a tree photographed online. NAMA and Poison Control support immediate expert advice after a suspected exposure.
 
 The cover shows reddish brackets attached to a tree at Borthwood Lynch. Individual tubes and the tree species cannot be verified from this angle. The photograph is illustrative and has no linked physical voucher. No named mycologist, arborist, or clinician reviewed this page.
 
@@ -235,8 +235,8 @@ The [oak bracket guide](/mushrooms/oak-bracket-fungus-guide/) covers a paler och
 
 1. Global Biodiversity Information Facility. [*Fistulina hepatica* occurrence and taxonomy record](https://www.gbif.org/species/2531012). Used as a geographic-occurrence checkpoint, not as a complete regional identification key.
 2. National Center for Biotechnology Information. [*Fistulina hepatica* Taxonomy Browser](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Fistulina+hepatica). Current lineage and name checkpoint.
-3. U.S. Department of Agriculture Forest Products Laboratory. [Wood Handbook](https://www.fpl.fs.usda.gov/documnts/fplgtr/fpl_gtr190.pdf). General limits on inferring wood performance from one visible feature.
+3. U.S. Department of Agriculture Forest Products Laboratory. [Wood Handbook](https://research.fs.usda.gov/download/treesearch/37418.pdf#page=4). General limits on inferring wood performance from one visible feature.
 4. North American Mycological Association. [Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Emergency-response context; not a substitute for clinical care.
-5. U.S. Food and Drug Administration. [Selecting and Serving Produce Safely](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely). Handling context for already verified food material.
+5. National Capital Poison Center. [Wild mushroom warning](https://www.poison.org/articles/wild-mushroom-warning). Urgent-response context.
 
-*Editorial review: October 24, 2026. This revision added separate-tube anatomy, age-linked exudate records and attachment-scale host documentation. No named mycologist, arborist, clinician, or chef reviewed this page.*
+*Editorial review: January 1, 2027. This revision added separate-tube anatomy, age-linked exudate records and attachment-scale host documentation. No named mycologist, arborist, clinician, or chef reviewed this page.*
