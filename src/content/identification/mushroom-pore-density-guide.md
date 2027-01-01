@@ -16,14 +16,12 @@ imageLicense: "Original work; all rights reserved"
 imageNote: "Text-only diagram for recording field evidence. It depicts no species and provides no identification or edibility evidence."
 relatedEntries: ["identification/mushroom-pore-surface-guide", "identification/turkey-tail-lookalikes", "identification/mushroom-field-measurement-guide", "identification/mushroom-cross-section-guide"]
 sources:
-  - title: "Queensland Herbarium — Collecting and Preserving Fungi Specimens"
+  - title: "US Forest Service — Diseases of Trees in the Great Plains"
+    url: "https://www.fs.usda.gov/rm/pubs/rmrs_gtr335.pdf#page=119"
+  - title: "Queensland Herbarium — Collecting and Preserving Fungi"
     url: "https://www.qld.gov.au/__data/assets/pdf_file/0032/67478/fungi-coll-manual.pdf"
-  - title: "British Mycological Society — Fungi Identification"
-    url: "https://www.britmycolsoc.org.uk/field_mycology/identification"
-  - title: "US Forest Service Research — Collecting and describing macrofungi"
-    url: "https://research.fs.usda.gov/treesearch/7111"
-  - title: "North American Mycological Association — Mushroom Poisoning Syndromes"
-    url: "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
+  - title: "North Carolina Poison Control — Mushrooms"
+    url: "https://www.ncpoisoncontrol.org/types-of-poisons/plants-and-mushrooms/mushrooms"
 faq:
   - question: "How do I measure mushroom pores per millimeter?"
     answer: "Photograph an intact pore surface square-on with a millimeter scale in the same plane, define several undamaged zones, count openings crossing a stated line, and report the replicate range with location and specimen stage."
@@ -70,6 +68,8 @@ Do not choose only the sharpest or most regular pores. If a planned zone is obsc
 Lay a digital or physical line of known length across the openings. Five millimeters works for many medium pores; fine surfaces may require a shorter high-magnification interval and coarse pores a longer one. State the length instead of converting an uncertain image into false precision.
 
 Count openings intersected by the line, not walls. Include an opening touching the left endpoint and exclude one touching only the right endpoint. Use that rule for every replicate. When a pore is divided by a torn wall, annotate it as damaged and decide in advance whether damaged openings receive a separate count.
+
+The Forest Service key reports pores per millimeter alongside tube layers, pore shape, and microscopic characters. The line count here is a recording method. Follow the key’s own counting convention when it specifies one.
 
 Keep raw and normalized results together. Eleven openings across 5 mm equals 2.2 openings per millimeter, but “11/5 mm” must remain beside the conversion. When boundaries are ambiguous, report a minimum and maximum instead of rounding uncertainty away.
 
@@ -138,4 +138,6 @@ The [turkey tail lookalikes guide](/identification/turkey-tail-lookalikes/) appl
 
 ## References
 
-Queensland Herbarium and US Forest Service guidance support complete, specimen-linked records. British Mycological Society guidance supports evidence-led identification and expert review. NAMA guidance supports the conservative food and emergency boundary. These sources do not turn a density value into a species determination.
+1. [US Forest Service — Diseases of Trees in the Great Plains](https://www.fs.usda.gov/rm/pubs/rmrs_gtr335.pdf#page=119)
+2. [Queensland Herbarium — Collecting and Preserving Fungi](https://www.qld.gov.au/__data/assets/pdf_file/0032/67478/fungi-coll-manual.pdf)
+3. [North Carolina Poison Control — Mushrooms](https://www.ncpoisoncontrol.org/types-of-poisons/plants-and-mushrooms/mushrooms)

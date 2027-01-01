@@ -18,16 +18,12 @@ imageSource: "Original locally rendered MushroomScope workflow diagram"
 imageLicense: "Original work; all rights reserved"
 imageNote: "Text-only diagram for recording field evidence. It depicts no species and provides no identification or edibility evidence."
 sources:
-  - title: "US Forest Service — Diseases of Trees in the Great Plains, perennial polypores"
-    url: "https://www.fs.usda.gov/rm/pubs_rm/rm_gtr129.pdf#page=91"
-  - title: "British Mycological Society — Fungi Identification"
-    url: "https://www.britmycolsoc.org.uk/field_mycology/identification"
-  - title: "US Forest Service — Mushrooms of the National Forests in Alaska, polypore section"
-    url: "https://www.fs.usda.gov/media/225912#page=31"
-  - title: "North American Mycological Association — Mushroom Poisoning Syndromes"
-    url: "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
-  - title: "GBIF — Species Search"
-    url: "https://www.gbif.org/species/search"
+  - title: "US Forest Service — Diseases of Trees in the Great Plains"
+    url: "https://www.fs.usda.gov/rm/pubs/rmrs_gtr335.pdf#page=119"
+  - title: "Queensland Herbarium — Collecting and Preserving Fungi"
+    url: "https://www.qld.gov.au/__data/assets/pdf_file/0032/67478/fungi-coll-manual.pdf"
+  - title: "North Carolina Poison Control — Mushrooms"
+    url: "https://www.ncpoisoncontrol.org/types-of-poisons/plants-and-mushrooms/mushrooms"
 faq:
   - question: "What are the tiny holes under a mushroom cap?"
     answer: "They are openings of spore-bearing tubes in boletes and many bracket fungi. Record their shape, density, color, bruising, tube depth, and attachment rather than calling every perforated surface the same."
@@ -49,7 +45,7 @@ safetyNotice: "Pores do not establish identity or edibility. This guide supports
 
 ## Start with the tubes, not the resemblance
 
-A pore surface is the visible end of a layer of microscopic spore-producing tubes. In a typical bolete, that layer hangs beneath a fleshy cap and can sometimes be separated from the cap flesh. In many polypores, the tubes are built into a shelf, crust, or tough stalked fruit body attached to wood. The small openings may be round, angular, stretched, split, or arranged as a maze.
+A pore is the visible opening of a tube. The fertile lining inside the tube produces spores. In a typical bolete, that layer hangs beneath a fleshy cap and can sometimes be separated from the cap flesh. In many polypores, the tubes are built into a shelf, crust, or tough stalked fruit body attached to wood. The small openings may be round, angular, stretched, split, or arranged as a maze.
 
 That architecture is more useful than saying a mushroom “looks spongy.” Photograph the surface straight on, measure it, section through it, and record what supports the fruit body. A perforated underside narrows a field problem, but it does not establish a species or make a specimen edible. Some poroid mushrooms cause gastrointestinal poisoning; others are too tough, bitter, old, or contaminated for food. Use this page to create an evidence record, then apply a current regional key and seek in-person expertise.
 
@@ -101,7 +97,7 @@ Most familiar boletes rise from soil on a central stem and are mycorrhizal partn
 
 Many polypores grow directly from wood. Photograph the exact attachment before removal. Determine whether the wood is living or dead, standing or fallen, hardwood or conifer, and whether bark remains. A bracket emerging at ground level may be attached to a buried root. Expose the connection gently instead of describing it as terrestrial.
 
-Texture matters. A young annual bracket can be soft and watery; a perennial conk can be woody with multiple tube layers. Cut a thin radial section and measure cap flesh and tube depth separately. The [US Forest Service guide to perennial polypores](https://www.fs.usda.gov/rm/pubs_rm/rm_gtr129.pdf#page=91) describes repeated tube layers in vertically sectioned fruit bodies with more than one year of spore production. Concentric tube strata suggest repeated growth seasons, while one tube layer often indicates an annual fruit body, though a regional key must interpret the combination.
+Texture matters. A young annual bracket can be soft and watery; a perennial conk can be woody with multiple tube layers. Cut a thin radial section and measure cap flesh and tube depth separately. The [US Forest Service guide to perennial polypores](https://www.fs.usda.gov/rm/pubs/rmrs_gtr335.pdf#page=119) describes repeated tube layers in vertically sectioned fruit bodies with more than one year of spore production. Distinct superposed tube layers can support a perennial interpretation. A single visible layer on its own cannot establish the age or lifespan of a bracket.
 
 The [Artist's Conk guide](/mushrooms/artists-conk-mushroom-guide/) shows how a perennial bracket record uses pore bruising, tube layers, and host context. The [Birch Polypore guide](/mushrooms/birch-polypore-mushroom-guide/) covers a pale annual bracket tied strongly to birch.
 
@@ -158,8 +154,6 @@ For a measured grey-pore example, the [smoky bracket field guide](/mushrooms/smo
 
 ## References
 
-The [violet-toothed polypore guide](/mushrooms/violet-toothed-polypore-guide/) demonstrates how fresh pores split into tooth-like partitions and why mixed brackets need separate specimen numbers.
-
-For a species-level example, the [bay bolete guide](/mushrooms/bay-bolete-mushroom-guide/) combines pore color with timed bruising, stem surface, woodland host evidence, and an olive-brown spore deposit rather than treating blue staining as a verdict.
-
-The British Mycological Society identification guidance supports evidence-led field work and expert referral. GBIF can help check accepted names and geographic records, while records still require critical interpretation. North American Mycological Association poisoning guidance supports conservative emergency action. Use current regional monographs for species-level determinations because pore characters and names vary among continents and lineages.
+1. [US Forest Service — Diseases of Trees in the Great Plains](https://www.fs.usda.gov/rm/pubs/rmrs_gtr335.pdf#page=119)
+2. [Queensland Herbarium — Collecting and Preserving Fungi](https://www.qld.gov.au/__data/assets/pdf_file/0032/67478/fungi-coll-manual.pdf)
+3. [North Carolina Poison Control — Mushrooms](https://www.ncpoisoncontrol.org/types-of-poisons/plants-and-mushrooms/mushrooms)
