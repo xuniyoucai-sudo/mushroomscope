@@ -6,16 +6,21 @@ keywords: ["cinnabar polypore", "Pycnoporus cinnabarinus", "orange bracket fungu
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-11-09
+updatedDate: 2027-01-01
 draft: false
 featured: false
-coverImage: "../../assets/species/cinnabar-polypore-editorial.png"
-coverAlt: "Original AI editorial image of cinnabar-orange polypore shelves on a weathered hardwood branch, including an orange pore surface"
-imageCredit: "Original MushroomScope AI editorial image"
-imageSource: "OpenAI image generation, directed and reviewed by MushroomScope"
-imageLicense: "Original editorial asset; all rights reserved"
-imageNote: "AI-generated editorial context, not a voucher photograph or identification evidence."
+coverImage: "../../assets/species/cinnabar-polypore-guide-field-443630393.jpg"
+coverAlt: "Bright orange wood-attached shelves with an exposed orange underside"
+imageCredit: "Bethany Teigen"
+imageSource: "https://www.inaturalist.org/photos/443630393"
+imageSourceUrl: "https://www.inaturalist.org/photos/443630393"
+imageLicense: "CC0 1.0 Universal"
+imageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+imageNote: "iNaturalist observation 248301506, Pennsylvania, USA, 20 October 2024. The underside and attachment are visible. A second field view documents the top. Host identity, internal tissue and precise pore density require separate evidence."
 relatedEntries: ["mushrooms/turkey-tail-mushroom-guide", "mushrooms/smoky-bracket-fungus-guide", "mushrooms/violet-toothed-polypore-guide", "identification/mushroom-pore-surface-guide"]
 sources:
+  - title: "Missouri Department of Conservation — Cinnabar Polypore"
+    url: "https://mdc.mo.gov/discover-nature/field-guide/cinnabar-polypore"
   - title: "EPPO Global Database — Pycnoporus cinnabarinus"
     url: "https://gd.eppo.int/taxon/PYCPCI"
   - title: "GBIF species search — Pycnoporus cinnabarinus"
@@ -148,7 +153,7 @@ Leave enough shelves for spore production and habitat. Dead wood supports fungi,
 
 The fruit body is tough and is not presented here as food. Bright color is not a toxicity test, and a history of laboratory chemistry does not establish safety or clinical benefit from eating or brewing a wild bracket. Do not taste an uncertain collection.
 
-If ingestion occurs and symptoms develop, contact the appropriate poison center or medical service and retain the specimen, photographs, location, timing, and any prepared material. Online comments should not delay professional advice.
+After suspected ingestion of an unknown fungus, contact a poison center promptly and call emergency services for severe symptoms and retain the specimen, photographs, location, timing, and any prepared material. Online comments should not delay professional advice.
 
 ## Build a reviewable cinnabar-polypore record
 
@@ -163,11 +168,9 @@ If ingestion occurs and symptoms develop, contact the appropriate poison center 
 
 These steps convert “bright orange bracket” into a testable observation. No single step is decisive, but agreement among them can support a strong identification.
 
-## Audit the editorial image
+## Read the field photograph
 
-The cover is a 1536 by 1024 pixel original AI editorial image reviewed beside the site's Scarlet Waxcap and Purple Brittlegill natural-light covers. It uses diffuse daylight, restrained woodland colors, visible bark scale, complete lateral attachments, and a moderate depth of field. The foreground pores remain clear without sharpening halos, and the file contains no text, watermark, logo, or collage.
-
-The image communicates thin orange shelves on hardwood and exposes one matching pore surface. It cannot establish pore density, tissue anatomy, host species, location, or identity; those generated details remain illustrative and are not field evidence.
+The field photograph shows orange shelves and a matching orange underside on wood. Compare the other view from the same observation for the upper surface. The [Missouri species guide](https://mdc.mo.gov/discover-nature/field-guide/cinnabar-polypore) describes the shared orange-red color, white spore print and dead hardwood habitat. Exact pore counts and host identity require a different view or direct evidence.
 
 ## Classification note
 

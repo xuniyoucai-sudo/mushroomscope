@@ -6,15 +6,21 @@ keywords: ["giant puffball", "Calvatia gigantea", "puffball identification", "pu
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-08-23
-updatedDate: 2026-12-03
+updatedDate: 2027-01-01
 draft: false
 featured: false
-coverImage: "../../assets/species/puffball-mushroom-editorial-v2.png"
-coverAlt: "Original AI-generated editorial illustration of three smooth white giant puffballs growing in meadow grass beside woodland"
-imageCredit: "Original MushroomScope AI-generated editorial illustration"
-imageNote: "Visual context only; this AI-generated illustration is not identification evidence or a specimen record."
+coverImage: "../../assets/species/puffball-mushroom-guide-field-155491325.jpg"
+coverAlt: "Two smooth pale giant puffballs among vegetation"
+imageCredit: "Nathan Rauh"
+imageSource: "https://www.inaturalist.org/photos/155491325"
+imageSourceUrl: "https://www.inaturalist.org/photos/155491325"
+imageLicense: "CC0 1.0 Universal"
+imageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+imageNote: "iNaturalist observation 93788217, Minnesota, USA, 5 September 2021. The photograph shows two intact pale exteriors. The observer measured the larger specimen at 15 inches across. The interior is outside the frame."
 relatedEntries: ["identification/how-to-identify-mushrooms", "identification/mushroom-identification-safety-checklist", "identification/mushroom-cap-shapes", "identification/poisonous-mushroom-warning-signs"]
 sources:
+  - title: "Missouri Department of Conservation — Giant Puffball"
+    url: "https://mdc.mo.gov/discover-nature/field-guide/giant-puffball"
   - title: "GBIF — Calvatia gigantea"
     url: "https://www.gbif.org/species/2536058"
   - title: "Missouri Department of Conservation — Mushroom Guide"
@@ -80,6 +86,8 @@ similarSpecies:
 
 ## Confirm the whole puffball pattern
 
+The field photograph shows intact pale exteriors. The observer measured the larger fruit body at 15 inches across. Its underside and interior are outside the frame.
+
 “Puffball” describes a growth form shared by numerous fungi, not one automatically interchangeable species. This guide focuses on the giant puffball, *Calvatia gigantea*. A typical young specimen is a very large, rounded or irregularly globe-shaped fruit body growing from soil. It lacks the separate cap and stem expected in an ordinary mushroom, and its exterior is white and relatively smooth before age and weather change it.
 
 Begin with the intact fruit body. Photograph its size, surface, base, and surroundings before cutting. Giant puffballs can become much larger than a person’s hand, but size alone is unreliable. Young specimens may be smaller, damaged specimens may be misshapen, and other rounded fungi can overlap in size. Record a scale beside the mushroom without pressing it into the surface.
@@ -124,9 +132,9 @@ Giant puffballs have a food-use history when young, uniformly white, fresh, and 
 
 Identity and freshness are separate gates. Even a correctly identified puffball should be rejected when yellowing, wet, sour-smelling, insect-riddled, moldy, chemically exposed, or collected from a polluted site. Keep each specimen separate until it has been cut completely. Do not combine uncertain pieces with a confirmed batch, and never serve a wild mushroom to someone who has not knowingly accepted the risk.
 
-If qualified local guidance approves food use, clean hands, tools, prompt refrigeration, and protection from cross-contamination still matter. Cook authenticated material according to trusted local advice; cooking cannot make a toxic lookalike safe. First-time portions should be small because individual intolerance can occur even with edible species.
+A small portion is unsafe as a test of an unresolved identity. Keep uncertain specimens separate from food.
 
-If illness follows mushroom consumption, contact emergency services, a poison center, or a healthcare professional promptly. Preserve uncooked specimens, trimmings, leftovers, photographs, collection details, preparation method, and symptom timing. NAMA’s poisoning-syndrome resource provides response context, but repeated vomiting, severe diarrhea, confusion, breathing difficulty, seizure, jaundice, or collapse requires immediate professional care.
+After suspected ingestion of an unknown wild mushroom, contact a poison center promptly even without symptoms. Call emergency services for severe symptoms. Preserve uncooked specimens, trimmings, leftovers, photographs, collection details, preparation method, and symptom timing. NAMA’s poisoning-syndrome resource provides response context, but repeated vomiting, severe diarrhea, confusion, breathing difficulty, seizure, jaundice, or collapse requires immediate professional care.
 
 ## Build a repeatable field record
 

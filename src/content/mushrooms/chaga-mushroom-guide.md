@@ -6,16 +6,22 @@ keywords: ["chaga", "Inonotus obliquus", "chaga identification"]
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-08-18
-updatedDate: 2026-12-21
+updatedDate: 2027-01-01
 revisionSummary: "Added a host-certificate workflow, conk-to-fruit-body lifecycle record, harvest-impact accounting, and product-lot evidence boundary."
 draft: false
 featured: false
-coverImage: "../../assets/species/chaga-mushroom-editorial-v4.png"
-coverAlt: "An irregular black Chaga conk with a rusty exposed inner edge growing on a living white birch trunk"
-imageCredit: "Original MushroomScope editorial illustration (AI-generated)"
-imageNote: "Visual context only; not evidence for identifying a wild specimen."
+coverImage: "../../assets/species/chaga-mushroom-guide-field-26620566.jpg"
+coverAlt: "A fissured black sterile conk attached to pale birch bark"
+imageCredit: "Eric Vehe"
+imageSource: "https://www.inaturalist.org/photos/26620566"
+imageSourceUrl: "https://www.inaturalist.org/photos/26620566"
+imageLicense: "CC0 1.0 Universal"
+imageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+imageNote: "iNaturalist observation 17498475, Minnesota, USA, 14 October 2018. The observer recorded paper birch. The photo shows rough external conk tissue and attachment, without the sexual fruit body or verified product identity."
 relatedEntries: ["identification/how-to-identify-mushrooms", "identification/mushroom-identification-safety-checklist", "mushrooms/chanterelle-mushroom-guide", "health/mushroom-supplements-guide"]
 sources:
+  - title: "USDA Forest Service — Chaga on boreal birch"
+    url: "https://www.fs.usda.gov/pnw/pubs/pnw_gtr671.pdf#page=59"
   - title: "Memorial Sloan Kettering Cancer Center — Chaga clinical evidence and adverse reactions"
     url: "https://www.mskcc.org/cancer-care/integrative-medicine/herbs/chaga-mushroom"
   - title: "GBIF — Inonotus obliquus"
@@ -28,13 +34,13 @@ sources:
     url: "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
 faq:
   - question: "Can Chaga be identified from one photograph?"
-    answer: "No. Identification requires the complete specimen, fertile surface, attachment, substrate, habitat, region, developmental stage, and sometimes microscopy or DNA."
+    answer: "No. Document the conk’s attachment, host and available surfaces. The visible conk is sterile and has no fertile surface to inspect. Difficult cases can require expert examination."
   - question: "Is wild Chaga safe to eat?"
     answer: "This page cannot clear a wild specimen for food. Obtain in-person confirmation from a qualified local identifier and follow local guidance; cooking cannot make a poisonous lookalike safe."
   - question: "Where does Chaga grow?"
     answer: "A birch-associated pathogen of northern forests. Regional records and host associations should be checked before applying this summary to a local collection."
   - question: "What is the spore print of Chaga?"
-    answer: "The expected deposit is yellowish when the rare fruit body sporulates, but print color overlaps among fungi and cannot confirm this species by itself."
+    answer: "The external black conk does not give a spore print. The separate reproductive stage develops beneath bark."
   - question: "Can Chaga be cultivated at home?"
     answer: "It is not a simple beginner crop; use authenticated commercial material and species-specific professional guidance rather than wild tissue."
 scientificName: "Inonotus obliquus"
@@ -49,13 +55,13 @@ taxonomy:
   genus: Inonotus
 identification:
   summary: "A sterile black cracked conk with a rusty-brown interior, usually on living birch; the true fruit body forms later under bark. The harvested conk has no visible gills or pores; it is not the sexual fruit body. No stem; the sterile mass erupts through bark."
-  keyFeatures: ["A sterile black cracked conk with a rusty-brown interior, usually on living birch; the true fruit body forms later under bark.", "The harvested conk has no visible gills or pores; it is not the sexual fruit body.", "No stem; the sterile mass erupts through bark.", "Yellowish when the rare fruit body sporulates."]
+  keyFeatures: ["A sterile black cracked conk with a rusty-brown interior, usually on living birch; the true fruit body forms later under bark.", "The harvested conk has no visible gills or pores; it is not the sexual fruit body.", "No stem; the sterile mass erupts through bark.", "The sterile conk does not produce spores."]
 appearance:
   cap: "A sterile black cracked conk with a rusty-brown interior, usually on living birch; the true fruit body forms later under bark."
   hymenium: "The harvested conk has no visible gills or pores; it is not the sexual fruit body."
   stem: "No stem; the sterile mass erupts through bark."
   flesh: "Hard black exterior with corky orange-brown internal tissue."
-  sporePrint: "Yellowish when the rare fruit body sporulates."
+  sporePrint: "The sterile conk does not produce spores."
 habitat:
   summary: "A birch-associated pathogen of northern forests."
   regions: ["northern Europe", "northern Asia", "northern North America"]
@@ -83,6 +89,8 @@ similarSpecies:
 
 ## Identification overview
 
+The field photograph shows a fissured black conk attached to a birch trunk. The observer recorded paper birch. The image documents the sterile growth and provides no evidence for the identity, contents, or safety of a chaga product.
+
 A sterile black cracked conk with a rusty-brown interior, usually on living birch; the true fruit body forms later under bark. The harvested conk has no visible gills or pores; it is not the sexual fruit body. No stem; the sterile mass erupts through bark. Hard black exterior with corky orange-brown internal tissue. Record host and sterile mass without stripping bark. Label any suspected fertile structure separately; a spore print from the sterile conk is inappropriate. Chaga powder has been associated with serious oxalate-related kidney injury in case reports; field identity cannot establish safe use or treatment benefit ([MSK clinical evidence summary](https://www.mskcc.org/cancer-care/integrative-medicine/herbs/chaga-mushroom)).
 
 ## Habitat and season
@@ -102,7 +110,7 @@ Also compare fire scars, healed pruning wounds, bacterial wetwood, and old darke
 
 Chaga is not treated here as a culinary mushroom. Do not taste it or infer safety from traditional use, tea marketing, or the absence of an obvious warning label. Individual allergy, gastrointestinal intolerance, spoilage, environmental contamination, and cross-contamination remain possible. Cooking does not make a poisonous species safe.
 
-For severe vomiting, persistent diarrhea, confusion, jaundice, breathing difficulty, or any symptoms after an unidentified wild mushroom, contact emergency services or a poison center promptly. Keep uncooked material, trimmings, photographs, and meal details for professional identification.
+After suspected ingestion of an unknown wild fungus, contact a poison center promptly even before symptoms begin. Call emergency services for severe symptoms. Keep uncooked material, trimmings, photographs, and meal details for professional identification.
 
 ## Cultivation context
 

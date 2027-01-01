@@ -6,18 +6,22 @@ keywords: ["giant puffball", "Calvatia gigantea", "giant puffball identification
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-10-01
-updatedDate: 2026-11-09
+updatedDate: 2027-01-01
 revisionSummary: "Added a whole-fruit interior grid, meadow contamination boundary, and mass-loss tracking that separates maturation from spoilage."
 draft: false
 featured: false
-coverImage: "../../assets/species/giant-puffball-editorial-v2.png"
-coverAlt: "Original AI-assisted editorial image of an intact giant puffball and a cut specimen with uniformly white solid interior in meadow grass"
-imageCredit: "Original MushroomScope AI-assisted editorial image"
-imageSource: "MushroomScope editorial production"
-imageLicense: "Original work; all rights reserved"
-imageNote: "AI-generated editorial context, not a field photograph, voucher, or identification evidence."
+coverImage: "../../assets/species/giant-puffball-mushroom-guide-field-155491348.jpg"
+coverAlt: "A broad intact pale puffball beside foliage"
+imageCredit: "Nathan Rauh"
+imageSource: "https://www.inaturalist.org/photos/155491348"
+imageSourceUrl: "https://www.inaturalist.org/photos/155491348"
+imageLicense: "CC0 1.0 Universal"
+imageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+imageNote: "iNaturalist observation 93788217, Minnesota, USA, 5 September 2021. The photograph documents the pale exterior of a large puffball. It does not document a top-to-base cut, maturity throughout the body, or food safety."
 relatedEntries: ["mushrooms/puffball-mushroom-guide", "identification/amanita-identification-guide", "identification/mushroom-photo-checklist", "identification/mushroom-spore-colors"]
 sources:
+  - title: "Missouri Department of Conservation — Giant Puffball morphology"
+    url: "https://mdc.mo.gov/discover-nature/field-guide/giant-puffball"
   - title: "GBIF — Calvatia gigantea"
     url: "https://www.gbif.org/species/2536058"
   - title: "NCBI Taxonomy Browser — Calvatia gigantea"
@@ -55,8 +59,8 @@ habitat:
   regions: ["Europe", "Asia", "North America"]
   substrates: ["soil", "grassland", "pasture", "field margins"]
 season: { summary: "Most records occur from summer into autumn in temperate regions, with timing controlled by rain and temperature.", months: ["July", "August", "September", "October"] }
-edibility: { status: edible, notes: "Only correctly identified, uniformly white immature material has a food-use history; this label is not remote clearance." }
-toxicity: { level: low, notes: "Primary hazards are dangerous button-stage lookalikes, aging tissue, contamination, and individual reaction." }
+edibility: { status: conditional, notes: "Only correctly identified, uniformly white immature material has a food-use history; this label is not remote clearance." }
+toxicity: { level: high, notes: "Primary hazards are dangerous button-stage lookalikes, aging tissue, contamination, and individual reaction." }
 nutrition: { summary: "No species-specific nutrient value is asserted without a matched laboratory record; water content and maturity change composition." }
 growingDifficulty: { level: not-cultivated, notes: "This guide does not provide a validated home-cultivation method for giant puffballs." }
 similarSpecies:
@@ -75,6 +79,8 @@ This page explains how to record a giant puffball without turning one dramatic p
 > **Safety boundary:** A webpage cannot confirm a wild mushroom as edible. Never rely on round shape or white color alone. Cut every specimen from top to base, reject any with internal structures or discoloration, and seek qualified local, in-person confirmation before any food decision. After suspected mushroom poisoning, contact emergency services or a poison center and retain uncooked material.
 
 ## Start with an intact, attached fruit body
+
+The field photograph shows the complete upper surface of one large puffball. To document an observation for identification, add the attachment and a complete vertical section of the same specimen where collection is lawful.
 
 Photograph the puffball before lifting it. Include the surrounding turf, its relationship to nearby fruit bodies, and a scale. Giant puffballs may be nearly spherical, broadly pear-shaped, flattened, or irregular where grass and neighboring objects constrain growth. The surface begins white to cream and may become tan, cracked, or patchy with age. Shape alone therefore cannot establish either species or maturity.
 
@@ -140,7 +146,7 @@ Microscopy can support separation among puffball taxa through spore size and orn
 
 Young, correctly identified giant puffballs have a food-use history, but the usable stage is narrow: the complete interior must be uniformly white, solid, and fresh. A food label never transfers through an image or common name. Individual reactions occur, and soil contact or poor storage introduces additional hazards. Cooking cannot turn an *Amanita* button or spoiled gleba into safe food.
 
-If a qualified local identifier confirms a specimen and local collection is lawful, keep one uncooked section and field photographs. Refrigerate promptly, avoid large first portions, and discard material that changes color, leaks, smells abnormal, or has extensive insect damage. Anyone who becomes ill after eating a wild mushroom needs prompt medical or poison-center advice, not an online identification poll.
+If a qualified local identifier confirms a specimen and local collection is lawful, keep one uncooked section and field photographs. Keep unresolved specimens out of food. If someone swallowed an unknown mushroom, contact a poison center promptly even if symptoms have not started, and call emergency services for severe symptoms.
 
 ## Evidence boundaries and editorial method
 
