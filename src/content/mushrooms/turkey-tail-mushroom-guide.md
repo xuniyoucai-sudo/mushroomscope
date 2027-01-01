@@ -9,14 +9,18 @@ updatedDate: 2026-10-07
 revisionSummary: "Added pore-density measurement, bracket cross-section records, substrate succession, and a strict separation between field identity and extract evidence."
 draft: false
 featured: false
-coverImage: "../../assets/species/turkey-tail-mushroom.jpg"
-coverAlt: "Thin zoned turkey tail brackets overlapping on fallen hardwood"
-imageCredit: "MushroomScope AI-generated editorial illustration"
-imageSource: "MushroomScope editorial production"
-imageLicense: "Original work; all rights reserved"
-imageNote: "Visual context only; not evidence for identifying a wild specimen."
+coverImage: "../../assets/species/turkey-tail-mushroom-guide-field-108623323.jpg"
+coverAlt: "Overlapping brown bracket fans with pale margins and concentric bands on a fallen branch"
+imageCredit: "jspittal"
+imageSource: "https://commons.wikimedia.org/w/index.php?title=File:Trametes_versicolor_108623323.jpg&oldid=1098363499"
+imageSourceUrl: "https://commons.wikimedia.org/w/index.php?title=File:Trametes_versicolor_108623323.jpg&oldid=1098363499"
+imageLicense: "CC0 1.0 Universal"
+imageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+imageNote: "Field photograph from British Columbia, Canada, 28 December 2020, iNaturalist observation 67259049. The cover shows zoned cap surfaces and attachment. The observation includes additional angles, but the cover does not resolve the pore surface or confirm edibility. The displayed sizes are generated from the original photograph."
 relatedEntries: ["identification/how-to-identify-mushrooms", "health/turkey-tail-benefits-evidence", "health/mushroom-supplements-guide", "mushrooms/cinnabar-polypore-guide"]
 sources:
+  - title: "NC State Mycological Herbarium — Trametes versicolor"
+    url: "https://ncslg.cals.ncsu.edu/trametes-versicolor-l-lloyd/"
   - title: "NCBI Taxonomy Browser"
     url: "https://www.ncbi.nlm.nih.gov/taxonomy"
   - title: "USDA FoodData Central"
