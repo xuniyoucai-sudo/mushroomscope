@@ -8,14 +8,18 @@ author: "MushroomScope Editorial Team"
 publishDate: 2026-11-18
 draft: false
 featured: false
-coverImage: "../../assets/species/bitter-oysterling-editorial.png"
-coverAlt: "Original AI editorial image of ochre bitter oysterlings with fan-shaped caps and pale crowded gills attached to a damp hardwood branch"
-imageCredit: "Original MushroomScope AI editorial image"
-imageSource: "OpenAI image generation, directed and reviewed by MushroomScope"
-imageLicense: "Original editorial asset; all rights reserved"
-imageNote: "AI-generated editorial context, not a voucher photograph or identification evidence."
+coverImage: "../../assets/species/bitter-oysterling-fungus-guide-field-243422425.jpg"
+coverAlt: "Small pale fan-shaped caps attached to wood with a gilled underside visible"
+imageCredit: "Garrett Taylor"
+imageSource: "https://www.inaturalist.org/photos/243422425"
+imageSourceUrl: "https://www.inaturalist.org/photos/243422425"
+imageLicense: "CC0 1.0 Universal"
+imageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+imageNote: "iNaturalist observation 142021805, New York, United States, 14 November 2022. The daylight view shows fan-like caps, radiating gills and wood attachment. It does not record bioluminescence, spore characters or a tested food use."
 relatedEntries: ["mushrooms/orange-mock-oyster-mushroom-guide", "mushrooms/split-gill-fungus-guide", "identification/mushroom-habitat-identification"]
 sources:
+  - title: "E-Flora BC — Panellus stipticus"
+    url: "https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?sciname=Panellus+stipticus"
   - title: "NCBI Taxonomy Browser — Panellus stipticus"
     url: "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Panellus+stipticus"
   - title: "GBIF species search — Panellus stipticus"
@@ -142,13 +146,11 @@ This design can show where visible fruit bodies persist or renew on that wood un
 
 Bitter oysterling is not an edible oyster mushroom. Its small leathery bodies and strong bitterness offer no reason for casual tasting, and common names can conceal a mistaken species. Wood may also carry pesticides, animal waste, heavy road dust, or other contaminants that morphology cannot evaluate.
 
-If an unknown mushroom was eaten and symptoms occur, preserve remnants and photographs and contact local poison control or medical services. Record the time, approximate amount, preparation, other foods, symptoms, and who was exposed. Do not delay care while seeking a social-media name.
+If someone may have eaten an unidentified mushroom, [contact the local poison center promptly](https://www.poison.org/articles/wild-mushroom-warning). Call emergency services for a medical emergency. Preserve remnants and photos only when this can be done without delaying advice. Record the time, approximate amount, preparation, other foods, symptoms, and who was exposed. Do not delay care while seeking a social-media name.
 
-## Audit the editorial image against natural-light baselines
+## What the daylight field photograph documents
 
-The 1536 × 1024 cover is an original AI-assisted editorial image. It was opened beside the site's Hairy Curtain Crust and Smoky Bracket images. The accepted frame uses diffuse woodland light, damp hardwood, restrained ochre and green, complete attachment points, varied cap sizes, and several clear conventional gill surfaces. It has no text, watermark, logo, collage seam, stretching, or visible banding.
-
-The image is not a voucher. Some gill spacing and cap texture are illustrative, and it cannot establish dimensions, microscopy, luminescence, geography, or safety. Its purpose is to prompt complete real-world documentation, not replace it.
+The New York cover shows caps attached to wood and one view of the gills. Daylight color does not document bioluminescence. Confirm ID from the complete collection and record the light observation separately.
 
 ## Build a reviewable bitter oysterling record
 

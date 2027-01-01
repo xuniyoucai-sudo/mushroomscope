@@ -6,18 +6,22 @@ keywords: ["Violet-toothed polypore", "Trichaptum biforme", "Violet-toothed poly
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-10-13
-updatedDate: 2026-11-09
+updatedDate: 2027-01-01
 revisionSummary: "Added fresh-margin color calibration, tube-to-tooth tear mapping, and a same-log competitor protocol with measured transition zones."
-coverImage: "../../assets/species/violet-toothed-polypore-editorial.png"
-coverAlt: "Original AI editorial image of violet-toothed polypore showing thin gray brackets and fresh violet toothed undersides on a fallen hardwood log"
-imageCredit: "Original MushroomScope AI editorial image"
-imageSource: "OpenAI image generation, directed and reviewed by MushroomScope"
-imageLicense: "Original editorial asset; all rights reserved"
-imageNote: "AI-generated habitat context, not a field photograph, specimen record, or identification proof."
+coverImage: "../../assets/species/violet-toothed-polypore-guide-field-532483222.jpg"
+coverAlt: "Thin overlapping zoned caps and a pinkish violet pore surface among moss"
+imageCredit: "jonnas___"
+imageSource: "https://www.inaturalist.org/photos/532483222"
+imageSourceUrl: "https://www.inaturalist.org/photos/532483222"
+imageLicense: "CC0 1.0 Universal"
+imageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+imageNote: "iNaturalist observation 295768191, Minnesota, United States, 6 July 2025. The cover shows both upper bands and the fertile underside. Magnification and a measured pore field would be needed to distinguish small pores and tooth-like edges."
 draft: false
 featured: false
 relatedEntries: ["identification/mushroom-habitat-identification", "identification/mushroom-pore-surface-guide", "identification/mushroom-identification-safety-checklist"]
 sources:
+  - title: "NC State Mycological Herbarium — Trichaptum biforme"
+    url: "https://ncslg.cals.ncsu.edu/trichaptum-biforme-fr-ryvarden/"
   - title: "Complete mitochondrial genome of Trichaptum biforme"
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13202695/"
   - title: "GBIF Species Search — Trichaptum biforme"
@@ -88,7 +92,7 @@ Begin with an environmental frame that shows whether the fungus occupies a falle
 
 ## Measure how thin the brackets really are
 
-Photograph a side profile with a ruler. The brackets are typically thin and leathery, forming overlapping fans rather than thick fleshy shelves. Measure cap width, projection from the wood, thickness near the attachment, and margin thickness. Note whether individual brackets fuse laterally. Macro lenses can make a millimeter-scale edge look substantial, so a scale prevents misreading. Record fresh pliability separately from waterlogged softness or old brittleness; texture changes with condition and is not an edibility test.
+Use the purple margin together with the pore surface and wood attachment. The [NC State Mycological Herbarium](https://ncslg.cals.ncsu.edu/trichaptum-biforme-fr-ryvarden/) documents how the pores can split into tooth-like edges. Photograph a side profile with a ruler. The brackets are typically thin and leathery, forming overlapping fans rather than thick fleshy shelves. Measure cap width, projection from the wood, thickness near the attachment, and margin thickness. Note whether individual brackets fuse laterally. Macro lenses can make a millimeter-scale edge look substantial, so a scale prevents misreading. Record fresh pliability separately from waterlogged softness or old brittleness; texture changes with condition and is not an edibility test.
 
 ## Read the gray zoned upper surface carefully
 

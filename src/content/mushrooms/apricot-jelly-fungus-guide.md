@@ -6,18 +6,22 @@ keywords: ["apricot jelly fungus", "Guepinia helvelloides", "apricot jelly mushr
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-10-23
-updatedDate: 2026-10-23
+updatedDate: 2027-01-01
 revisionSummary: "Initial publication with lobe-profile, hydration, substrate, fertile-surface, transect, and lookalike documentation workflows."
 draft: false
 featured: false
-coverImage: "../../assets/species/apricot-jelly-fungus-editorial.png"
-coverAlt: "Original AI editorial image of translucent salmon-apricot jelly fungus with upright slit funnel-shaped lobes on a mossy conifer woodland floor"
-imageCredit: "Original AI editorial illustration created for MushroomScope"
-imageSource: "MushroomScope editorial production"
-imageLicense: "Original work; all rights reserved"
-imageNote: "AI-generated editorial illustration; not a voucher photograph or sufficient evidence for identification or edibility."
+coverImage: "../../assets/species/apricot-jelly-fungus-guide-field-94629540.jpg"
+coverAlt: "Salmon-orange split lobes among moss and woodland litter"
+imageCredit: "seakmus"
+imageSource: "https://www.inaturalist.org/photos/94629540"
+imageSourceUrl: "https://www.inaturalist.org/photos/94629540"
+imageLicense: "CC0 1.0 Universal"
+imageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+imageNote: "iNaturalist observation 59232187, Austria, 11 September 2020. The photograph shows split, tapered lobes and surface color. It does not test texture, establish the exact substrate beneath the litter or establish edibility."
 relatedEntries: ["mushrooms/orange-peel-fungus-guide", "mushrooms/jelly-tooth-mushroom-guide", "mushrooms/witchs-butter-fungus-guide", "identification/mushroom-habitat-identification"]
 sources:
+  - title: "Naturalis Biodiversity Center — Tremiscus helvelloides"
+    url: "https://mushrooms.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/nsr_taxon.php?cat=TAB_DESCRIPTION&epi=137&id=100883"
   - title: "Index Fungorum — Guepinia helvelloides classification"
     url: "https://www.indexfungorum.org/Names/NamesRecord.asp?RecordID=189772"
   - title: "GBIF — Guepinia helvelloides"
@@ -126,11 +130,13 @@ Select intact lobes at more than one developmental stage, retaining the narrowed
 
 For a consequential range or species claim, compare the voucher with current regional keys and curated collections. GBIF occurrence maps are discovery tools, not proof that every plotted identification is correct. Name databases help track accepted combinations and synonyms, but nomenclature and morphology answer different questions.
 
+[Naturalis](https://mushrooms.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/nsr_taxon.php?cat=TAB_DESCRIPTION&epi=137&id=100883) describes ear-shaped to funnel-shaped fruit bodies and a gelatinous texture under the synonym *Tremiscus helvelloides*. A photograph does not test texture.
+
 ## Keep edibility outside the identification shortcut
 
 Some regional sources may discuss culinary history, but this guide makes no food recommendation. A correct name does not resolve contaminated substrate, spoilage, local regulation, allergy, or individual response. Jelly texture and attractive color are not safety signals. Never use a small taste as an identification method.
 
-If symptoms follow any mushroom exposure, retain specimens, food remnants, photographs, location, amount, and timing, and contact local poison or medical services. This page has editorial review only and no named mycologist or clinician reviewer. Its purpose is to improve the quality of a field record, not to clear a collection for consumption.
+If someone may have eaten a poisonous or unidentified mushroom, [contact the local poison center promptly](https://www.poison.org/articles/wild-mushroom-warning), even without symptoms. Call emergency services for a medical emergency. This page has editorial review only and no named mycologist or clinician reviewer. Its purpose is to improve the quality of a field record, not to clear a collection for consumption.
 
 ## Create a lobe-by-lobe colony table
 
