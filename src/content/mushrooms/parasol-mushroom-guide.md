@@ -6,18 +6,22 @@ keywords: ["parasol mushroom", "Macrolepiota procera", "parasol mushroom identif
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-08-21
-updatedDate: 2026-12-21
+updatedDate: 2027-01-01
 revisionSummary: "Added regional range limits, quantitative stem-pattern records, mature-spore controls, and lawn exposure mapping."
 draft: false
 featured: false
-coverImage: "../../assets/species/parasol-mushroom-editorial-v2.png"
-coverAlt: "Tall parasol mushroom in grass with a scaled pale cap, brown central umbo, movable-looking ring, and snakeskin-patterned stem"
-imageCredit: "Original MushroomScope editorial illustration (AI-generated)"
-imageSource: "MushroomScope editorial production"
-imageLicense: "Original work; all rights reserved"
-imageNote: "Visual context only; not evidence for identifying a wild specimen."
+coverImage: "../../assets/species/parasol-mushroom-guide-field-163436443.jpg"
+coverAlt: "Scaled young parasol cap with a brown-patterned stem"
+imageCredit: "Jonathan Hughes"
+imageSource: "https://www.inaturalist.org/photos/163436443"
+imageSourceUrl: "https://www.inaturalist.org/photos/163436443"
+imageLicense: "CC0 1.0 Universal"
+imageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+imageNote: "iNaturalist observation 98191067, England, 14 October 2021. The photograph shows a young scaled cap and a patterned stem. It does not establish ring mobility, mature spore color or the complete stem base."
 relatedEntries: ["identification/how-to-identify-mushrooms", "identification/mushroom-identification-safety-checklist", "mushrooms/chanterelle-mushroom-guide", "identification/poisonous-mushroom-warning-signs"]
 sources:
+  - title: "Missouri Department of Conservation — Parasol field marks and lookalikes"
+    url: "https://mdc.mo.gov/discover-nature/field-guide/parasol"
   - title: "GBIF — Macrolepiota procera"
     url: "https://www.gbif.org/species/8914748"
   - title: "NCBI Taxonomy Browser — Macrolepiota procera"
@@ -68,11 +72,11 @@ season:
   summary: "Fruiting timing varies with geography, weather, elevation, substrate, and host condition."
   months: ["July", "August", "September", "October"]
 edibility:
-  status: edible
+  status: conditional
   notes: "This database label is context, not remote clearance of a wild specimen; identity, preparation, spoilage, contamination, and individual reaction matter."
 toxicity:
-  level: none-known
-  notes: "Risk includes misidentification and individual reaction. Consult current local toxicology guidance before any food decision."
+  level: high
+  notes: "Poisonous lookalikes include green-spored parasols and some small dapperlings. A photo or single feature cannot clear a wild specimen."
 nutrition:
   summary: "No species-specific nutrient value is asserted without a matched laboratory record; composition varies with material, substrate, water content, maturity, and preparation."
 growingDifficulty:
@@ -86,6 +90,8 @@ similarSpecies:
 ---
 
 ## Identification overview
+
+The field photograph shows a young scaled cap and patterned stem. It does not show the complete base or a mature spore deposit. Do not use this view to approve a collection for food.
 
 Very large umbrella-like cap with brown scales, free pale gills, and a tall snakeskin-patterned stem with a movable ring. Crowded white free gills. Tall hollow stem with brown zigzag pattern and a thick movable ring. White, soft in the cap and fibrous in the stem. Photograph the stem pattern at three heights and the ring before moving it. Pair a mature deposit with the underside of the same specimen; reject food clearance if the complete base or dangerous green-spored parasol comparison remains unresolved. Coarse scales, a plainer stem and orange-red cut flesh instead require the separate [shaggy parasol comparison](/mushrooms/shaggy-parasol-mushroom-guide/).
 
@@ -104,7 +110,7 @@ Add *Amanita* whenever the base is missing or shows a cup, sac, concentric colla
 
 Parasol mushroom has a documented food-use context when the organism is correctly identified and the material is fresh, clean, and cooked. That reputation does not transfer to a wild specimen identified online. Individual allergy, gastrointestinal intolerance, spoilage, environmental contamination, and cross-contamination remain possible. Cooking does not make a poisonous species safe.
 
-Green-spored parasol poisoning commonly produces marked gastrointestinal symptoms. If vomiting, diarrhea, abdominal pain, confusion, breathing difficulty, or any symptom follows a wild-mushroom meal, contact local emergency services or a poison center promptly. Keep uncooked caps and stems, cooking scraps, photographs, meal timing and a list of everyone exposed for professional assessment.
+Green-spored parasol poisoning commonly produces marked gastrointestinal symptoms. If someone swallowed an unknown wild mushroom, contact a poison center promptly even before symptoms appear. Call emergency services for severe symptoms. Keep uncooked caps and stems, cooking scraps, photographs, meal timing and a list of everyone exposed for professional assessment.
 
 ## Cultivation context
 
@@ -186,7 +192,7 @@ For home growers interested primarily in a dependable food crop, the [beginner m
 
 ## Editorial evidence boundary
 
-This page received editorial review, not review by a named clinical toxicologist or professional field mycologist. It organizes observable characters and cites taxonomy, government field information and clinical toxicology literature. It cannot identify a specimen remotely. For symptoms after any wild-mushroom exposure, contact local emergency services or a poison center promptly and retain uncooked material, trimmings, photographs and timing details for professional assessment.
+This page received editorial review, not review by a named clinical toxicologist or professional field mycologist. It organizes observable characters and cites taxonomy, government field information and clinical toxicology literature. It cannot identify a specimen remotely. After suspected ingestion, keep available specimens and timing records if that does not delay professional care.
 
 ## Quantify the stem pattern instead of naming it
 

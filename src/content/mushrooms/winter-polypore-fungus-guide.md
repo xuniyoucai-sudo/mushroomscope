@@ -6,16 +6,21 @@ keywords: ["winter polypore", "Lentinus brumalis", "Polyporus brumalis", "stalke
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-11-22
+updatedDate: 2027-01-01
 draft: false
 featured: false
-coverImage: "../../assets/species/winter-polypore-editorial.png"
-coverAlt: "Original AI editorial image of tan stalked winter-polypore-like fungi on a fallen hardwood branch, including one visible honeycomb pore surface"
-imageCredit: "Original MushroomScope AI editorial image"
-imageSource: "OpenAI image generation, directed and reviewed by MushroomScope"
-imageLicense: "Original editorial asset; all rights reserved"
-imageNote: "AI-generated editorial context with intentionally enlarged illustrative pores; not a voucher photograph or identification proof."
+coverImage: "../../assets/species/winter-polypore-fungus-guide-field-245993886.jpg"
+coverAlt: "Pale pore surface around a tan central stalk with a centimeter ruler"
+imageCredit: "Thomas (amigolimax)"
+imageSource: "https://www.inaturalist.org/photos/245993886"
+imageSourceUrl: "https://www.inaturalist.org/photos/245993886"
+imageLicense: "CC0 1.0 Universal"
+imageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+imageNote: "iNaturalist observation 143439178, Germany, 29 November 2022. The photograph shows angular pores, a central stalk and scale. Companion views show the cap and section. The observer reported rotting birch."
 relatedEntries: ["mushrooms/oak-mazegill-guide", "mushrooms/birch-polypore-mushroom-guide", "identification/mushroom-pore-surface-guide"]
 sources:
+  - title: "Naturalis Biodiversity Center — Polyporus brumalis"
+    url: "https://mushrooms.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/nsr_taxon.php?cat=TAB_DESCRIPTION&id=100792"
   - title: "NCBI Taxonomy Browser — Lentinus brumalis"
     url: "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Lentinus+brumalis"
   - title: "GBIF species search — Lentinus brumalis"
@@ -165,11 +170,9 @@ No household cultivation parameters are asserted. Research culture work requires
 
 If an unknown mushroom was swallowed, preserve material and photographs and contact local poison-control, veterinary, or medical services promptly. A web page cannot confirm edibility or replace exposure advice.
 
-## Audit the editorial image and its limits
+## Read the field photograph
 
-The selected cover is an original 1536 × 1024 RGB AI editorial image with a unique hash. An initial generation was rejected because it produced gills. The replacement was compared side by side with Smoky Bracket and Hairy Bracket covers for diffuse natural light, restrained palette, realistic branch and leaf textures, complete attachment, clean crop, and lack of text, watermark, logo, collage seams, stretching, or banding.
-
-The replacement correctly communicates enclosed pores rather than gills, but the openings are intentionally oversized and honeycomb-like. Exact pore density, cap ornament, stem texture, substrate, and species remain illustrative. The image is not identification evidence.
+The field photograph shows enclosed angular pores extending onto the base of the visible stalk. The ruler gives scale. The [Naturalis description](https://mushrooms.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/nsr_taxon.php?cat=TAB_DESCRIPTION&id=100792) reports roughly two to three pores per millimeter. Count directly across fresh areas under magnification before assigning a specimen-level measurement.
 
 ## Build an auditable winter-polypore record
 
@@ -189,4 +192,4 @@ The replacement correctly communicates enclosed pores rather than gills, but the
 - [Species Fungorum search](https://www.speciesfungorum.org/Names/Names.asp) — nomenclatural lookup for current and historical combinations.
 - [NAMA mushroom poisoning syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/) — conservative response context for uncertain mushroom exposures.
 
-*Editorial status: reviewed by the MushroomScope editorial team on November 22, 2026; no named mycologist, toxicologist, clinician, or food-safety expert reviewed this page.*
+*Editorial status: updated by the MushroomScope editorial team on January 1, 2027; no named mycologist, toxicologist, clinician, or food-safety expert reviewed this page.*

@@ -6,14 +6,17 @@ keywords: ["collared parachute mushroom", "Marasmius rotula", "pinwheel mushroom
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-11-14
+updatedDate: 2027-01-01
 draft: false
 featured: false
-coverImage: "../../assets/species/collared-parachute-editorial.png"
-coverAlt: "Original AI editorial image of tiny white collared parachute mushrooms on a hardwood twig, including an underside with sparse gills joining a collar around a dark stem"
-imageCredit: "Original MushroomScope AI editorial image"
-imageSource: "OpenAI image generation, directed and reviewed by MushroomScope"
-imageLicense: "Original editorial asset; all rights reserved"
-imageNote: "AI-generated editorial context, not a voucher photograph or identification evidence."
+coverImage: "../../assets/species/collared-parachute-mushroom-guide-field-161704337.jpg"
+coverAlt: "Tiny pleated caps and wiry dark stems with a visible gill collar"
+imageCredit: "T. Pedro Hafermann"
+imageSource: "https://www.inaturalist.org/photos/161704337"
+imageSourceUrl: "https://www.inaturalist.org/photos/161704337"
+imageLicense: "CC0 1.0 Universal"
+imageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+imageNote: "iNaturalist observation 97241027, Hesse, Germany, 5 October 2021. The specimen view shows a visible collarium and wiry stems. The exact substrate and a measured scale are absent from this frame."
 relatedEntries: ["identification/mushroom-gill-types", "identification/mushroom-habitat-identification", "mushrooms/common-bonnet-mushroom-guide", "mushrooms/clustered-bonnet-mushroom-guide"]
 sources:
   - title: "GBIF species search — Marasmius rotula"
@@ -137,15 +140,13 @@ First Nature provides a European field account with the characteristic collar an
 
 These fruit bodies are too small and insubstantial to justify food collection. More importantly, an online page cannot inspect a mixed handful of minute woodland mushrooms. Do not infer safety from a familiar common name, white cap, or absence of an obvious poisonous feature.
 
-If illness follows wild mushroom ingestion, contact local emergency services or a poison center promptly. Retain uncooked material, leftovers, photographs, location and timing. Do not wait for an internet identification before seeking care.
+After suspected ingestion of an unknown wild mushroom, contact a poison center promptly even if symptoms are absent. Call emergency services for severe symptoms. Retain uncooked material, leftovers, photographs, location and timing. Do not wait for an internet identification before seeking care.
 
 Collect sparingly. A complete photographic series and one proportionate voucher are more useful than stripping every cap from a twig. Follow landowner, protected-area and local collection rules.
 
-## Audit the editorial image
+## Read the field photograph
 
-The 1536 × 1024 cover is an original AI-assisted editorial image. It was opened beside the site’s Clustered Bonnet and Common Bonnet covers. The accepted image uses diffuse woodland light, restrained cream and brown color, a wet hardwood twig, credible moss and leaf texture, complete stems, and controlled depth of field. It contains no text, watermark, logo or collage seam.
-
-One cap is angled to expose widely spaced gills ending on a visible collar. That image is an educational illustration, not evidence that every depicted structure would coexist in one real collection. It cannot establish dimensions, spores, substrate identity or species.
+The field photograph shows widely spaced gills joining a collar around a wiry stem. This view omits the substrate and a measured scale. In an undisturbed observation, photograph the exact attachment before collecting any tiny caps.
 
 ## Build a reviewable collared-parachute record
 
@@ -169,4 +170,4 @@ For a repeat visit, mark a fixed search strip without disturbing the wood and re
 - [First Nature: *Marasmius rotula*](https://www.first-nature.com/fungi/marasmius-rotula.php) — European morphology, habitat and collarium description.
 - [North American Mycological Association: mushroom poisoning syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/) — conservative response guidance after suspected ingestion.
 
-*Editorial status: reviewed by the MushroomScope editorial team on November 14, 2026; no named mycologist, toxicologist, clinician, or food-safety expert reviewed this page.*
+*Editorial status: updated by the MushroomScope editorial team on January 1, 2027; no named mycologist, toxicologist, clinician, or food-safety expert reviewed this page.*
