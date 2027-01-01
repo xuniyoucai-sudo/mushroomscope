@@ -11,10 +11,6 @@ revisionSummary: "Added a bed-zone moisture map, matched chip-source comparison,
 draft: false
 featured: false
 relatedEntries: ["growing/mushroom-substrate-guide", "growing/when-to-harvest-mushrooms", "growing/mushroom-contamination-guide"]
-coverImage: "../../assets/growing/outdoor-mushroom-bed-v2.png"
-coverAlt: "Shaded raised bed of hardwood chips with burgundy-capped cultivated mushrooms, a closed spawn bag, and a hand trowel"
-imageCredit: "Original AI-generated MushroomScope editorial image"
-imageNote: "Original AI-generated cultivation scene. It is not a field record or identification guide and cannot establish that any mushroom is edible."
 sources:
   - title: "Cornell Small Farms — Outdoor Production"
     url: "https://smallfarms.cornell.edu/es/recursos/outdoor-production/"
@@ -60,6 +56,7 @@ steps:
     instruction: "After rain, heat, or a dry period, note the date, moisture observation, mulch condition, and any supplier-supported action. Outdoor production is lower in infrastructure than an indoor room but has less environmental control, so a simple log is more useful than chasing fixed humidity numbers."
   - title: "Treat harvest as a separate food-safety decision"
     instruction: "A mushroom coming from a planned bed is not automatically identified or safe to eat. Use a clean container only for mushrooms you can confidently identify through qualified local expertise, keep them away from raw animal foods, and refrigerate sound culinary produce promptly."
+coverOmissionReason: nonessential-rights-unverified
 ---
 
 ## Decide whether a bed is the right production system

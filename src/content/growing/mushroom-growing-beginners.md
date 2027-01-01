@@ -9,10 +9,6 @@ updatedDate: 2026-08-24
 draft: false
 featured: false
 relatedEntries: ["growing/mushroom-growing-troubleshooting", "growing/mushroom-contamination-guide", "growing/store-homegrown-mushrooms"]
-coverImage: "../../assets/growing/mushroom-growing-beginners.jpg"
-coverAlt: "Beginner mushroom grow block with spray bottle and humidity meter"
-imageCredit: "Original MushroomScope editorial illustration"
-imageNote: "Original educational illustration; follow authenticated culture and supplier-specific instructions. It does not identify a mushroom or prove a crop is safe to eat."
 sources:
   - title: "Cornell Small Farms — Specialty Mushroom Cultivation"
     url: "https://smallfarms.cornell.edu/projects/mushrooms/"
@@ -56,6 +52,7 @@ steps:
     instruction: "If unexpected mold, slime, persistent foul odor, leaking substrate, or insects appear, isolate the batch. Do not eat from a crop you consider suspect or try to rescue it by trimming."
   - title: "Harvest and cool a sound crop"
     instruction: "Use clean hands or tools and a clean container. Refrigerate edible mushrooms promptly and keep a dated storage record; use the dedicated storage guide for the post-harvest boundary."
+coverOmissionReason: nonessential-rights-unverified
 ---
 
 ## Begin with a system that lets you learn one thing at a time

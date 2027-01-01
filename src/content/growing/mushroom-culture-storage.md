@@ -10,12 +10,6 @@ updatedDate: 2026-10-25
 draft: false
 featured: false
 relatedEntries: ["growing/mushroom-grain-spawn-guide", "growing/mushroom-contamination-guide", "growing/sterilize-mushroom-substrate"]
-coverImage: "../../assets/growing/mushroom-culture-storage-editorial-v2.png"
-coverAlt: "Original editorial image illustrating mushroom culture storage: working plates, slants, and inventory"
-imageCredit: "Original MushroomScope AI-assisted editorial image"
-imageSource: "MushroomScope editorial production"
-imageLicense: "Original work; all rights reserved"
-imageNote: "Editorial workflow illustration; not proof of sterility, calibration, identity, or guaranteed yield."
 sources:
   - title: "Cornell cultivation stages"
     url: "https://smallfarms.cornell.edu/resources/methods-of-commercial-mushroom-cultivation-in-the-northeastern-united-states/2-seven-stages-of-cultivation/"
@@ -43,6 +37,7 @@ timeline: { colonization: "Recovery time varies by strain, medium, physiological
 equipment: ["traceable culture containers", "durable labels", "checked temperature logger", "inventory with change history", "appropriate clean workspace"]
 contaminationRisks: [{ name: "Contamination or identity loss during transfer and storage", prevention: "Maintain one-way lineage, quarantine abnormalities, preserve records, and verify recovery before production use." }]
 steps: [{ title: "Define the storage purpose", instruction: "Set the intended interval, consequence of loss, and strain-specific method before choosing a container." }, { title: "Create a one-way lineage", instruction: "Keep verified masters separate and derive replaceable working cultures without returning production material to the master tier." }, { title: "Record and store", instruction: "Assign a unique ID, map the physical position, and monitor the actual storage condition." }, { title: "Test recovery", instruction: "Revive a planned test unit and evaluate viability, purity, identity, and relevant performance." }, { title: "Review or retire", instruction: "Quarantine failed or uncertain material, document the decision, and replenish from a verified earlier stock when justified." }]
+coverOmissionReason: nonessential-rights-unverified
 ---
 
 ## Begin with the question the collection must answer

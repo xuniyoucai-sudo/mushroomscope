@@ -9,12 +9,6 @@ updatedDate: 2026-10-17
 revisionSummary: "Added input-provenance sorting, salt and stability screening, matched soil-amendment trials, and destination-specific release gates."
 draft: false
 featured: false
-coverImage: "../../assets/growing/spent-mushroom-substrate-editorial-v2.png"
-coverAlt: "Original editorial image for spent mushroom substrate: reuse, compost, and safe disposal"
-imageCredit: "Original MushroomScope AI-assisted editorial image"
-imageSource: "MushroomScope editorial production"
-imageLicense: "Original work; all rights reserved"
-imageNote: "Editorial illustration; not proof of identity, safety, efficacy, or a guaranteed cultivation result."
 relatedEntries: ["growing/mushroom-flush-management", "growing/mushroom-contamination-guide", "growing/mushroom-substrate-guide", "growing/mushroom-batch-records"]
 targetSpecies: ["oyster mushrooms", "shiitake", "lion's mane"]
 difficulty: easy
@@ -45,6 +39,7 @@ faq:
     answer: "Yes, remove bags, filters, ties, and labels before an approved organic reuse."
   - question: "Is spent substrate safe as animal feed?"
     answer: "Do not use it as feed without qualified, species-specific guidance and compliance with local rules."
+coverOmissionReason: nonessential-rights-unverified
 ---
 
 ## Spent does not mean sterile or uniform

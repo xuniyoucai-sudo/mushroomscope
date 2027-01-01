@@ -11,12 +11,6 @@ revisionSummary: "Added a paired opening-orientation trial, block-mass water led
 draft: false
 featured: false
 relatedEntries: ["mushrooms/lion-s-mane-mushroom-guide", "growing/mushroom-grow-bag-guide", "growing/mushroom-contamination-guide"]
-coverImage: "../../assets/growing/grow-lion-s-mane-home.jpg"
-coverAlt: "Cultivated lion's mane mushroom fruiting from a home grow block"
-imageCredit: "Original MushroomScope editorial illustration"
-imageSource: "MushroomScope editorial production"
-imageLicense: "Original work; all rights reserved"
-imageNote: "Original educational illustration; follow authenticated culture and supplier-specific instructions."
 sources:
   - title: "Cornell Small Farms — Specialty Mushroom Cultivation"
     url: "https://smallfarms.cornell.edu/projects/mushrooms/"
@@ -44,6 +38,7 @@ timeline: { colonization: "Varies with species, strain, substrate, and temperatu
 equipment: ["authenticated spawn or fruiting block", "cleanable work surface", "labels", "clean water", "species-appropriate fruiting space"]
 contaminationRisks: [{ name: "Unexpected mold, bacteria, or competitor fungi", prevention: "Separate clean and dirty work, label batches, and discard suspect material rather than attempting food salvage." }]
 steps: [{ title: "Verify the culture", instruction: "Use authenticated spawn and retain the supplier instructions." }, { title: "Prepare the substrate", instruction: "Use a proven treatment and hydration method appropriate to the substrate." }, { title: "Inoculate cleanly", instruction: "Minimize exposure and label the species, strain, batch, and date." }, { title: "Monitor colonization", instruction: "Keep conditions within the supplier range and isolate abnormalities." }, { title: "Fruit and harvest", instruction: "Provide species-appropriate air, humidity, light, and temperature, then cool culinary crops promptly." }]
+coverOmissionReason: nonessential-rights-unverified
 ---
 
 ## Choose a ready-to-fruit block or an advanced spawn workflow

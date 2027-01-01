@@ -8,10 +8,6 @@ author: "MushroomScope Editorial Team"
 publishDate: 2026-09-09
 updatedDate: 2026-11-06
 revisionSummary: "Added matched agar-release sampling, transfer-line carryover controls, and a quantitative recovery gate that keeps failed units in the denominator."
-coverImage: "../../assets/growing/mushroom-liquid-culture-editorial-v2.png"
-coverAlt: "AI editorial illustration of two clear liquid-culture jars with white mycelial wisps on a clean workbench"
-imageCredit: "Original AI editorial illustration created for MushroomScope"
-imageNote: "Source: MushroomScope editorial production. Original work; all rights reserved. AI-generated editorial context, not a laboratory record; appearance alone cannot establish that a culture is uncontaminated."
 draft: false
 featured: false
 relatedEntries: ["growing/mushroom-grain-spawn-guide", "growing/sterilize-mushroom-substrate", "growing/mushroom-contamination-guide"]
@@ -70,6 +66,7 @@ steps:
     instruction: "Keep jars within the strain's range, mix gently on a documented schedule, compare against an uninoculated control where practical, and quarantine anomalies."
   - title: "Test on agar before expansion"
     instruction: "Place a small sample on sterile agar, incubate separately, and use only culture that produces expected clean growth; discard questionable batches safely."
+coverOmissionReason: nonessential-rights-unverified
 ---
 
 Liquid culture is mushroom mycelium growing in a sterilized nutrient broth. Its advantage is distribution: a small amount can reach many points in grain or another spawn substrate. Its disadvantage is invisibility: the same liquid that supports desired mycelium can support bacteria or yeast, and a jar can look reassuring while carrying organisms that become obvious only after transfer.
@@ -218,7 +215,7 @@ After sufficient expected growth and a clean agar test, within the strain's docu
 
 Pressure equipment, hot glass, needles, alcohol, and biological cultures each create hazards. Follow manufacturer instructions, use eye and hand protection appropriate to the operation, never combine open flame with alcohol vapor, and dispose of sharps and contaminated material under local rules.
 
-The cover is an original AI editorial illustration checked for clear broth, plausible white mycelial wisps, closed jars, safe needle presentation, and distinction from grain spawn. It is not a laboratory record and cannot teach contamination diagnosis by appearance. No named laboratory specialist reviewed this draft.
+A photograph alone cannot diagnose contamination. This guide provides general editorial information and has no named laboratory specialist review.
 
 ## Sources and editorial method
 

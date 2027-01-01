@@ -10,10 +10,6 @@ revisionSummary: "Expanded the log-cultivation guide with wood selection, inocul
 draft: false
 featured: false
 relatedEntries: ["mushrooms/shiitake-mushroom-guide", "growing/mushroom-substrate-guide", "growing/when-to-harvest-mushrooms"]
-coverImage: "../../assets/growing/grow-shiitake-logs.jpg"
-coverAlt: "Shiitake mushrooms fruiting from inoculated hardwood logs outdoors"
-imageCredit: "Original MushroomScope editorial illustration"
-imageNote: "Original educational illustration; follow authenticated culture and supplier-specific instructions."
 sources:
   - title: "Cornell Small Farms — Specialty Mushroom Cultivation"
     url: "https://smallfarms.cornell.edu/projects/mushrooms/"
@@ -41,6 +37,7 @@ timeline: { colonization: "Varies with species, strain, substrate, and temperatu
 equipment: ["authenticated spawn or fruiting block", "cleanable work surface", "labels", "clean water", "species-appropriate fruiting space"]
 contaminationRisks: [{ name: "Unexpected mold, bacteria, or competitor fungi", prevention: "Separate clean and dirty work, label batches, and discard suspect material rather than attempting food salvage." }]
 steps: [{ title: "Verify the culture", instruction: "Use authenticated spawn and retain the supplier instructions." }, { title: "Prepare the substrate", instruction: "Use a proven treatment and hydration method appropriate to the substrate." }, { title: "Inoculate cleanly", instruction: "Minimize exposure and label the species, strain, batch, and date." }, { title: "Monitor colonization", instruction: "Keep conditions within the supplier range and isolate abnormalities." }, { title: "Fruit and harvest", instruction: "Provide species-appropriate air, humidity, light, and temperature, then cool culinary crops promptly." }]
+coverOmissionReason: nonessential-rights-unverified
 ---
 
 ## Why log cultivation is a long-term project

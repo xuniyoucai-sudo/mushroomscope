@@ -9,10 +9,6 @@ publishDate: 2026-08-11
 updatedDate: 2026-08-24
 draft: false
 featured: false
-coverImage: "../../assets/growing/mushroom-grain-spawn-guide.png"
-coverAlt: "Sealed jar of colonized grain spawn beside a packaged mushroom growing block on a clean work surface"
-imageCredit: "Original MushroomScope editorial illustration, AI-assisted"
-imageNote: "Original editorial illustration for this guide. It shows labeled cultivation materials for context; it is not a sterile-technique tutorial or a basis for judging culture health."
 relatedEntries: ["growing/mushroom-substrate-guide", "growing/grow-oyster-mushrooms-home", "growing/mushroom-contamination-guide", "growing/mushroom-growing-beginners"]
 sources:
   - title: "Cornell Small Farms — The Three Sectors of the Specialty Mushroom Industry"
@@ -57,6 +53,7 @@ steps:
     instruction: "Record the culture, substrate source, preparation date, inoculation date, supplier conditions, and every later adjustment. Change one supported variable at a time so an outcome remains interpretable."
   - title: "Separate uncertainty from food handling"
     instruction: "Unexpected color, slime, persistent foul odor, pests, leakage, or unclear provenance is a stop-and-separate signal. Normal produce handling begins only with a known, sound crop; it cannot make an uncertain culture safe."
+coverOmissionReason: nonessential-rights-unverified
 ---
 
 ## What grain spawn is—and what it is not

@@ -10,12 +10,6 @@ updatedDate: 2026-10-17
 revisionSummary: "Added donor-tissue geometry controls, paired plate attribution, sector-transfer decision rules, and a contamination-cause ledger."
 draft: false
 featured: false
-coverImage: "../../assets/growing/mushroom-tissue-cloning-editorial-v2.png"
-coverAlt: "Original editorial image illustrating mushroom tissue cloning: from inner tissue to a clean culture"
-imageCredit: "Original MushroomScope AI-assisted editorial image"
-imageSource: "MushroomScope editorial production"
-imageLicense: "Original work; all rights reserved"
-imageNote: "Editorial workflow illustration; not proof of sterility, calibration, identity, or guaranteed yield."
 reviewStatus: editorial
 relatedEntries: ["growing/mushroom-culture-storage", "growing/mushroom-inoculation-methods", "growing/mushroom-contamination-guide", "growing/mushroom-strain-trial-design"]
 targetSpecies: ["oyster mushrooms", "shiitake", "lion's mane"]
@@ -45,6 +39,7 @@ faq:
     answer: "Tear the fruit body open to expose tissue that has not touched the exterior. The stem-cap junction or another firm internal region is often convenient for cultivated fleshy mushrooms."
   - question: "Transfer a tiny piece without crossing dirty surfaces?"
     answer: "Use a sterile cooled tool to lift a very small internal fragment and place it on agar without contacting gloves, container walls, plate rim, or the donor surface. Open the plate only as much and as long as needed."
+coverOmissionReason: nonessential-rights-unverified
 ---
 
 ## Cloning copies tissue, not certainty

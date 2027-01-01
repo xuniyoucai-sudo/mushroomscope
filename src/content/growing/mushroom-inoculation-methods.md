@@ -9,13 +9,7 @@ updatedDate: 2026-10-30
 revisionSummary: "Rebuilt a repetitive comparison into a receiver-first decision matrix with measurable inoculum doses, release gates, lineage controls, and method-specific failure diagnosis."
 draft: false
 featured: false
-coverImage: "../../assets/growing/mushroom-inoculation-methods-editorial-v2.png"
-coverAlt: "Original editorial illustration supporting mushroom inoculation methods compared without serving as identification evidence"
-imageCredit: "Original MushroomScope AI-assisted editorial image"
-imageSource: "MushroomScope editorial production"
-imageLicense: "Original work; all rights reserved"
 reviewStatus: editorial
-imageNote: "Editorial workflow illustration; not proof of sterility, culture identity, or guaranteed yield."
 relatedEntries: ["growing/mushroom-grain-spawn-guide", "growing/mushroom-liquid-culture-guide", "growing/mushroom-contamination-guide", "growing/mushroom-batch-records"]
 targetSpecies: ["oyster mushrooms", "shiitake", "lion's mane"]
 difficulty: moderate
@@ -44,6 +38,7 @@ faq:
     answer: "Grain-to-grain transfer creates many colonized points and rapidly expands a clean master, but every generation also amplifies unnoticed problems. Sawdust spawn suits supplemented blocks and log methods where grain may attract animals outdoors."
   - question: "Plug spawn fits outdoor wood?"
     answer: "Separate substrate preparation from inoculation. Sterilized nutrient-rich grain requires stricter aseptic handling than pasteurized low-nutrient bulk material."
+coverOmissionReason: nonessential-rights-unverified
 ---
 
 > **Editorial scope:** This cultivation guide has no named laboratory reviewer. It describes traceable small-scale practice, not a validated sterility cycle or a guarantee that a culture is correctly identified.

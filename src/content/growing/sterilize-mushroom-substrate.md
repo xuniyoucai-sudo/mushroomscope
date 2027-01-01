@@ -10,10 +10,6 @@ updatedDate: 2026-08-24
 draft: false
 featured: false
 relatedEntries: ["growing/mushroom-substrate-guide", "growing/mushroom-grow-bag-guide", "growing/mushroom-contamination-guide"]
-coverImage: "../../assets/growing/sterilize-pasteurize-substrate-v2.png"
-coverAlt: "Closed inactive pressure canner beside an open insulated cooler of straw, with gloves, probe thermometer, and blank batch notebook"
-imageCredit: "Original AI-generated MushroomScope editorial image"
-imageNote: "Original AI-generated equipment comparison scene. The pressure canner is inactive and closed; the image does not demonstrate a process, prove treatment, or replace manufacturer and method instructions."
 sources:
   - title: "NCAT — Mushroom Cultivation"
     url: "https://www.ncat.org/publication/mushroom-cultivation/"
@@ -41,6 +37,7 @@ timeline: { colonization: "Varies with species, strain, substrate, spawn rate, m
 equipment: ["authenticated spawn or ready-to-fruit block", "method-appropriate heat equipment and manufacturer safety instructions", "cleanable work surface", "labels and batch notebook", "appropriate thermometer or probe used as directed", "food-safe storage for harvested culinary mushrooms"]
 contaminationRisks: [{ name: "Mismatch between substrate, treatment, and post-treatment handling", prevention: "Choose a documented method for the exact substrate and species; after treatment, cool, inoculate, seal, and handle it at the cleanliness level that method requires." }, { name: "Unverified culture or poor batch traceability", prevention: "Buy authenticated spawn, retain supplier and lot details, label every batch, and change one variable at a time when troubleshooting." }, { name: "Suspect growth or odor", prevention: "Isolate rather than opening, tasting, or trying to salvage the batch; clean the work area and follow local disposal and supplier guidance." }]
 steps: [{ title: "Start with the least complex suitable system", instruction: "For a first crop, choose a reputable ready-to-fruit block or a documented low-nutrient substrate workflow rather than inventing a treatment from mixed online advice." }, { title: "Classify the substrate before choosing treatment", instruction: "Record the substrate, whether it is supplemented, the intended species, packaging, and the method source. Do not assume straw, grain, and enriched sawdust need the same process." }, { title: "Prepare a clean, traceable workspace", instruction: "Clean the work surface, gather the required equipment, wash hands, and label the batch with date, culture, substrate, source, and method before opening spawn or treated substrate." }, { title: "Treat and cool according to the validated method", instruction: "Follow the instructions for the exact equipment and load. Confirm any required measurements with the specified instrument, and protect treated substrate from recontamination while it cools." }, { title: "Inoculate, seal, and observe conservatively", instruction: "Use the clean-handling level required by the method, close the container as instructed, then record observations without repeatedly opening it. Isolate abnormal batches instead of trying to diagnose them from one visual clue." }]
+coverOmissionReason: nonessential-rights-unverified
 ---
 
 ## Choose the treatment from the substrate and handling system

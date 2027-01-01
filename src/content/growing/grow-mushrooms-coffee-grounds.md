@@ -11,10 +11,6 @@ revisionSummary: "Added a measured moisture and spawn-rate trial, heat-history c
 draft: false
 featured: false
 relatedEntries: ["growing/grow-oyster-mushrooms-home", "growing/mushroom-substrate-guide", "growing/mushroom-contamination-guide"]
-coverImage: "../../assets/growing/grow-mushrooms-coffee-grounds-editorial-v2.jpg"
-coverAlt: "Used coffee grounds and mushroom spawn being combined in a clean small-batch growing container"
-imageCredit: "Original MushroomScope editorial illustration"
-imageNote: "Original AI-generated educational image illustrating a small-batch workflow; it is not a verified grow record or guarantee of success."
 sources:
   - title: "Cornell Small Farms — Specialty Mushroom Cultivation"
     url: "https://smallfarms.cornell.edu/projects/mushrooms/"
@@ -54,6 +50,7 @@ steps:
     instruction: "Look for healthy, even colonization and isolate suspect material."
   - title: "Fruit only healthy batches"
     instruction: "Move to fruiting only when the culture and supplier guidance support it."
+coverOmissionReason: nonessential-rights-unverified
 ---
 
 ## The practical answer
