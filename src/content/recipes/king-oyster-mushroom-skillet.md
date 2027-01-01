@@ -41,7 +41,17 @@ recipe:
   totalTime: "PT33M"
   recipeYield: "4 side-dish servings"
   recipeCategory: "Side dish"
-  recipeCuisine: "Contemporary"
+  nutritionBasis:
+    servings: 4
+    note: "One quarter of the skillet, with the listed weight treated as prepared edible mushrooms. Sodium is omitted because kosher salt crystal size and weight vary."
+    inputs:
+      - {"ingredient": "450 g cultivated king oyster mushrooms", "food": "king-oyster", "amount": 450, "unit": "g", "conversion": "Listed edible weight in grams"}
+      - {"ingredient": "2 tablespoons olive oil, divided", "food": "171413", "amount": 27.0, "unit": "g", "conversion": "2 tablespoon(s) \u00d7 13.5 g per reference tablespoon"}
+      - {"ingredient": "1/2 teaspoon kosher salt", "exclude": "Kosher salt measures vary by crystal size and brand.", "unknown": ["sodiumContent"]}
+      - {"ingredient": "1/4 teaspoon black pepper", "food": "170931", "amount": 0.575, "unit": "g", "conversion": "0.25 teaspoon(s) \u00d7 2.3 g per reference teaspoon"}
+      - {"ingredient": "1 teaspoon fresh thyme leaves", "food": "173470", "amount": 0.8, "unit": "g", "conversion": "1 teaspoon(s) \u00d7 0.8 g per reference teaspoon"}
+      - {"ingredient": "1 garlic clove, finely grated", "food": "169230", "amount": 3, "unit": "g", "conversion": "1 clove(s) \u00d7 3 g per USDA clove"}
+      - {"ingredient": "2 teaspoons lemon juice", "food": "167747", "amount": 10.16666, "unit": "g", "conversion": "2 teaspoon(s) \u00d7 5.08333 g per reference teaspoon"}
   ingredients: ["450 g cultivated king oyster mushrooms", "2 tablespoons olive oil, divided", "1/2 teaspoon kosher salt", "1/4 teaspoon black pepper", "1 teaspoon fresh thyme leaves", "1 garlic clove, finely grated", "2 teaspoons lemon juice"]
   instructions: ["Choose firm cultivated king oyster mushrooms sold for food; refrigerate until preparation and keep separate from raw animal foods.", "Trim dry stem ends. Wipe or briefly rinse, dry thoroughly, then cut stems into 2 cm rounds or lengthwise slabs of even thickness.", "Heat a 30 cm / 12 inch skillet over medium-high heat. Add half the oil and one loose layer of mushrooms.", "Cook without moving until the first faces are deep gold, 3 to 5 minutes. Turn, salt lightly, and brown the second faces.", "Lower heat to medium. If centers remain firm, add 1 tablespoon water and cover for 60 to 90 seconds; uncover and evaporate all water.", "Repeat with the remaining mushrooms. Return all pieces, add garlic and thyme for 30 seconds, remove from heat, and finish with pepper and lemon."]
 ---

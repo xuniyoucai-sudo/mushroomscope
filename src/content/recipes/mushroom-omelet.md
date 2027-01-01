@@ -44,8 +44,23 @@ recipe:
   cookTime: "12 minutes"
   totalTime: "22 minutes"
   recipeYield: "1 generous serving"
-  recipeCategory: "Breakfast"
   recipeCuisine: "French-inspired"
+  recipeCuisineBasis: "A folded butter-cooked omelet with chives and a separate mushroom filling."
+  recipeCategory: "Breakfast"
+  nutritionBasis:
+    servings: 1
+    note: "One whole omelet, without optional grated cheese or pepper to taste. The oil and butter are both counted."
+    inputs:
+      - {"ingredient": "4 ounces cremini mushrooms, sliced 1/4 inch thick", "food": "168434", "amount": 113.398, "unit": "g", "conversion": "4 avoirdupois ounces \u00d7 28.3495 g"}
+      - {"ingredient": "3 large eggs", "food": "171287", "amount": 150, "unit": "g", "conversion": "3 large eggs \u00d7 50 g edible egg"}
+      - {"ingredient": "1 tablespoon water", "exclude": "Plain water contributes no covered nutrients.", "unknown": []}
+      - {"ingredient": "1 tablespoon unsalted butter", "food": "173430", "amount": 14.2, "unit": "g", "conversion": "1 tablespoon(s) \u00d7 14.2 g per reference tablespoon"}
+      - {"ingredient": "1 teaspoon olive oil", "food": "171413", "amount": 4.5, "unit": "g", "conversion": "1 teaspoon(s) \u00d7 4.5 g per reference teaspoon"}
+      - {"ingredient": "1 tablespoon chopped chives", "food": "169994", "amount": 3, "unit": "g", "conversion": "1 tablespoon(s) \u00d7 3 g per reference tablespoon"}
+      - {"ingredient": "1 tablespoon chopped parsley", "food": "170416", "amount": 3.8, "unit": "g", "conversion": "1 tablespoon(s) \u00d7 3.8 g per reference tablespoon"}
+      - {"ingredient": "1/4 teaspoon fine salt, divided", "food": "173468", "amount": 1.5, "unit": "g", "conversion": "0.25 teaspoon(s) \u00d7 6 g per reference teaspoon"}
+      - {"ingredient": "Black pepper to taste", "exclude": "Unmeasured finishing black pepper omitted from the reference serving.", "unknown": []}
+      - {"ingredient": "1 ounce grated vegetarian cheese, optional", "exclude": "Optional grated cheese omitted from the reference version.", "unknown": []}
   ingredients:
     - "4 ounces cremini mushrooms, sliced 1/4 inch thick"
     - "3 large eggs"

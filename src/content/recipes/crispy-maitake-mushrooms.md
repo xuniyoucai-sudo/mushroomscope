@@ -47,7 +47,17 @@ recipe:
   totalTime: "37 minutes"
   recipeYield: "4 side servings"
   recipeCategory: "Side dish"
-  recipeCuisine: "Contemporary"
+  nutritionBasis:
+    servings: 4
+    note: "One quarter of the tray, using trimmed raw maitake and all measured olive oil and fine salt."
+    inputs:
+      - {"ingredient": "1 pound fresh cultivated maitake mushrooms", "food": "169403", "amount": 453.59237, "unit": "g", "conversion": "One pound equals 453.59237 g"}
+      - {"ingredient": "2 tablespoons extra-virgin olive oil", "food": "171413", "amount": 27.0, "unit": "g", "conversion": "2 tablespoon(s) \u00d7 13.5 g per reference tablespoon"}
+      - {"ingredient": "3/4 teaspoon fine salt", "food": "173468", "amount": 4.5, "unit": "g", "conversion": "0.75 teaspoon(s) \u00d7 6 g per reference teaspoon"}
+      - {"ingredient": "1/4 teaspoon black pepper", "food": "170931", "amount": 0.575, "unit": "g", "conversion": "0.25 teaspoon(s) \u00d7 2.3 g per reference teaspoon"}
+      - {"ingredient": "1 teaspoon fresh thyme leaves", "food": "173470", "amount": 0.8, "unit": "g", "conversion": "1 teaspoon(s) \u00d7 0.8 g per reference teaspoon"}
+      - {"ingredient": "1 teaspoon finely grated lemon zest", "food": "167749", "amount": 2, "unit": "g", "conversion": "1 teaspoon(s) \u00d7 2 g per reference teaspoon"}
+      - {"ingredient": "2 teaspoons lemon juice", "food": "167747", "amount": 10.16666, "unit": "g", "conversion": "2 teaspoon(s) \u00d7 5.08333 g per reference teaspoon"}
   ingredients:
     - "1 pound fresh cultivated maitake mushrooms"
     - "2 tablespoons extra-virgin olive oil"

@@ -40,8 +40,9 @@ recipe:
   cookTime: "PT50M"
   totalTime: "PT1H10M"
   recipeYield: "6 servings"
+  recipeCuisine: "American-inspired"
+  recipeCuisineBasis: "American-style mushroom barley comfort soup with a celery, carrot and onion base."
   recipeCategory: "Soup"
-  recipeCuisine: "American"
   ingredients: ["2 tablespoons olive oil", "450 g cultivated cremini mushrooms, sliced", "1 medium yellow onion, diced", "2 carrots, diced", "2 celery stalks, diced", "3 garlic cloves, minced", "1 tablespoon tomato paste", "150 g pearl barley, rinsed", "1.5 litres low-sodium vegetable broth, plus more for reheating", "2 teaspoons fresh thyme leaves or 3/4 teaspoon dried thyme", "1 bay leaf", "1 tablespoon soy sauce or tamari", "2 tablespoons chopped parsley", "salt and black pepper to taste"]
   instructions: ["Buy labeled cultivated mushrooms from a reputable food seller; refrigerate them and keep them separate from raw animal foods.", "Heat 1 tablespoon oil in a wide soup pot over medium-high heat. Brown half the mushrooms in one layer, transfer to a bowl, and repeat with the remaining oil and mushrooms.", "Reduce to medium. Cook onion, carrots, celery, and a pinch of salt until softened, 7 to 9 minutes. Add garlic and tomato paste for 1 minute.", "Add barley, broth, thyme, bay, soy sauce, and most browned mushrooms. Bring to a boil, lower to a gentle simmer, and partially cover.", "Simmer, stirring occasionally, until the barley is tender, about 35 to 45 minutes. Remove the bay leaf, return reserved mushrooms, and season to taste.", "Stir in parsley and serve. Divide leftovers into shallow containers and refrigerate promptly; add broth if needed and bring the portion to a boil when reheating. Verify that it reaches 165°F (74°C)."]
 ---

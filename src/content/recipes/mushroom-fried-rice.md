@@ -44,7 +44,20 @@ recipe:
   cookTime: "PT30M"
   totalTime: "PT45M"
   recipeYield: "4 servings"
+  recipeCuisine: "Chinese-inspired"
+  recipeCuisineBasis: "Skillet-fried cooked rice with soy sauce, scallions and optional separately scrambled egg."
   recipeCategory: "Main course"
+  nutritionBasis:
+    servings: 4
+    note: "One quarter of the skillet, using cooked long-grain white rice, regular soy sauce and canola oil. Optional eggs and pepper to taste are excluded."
+    inputs:
+      - {"ingredient": "300 g cultivated shiitake mushrooms, sliced", "food": "169242", "amount": 300, "unit": "g", "conversion": "Listed edible weight in grams"}
+      - {"ingredient": "600 g chilled cooked rice", "food": "169757", "amount": 600, "unit": "g", "conversion": "Listed chilled cooked rice weight, not dry rice"}
+      - {"ingredient": "2 tablespoons soy sauce", "food": "174277", "amount": 32, "unit": "g", "conversion": "2 tablespoon(s) \u00d7 16 g per reference tablespoon"}
+      - {"ingredient": "4 scallions, sliced", "food": "170005", "amount": 60, "unit": "g", "conversion": "Four scallions \u00d7 the USDA medium scallion portion of 15 g"}
+      - {"ingredient": "2 tablespoons neutral cooking oil", "food": "172336", "amount": 28, "unit": "g", "conversion": "2 tablespoon(s) \u00d7 14 g per reference tablespoon"}
+      - {"ingredient": "2 eggs, optional", "exclude": "Optional eggs omitted from the reference version.", "unknown": []}
+      - {"ingredient": "black pepper to taste", "exclude": "Unmeasured finishing black pepper omitted from the reference serving.", "unknown": []}
   ingredients: ["300 g cultivated shiitake mushrooms, sliced", "600 g chilled cooked rice", "2 tablespoons soy sauce", "4 scallions, sliced", "2 tablespoons neutral cooking oil", "2 eggs, optional", "black pepper to taste"]
   instructions:
     - "Use rice that was chilled promptly after cooking and kept at or below 40°F (4°C). Use within 24 hours of cooking."

@@ -39,7 +39,6 @@ recipe:
   totalTime: "PT25M"
   recipeYield: "2 large toasts"
   recipeCategory: "Breakfast"
-  recipeCuisine: "Everyday"
   ingredients:
     - "8 ounces (225 g) cultivated mushrooms, sliced or torn"
     - "2 thick slices sourdough or country bread"

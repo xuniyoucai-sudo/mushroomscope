@@ -42,7 +42,22 @@ recipe:
   cookTime: "PT30M"
   totalTime: "PT45M"
   recipeYield: "4 servings"
+  recipeCuisine: "Russian-inspired"
+  recipeCuisineBasis: "Plant-based adaptation of the Russian stroganoff stock, mustard and cream sauce tradition."
   recipeCategory: "Main course"
+  nutritionBasis:
+    servings: 4
+    note: "One quarter of the recipe, using 300 g dry egg-free wheat noodles and reference labels for Oatly Organic Creamy Oat and Pacific Foods low-sodium vegetable broth. Mustard and finishing seasonings are excluded. Sodium is omitted."
+    inputs:
+      - {"ingredient": "450 g cultivated cremini mushrooms, sliced", "food": "168434", "amount": 450, "unit": "g", "conversion": "Listed edible weight in grams"}
+      - {"ingredient": "300 g egg-free wide noodles", "food": "168927", "amount": 300, "unit": "g", "conversion": "Listed 300 g noodles interpreted as dry package weight because the instructions cook them separately"}
+      - {"ingredient": "500 ml low-sodium vegetable stock", "food": "vegetable-broth", "amount": 500, "unit": "ml", "conversion": "Listed milliliters scaled directly to the reference product label"}
+      - {"ingredient": "180 ml unsweetened plant cooking cream", "food": "oat-cream", "amount": 180, "unit": "ml", "conversion": "Listed milliliters scaled directly to the reference product label"}
+      - {"ingredient": "1 small onion, sliced", "food": "170000", "amount": 70, "unit": "g", "conversion": "USDA reference for 1 small onion"}
+      - {"ingredient": "1 teaspoon sweet paprika", "food": "171329", "amount": 2.3, "unit": "g", "conversion": "1 teaspoon(s) \u00d7 2.3 g per reference teaspoon"}
+      - {"ingredient": "1 teaspoon Dijon mustard", "exclude": "One teaspoon of Dijon is omitted because no specific type or label is given.", "unknown": ["sodiumContent"]}
+      - {"ingredient": "1 tablespoon neutral oil, divided", "food": "172336", "amount": 14, "unit": "g", "conversion": "1 tablespoon(s) \u00d7 14 g per reference tablespoon"}
+      - {"ingredient": "salt and black pepper", "exclude": "Salt and pepper are neither measured nor estimated; sodium includes no guessed seasoning.", "unknown": ["sodiumContent"]}
   ingredients: ["450 g cultivated cremini mushrooms, sliced", "300 g egg-free wide noodles", "500 ml low-sodium vegetable stock", "180 ml unsweetened plant cooking cream", "1 small onion, sliced", "1 teaspoon sweet paprika", "1 teaspoon Dijon mustard", "1 tablespoon neutral oil, divided", "salt and black pepper"]
   instructions: ["Brown the mushrooms in batches and set them aside.", "Soften the onion and stir in paprika briefly. Add the stock and reduce it to about half.", "Stir in plant cream over gentle heat, return the mushrooms, and finish with mustard.", "Cook egg-free noodles separately and ladle the sauce over each portion."]
 ---

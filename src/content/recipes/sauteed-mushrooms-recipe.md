@@ -43,8 +43,18 @@ recipe:
   totalTime: "PT35M"
   recipeYield: "4 side-dish servings"
   recipeCategory: "Side dish"
-  recipeCuisine: "American"
-  calories: "75 calories"
+  nutritionBasis:
+    servings: 4
+    note: "One quarter of the pan, without optional lemon juice. Finishing salt and kosher salt are excluded, so sodium is omitted."
+    inputs:
+      - {"ingredient": "450 g cultivated cremini mushrooms", "food": "168434", "amount": 450, "unit": "g", "conversion": "Listed edible weight in grams"}
+      - {"ingredient": "1 1/2 tablespoons olive oil, divided", "food": "171413", "amount": 20.25, "unit": "g", "conversion": "1.5 tablespoon(s) \u00d7 13.5 g per reference tablespoon"}
+      - {"ingredient": "1/2 teaspoon kosher salt, plus more to taste", "exclude": "Kosher salt plus additional seasoning varies by brand and taste.", "unknown": ["sodiumContent"]}
+      - {"ingredient": "2 garlic cloves, finely minced", "food": "169230", "amount": 6, "unit": "g", "conversion": "2 clove(s) \u00d7 3 g per USDA clove"}
+      - {"ingredient": "1 teaspoon fresh thyme leaves or 1/4 teaspoon dried thyme", "food": "173470", "amount": 0.8, "unit": "g", "conversion": "1 teaspoon(s) \u00d7 0.8 g per reference teaspoon"}
+      - {"ingredient": "2 tablespoons chopped parsley", "food": "170416", "amount": 7.6, "unit": "g", "conversion": "2 tablespoon(s) \u00d7 3.8 g per reference tablespoon"}
+      - {"ingredient": "freshly ground black pepper", "exclude": "Unmeasured finishing black pepper omitted from the reference serving.", "unknown": []}
+      - {"ingredient": "1 teaspoon lemon juice, optional", "exclude": "Optional lemon juice omitted from the reference version.", "unknown": []}
   ingredients: ["450 g cultivated cremini mushrooms", "1 1/2 tablespoons olive oil, divided", "1/2 teaspoon kosher salt, plus more to taste", "2 garlic cloves, finely minced", "1 teaspoon fresh thyme leaves or 1/4 teaspoon dried thyme", "2 tablespoons chopped parsley", "freshly ground black pepper", "1 teaspoon lemon juice, optional"]
   instructions: ["Choose labeled cultivated mushrooms sold for food and refrigerate them until preparation; keep them separate from raw animal foods.", "Trim visibly dry stem ends. Rinse under running water, then dry thoroughly and cut into even slices or quarters.", "Heat a 30 cm / 12 inch skillet over medium-high heat. Add 2 teaspoons oil and half the mushrooms in a loose layer; season with a small pinch of salt.", "Leave the mushrooms undisturbed until the first contact surfaces brown, then stir occasionally until tender and their released moisture has cooked away, about 6 to 8 minutes. Transfer to a bowl and repeat.", "Lower to medium. Return all mushrooms, add garlic and thyme, and toss only until fragrant, 30 to 60 seconds. Remove from heat, add parsley, pepper, and optional lemon juice, then adjust salt.", "Serve immediately. For leftovers, divide into shallow covered containers and refrigerate promptly; reheat in a skillet to 165°F (74°C) before serving."]
 ---

@@ -39,7 +39,6 @@ recipe:
   totalTime: "PT25M"
   recipeYield: "About 2 cups"
   recipeCategory: "Condiment"
-  recipeCuisine: "European-inspired"
   ingredients:
     - "12 ounces (340 g) firm cultivated button or cremini mushrooms"
     - "3/4 cup (180 ml) 5% distilled white vinegar"

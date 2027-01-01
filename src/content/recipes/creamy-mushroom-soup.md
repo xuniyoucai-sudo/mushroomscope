@@ -44,6 +44,17 @@ recipe:
   totalTime: "PT45M"
   recipeYield: "4 servings"
   recipeCategory: "Main course"
+  nutritionBasis:
+    servings: 4
+    note: "One quarter of the pot using a reference low-sodium vegetable broth, heavy cream and all measured oil. Added seasonings are excluded, so sodium is omitted."
+    inputs:
+      - {"ingredient": "450 g cremini mushrooms, sliced", "food": "168434", "amount": 450, "unit": "g", "conversion": "Listed edible weight in grams"}
+      - {"ingredient": "750 ml vegetable stock", "food": "vegetable-broth", "amount": 750, "unit": "ml", "conversion": "Listed milliliters scaled directly to the reference product label"}
+      - {"ingredient": "120 ml cream", "food": "170859", "amount": 120.92, "unit": "g", "conversion": "120 mL \u00d7 29.8 g per US fluid ounce / 29.5735 mL per US fluid ounce"}
+      - {"ingredient": "1 teaspoon thyme leaves", "food": "173470", "amount": 0.8, "unit": "g", "conversion": "1 teaspoon(s) \u00d7 0.8 g per reference teaspoon"}
+      - {"ingredient": "1 small onion, chopped", "food": "170000", "amount": 70, "unit": "g", "conversion": "USDA reference for 1 small onion"}
+      - {"ingredient": "1 tablespoon olive oil", "food": "171413", "amount": 13.5, "unit": "g", "conversion": "1 tablespoon(s) \u00d7 13.5 g per reference tablespoon"}
+      - {"ingredient": "salt and black pepper to taste", "exclude": "Salt and pepper are neither measured nor estimated; sodium includes no guessed seasoning.", "unknown": ["sodiumContent"]}
   ingredients: ["450 g cremini mushrooms, sliced", "750 ml vegetable stock", "120 ml cream", "1 teaspoon thyme leaves", "1 small onion, chopped", "1 tablespoon olive oil", "salt and black pepper to taste"]
   instructions: ["Buy identified cultivated mushrooms from a reputable food supplier and discard spoiled pieces.", "Rinse the mushrooms under running water, dry well, and slice evenly.", "Brown the mushrooms in batches. Soften the onion with thyme, add stock, then simmer with the mushrooms. Blend part of the soup and finish with cream.", "Season to taste and serve while hot.", "Cool leftovers promptly in a shallow covered container and refrigerate."]
 ---

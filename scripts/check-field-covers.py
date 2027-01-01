@@ -8,7 +8,7 @@ from pathlib import Path
 import re
 import subprocess
 from urllib.parse import urlsplit
-from urllib.request import urlopen
+from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parents[1]
 ORIGIN = 'https://mushroomscope.com'
@@ -109,17 +109,21 @@ def verify_entry(entry, record, dist):
     if dist:
         html = (dist / entry / 'index.html').read_text()
     else:
-        with urlopen(ORIGIN + route, timeout=20) as response:
+        with urlopen(request(route), timeout=20) as response:
             html = response.read().decode()
     variants = verify_page(html, asset, fields['coverAlt'], fields['imageNote'], record)
     if dist:
         for path in variants:
             require((dist / path.lstrip('/')).is_file(), f'missing build asset: {path}')
     else:
-        from urllib.request import Request
         for path in variants:
-            with urlopen(Request(ORIGIN + path, method='HEAD'), timeout=20) as response:
+            with urlopen(request(path, method='HEAD'), timeout=20) as response:
                 require(response.headers.get_content_type().startswith('image/'), f'not an image: {path}')
+
+
+def request(path, method='GET'):
+    return Request(ORIGIN + path, method=method,
+                   headers={'User-Agent': 'MushroomScope-Release-Health/1.0', 'Cache-Control': 'no-cache'})
 
 
 def main():
@@ -130,7 +134,7 @@ def main():
     parser.add_argument('--baseline', help='require registration for changed field covers')
     args = parser.parse_args()
     if args.live:
-        with urlopen(ORIGIN + '/release-version.json', timeout=20) as response:
+        with urlopen(request('/release-version.json'), timeout=20) as response:
             require(json.load(response)['sha'] == args.live, 'live SHA changed before photo audit')
     records = json.loads((ROOT / 'scripts/verified-field-covers.json').read_text())
     if args.baseline:
@@ -157,7 +161,7 @@ def main():
     if issues:
         raise SystemExit('\n'.join(issues))
     if args.live:
-        with urlopen(ORIGIN + '/release-version.json', timeout=20) as response:
+        with urlopen(request('/release-version.json'), timeout=20) as response:
             require(json.load(response)['sha'] == args.live, 'live SHA changed during photo audit')
     print(f'Field photo agreement passed for {len(records)} articles')
 

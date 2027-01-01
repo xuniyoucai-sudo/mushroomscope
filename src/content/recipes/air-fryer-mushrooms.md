@@ -39,7 +39,6 @@ recipe:
   totalTime: "PT24M"
   recipeYield: "3 servings"
   recipeCategory: "Side dish"
-  recipeCuisine: "Everyday"
   ingredients:
     - "12 ounces (340 g) cultivated mushrooms, halved or torn"
     - "1 tablespoon olive oil"

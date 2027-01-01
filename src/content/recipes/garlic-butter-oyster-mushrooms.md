@@ -44,6 +44,15 @@ recipe:
   totalTime: "PT45M"
   recipeYield: "4 servings"
   recipeCategory: "Main course"
+  nutritionBasis:
+    servings: 4
+    note: "One quarter of the skillet using raw oyster mushrooms as the input and all measured unsalted butter. Added seasonings are excluded and sodium is omitted."
+    inputs:
+      - {"ingredient": "450 g oyster mushrooms, torn into even pieces", "food": "168580", "amount": 450, "unit": "g", "conversion": "Listed edible weight in grams"}
+      - {"ingredient": "2 tablespoons unsalted butter", "food": "173430", "amount": 28.4, "unit": "g", "conversion": "2 tablespoon(s) \u00d7 14.2 g per reference tablespoon"}
+      - {"ingredient": "2 garlic cloves, minced", "food": "169230", "amount": 6, "unit": "g", "conversion": "2 clove(s) \u00d7 3 g per USDA clove"}
+      - {"ingredient": "1 tablespoon fresh lemon juice", "food": "167747", "amount": 15.25, "unit": "g", "conversion": "1 tablespoon(s) \u00d7 15.25 g per reference tablespoon"}
+      - {"ingredient": "salt and black pepper to taste", "exclude": "Salt and pepper are neither measured nor estimated; sodium includes no guessed seasoning.", "unknown": ["sodiumContent"]}
   ingredients: ["450 g oyster mushrooms, torn into even pieces", "2 tablespoons unsalted butter", "2 garlic cloves, minced", "1 tablespoon fresh lemon juice", "salt and black pepper to taste"]
   instructions: ["Buy identified cultivated mushrooms from a reputable food supplier and discard spoiled pieces.", "Rinse the mushrooms under running water, dry well, and tear into even pieces.", "Sear torn oyster mushrooms in batches until browned. Lower the heat, melt the butter to coat the mushrooms, then add the garlic and toss briefly. Finish with lemon off high heat.", "Season to taste and serve while hot.", "Cool leftovers promptly in a shallow covered container and refrigerate."]
   video:

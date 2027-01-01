@@ -38,7 +38,20 @@ recipe:
   cookTime: "PT30M"
   totalTime: "PT45M"
   recipeYield: "4 servings"
+  recipeCuisine: "Italian-inspired"
+  recipeCuisineBasis: "Dry wheat pasta tossed with Parmesan off heat and finished with reserved pasta water."
   recipeCategory: "Main course"
+  nutritionBasis:
+    servings: 4
+    note: "One quarter of the recipe, using dry wheat pasta, heavy whipping cream and Parmesan. Added seasoning is excluded and sodium is omitted."
+    inputs:
+      - {"ingredient": "450 g cultivated cremini mushrooms, sliced", "food": "168434", "amount": 450, "unit": "g", "conversion": "Listed edible weight in grams"}
+      - {"ingredient": "300 g dry pasta", "food": "168927", "amount": 300, "unit": "g", "conversion": "Listed edible weight in grams"}
+      - {"ingredient": "180 ml heavy cream", "food": "170859", "amount": 181.38, "unit": "g", "conversion": "180 mL \u00d7 29.8 g per US fluid ounce / 29.5735 mL per US fluid ounce"}
+      - {"ingredient": "60 g finely grated Parmesan", "food": "170848", "amount": 60, "unit": "g", "conversion": "Listed edible weight in grams"}
+      - {"ingredient": "2 garlic cloves, minced", "food": "169230", "amount": 6, "unit": "g", "conversion": "2 clove(s) \u00d7 3 g per USDA clove"}
+      - {"ingredient": "1 tablespoon olive oil, divided", "food": "171413", "amount": 13.5, "unit": "g", "conversion": "1 tablespoon(s) \u00d7 13.5 g per reference tablespoon"}
+      - {"ingredient": "salt and black pepper", "exclude": "Salt and pepper are neither measured nor estimated; sodium includes no guessed seasoning.", "unknown": ["sodiumContent"]}
   ingredients: ["450 g cultivated cremini mushrooms, sliced", "300 g dry pasta", "180 ml heavy cream", "60 g finely grated Parmesan", "2 garlic cloves, minced", "1 tablespoon olive oil, divided", "salt and black pepper"]
   instructions: ["Brown sliced mushrooms in two batches and set them aside.", "Cook pasta until just firm and reserve a cup of cooking water.", "Cook garlic briefly. Deglaze the skillet with two tablespoons of pasta water and add the cream.", "Toss in the pasta, turn off the heat, and add Parmesan in handfuls. Return the mushrooms and adjust with pasta water."]
 ---

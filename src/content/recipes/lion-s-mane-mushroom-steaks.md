@@ -44,7 +44,6 @@ recipe:
   totalTime: "33 minutes"
   recipeYield: "2 servings"
   recipeCategory: "Main course"
-  recipeCuisine: "Contemporary"
   ingredients:
     - "12 ounces fresh cultivated lion's mane mushroom"
     - "1 tablespoon neutral high-heat oil"

@@ -39,7 +39,6 @@ recipe:
   totalTime: "PT35M"
   recipeYield: "2 cups"
   recipeCategory: "Sauce"
-  recipeCuisine: "Everyday"
   ingredients:
     - "8 ounces (225 g) cultivated cremini mushrooms, finely sliced"
     - "2 tablespoons butter or olive oil"

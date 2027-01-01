@@ -42,8 +42,9 @@ recipe:
   cookTime: "PT35M"
   totalTime: "PT50M"
   recipeYield: "4 servings"
-  recipeCategory: "Main course"
   recipeCuisine: "Italian-inspired"
+  recipeCuisineBasis: "Arborio rice stirred with gradual stock additions and finished with grated hard cheese."
+  recipeCategory: "Main course"
   ingredients:
     - "16 ounces (450 g) firm cultivated cremini mushrooms, sliced"
     - "5 cups (1.2 L) low-sodium vegetable stock"

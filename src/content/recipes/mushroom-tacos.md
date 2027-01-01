@@ -38,8 +38,9 @@ recipe:
   cookTime: "PT20M"
   totalTime: "PT35M"
   recipeYield: "4 servings (8 small tacos)"
-  recipeCategory: "Main course"
   recipeCuisine: "Mexican-inspired"
+  recipeCuisineBasis: "Corn tortillas filled with browned mushrooms, black beans, cumin, lime and cilantro."
+  recipeCategory: "Main course"
   ingredients:
     - "16 ounces (450 g) firm cultivated cremini mushrooms, wiped clean and sliced"
     - "1 tablespoon neutral oil or olive oil"

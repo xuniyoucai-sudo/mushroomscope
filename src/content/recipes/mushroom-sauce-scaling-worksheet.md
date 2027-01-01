@@ -31,6 +31,7 @@ faq:
   - question: "How much pasta water should I add?"
     answer: "Add a tablespoon at a time while tossing and record the total used."
 mushroomSpecies: ["cultivated cremini mushrooms"]
+recipeMarkup: false
 recipe:
   prepTime: "PT5M"
   cookTime: "PT15M"

@@ -1,0 +1,449 @@
+{
+  "167747": {
+    "name": "Lemon juice, raw",
+    "url": "https://fdc.nal.usda.gov/food-details/167747/nutrients",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "proteinContent": 0.35,
+      "fiberContent": 0.3,
+      "sodiumContent": 1.0,
+      "sugarContent": 2.52,
+      "fatContent": 0.24,
+      "carbohydrateContent": 6.9,
+      "calories": 22.0
+    }
+  },
+  "167749": {
+    "name": "Lemon peel, raw",
+    "url": "https://fdc.nal.usda.gov/food-details/167749/nutrients",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "sugarContent": 4.17,
+      "calories": 47.0,
+      "fiberContent": 10.6,
+      "sodiumContent": 6.0,
+      "proteinContent": 1.5,
+      "fatContent": 0.3,
+      "carbohydrateContent": 16.0
+    }
+  },
+  "168434": {
+    "name": "Mushrooms, brown, italian, or crimini, raw",
+    "url": "https://fdc.nal.usda.gov/food-details/168434/nutrients",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "carbohydrateContent": 4.3,
+      "calories": 22.0,
+      "proteinContent": 2.5,
+      "fiberContent": 0.6,
+      "sodiumContent": 6.0,
+      "sugarContent": 1.72,
+      "fatContent": 0.1
+    }
+  },
+  "168580": {
+    "name": "Mushrooms, oyster, raw",
+    "url": "https://fdc.nal.usda.gov/food-details/168580/nutrients",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "fiberContent": 2.3,
+      "proteinContent": 3.31,
+      "fatContent": 0.41,
+      "sugarContent": 1.11,
+      "sodiumContent": 18.0,
+      "carbohydrateContent": 6.09,
+      "calories": 33.0
+    }
+  },
+  "168927": {
+    "name": "Pasta, dry, unenriched",
+    "url": "https://fdc.nal.usda.gov/food-details/168927/nutrients",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "proteinContent": 13.04,
+      "fiberContent": 3.2,
+      "fatContent": 1.51,
+      "sodiumContent": 6.0,
+      "carbohydrateContent": 74.67,
+      "calories": 371.0,
+      "sugarContent": 2.67
+    }
+  },
+  "169230": {
+    "name": "Garlic, raw",
+    "url": "https://fdc.nal.usda.gov/food-details/169230/nutrients",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "carbohydrateContent": 33.06,
+      "calories": 149.0,
+      "sugarContent": 1.0,
+      "fiberContent": 2.1,
+      "sodiumContent": 17.0,
+      "proteinContent": 6.36,
+      "fatContent": 0.5
+    }
+  },
+  "169231": {
+    "name": "Ginger root, raw",
+    "url": "https://fdc.nal.usda.gov/food-details/169231/nutrients",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "sugarContent": 1.7,
+      "fatContent": 0.75,
+      "sodiumContent": 13.0,
+      "proteinContent": 1.82,
+      "carbohydrateContent": 17.77,
+      "calories": 80.0,
+      "fiberContent": 2.0
+    }
+  },
+  "169242": {
+    "name": "Mushrooms, shiitake, raw",
+    "url": "https://fdc.nal.usda.gov/food-details/169242/nutrients",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "sugarContent": 2.38,
+      "fatContent": 0.49,
+      "sodiumContent": 9.0,
+      "proteinContent": 2.24,
+      "fiberContent": 2.5,
+      "carbohydrateContent": 6.79,
+      "calories": 34.0
+    }
+  },
+  "169403": {
+    "name": "Mushrooms, maitake, raw",
+    "url": "https://fdc.nal.usda.gov/food-details/169403/nutrients",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "sugarContent": 2.07,
+      "proteinContent": 1.94,
+      "fiberContent": 2.7,
+      "sodiumContent": 1.0,
+      "fatContent": 0.19,
+      "carbohydrateContent": 6.97,
+      "calories": 31.0
+    }
+  },
+  "169757": {
+    "name": "Rice, white, long-grain, regular, unenriched, cooked without salt",
+    "url": "https://fdc.nal.usda.gov/food-details/169757/nutrients",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "sugarContent": 0.05,
+      "fatContent": 0.28,
+      "carbohydrateContent": 28.17,
+      "calories": 130.0,
+      "proteinContent": 2.69,
+      "fiberContent": 0.4,
+      "sodiumContent": 1.0
+    }
+  },
+  "169994": {
+    "name": "Chives, raw",
+    "url": "https://fdc.nal.usda.gov/food-details/169994/nutrients",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "calories": 30.0,
+      "proteinContent": 3.27,
+      "fiberContent": 2.5,
+      "sodiumContent": 3.0,
+      "fatContent": 0.73,
+      "sugarContent": 1.85,
+      "carbohydrateContent": 4.35
+    }
+  },
+  "170000": {
+    "name": "Onions, raw",
+    "url": "https://fdc.nal.usda.gov/food-details/170000/nutrients",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "sugarContent": 4.24,
+      "fatContent": 0.1,
+      "carbohydrateContent": 9.34,
+      "calories": 40.0,
+      "proteinContent": 1.1,
+      "fiberContent": 1.7,
+      "sodiumContent": 4.0
+    }
+  },
+  "170005": {
+    "name": "Onions, spring or scallions (includes tops and bulb), raw",
+    "url": "https://fdc.nal.usda.gov/food-details/170005/nutrients",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "sugarContent": 2.33,
+      "calories": 32.0,
+      "fatContent": 0.19,
+      "proteinContent": 1.83,
+      "fiberContent": 2.6,
+      "sodiumContent": 16.0,
+      "carbohydrateContent": 7.34
+    }
+  },
+  "170416": {
+    "name": "Parsley, fresh",
+    "url": "https://fdc.nal.usda.gov/food-details/170416/nutrients",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "carbohydrateContent": 6.33,
+      "calories": 36.0,
+      "fatContent": 0.79,
+      "proteinContent": 2.97,
+      "fiberContent": 3.3,
+      "sodiumContent": 56.0,
+      "sugarContent": 0.85
+    }
+  },
+  "170848": {
+    "name": "Cheese, parmesan, hard",
+    "url": "https://fdc.nal.usda.gov/food-details/170848/nutrients",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "sodiumContent": 1175.0,
+      "sugarContent": 0.11,
+      "fatContent": 25.0,
+      "fiberContent": 0.0,
+      "proteinContent": 35.75,
+      "carbohydrateContent": 3.22,
+      "calories": 392.0
+    }
+  },
+  "170859": {
+    "name": "Cream, fluid, heavy whipping",
+    "url": "https://fdc.nal.usda.gov/food-details/170859/nutrients",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "fatContent": 36.08,
+      "calories": 340.0,
+      "sugarContent": 2.92,
+      "sodiumContent": 27.0,
+      "proteinContent": 2.84,
+      "fiberContent": 0.0,
+      "carbohydrateContent": 2.84
+    }
+  },
+  "170931": {
+    "name": "Spices, pepper, black",
+    "url": "https://fdc.nal.usda.gov/food-details/170931/nutrients",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "fatContent": 3.26,
+      "sugarContent": 0.64,
+      "carbohydrateContent": 63.95,
+      "calories": 251.0,
+      "proteinContent": 10.39,
+      "fiberContent": 25.3,
+      "sodiumContent": 20.0
+    }
+  },
+  "170938": {
+    "name": "Spices, thyme, dried",
+    "url": "https://fdc.nal.usda.gov/food-details/170938/nutrients",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "fatContent": 7.43,
+      "carbohydrateContent": 63.94,
+      "calories": 276.0,
+      "proteinContent": 9.11,
+      "sodiumContent": 55.0,
+      "fiberContent": 37.0,
+      "sugarContent": 1.71
+    }
+  },
+  "171287": {
+    "name": "Egg, whole, raw, fresh",
+    "url": "https://fdc.nal.usda.gov/food-details/171287/nutrients",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "calories": 143.0,
+      "proteinContent": 12.56,
+      "sodiumContent": 142.0,
+      "sugarContent": 0.37,
+      "fatContent": 9.51,
+      "carbohydrateContent": 0.72,
+      "fiberContent": 0.0
+    }
+  },
+  "171329": {
+    "name": "Spices, paprika",
+    "url": "https://fdc.nal.usda.gov/food-details/171329/nutrients",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "sugarContent": 10.34,
+      "fiberContent": 34.9,
+      "sodiumContent": 68.0,
+      "proteinContent": 14.14,
+      "fatContent": 12.89,
+      "carbohydrateContent": 53.99,
+      "calories": 282.0
+    }
+  },
+  "171413": {
+    "name": "Oil, olive, salad or cooking",
+    "url": "https://fdc.nal.usda.gov/food-details/171413/nutrients",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "fatContent": 100.0,
+      "carbohydrateContent": 0.0,
+      "calories": 884.0,
+      "sodiumContent": 2.0,
+      "proteinContent": 0.0,
+      "fiberContent": 0.0,
+      "sugarContent": 0.0
+    }
+  },
+  "172234": {
+    "name": "Mustard, prepared, yellow",
+    "url": "https://fdc.nal.usda.gov/food-details/172234/nutrients",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "proteinContent": 3.74,
+      "fiberContent": 4.0,
+      "sodiumContent": 1104.0,
+      "fatContent": 3.34,
+      "carbohydrateContent": 5.83,
+      "calories": 60.0,
+      "sugarContent": 0.92
+    }
+  },
+  "172336": {
+    "name": "Oil, canola",
+    "url": "https://fdc.nal.usda.gov/food-details/172336/nutrients",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "fatContent": 100.0,
+      "proteinContent": 0.0,
+      "carbohydrateContent": 0.0,
+      "calories": 884.0,
+      "fiberContent": 0.0,
+      "sodiumContent": 0.0,
+      "sugarContent": 0.0
+    }
+  },
+  "173430": {
+    "name": "Butter, without salt",
+    "url": "https://fdc.nal.usda.gov/food-details/173430/nutrients",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "sugarContent": 0.06,
+      "calories": 717.0,
+      "fatContent": 81.11,
+      "carbohydrateContent": 0.06,
+      "proteinContent": 0.85,
+      "fiberContent": 0.0,
+      "sodiumContent": 11.0
+    }
+  },
+  "173468": {
+    "name": "Salt, table",
+    "url": "https://fdc.nal.usda.gov/food-details/173468/nutrients",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "fiberContent": 0.0,
+      "sodiumContent": 38758.0,
+      "proteinContent": 0.0,
+      "fatContent": 0.0,
+      "carbohydrateContent": 0.0,
+      "calories": 0.0,
+      "sugarContent": 0.0
+    }
+  },
+  "173470": {
+    "name": "Thyme, fresh",
+    "url": "https://fdc.nal.usda.gov/food-details/173470/nutrients",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "proteinContent": 5.56,
+      "fiberContent": 14.0,
+      "sodiumContent": 9.0,
+      "fatContent": 1.68,
+      "carbohydrateContent": 24.45,
+      "calories": 101.0
+    }
+  },
+  "174277": {
+    "name": "Soy sauce made from soy and wheat (shoyu)",
+    "url": "https://fdc.nal.usda.gov/food-details/174277/nutrients",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "fatContent": 0.57,
+      "carbohydrateContent": 4.93,
+      "sugarContent": 0.4,
+      "proteinContent": 8.14,
+      "sodiumContent": 5493.0,
+      "calories": 53.0,
+      "fiberContent": 0.8
+    }
+  },
+  "oat-cream": {
+    "name": "Oatly Organic Creamy Oat, label per 100 mL",
+    "url": "https://www.oatly.com/en-gb/products/cream/creamy-oat-organic-250ml",
+    "basis": 100,
+    "unit": "ml",
+    "nutrients": {
+      "calories": 151,
+      "proteinContent": 0.9,
+      "fatContent": 13,
+      "carbohydrateContent": 7.1,
+      "fiberContent": 0.9,
+      "sugarContent": 3,
+      "sodiumContent": 48
+    }
+  },
+  "vegetable-broth": {
+    "name": "Pacific Foods low-sodium vegetable broth, label per 240 mL",
+    "url": "https://www.pacificfoods.com/products/pacific-foods/organic-low-sodium-vegetable-broth/",
+    "basis": 240,
+    "unit": "ml",
+    "nutrients": {
+      "calories": 10,
+      "proteinContent": 0,
+      "fatContent": 0,
+      "carbohydrateContent": 3,
+      "fiberContent": 0,
+      "sugarContent": 3,
+      "sodiumContent": 120
+    }
+  },
+  "king-oyster": {
+    "name": "MEXT 08025 king oyster mushroom, raw edible portion",
+    "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=8_08025_7&MODE=0",
+    "basis": 100,
+    "unit": "g",
+    "nutrients": {
+      "calories": 31,
+      "proteinContent": 2.8,
+      "fatContent": 0.4,
+      "fiberContent": 3.4,
+      "sodiumContent": 2
+    }
+  }
+}

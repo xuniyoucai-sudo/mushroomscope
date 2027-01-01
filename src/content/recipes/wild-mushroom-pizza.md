@@ -44,8 +44,9 @@ recipe:
   cookTime: "10 minutes"
   totalTime: "47 minutes"
   recipeYield: "One 12-inch pizza, 3 servings"
-  recipeCategory: "Main course"
   recipeCuisine: "Italian-inspired"
+  recipeCuisineBasis: "A stretched pizza dough baked at high heat with mozzarella and a mushroom topping."
+  recipeCategory: "Main course"
   ingredients:
     - "12 ounces room-temperature pizza dough"
     - "8 ounces mixed cultivated mushrooms: cremini, oyster, and maitake"

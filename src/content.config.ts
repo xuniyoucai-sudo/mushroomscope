@@ -152,6 +152,7 @@ const recipes = defineCollection({
     ...commonFields(image, 'recipes'),
     mushroomSpecies: z.array(z.string()).optional(),
     dietaryTags: z.array(z.string()).default([]),
+    recipeMarkup: z.boolean().default(true),
     recipe: z.object({
       prepTime: z.string().min(2),
       cookTime: z.string().min(2),
@@ -159,6 +160,18 @@ const recipes = defineCollection({
       recipeYield: z.string(),
       recipeCategory: z.string().default('Main course'),
       recipeCuisine: z.string().optional(),
+      recipeCuisineBasis: z.string().min(12).optional(),
+      nutritionBasis: z.object({
+        servings: z.number().int().positive(),
+        note: z.string().min(12),
+        inputs: z.array(z.union([
+          z.object({ ingredient: z.string(), food: z.string(), amount: z.number().positive(),
+            unit: z.enum(['g', 'ml']), conversion: z.string().min(3) }),
+          z.object({ ingredient: z.string(), exclude: z.string().min(10), unknown: z.array(z.enum([
+            'calories', 'proteinContent', 'fatContent', 'carbohydrateContent', 'fiberContent', 'sugarContent', 'sodiumContent',
+          ])) }),
+        ])),
+      }).optional(),
       ingredients: z.array(z.string()).min(1),
       instructions: z.array(z.string()).min(1),
       calories: z.string().optional(),
@@ -172,7 +185,7 @@ const recipes = defineCollection({
     }).optional(),
   }).superRefine((data, ctx) => {
     requireEditorialBasics(data, ctx);
-    requireForPublication(data, ctx, ['mushroomSpecies', 'recipe']);
+    if (data.recipeMarkup) requireForPublication(data, ctx, ['mushroomSpecies', 'recipe']);
   }),
 });
 
