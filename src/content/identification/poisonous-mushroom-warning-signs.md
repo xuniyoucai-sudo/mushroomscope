@@ -47,7 +47,7 @@ This guide is about safety rules and documentation. It cannot identify a specime
 
 The human brain likes simple rules, especially outdoors: avoid bright colors, avoid bad smells, avoid mushrooms insects ignore. Unfortunately, mushrooms do not follow those rules reliably. Some dangerous species are pale, ordinary-looking, pleasant-smelling, or similar to familiar edible mushrooms. Some harmless-looking specimens can still be unsafe because the identification is incomplete.
 
-The safest approach is to replace folk rules with process rules. Do not eat unresolved mushrooms. Keep unknown specimens away from food. Document the complete mushroom before seeking help. Use local expertise. Treat possible ingestion as a medical situation rather than an internet puzzle.
+The safest approach is to replace folk rules with process rules. Do not eat unresolved mushrooms. Keep unknown specimens away from food. For field study, document the complete mushroom for a qualified local identifier. After possible ingestion, seek professional help before collecting more evidence.
 
 ## Myths to avoid
 
@@ -109,7 +109,7 @@ Microscopy can test a key character, but a calibrated measurement is not edibili
 
 Yard mushrooms create a different safety problem from foraging. Children and pets may taste small mushrooms before anyone has identified them. Remove accessible unknown mushrooms where practical, supervise outdoor play, and teach children not to taste outdoor mushrooms. Do not assume a lawn mushroom is harmless because it is small or common.
 
-If a child or pet may have eaten a mushroom, collect remaining specimens if you can do so safely, photograph the site, and contact the appropriate emergency or poison resource. For pets, contact a veterinarian or animal poison control resource. Do not wait for online identification if ingestion is possible.
+If a child may have eaten an unknown mushroom, contact a poison center or emergency service immediately. For a pet, contact a veterinarian or animal poison service promptly. Once help is arranged, save remaining mushrooms or photographs if it is safe. Do not wait for symptoms or online identification.
 
 Keep study specimens labeled and separate from food. A paper bag marked "unknown mushroom for study—do not eat" is better than a loose specimen on a counter. Clean surfaces afterward, especially in kitchens or homes with children.
 

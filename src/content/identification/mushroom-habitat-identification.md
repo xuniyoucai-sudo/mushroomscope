@@ -10,12 +10,12 @@ revisionSummary: "Added a fixed-station habitat coverage matrix and explicit rul
 draft: false
 featured: false
 relatedEntries: ["identification/how-to-identify-mushrooms", "identification/mushroom-photo-checklist", "mushrooms/turkey-tail-mushroom-guide"]
-coverImage: "../../assets/identification/mushroom-habitat-identification.jpg"
-coverAlt: "Forest habitat scene showing mushrooms in different substrate contexts"
-imageCredit: "MushroomScope AI-generated editorial illustration"
-imageSource: "MushroomScope editorial production"
+coverImage: "../../assets/identification/mushroom-habitat-record-method.webp"
+coverAlt: "Documentation diagram: locate the attachment, record substrate and context, link evidence to the observation."
+imageCredit: "MushroomScope Editorial Team"
+imageSource: "Original locally rendered MushroomScope workflow diagram"
 imageLicense: "Original work; all rights reserved"
-imageNote: "Visual context only; not evidence for identifying or eating a wild specimen."
+imageNote: "Text-only diagram for recording field evidence. It depicts no species and provides no identification or edibility evidence."
 sources:
   - title: "NCBI Taxonomy Browser"
     url: "https://www.ncbi.nlm.nih.gov/taxonomy"

@@ -10,11 +10,11 @@ revisionSummary: "Added a junction-quality gate, explicit attachment measurement
 draft: false
 featured: false
 relatedEntries: ["mushrooms/oyster-mushroom-guide", "identification/mushroom-stem-features", "identification/mushroom-photo-checklist", "identification/mushroom-spore-colors"]
-coverImage: "../../assets/identification/mushroom-gill-types.jpg"
-coverAlt: "Underside comparison illustrating several mushroom gill attachment patterns"
-imageCredit: "MushroomScope AI-generated editorial illustration"
-imageNote: "Visual context only; not evidence for identifying or eating a wild specimen."
-imageSource: "MushroomScope editorial production"
+coverImage: "../../assets/identification/mushroom-gill-record-method.webp"
+coverAlt: "Documentation diagram: photograph the underside, keep scale and angle visible, mark ambiguous features."
+imageCredit: "MushroomScope Editorial Team"
+imageNote: "Text-only diagram for recording field evidence. It depicts no species and provides no identification or edibility evidence."
+imageSource: "Original locally rendered MushroomScope workflow diagram"
 imageLicense: "Original work; all rights reserved"
 sources:
   - title: "University of Florida IFAS — Oyster Mushrooms"

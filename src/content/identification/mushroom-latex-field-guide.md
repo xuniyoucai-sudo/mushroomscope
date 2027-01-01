@@ -8,12 +8,12 @@ author: "MushroomScope Editorial Team"
 publishDate: 2026-09-30
 updatedDate: 2026-12-11
 revisionSummary: "Added a substrate-transfer control and a blinded image-review worksheet for separating latex change from debris and tissue staining."
-coverImage: "../../assets/identification/mushroom-latex-field-guide-editorial-v2.png"
-coverAlt: "Original AI-assisted editorial image of milkcap-like mushrooms with cut gills showing white latex and a timed yellow color change"
-imageCredit: "Original MushroomScope AI-assisted editorial image"
-imageSource: "MushroomScope editorial production"
+coverImage: "../../assets/identification/mushroom-latex-field-guide-workflow-method.webp"
+coverAlt: "Field documentation diagram: record the tissue and time, describe the observed change, keep the specimen identity tentative."
+imageCredit: "MushroomScope Editorial Team"
+imageSource: "Original locally rendered MushroomScope workflow diagram"
 imageLicense: "Original work; all rights reserved"
-imageNote: "AI-generated editorial context, not a field photograph, voucher, or identification evidence."
+imageNote: "Text-only documentation diagram, with no specimen appearance or identification evidence."
 draft: false
 featured: false
 relatedEntries: ["identification/mushroom-bruising-reactions", "identification/mushroom-gill-types", "identification/mushroom-photo-checklist", "mushrooms/saffron-milk-cap-mushroom-guide"]

@@ -10,12 +10,12 @@ revisionSummary: "Added a paired longitudinal-section protocol for distinguishin
 draft: false
 featured: false
 relatedEntries: ["identification/mushroom-cap-shapes", "identification/mushroom-gill-types", "identification/how-to-identify-mushrooms", "identification/mushroom-cross-section-guide"]
-coverImage: "../../assets/identification/mushroom-stem-features.jpg"
-coverAlt: "Educational mushroom stem comparison showing rings, bases, texture, and shape"
-imageCredit: "MushroomScope AI-generated editorial illustration"
-imageSource: "MushroomScope editorial production"
+coverImage: "../../assets/identification/mushroom-stem-features-workflow-method.webp"
+coverAlt: "Field documentation diagram: keep the complete base, record the veil and surface, preserve uncertain observations."
+imageCredit: "MushroomScope Editorial Team"
+imageSource: "Original locally rendered MushroomScope workflow diagram"
 imageLicense: "Original work; all rights reserved"
-imageNote: "Visual context only; not evidence for identifying or eating a wild specimen."
+imageNote: "Text-only documentation diagram, with no specimen appearance or identification evidence."
 sources:
   - title: "Iowa State University Extension — Tips for Collecting and Identifying Mushrooms"
     url: "https://yardandgarden.extension.iastate.edu/how-to/tips-collecting-and-identifying-mushrooms"

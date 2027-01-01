@@ -10,12 +10,12 @@ revisionSummary: "Published a specimen-linked microscopy workflow with calibrati
 draft: false
 featured: false
 relatedEntries: ["identification/mushroom-spore-colors", "identification/mushroom-voucher-specimen-guide", "identification/how-to-identify-mushrooms", "identification/oyster-mushroom-lookalikes"]
-coverImage: "../../assets/identification/mushroom-spore-colors.jpg"
-coverAlt: "Educational mushroom spore deposits and specimens arranged for comparison"
-imageCredit: "MushroomScope AI-generated editorial illustration"
-imageSource: "MushroomScope editorial production"
+coverImage: "../../assets/identification/mushroom-spore-record-method.webp"
+coverAlt: "Documentation diagram: label the specimen, record the method and scale, keep raw observations."
+imageCredit: "MushroomScope Editorial Team"
+imageSource: "Original locally rendered MushroomScope workflow diagram"
 imageLicense: "Original work; all rights reserved"
-imageNote: "Reused editorial context only; it is not a microscope image, voucher, or identification result."
+imageNote: "Text-only diagram for recording field evidence. It depicts no species and provides no identification or edibility evidence."
 sources:
   - title: "British Mycological Society — Resources"
     url: "https://www.britmycolsoc.org.uk/resources"

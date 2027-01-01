@@ -161,7 +161,7 @@ This is also why the page keeps *Coprinopsis atramentaria* separate from the ent
 
 ## Symptoms require prompt professional advice
 
-If symptoms occur after eating a wild mushroom, contact local emergency services or a poison center promptly. Report the mushroom and alcohol timeline. Keep uncooked specimens, trimmings, photographs, packaging, and meal leftovers for professional identification.
+After possible ingestion of an unknown or potentially poisonous mushroom, contact a poison center promptly, even if symptoms have not started. Report the mushroom and alcohol timeline. Call emergency services for severe symptoms. Keep uncooked specimens, trimmings, photographs, packaging, and meal leftovers for professional identification.
 
 Do not self-diagnose coprine syndrome and assume every symptom will pass. Chest symptoms, fainting, breathing difficulty, severe vomiting, confusion, or any worsening condition require urgent assessment.
 

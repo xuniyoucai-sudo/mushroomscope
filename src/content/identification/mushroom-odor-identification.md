@@ -9,10 +9,10 @@ updatedDate: 2026-12-10
 draft: false
 featured: false
 relatedEntries: ["identification/mushroom-photo-checklist", "identification/mushroom-stem-features", "identification/how-to-make-spore-print"]
-coverImage: "../../assets/identification/mushroom-odor-identification-v2.png"
-coverAlt: "An unidentified brown mushroom, a matching collected specimen, and a closed field notebook on a damp forest floor"
-imageCredit: "Original MushroomScope AI-generated editorial image"
-imageNote: "AI-generated field-note context only; it does not encourage close inhalation, identify the specimen, or establish edibility. Historical MushroomScope AI editorial production; source image rights review remains pending."
+coverImage: "../../assets/identification/mushroom-odor-identification-workflow-method.webp"
+coverAlt: "Field documentation diagram: keep the setting in the notes, avoid close inhalation, compare with stronger evidence."
+imageCredit: "MushroomScope Editorial Team"
+imageNote: "Text-only documentation diagram, with no specimen appearance or identification evidence."
 sources:
   - title: "MushroomExpert — The genus Amanita"
     url: "https://www.mushroomexpert.com/amanita.html"

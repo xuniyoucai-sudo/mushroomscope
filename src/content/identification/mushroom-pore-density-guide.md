@@ -8,12 +8,12 @@ author: "MushroomScope Editorial Team"
 publishDate: 2026-12-16
 draft: false
 featured: false
-coverImage: "../../assets/identification/mushroom-pore-surfaces-editorial-v2.png"
-coverAlt: "Editorial comparison of round, angular, and maze-like mushroom pore surfaces"
-imageCredit: "Original AI-generated MushroomScope editorial image"
-imageSource: "MushroomScope editorial production"
+coverImage: "../../assets/identification/mushroom-pore-record-method.webp"
+coverAlt: "Documentation diagram: keep the intact view, pair the image with a scale, describe what was observed."
+imageCredit: "MushroomScope Editorial Team"
+imageSource: "Original locally rendered MushroomScope workflow diagram"
 imageLicense: "Original work; all rights reserved"
-imageNote: "Existing original editorial illustration reused as structural context; not a specimen measurement or identification proof."
+imageNote: "Text-only diagram for recording field evidence. It depicts no species and provides no identification or edibility evidence."
 relatedEntries: ["identification/mushroom-pore-surface-guide", "identification/turkey-tail-lookalikes", "identification/mushroom-field-measurement-guide", "identification/mushroom-cross-section-guide"]
 sources:
   - title: "Queensland Herbarium — Collecting and Preserving Fungi Specimens"

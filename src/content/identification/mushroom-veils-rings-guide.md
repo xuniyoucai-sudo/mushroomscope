@@ -10,12 +10,12 @@ updatedDate: 2026-12-17
 draft: false
 featured: false
 relatedEntries: ["identification/mushroom-stem-features", "identification/mushroom-cap-shapes", "identification/amanita-identification-guide", "identification/mushroom-photo-checklist"]
-coverImage: "../../assets/identification/mushroom-veils-rings-editorial-v2.png"
-coverAlt: "Editorial woodland comparison of mushrooms with a partial veil, stem ring, cortina, and cap veil patches"
-imageCredit: "Original AI-generated MushroomScope editorial image"
-imageSource: "MushroomScope editorial production"
+coverImage: "../../assets/identification/mushroom-veil-record-method.webp"
+coverAlt: "Documentation diagram: label each specimen, photograph different stages, track features that change."
+imageCredit: "MushroomScope Editorial Team"
+imageSource: "Original locally rendered MushroomScope workflow diagram"
 imageLicense: "Original work; all rights reserved"
-imageNote: "AI-assisted visual comparison; not a field photograph, species identification, or edibility claim."
+imageNote: "Text-only diagram for recording field evidence. It depicts no species and provides no identification or edibility evidence."
 sources:
   - title: "MushroomExpert — The genus Amanita"
     url: "https://www.mushroomexpert.com/amanita.html"

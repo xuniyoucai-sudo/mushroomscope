@@ -10,12 +10,12 @@ revisionSummary: "Published a controlled slide-preparation workflow covering sam
 draft: false
 featured: false
 relatedEntries: ["identification/mushroom-microscopy-basics", "identification/mushroom-voucher-specimen-guide", "identification/mushroom-spore-colors", "identification/mushroom-cross-section-guide"]
-coverImage: "../../assets/identification/mushroom-spore-colors.jpg"
-coverAlt: "Educational mushroom specimens and spore deposits arranged for comparison"
-imageCredit: "Original MushroomScope editorial illustration"
-imageSource: "MushroomScope editorial production"
+coverImage: "../../assets/identification/mushroom-spore-record-method.webp"
+coverAlt: "Documentation diagram: label the specimen, record the method and scale, keep raw observations."
+imageCredit: "MushroomScope Editorial Team"
+imageSource: "Original locally rendered MushroomScope workflow diagram"
 imageLicense: "Original work; all rights reserved"
-imageNote: "Reused editorial context only; it is not a micrograph, voucher, or identification result."
+imageNote: "Text-only diagram for recording field evidence. It depicts no species and provides no identification or edibility evidence."
 sources:
   - title: "Queensland Herbarium — Collecting and Preserving Fungi"
     url: "https://www.qld.gov.au/__data/assets/pdf_file/0032/67478/fungi-coll-manual.pdf"

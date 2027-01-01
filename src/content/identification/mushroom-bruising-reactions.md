@@ -8,12 +8,12 @@ publishDate: 2026-09-23
 updatedDate: 2026-12-10
 draft: false
 featured: false
-coverImage: "../../assets/identification/mushroom-bruising-reactions-editorial-v2.png"
-coverAlt: "Original editorial illustration supporting mushroom bruising and color changes explained without serving as identification evidence"
-imageCredit: "Original MushroomScope AI-assisted editorial image"
-imageSource: "MushroomScope editorial production"
+coverImage: "../../assets/identification/mushroom-bruising-reactions-workflow-method.webp"
+coverAlt: "Field documentation diagram: record the fresh tissue, note the trigger and timing, keep unedited photographs."
+imageCredit: "MushroomScope Editorial Team"
+imageSource: "Original locally rendered MushroomScope workflow diagram"
 imageLicense: "Original work; all rights reserved"
-imageNote: "Original AI-assisted editorial comparison; depicted reaction areas are explanatory composites, not voucher specimens or edibility evidence."
+imageNote: "Text-only documentation diagram, with no specimen appearance or identification evidence."
 reviewStatus: editorial
 relatedEntries: ["identification/mushroom-photo-checklist", "identification/bolete-identification-guide", "identification/mushroom-identification-safety-checklist", "identification/how-to-identify-mushrooms"]
 sources:
@@ -117,7 +117,7 @@ Temperature, water content, tissue age, oxygen exposure, and injury severity can
 
 ## Evidence and image limits
 
-The cover is an original AI-assisted editorial illustration showing separate cut specimens with blue and yellow reaction areas. It was checked against the site’s bolete and specimen-photography images for visible anatomy, restrained natural color, neutral work surface, clear crop, and absence of text or watermark. The depicted mushrooms are explanatory composites, not vouchers and not identification evidence.
+The cover is a text diagram for recording evidence. It carries no specimen identification or food-safety information.
 
 This page has editorial review status. No named mycologist, toxicologist, or clinician reviewed it. NAMA and Poison Help support the emergency boundary; they do not identify a reader’s specimen. Corrections should preserve the distinction between a documented color reaction and a taxonomic conclusion.
 

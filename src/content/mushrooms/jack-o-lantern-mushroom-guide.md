@@ -41,7 +41,7 @@ faq:
   - question: "Where do jack-o'-lantern mushrooms grow?"
     answer: "They fruit from hardwood, stumps, buried roots, or woody debris, often in dense clusters. Regional species and preferred hosts differ."
   - question: "What should I do after someone eats a possible jack-o'-lantern?"
-    answer: "Contact a poison center or emergency service promptly, especially if symptoms begin. Keep leftovers, photographs, and timing details; do not wait for an online identification."
+    answer: "Contact a poison center or emergency service promptly after suspected ingestion. Do not wait for symptoms or an online identification. Keep leftovers, photographs, and timing details if safe."
 scientificName: "Omphalotus illudens"
 commonNames: ["Jack-o'-lantern mushroom", "Eastern jack-o'-lantern"]
 externalIds: { gbif: "2538084" }

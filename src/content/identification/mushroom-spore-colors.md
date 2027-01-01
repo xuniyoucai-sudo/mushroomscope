@@ -10,10 +10,10 @@ revisionSummary: "Added a print-to-voucher chain-of-custody protocol, split-prin
 draft: false
 featured: false
 relatedEntries: ["identification/mushroom-gill-types", "identification/how-to-identify-mushrooms", "identification/mushroom-stem-features"]
-coverImage: "../../assets/identification/mushroom-spore-colors.jpg"
-coverAlt: "Mushroom caps and a set of spore prints in contrasting colors"
-imageCredit: "MushroomScope AI-generated editorial illustration"
-imageNote: "Visual context only; not evidence for identifying or eating a wild specimen."
+coverImage: "../../assets/identification/mushroom-spore-record-method.webp"
+coverAlt: "Documentation diagram: label the specimen, record the method and scale, keep raw observations."
+imageCredit: "MushroomScope Editorial Team"
+imageNote: "Text-only diagram for recording field evidence. It depicts no species and provides no identification or edibility evidence."
 sources:
   - title: "CDC — Amanita mushroom poisonings Northern California"
     url: "https://www.cdc.gov/mmwr/volumes/75/wr/mm7520a2.htm"

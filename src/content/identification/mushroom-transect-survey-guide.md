@@ -9,12 +9,12 @@ publishDate: 2026-12-21
 draft: false
 featured: false
 relatedEntries: ["identification/mushroom-habitat-identification", "identification/mushroom-field-measurement-guide", "identification/mushroom-substrate-record-guide"]
-coverImage: "../../assets/identification/mushroom-habitat-identification.jpg"
-coverAlt: "Editorial forest habitat scene reused to illustrate a documented mushroom survey route"
-imageCredit: "Original MushroomScope editorial illustration"
-imageSource: "MushroomScope editorial production"
+coverImage: "../../assets/identification/mushroom-habitat-record-method.webp"
+coverAlt: "Documentation diagram: locate the attachment, record substrate and context, link evidence to the observation."
+imageCredit: "MushroomScope Editorial Team"
+imageSource: "Original locally rendered MushroomScope workflow diagram"
 imageLicense: "Original work; all rights reserved"
-imageNote: "Existing editorial habitat illustration reused for survey planning; it is not a map, specimen photograph, or identification record."
+imageNote: "Text-only diagram for recording field evidence. It depicts no species and provides no identification or edibility evidence."
 sources:
   - title: "US Forest Service Research — Collecting and Describing Macrofungi"
     url: "https://research.fs.usda.gov/treesearch/7111"

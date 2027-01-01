@@ -9,12 +9,12 @@ publishDate: 2026-12-11
 draft: false
 featured: false
 relatedEntries: ["identification/mushroom-habitat-identification", "identification/mushroom-field-measurement-guide", "identification/mushroom-photo-checklist"]
-coverImage: "../../assets/identification/mushroom-habitat-identification.jpg"
-coverAlt: "Forest-floor mushrooms shown with soil, litter, and woody substrate context"
-imageCredit: "Original MushroomScope editorial illustration"
-imageSource: "MushroomScope editorial production"
+coverImage: "../../assets/identification/mushroom-habitat-record-method.webp"
+coverAlt: "Documentation diagram: locate the attachment, record substrate and context, link evidence to the observation."
+imageCredit: "MushroomScope Editorial Team"
+imageSource: "Original locally rendered MushroomScope workflow diagram"
 imageLicense: "Original work; all rights reserved"
-imageNote: "Existing original editorial habitat illustration reused for field-record context; it is not a specimen photograph or identification evidence."
+imageNote: "Text-only diagram for recording field evidence. It depicts no species and provides no identification or edibility evidence."
 sources:
   - title: "USDA ARS — How to Prepare Specimens on Substrate"
     url: "https://www.ars.usda.gov/northeast-area/beltsville-md-barc/beltsville-agricultural-research-center/mycology-and-nematology-genetic-diversity-and-biology-laboratory/docs/us-national-fungus-collections-bpi/how-to-prepare-specimens-on-substrate/"

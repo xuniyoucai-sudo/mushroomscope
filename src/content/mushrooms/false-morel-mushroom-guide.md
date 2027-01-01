@@ -179,7 +179,7 @@ This guide provides no preparation method. Variable toxin burden, species uncert
 
 ### What information matters after exposure?
 
-Record the time, amount, preparation, people exposed, symptoms, photographs, location, packaging, and remaining material, then contact poison-control or medical services promptly.
+Contact a poison center or emergency medical service first. Then, if it is safe, collect the time, amount, preparation, people exposed, symptoms, photographs, location, packaging, and remaining material for the response team.
 
 ### Is the cover image identification evidence?
 

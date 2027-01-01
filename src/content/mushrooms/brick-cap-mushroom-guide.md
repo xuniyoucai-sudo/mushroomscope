@@ -165,7 +165,7 @@ On natural logs, decomposition returns nutrients and creates habitat. At a livin
 
 Regional field guides differ in their treatment of brick cap edibility, and common names can be applied inconsistently. Even a correctly identified collection raises separate questions about freshness, pollution, mixed species, individual intolerance, legality, and preparation. This guide does not answer those questions for a real specimen.
 
-Never assume that prolonged cooking repairs uncertainty. It cannot turn *Galerina* into food, remove environmental contamination, or separate mixed caps after they have been chopped. For symptoms after mushroom exposure, contact emergency services or Poison Control promptly and preserve uncooked material, cooked leftovers, photographs, location, and timing.
+Never assume that prolonged cooking repairs uncertainty. It cannot turn *Galerina* into food, remove environmental contamination, or separate mixed caps after they have been chopped. After suspected ingestion of an unknown mushroom, contact a poison center promptly, even if you feel well. Call emergency services for severe symptoms. Preserve uncooked material, leftovers, photos and timing once help is arranged.
 
 ## Field record checklist
 

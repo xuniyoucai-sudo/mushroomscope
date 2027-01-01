@@ -11,12 +11,12 @@ revisionSummary: "Added a preregistered multi-zone pore-count protocol with raw 
 draft: false
 featured: false
 relatedEntries: ["identification/bolete-identification-guide", "identification/mushroom-gill-types", "mushrooms/artists-conk-mushroom-guide", "mushrooms/birch-polypore-mushroom-guide"]
-coverImage: "../../assets/identification/mushroom-pore-surfaces-editorial-v2.png"
-coverAlt: "Editorial comparison of round, angular, and maze-like mushroom pore surfaces in woodland"
-imageCredit: "Original AI-generated MushroomScope editorial image"
-imageSource: "MushroomScope editorial production"
+coverImage: "../../assets/identification/mushroom-pore-record-method.webp"
+coverAlt: "Documentation diagram: keep the intact view, pair the image with a scale, describe what was observed."
+imageCredit: "MushroomScope Editorial Team"
+imageSource: "Original locally rendered MushroomScope workflow diagram"
 imageLicense: "Original work; all rights reserved"
-imageNote: "AI-assisted visual context showing plausible pore forms; not a field photograph or identification evidence."
+imageNote: "Text-only diagram for recording field evidence. It depicts no species and provides no identification or edibility evidence."
 sources:
   - title: "US Forest Service — Diseases of Trees in the Great Plains, perennial polypores"
     url: "https://www.fs.usda.gov/rm/pubs_rm/rm_gtr129.pdf#page=91"

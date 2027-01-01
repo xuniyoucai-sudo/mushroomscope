@@ -9,12 +9,12 @@ publishDate: 2026-12-17
 draft: false
 featured: false
 relatedEntries: ["identification/mushroom-veils-rings-guide", "identification/amanita-identification-guide", "identification/mushroom-photo-checklist", "identification/mushroom-survey-field-log"]
-coverImage: "../../assets/identification/mushroom-veils-rings-editorial-v2.png"
-coverAlt: "Editorial woodland comparison of mushrooms at closed, expanding, and mature developmental stages"
-imageCredit: "Original AI-generated MushroomScope editorial image"
-imageSource: "MushroomScope editorial production"
+coverImage: "../../assets/identification/mushroom-veil-record-method.webp"
+coverAlt: "Documentation diagram: label each specimen, photograph different stages, track features that change."
+imageCredit: "MushroomScope Editorial Team"
+imageSource: "Original locally rendered MushroomScope workflow diagram"
 imageLicense: "Original work; all rights reserved"
-imageNote: "Existing AI-assisted editorial comparison reused for developmental context; not a time-lapse, voucher photograph, species identification, or edibility claim."
+imageNote: "Text-only diagram for recording field evidence. It depicts no species and provides no identification or edibility evidence."
 sources:
   - title: "British Mycological Society — Fungi Identification"
     url: "https://www.britmycolsoc.org.uk/field_mycology/identification"

@@ -33,7 +33,7 @@ faq:
   - question: "Can an identification app clear a mushroom for eating?"
     answer: "No. An app can suggest candidates, but it cannot reliably inspect the whole specimen, regional variation, hidden structures, microscopy, or toxic lookalikes."
   - question: "What should be saved after a suspected mushroom poisoning?"
-    answer: "If safe, preserve uncooked material, cooked leftovers, cleaning scraps, photographs, location details, and meal timing, then contact a poison center or emergency service immediately."
+    answer: "Contact a poison center or emergency service immediately. Once help is arranged, preserve uncooked material, leftovers, photographs and meal timing if safe."
 cap: { shape: ["varies by taxon and age"], color: ["record in natural light"], surface: ["dry, moist, smooth, or textured"], size: "Measure cap width in millimeters." }
 stem: { shape: ["central, lateral, tapered, or absent"], color: ["record from apex to base"], surface: ["smooth, fibrous, scaly, or reticulate"], ring: "Record presence, position, structure, and persistence.", volva: "Excavate the complete base and record any universal-veil tissue." }
 gills: { attachment: ["free, attached, notched, or decurrent"], spacing: ["crowded, close, or distant"], color: ["record young and mature specimens"], notes: "Also consider pores, teeth, folds, or a smooth fertile surface." }

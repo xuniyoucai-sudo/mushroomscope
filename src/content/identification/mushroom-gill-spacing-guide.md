@@ -8,10 +8,10 @@ author: "MushroomScope Editorial Team"
 publishDate: 2026-12-13
 draft: false
 featured: false
-coverImage: "../../assets/identification/mushroom-gill-types.jpg"
-coverAlt: "Educational underside comparison showing several mushroom gill arrangements"
-imageCredit: "MushroomScope AI-generated editorial illustration"
-imageNote: "Existing original educational illustration reused as structural context; it is not a specimen record or edibility test."
+coverImage: "../../assets/identification/mushroom-gill-record-method.webp"
+coverAlt: "Documentation diagram: photograph the underside, keep scale and angle visible, mark ambiguous features."
+imageCredit: "MushroomScope Editorial Team"
+imageNote: "Text-only diagram for recording field evidence. It depicts no species and provides no identification or edibility evidence."
 relatedEntries: ["identification/mushroom-gill-types", "identification/mushroom-field-measurement-guide", "identification/mushroom-photo-checklist", "identification/mushroom-cap-margin-guide"]
 sources:
   - title: "Queensland Herbarium — Collecting and Preserving Fungi Specimens"
