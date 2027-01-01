@@ -19,8 +19,8 @@ sources:
     url: "https://www.cdc.gov/mmwr/volumes/70/wr/mm7010a1.htm"
   - title: "Poison Control — Wild Mushroom Warning"
     url: "https://www.poison.org/articles/wild-mushroom-warning"
-  - title: "Global Biodiversity Information Facility — Species Search"
-    url: "https://www.gbif.org/species/search"
+  - title: "GBIF — Species API reference"
+    url: "https://techdocs.gbif.org/en/openapi/v1/species"
   - title: "Mushroom Observer"
     url: "https://mushroomobserver.org/"
 faq:
@@ -164,5 +164,5 @@ The [edible mushroom lookalikes guide](/identification/edible-mushroom-lookalike
 
 1. [CDC MMWR: accidental poisonous mushroom ingestions](https://www.cdc.gov/mmwr/volumes/70/wr/mm7010a1.htm)
 2. [Poison Control: wild mushroom warning](https://www.poison.org/articles/wild-mushroom-warning)
-3. [GBIF species search](https://www.gbif.org/species/search)
+3. [GBIF — Species API reference](https://techdocs.gbif.org/en/openapi/v1/species)
 4. [Mushroom Observer](https://mushroomobserver.org/)

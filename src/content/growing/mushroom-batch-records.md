@@ -6,7 +6,7 @@ keywords: ["mushroom batch records", "mushroom farm traceability", "mushroom cul
 category: growing
 author: "MushroomScope Editorial Team"
 publishDate: 2026-09-15
-updatedDate: 2026-12-26
+updatedDate: 2027-01-01
 revisionSummary: "Document unknown batch locations and reconcile backfilled sensor coverage without overwriting the original incident."
 draft: false
 featured: false
@@ -118,17 +118,11 @@ This is a fictional example showing how a record can reconcile a split, with no 
 
 The recorded child amounts sum to 10.0 kg. A hypothetical recall of ingredient A would require finding both bag lots and the retained sample, then identifying all linked harvest lots. The [FDA Food Traceability List](https://www.fda.gov/food/food-safety-modernization-act-fsma/food-traceability-list) identifies foods subject to additional federal records requirements; ordinary fresh mushrooms are not separately listed. Check the actual product, ingredients and applicable requirements rather than assuming this worksheet establishes legal compliance.
 
-## Audit traceability with a mock reconstruction
+## Reconcile measured splits before a recall drill
 
-Select one finished harvest lot and work backward to all contributing cultivation batches, spawn, culture, substrate lots, operators, rooms, and process records. Then choose one input lot and work forward to every affected bag and harvest. Time the exercise and list dead ends, ambiguous quantities, missing units, and inaccessible files. A record system that works only for the person who created it is fragile.
+Record the parent and child IDs, operator, time, measured quantities, units and any documented waste or samples. Run the comparison only across readings that share the same measurement boundary. Wet substrate filled into bags and fresh mushrooms later harvested are different ledgers. Keep estimates for unharvested crop separate from measured outgoing mass.
 
-Back up electronic files, control permissions, and test restoration. Protect paper from moisture and loss. Set retention based on applicable requirements and operational learning, then dispose of expired records securely. The goal is a trustworthy chain that supports action, not the largest possible archive.
-
-## Add a genealogy checksum at every split and merge
-
-A batch identifier becomes unreliable when a grower divides one culture among several grain jars, combines jars into bulk substrate, or harvests multiple blocks into one sales lot without recording the transformation. Treat each split or merge as a transaction. The record should name every parent, every child, operator, timestamp, measured quantity, unit, and reason. After the transfer, reconcile the parent quantity against the sum of children plus documented waste. The arithmetic will not prove biological identity, but a mismatch exposes a missing container or transcription error while the event is still recoverable.
-
-Use a simple checksum during one trial: starting wet substrate mass equals assigned bag masses plus spill and retained sample within a declared scale tolerance. At harvest, cluster weights plus trim, rejected material, and unharvested estimate should reconcile with the lot total. Never force numbers to balance after the fact. Record the variance and investigate whether the cause was scale drift, tare error, water loss, an unlabeled container, or a skipped entry.
+For the 10.0 kg example, 4.8 kg + 5.0 kg + 0.2 kg closes the recorded split. If the retained sample had gone unrecorded, the sum would be 9.8 kg and the unexplained difference 0.2 kg. Keep the discrepancy visible until a source record explains it. Check units and tare before attributing a difference to lost material.
 
 ## Attribute sensor excursions to a crop zone
 
@@ -136,11 +130,14 @@ An environmental alert is useful only when it can be joined to the affected bloc
 
 For a deviation review, compare an affected position with a contemporaneous control position from the same inoculum and substrate lot. Record colonization progress, pin timing, yield, visible stress, and disposition without assuming the alarm caused every difference. This converts a generic climate graph into evidence that can guide the next rack layout.
 
-## Run a timed mock recall before trusting the system
+## Run one timed traceability drill in both directions
 
-Choose one finished harvest lot and start a timer. Reconstruct its culture, spawn lot, substrate inputs, treatment cycle, inoculation event, room positions, environmental deviations, harvest containers, cooler entry, and final destinations. Score both completeness and elapsed time. List every gap rather than filling it from memory.
+| Start with | Find | Record before ending the drill |
+| --- | --- | --- |
+| A packed harvest lot | Every contributing harvest, cultivation batch, inoculum or material lot, and relevant deviation | Missing parents, conflicting units and where to obtain the original records |
+| Ingredient lot A in the worked example | Mix M01, B01, B02 and the retained sample, followed by any linked harvest and packing destinations | Missing branches, quantities or dispositions and who will resolve them |
 
-Reverse the exercise with one input lot: identify every culture, bag, harvest, and destination that could contain it. The forward and backward populations should agree. A record system that can produce attractive batch summaries but cannot answer both questions is not yet traceable. Repeat after changing labels, software, staff, or workflow, and keep the failed test as a corrective-action record.
+For this exercise, the question is whether each answer can be reconstructed from the records. Start a timer at the first request. Log how long retrieval took, which branches remained unresolved, and where permissions or inaccessible files slowed the check. Repeat after a meaningful change in labels, software or workflow. Use the applicable legal or customer rules for records retention and actual recall decisions.
 
 ## Frequently asked questions
 

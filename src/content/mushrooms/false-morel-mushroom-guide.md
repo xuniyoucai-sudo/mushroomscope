@@ -6,8 +6,8 @@ keywords: ["false morel mushroom", "Gyromitra esculenta", "false morel identific
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-12-06
-updatedDate: 2026-12-21
-revisionSummary: "Replaced synthetic imagery with a traceable community field photograph and explicit observation limitations."
+updatedDate: 2027-01-01
+revisionSummary: "Aligned field photo provenance with the active image and put immediate poison-center contact before evidence collection."
 draft: false
 featured: false
 coverImage: "../../assets/species/false-morel-field-127810881.jpg"
@@ -23,13 +23,15 @@ sources:
   - title: "UBC Beaty Biodiversity Museum — Gyromitra esculenta"
     url: "https://explore.beatymuseum.ubc.ca/mushroomsup/G_esculenta.html"
   - title: "GBIF — Gyromitra esculenta"
-    url: "https://www.gbif.org/species/search?q=Gyromitra%20esculenta"
+    url: "https://api.gbif.org/v1/species/5258510"
   - title: "NCBI Taxonomy Browser — Gyromitra esculenta"
     url: "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Gyromitra+esculenta"
   - title: "CDC MMWR — Outbreak Associated with Morel Mushroom Exposure"
     url: "https://www.cdc.gov/mmwr/volumes/73/wr/mm7310a1.htm"
   - title: "NAMA — Mushroom Poisoning Syndromes"
     url: "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
+  - title: "FDA — Investigation of Illnesses: Morel Mushrooms"
+    url: "https://www.fda.gov/food/outbreaks-foodborne-illness/investigation-illnesses-morel-mushrooms-may-2023"
 faq:
   - question: "How does a false morel differ from a true morel?"
     answer: "Many Gyromitra have irregular brain-like lobes rather than an orderly honeycomb of pits and ridges. A lengthwise section, attachment, stem, habitat, region, and expert review are more reliable than cap color alone."
@@ -158,7 +160,9 @@ The cover is Andrew Melton’s licensed photograph from a community-reviewed iNa
 
 ## References
 
-1. Global Biodiversity Information Facility. [*Gyromitra esculenta* search](https://www.gbif.org/species/search?q=Gyromitra%20esculenta). Nomenclatural and occurrence context requiring record-level review.
+- [FDA — Investigation of Illnesses: Morel Mushrooms](https://www.fda.gov/food/outbreaks-foodborne-illness/investigation-illnesses-morel-mushrooms-may-2023). The FDA’s outbreak notice distinguishes true morel illness from its separate discussion of gyromitrin in some false morels.
+
+1. Global Biodiversity Information Facility. [*Gyromitra esculenta* accepted-name record](https://api.gbif.org/v1/species/5258510). Nomenclatural and occurrence context requiring record-level review.
 2. National Center for Biotechnology Information. [Taxonomy Browser: *Gyromitra esculenta*](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Gyromitra+esculenta). Independent taxonomy and lineage checkpoint.
 3. Centers for Disease Control and Prevention. [Outbreak associated with morel mushroom exposure](https://www.cdc.gov/mmwr/volumes/73/wr/mm7310a1.htm). Demonstrates why mushroom exposure, preparation, and epidemiology require careful case-specific investigation; it does not equate true and false morels.
 4. North American Mycological Association. [Mushroom poisoning syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Syndrome overview and conservative response context for unknown exposures.

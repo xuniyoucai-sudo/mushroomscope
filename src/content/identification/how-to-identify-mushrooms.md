@@ -21,8 +21,8 @@ sources:
     url: "https://urbanipm.montana.edu/resources/submitting-mushrooms.html"
   - title: "Poison Control — Wild Mushroom Warning"
     url: "https://www.poison.org/articles/wild-mushroom-warning"
-  - title: "Global Biodiversity Information Facility — Species Search"
-    url: "https://www.gbif.org/species/search"
+  - title: "GBIF — Species API reference"
+    url: "https://techdocs.gbif.org/en/openapi/v1/species"
 faq:
   - question: "Can this beginner's field guide confirm that a mushroom is edible?"
     answer: "No. This guide organizes observations only. Never eat a wild mushroom unless a qualified local expert has examined the complete specimen in person."
@@ -164,4 +164,4 @@ When an edible name has been proposed, use the [edible mushroom lookalikes compa
 1. [University of Kentucky Forestry — Photographing Mushrooms for Identification](https://forestry.mgcafe.uky.edu/sites/forestry.ca.uky.edu/files/forfs%2024-10.pdf)
 2. [Montana State University — Collecting Fungi and Mushrooms for Identification](https://urbanipm.montana.edu/resources/submitting-mushrooms.html)
 3. [Poison Control — Wild Mushroom Warning](https://www.poison.org/articles/wild-mushroom-warning)
-4. [Global Biodiversity Information Facility — Species Search](https://www.gbif.org/species/search)
+4. [GBIF — Species API reference](https://techdocs.gbif.org/en/openapi/v1/species)

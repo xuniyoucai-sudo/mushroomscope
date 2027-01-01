@@ -6,7 +6,7 @@ keywords: ["mushroom strain trial", "compare mushroom strains", "mushroom cultiv
 category: growing
 author: "MushroomScope Editorial Team"
 publishDate: 2026-09-17
-updatedDate: 2026-10-28
+updatedDate: 2027-01-01
 revisionSummary: "Added inoculum-lot nesting, contamination competing-risk accounting, sequential stopping rules, and a post-trial transfer check across rooms and seasons."
 draft: false
 featured: false
@@ -111,17 +111,20 @@ A controlled trial answers a biological and process question, but adoption chang
 
 Keep pilot results separate from the original experiment. The trial estimates a treatment difference under controlled conditions; the pilot asks whether that difference survives ordinary operations. A culture that performs well only under unusual attention may not improve the farm. Document the decision even when the new strain is rejected, because the rejected result prevents the same unbounded comparison from being repeated later.
 
-## Build the randomization before the room is loaded
+## Record assignment before loading a room
 
-Give every bag a permanent unit identifier before assigning treatment or position. List the available rack positions, group positions that share a known height, airflow path, or loading time into blocks, then randomize the strains within each block. A simple shuffled assignment is better than alternating labels by eye, which can align one strain with the front of every shelf. Keep the assignment sheet even if bags are later moved.
+Copy this planning table before opening any bags.
 
-Movement is another treatment unless it is recorded. If a block is relocated because of condensation, heat, damage, or harvest access, preserve its original and new position with timestamps. Do not move only the weakest bags to a favorable shelf and then analyze final position as though it were assigned at the start. The [grow-room sensor guide](/growing/mushroom-grow-room-sensors/) explains how to map the gradients that the blocking plan should address.
+| Field | What to enter |
+| --- | --- |
+| Decision | Primary measure and smallest useful difference, with units |
+| Assignment unit | The unit that independently receives a treatment, such as one bag |
+| Block | Comparable positions or processing loads that each contain both treatments |
+| Assignment | Permanent bag IDs, positions and the shuffled treatment allocation |
+| Replication rationale | Expected bag-to-bag spread, likely losses and available independent units |
+| Exceptions | Fixed safety stops and how moves, failed units or missing observations will be recorded |
 
-## Choose replication from variation and decision size
-
-The question is not merely whether two averages can be calculated. Estimate ordinary bag-to-bag variation from comparable historical batches, define the smallest improvement worth changing production for, and allow for expected contamination or handling loss. These inputs can support a power calculation with statistical help, but even a simple written rationale is better than choosing the number of bags that happen to fit one shelf.
-
-Treat the bag—not each mushroom or each flush measurement—as the experimental unit when the strain was assigned by bag. Ten clusters harvested from one bag do not create ten independent replicates. Likewise, repeated flushes are observations on the same unit and should not be counted as unrelated bags. This distinction prevents an apparently large sample from being created by subdividing the harvest.
+For a hypothetical left-right shelf pair, first assign permanent position IDs. Shuffle one A and one B per pair, then enter the allocation before loading. If a bag later moves because of a leak, keep its assigned treatment and its original and later positions in the record. Repeat observations such as flushes within that bag can help explain change over time. The number of independently assigned bags still defines the replication.
 
 ## Analyze every assigned unit and every decision outcome
 

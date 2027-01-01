@@ -6,8 +6,8 @@ keywords: ["common inky cap", "Coprinopsis atramentaria", "inky cap alcohol inte
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-09-08
-updatedDate: 2026-12-21
-revisionSummary: "Replaced synthetic imagery with a traceable community field photograph and explicit observation limitations."
+updatedDate: 2027-01-01
+revisionSummary: "Corrected the field photo description and clarified when to contact poison services, including before symptoms."
 coverImage: "../../assets/species/inky-cap-field-7862618.jpg"
 coverAlt: "Cluster of gray-brown inkcap-like mushrooms beside a tree base; complete bases and microscopic traits are not visible."
 imageCredit: "Field photograph of Coprinopsis atramentaria by Garrett Taylor (fungee)"
@@ -23,13 +23,15 @@ sources:
   - title: "Gary Emberger — Coprinopsis atramentaria"
     url: "https://www.mushroomexpert.com/fungionwood/gilled%20fungi/species%20pages/Coprinopsis%20atramentarius.htm"
   - title: "GBIF — Coprinopsis atramentaria"
-    url: "https://www.gbif.org/species/5242740"
+    url: "https://api.gbif.org/v1/species/5242740"
   - title: "NCBI Taxonomy Browser — Coprinopsis atramentaria"
     url: "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Coprinopsis+atramentaria"
   - title: "NAMA — Mushroom Poisoning Syndromes"
     url: "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
   - title: "FDA — Selecting and Serving Produce Safely"
     url: "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
+  - title: "First Nature — Coprinopsis atramentaria field account"
+    url: "https://www.first-nature.com/fungi/coprinopsis-atramentaria.php"
 faq:
   - question: "What does common inky cap look like?"
     answer: "It usually forms dense clusters of smooth gray to gray-brown bell-shaped caps with radial grooves, pale hollow stems, crowded gills, and margins that blacken and dissolve."
@@ -259,6 +261,8 @@ The [shaggy mane guide](/mushrooms/shaggy-mane-mushroom-guide/) follows the tall
 
 ## References
 
+- [First Nature — Coprinopsis atramentaria field account](https://www.first-nature.com/fungi/coprinopsis-atramentaria.php). The field account documents the clustered habit, cap and gill development, and association with buried wood.
+
 ## Map buried wood before interpreting a lawn cluster
 
 A lawn-fruiting cluster can appear terrestrial even when roots, stump fragments, or construction timber lie below the turf. Create a simple plan view with the nearest trunk, former stump position, path edge, irrigation line, and every cluster marked. Probe only loose surface litter; do not cut living roots or excavate public ground. If new clusters recur in a line after rain, record the geometry as evidence for a buried woody resource, not as proof of a particular tree species.
@@ -271,7 +275,7 @@ For a suspected exposure, build two timelines: mushroom acquisition, storage, pr
 
 Do not convert a published maximum delay, a symptom-free previous meal, or thorough cooking into an individualized clearance rule. The relevant preparation, amount, co-exposures, health conditions, and even species determination may differ. A safer page-level conclusion is narrower: common inky cap has a documented coprine-alcohol hazard, this guide does not recommend consumption, and concerning symptoms need professional advice.
 
-1. Global Biodiversity Information Facility. [*Coprinopsis atramentaria* species record](https://www.gbif.org/species/5242740). Used to check the accepted name and occurrence-record context; a database record does not identify a reader's specimen.
+1. Global Biodiversity Information Facility. [*Coprinopsis atramentaria* species record](https://api.gbif.org/v1/species/5242740). Used to check the accepted name and occurrence-record context; a database record does not identify a reader's specimen.
 2. National Center for Biotechnology Information. [Taxonomy Browser: *Coprinopsis atramentaria*](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Coprinopsis+atramentaria). Used for the current taxonomic lineage and synonym check.
 3. North American Mycological Association. [Mushroom Poisoning Syndromes: Coprine](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Direct support for the implicated species, symptom pattern, delayed alcohol interaction, and NAMA's conservative avoidance advice.
 4. U.S. Food and Drug Administration. [Selecting and Serving Produce Safely](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely). General handling context for verified produce; it does not establish identity or make common inky cap a recommended food.

@@ -134,7 +134,7 @@ Wood blewits may share a robust litter habitat but often retain violet tones whe
 
 Some older or regional sources describe clouded agaric as edible after special preparation; other evidence and poisoning records associate it with gastrointestinal illness or intolerance. Preparation history does not turn an uncertain field identification into safe food, and repeated consumption claims are not a clinical guarantee. MushroomScope does not recommend collecting it for food.
 
-If anyone becomes ill after mushroom ingestion, preserve uncooked and cooked material, photographs, packaging, and timing information. Contact local poison-control or emergency medical services promptly rather than waiting for a crowd-sourced name. The NAMA poisoning-syndrome resource describes why symptom timing matters, but it does not replace local care.
+After possible ingestion of an unknown mushroom, contact a poison center promptly, even before symptoms appear. Call emergency services for severe symptoms. Once help is arranged, keep remaining mushrooms, packaging, photos and timing details if safe. The NAMA poisoning-syndrome resource describes why symptom timing matters, but it does not replace local care.
 
 ## Audit the editorial cover and its limits
 

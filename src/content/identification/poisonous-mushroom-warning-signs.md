@@ -20,8 +20,8 @@ imageNote: "Original concept diagram created from the cited safety guidance; con
 sources:
   - title: "North American Mycological Association — Mushroom Poisoning Syndromes"
     url: "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
-  - title: "CDC — Poisoning Prevention"
-    url: "https://www.cdc.gov/poisoning-prevention/"
+  - title: "America’s Poison Centers — Mushrooms and Plants"
+    url: "https://www.poisonhelp.org/common-poisons/mushrooms-plants"
   - title: "Poison Control — Wild mushroom warning"
     url: "https://www.poison.org/articles/wild-mushroom-warning"
 faq:
@@ -168,5 +168,5 @@ Small parasol-shaped mushrooms need the same restraint as dramatic poisonous spe
 ## References
 
 1. North American Mycological Association. [Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/).
-2. CDC. [Poisoning Prevention](https://www.cdc.gov/poisoning-prevention/).
+2. America’s Poison Centers. [Mushrooms and Plants](https://www.poisonhelp.org/common-poisons/mushrooms-plants).
 3. Poison Control. [Poison Help](https://www.poison.org/).
