@@ -6,7 +6,7 @@ keywords: ["mushroom risotto", "creamy mushroom risotto", "cremini mushroom riso
 category: recipes
 author: "MushroomScope Editorial Team"
 publishDate: 2026-07-31
-updatedDate: 2026-09-28
+updatedDate: 2027-01-01
 revisionSummary: "Added stock-absorption logging, pan-width calibration, grain-core checkpoints, mushroom reintroduction timing, and final wave-texture control."
 draft: false
 featured: false
@@ -18,6 +18,10 @@ imageSource: "Original locally rendered MushroomScope method diagram"
 imageLicense: "Original work; all rights reserved"
 imageNote: "Original text-only diagram summarizing the recipe method. It depicts no species or claimed test result."
 sources:
+  - title: "FoodSafety.gov — Safe Minimum Internal Temperatures"
+    url: "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
+  - title: "Food Standards Agency — Home Food Fact Checker, Cooked Rice"
+    url: "https://www.gov.uk/government/publications/home-food-fact-checker/home-food-fact-checker"
   - title: "FDA — Selecting and Serving Produce Safely"
     url: "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
   - title: "USDA FSIS — Leftovers and Food Safety"
@@ -48,7 +52,7 @@ recipe:
     - "1 tablespoon unsalted butter, optional"
     - "1 small shallot or onion, finely diced"
     - "1/2 cup (120 ml) dry white wine, optional"
-    - "1/2 cup (45 g) finely grated Parmesan, plus more to serve"
+    - "1/2 cup (45 g) finely grated vegetarian hard cheese, plus more to serve"
     - "1 tablespoon fresh lemon juice, optional"
     - "2 tablespoons chopped parsley"
     - "Salt and black pepper, to taste"
@@ -57,7 +61,7 @@ recipe:
     - "Brown the sliced cultivated cremini mushrooms in a wide skillet, then reserve some for the top."
     - "Soften the shallot in oil and optional butter, then toast the Arborio rice briefly before adding the wine, if using."
     - "Add hot stock a ladle at a time, stirring regularly and waiting until each addition is nearly absorbed before adding the next."
-    - "When the rice is tender with a slight bite, fold in the browned mushrooms, Parmesan, parsley, and an optional squeeze of lemon."
+    - "When the rice is tender with a slight bite, fold in the browned mushrooms, vegetarian hard cheese, parsley, and an optional squeeze of lemon."
     - "Loosen with a final splash of hot stock, season to taste, and serve immediately with the reserved mushrooms."
 ---
 
@@ -86,12 +90,12 @@ Choose firm cultivated cremini mushrooms, sometimes sold as baby bella mushrooms
 | Arborio rice | Builds the creamy base | Carnaroli works; avoid long-grain rice for this method |
 | Cremini mushrooms | Earthy, browned flavor | White button mushrooms |
 | Vegetable stock | Hydrates the rice gradually | Use certified gluten-free stock if needed |
-| Parmesan | Salty, savory finish | Use a vegetarian rennet-free Parmesan-style cheese if preferred |
+| vegetarian hard cheese | Salty, savory finish | Use a vegetarian rennet-free vegetarian hard cheese-style cheese if preferred |
 | Dry white wine | Adds acidity before stock | Replace with extra stock and finish with lemon juice |
 
 Clean the mushrooms just before cooking. FDA recommends clean hands and surfaces, keeping produce separate from raw animal foods, and trimming away damaged portions. Avoid soaking sliced mushrooms: after a brief rinse, dry them well so they brown rather than steam.
 
-For an alcohol-free version, replace the wine with hot stock and use the optional lemon only at the end. For a dairy-free dish, omit butter and Parmesan, use olive oil, and check the stock label; the rice's starch can still create a creamy consistency. Nutritional yeast can add savory flavor, but add it gradually because brands vary in saltiness and intensity.
+For an alcohol-free version, replace the wine with hot stock and use the optional lemon only at the end. For a dairy-free dish, omit butter and vegetarian hard cheese, use olive oil, and check the stock label; the rice's starch can still create a creamy consistency. Nutritional yeast can add savory flavor, but add it gradually because brands vary in saltiness and intensity.
 
 If using shiitake as part of the mushroom mixture, remove tough stems and cook the caps thoroughly. Do not substitute a wild collection based on resemblance to a market mushroom. The ingredient list assumes cultivated mushrooms sold as food and does not provide a wild-identification process.
 
@@ -110,8 +114,8 @@ When cooking for guests, plan to bring everyone to the table before the final ch
 3. **Start the rice.** In a heavy pot, heat the remaining oil and optional butter over medium heat. Cook the shallot with a pinch of salt until soft, then add the Arborio rice. Stir for about a minute so every grain is coated and the edges look slightly translucent.
 4. **Add the first liquid.** Pour in the wine, if using, and stir until it is nearly absorbed. Add one ladle of hot stock. Stir until the rice has absorbed most of it but the pot is not dry.
 5. **Continue in additions.** Add hot stock one ladle at a time, stirring regularly and waiting until the previous addition is nearly absorbed. Begin tasting after about 18 minutes. The exact total varies with rice, pan width, and heat.
-6. **Finish, then loosen.** When the rice is tender with a slight bite and the pot looks glossy, stir in most of the browned mushrooms, Parmesan, parsley, and lemon juice if using. Add a final splash of hot stock until the risotto relaxes into a soft, spoonable texture. Taste for salt and pepper.
-7. **Serve right away.** Spoon into warm bowls, top with the reserved mushrooms, and finish with more Parmesan or parsley.
+6. **Finish, then loosen.** When the rice is tender with a slight bite and the pot looks glossy, stir in most of the browned mushrooms, vegetarian hard cheese, parsley, and lemon juice if using. Add a final splash of hot stock until the risotto relaxes into a soft, spoonable texture. Taste for salt and pepper.
+7. **Serve right away.** Spoon into warm bowls, top with the reserved mushrooms, and finish with more vegetarian hard cheese or parsley.
 
 If you want a close-up look at the first part of this technique, the [sautéed mushrooms recipe](/recipes/sauteed-mushrooms-recipe/) focuses on browning cultivated mushrooms without crowding the pan. The [mushroom pasta recipe](/recipes/mushroom-pasta/) is a better choice when you want a less hands-on dinner with the same savory profile.
 
@@ -123,7 +127,7 @@ If you want a close-up look at the first part of this technique, the [sautéed m
 
 **The risotto is heavy or stiff.** Add hot stock a tablespoon at a time just before serving. Extra cheese will make it richer, but it will not replace the looseness created by the final stock addition.
 
-**The flavor tastes flat.** Taste after the Parmesan is incorporated. A small squeeze of lemon or more black pepper can brighten the dish before you add more salt.
+**The flavor tastes flat.** Taste after the vegetarian hard cheese is incorporated. A small squeeze of lemon or more black pepper can brighten the dish before you add more salt.
 
 **The rice cooks unevenly.** Check that the simmer reaches the whole pot and that additions are not so large they repeatedly cool it. Stir around the bottom and corners, then use smaller additions while maintaining a gentle simmer.
 
@@ -141,9 +145,9 @@ Serve risotto as the main dish with a crisp salad or simply cooked vegetables, o
 
 ## Storage and reheating
 
-Risotto is at its best immediately, but leftovers can be handled safely. Cool them promptly in a shallow container, cover, and refrigerate. USDA FSIS advises refrigerating leftovers within two hours (one hour above 90°F / 32°C) and using cooked leftovers within three to four days.
+Serve risotto immediately when possible. For leftovers, follow the [Food Standards Agency’s rice guidance](https://www.gov.uk/government/publications/home-food-fact-checker/home-food-fact-checker). Divide the rice among shallow containers, cool it quickly, ideally within one hour, and refrigerate. Use it within 24 hours.
 
-To reheat, warm a single portion in a pan with a small splash of stock or water, stirring until hot and loosened. Do not leave a large pot at room temperature for repeated servings, and discard food that has been held unsafely or shows mold, slime, or an off odor.
+Reheat just once. Stir one portion in a pan with a splash of stock or water until it reaches [165°F (74°C) throughout](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures). Do not leave a large pot at room temperature for repeated servings, and discard food that has been held unsafely or shows mold, slime, or an off odor.
 
 ## Frequently asked questions
 
@@ -157,7 +161,7 @@ No. Stop when the rice is tender and the texture is loose and glossy. Stock volu
 
 ### How do I make risotto vegetarian?
 
-Use vegetable stock and a Parmesan-style cheese made with vegetarian rennet, or leave out the cheese and finish with good olive oil and a little nutritional yeast if that suits your diet. Check individual labels for dietary needs.
+Use vegetable stock and a vegetarian hard cheese-style cheese made with vegetarian rennet, or leave out the cheese and finish with good olive oil and a little nutritional yeast if that suits your diet. Check individual labels for dietary needs.
 
 ## Track absorption without forcing all the stock into the rice
 

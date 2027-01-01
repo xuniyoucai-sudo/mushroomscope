@@ -5,7 +5,7 @@ keywords: ["shiitake mushroom noodle stir-fry", "mushroom recipe", "shiitake mus
 category: recipes
 author: "MushroomScope Editorial Team"
 publishDate: 2026-07-31
-updatedDate: 2026-09-28
+updatedDate: 2027-01-01
 revisionSummary: "Added noodle carryover control, sauce concentration accounting, shiitake cap and stem handling, wok-load calibration, and a timed final toss."
 draft: false
 featured: false
@@ -17,6 +17,8 @@ imageSource: "Original locally rendered MushroomScope method diagram"
 imageLicense: "Original work; all rights reserved"
 imageNote: "Original text-only diagram summarizing the recipe method. It depicts no species or claimed test result."
 sources:
+  - title: "FoodSafety.gov — Safe Minimum Internal Temperatures"
+    url: "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
   - title: "FDA — Selecting and Serving Produce Safely"
     url: "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
   - title: "FDA — Are You Storing Food Safely?"
@@ -43,7 +45,7 @@ recipe:
   recipeYield: "4 servings"
   recipeCategory: "Main course"
   ingredients: ["300 g cultivated shiitake mushrooms, sliced", "300 g noodles", "2 tablespoons soy sauce", "1 tablespoon grated ginger", "300 g mixed stir-fry vegetables", "1 tablespoon neutral cooking oil", "black pepper to taste"]
-  instructions: ["Buy identified cultivated mushrooms from a reputable food supplier and discard spoiled pieces.", "Clean mushrooms with a soft brush or brief rinse, dry well, and cut into even pieces.", "Stir-fry sliced shiitake, add vegetables and noodles, then toss with sauce.", "Season to taste and serve while hot.", "Cool leftovers promptly in a shallow covered container and refrigerate."]
+  instructions: ["Buy identified cultivated mushrooms from a reputable food supplier and discard spoiled pieces.", "Rinse the fresh mushrooms under running water, dry well, and slice evenly.", "Cook and drain the noodles according to their package. Brown the shiitake, then cook firm vegetables before adding tender vegetables. Return the mushrooms and toss with the noodles and soy-ginger sauce.", "Season to taste and serve while hot.", "Cool leftovers promptly in a shallow covered container and refrigerate."]
 ---
 
 ## Why the ingredients cook in stages
@@ -183,7 +185,7 @@ Disclose soy, wheat, sesame, nut, or other allergens present in the chosen noodl
 
 Refrigerate within two hours of cooking, or within one hour above 90°F (32°C). Divide large quantities into clean shallow covered containers and keep the refrigerator at or below 40°F (4°C). Follow local guidance for storage duration.
 
-Noodles absorb sauce during storage and soften. Reheat only the required portion in a skillet with a small splash of water, tossing until steaming hot, or microwave evenly while stirring partway through.
+Noodles absorb sauce during storage and soften. Reheat only the required portion in a skillet with a small splash of water, tossing until it reaches [165°F (74°C) throughout](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures), or stir halfway through microwaving and check the temperature in several spots.
 
 Do not repeatedly cool and reheat the full batch. Discard food held unsafely or showing mold, slime, or an unpleasant odor; tasting is not a safety test.
 

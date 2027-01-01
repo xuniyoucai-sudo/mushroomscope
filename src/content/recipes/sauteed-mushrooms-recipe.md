@@ -6,7 +6,7 @@ keywords: ["sautéed mushrooms", "sauteed mushrooms with garlic", "how to sauté
 category: recipes
 author: "MushroomScope Editorial Team"
 publishDate: 2026-07-31
-updatedDate: 2026-09-28
+updatedDate: 2027-01-01
 revisionSummary: "Added pan-load calibration, cut-specific browning endpoints, fond management, carryover control, and a repeatable batch record for consistent sautéed mushrooms."
 draft: false
 featured: false
@@ -18,6 +18,8 @@ imageSource: "Original locally rendered MushroomScope method diagram"
 imageLicense: "Original work; all rights reserved"
 imageNote: "Original text-only diagram summarizing the recipe method. It depicts no species or claimed test result."
 sources:
+  - title: "FoodSafety.gov — Safe Minimum Internal Temperatures"
+    url: "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
   - title: "FDA — Selecting and Serving Produce Safely"
     url: "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
   - title: "USDA FSIS — Leftovers and Food Safety"
@@ -44,7 +46,7 @@ recipe:
   recipeCuisine: "American"
   calories: "75 calories"
   ingredients: ["450 g cultivated cremini mushrooms", "1 1/2 tablespoons olive oil, divided", "1/2 teaspoon kosher salt, plus more to taste", "2 garlic cloves, finely minced", "1 teaspoon fresh thyme leaves or 1/4 teaspoon dried thyme", "2 tablespoons chopped parsley", "freshly ground black pepper", "1 teaspoon lemon juice, optional"]
-  instructions: ["Choose labeled cultivated mushrooms sold for food and refrigerate them until preparation; keep them separate from raw animal foods.", "Trim only visibly dry stem ends. Brush away debris or rinse briefly under running water, then dry thoroughly and cut into even slices or quarters.", "Heat a 30 cm / 12 inch skillet over medium-high heat. Add 2 teaspoons oil and half the mushrooms in a loose layer; season with a small pinch of salt.", "Leave the mushrooms undisturbed until the first contact surfaces brown, then stir occasionally until tender and their released moisture has cooked away, about 6 to 8 minutes. Transfer to a bowl and repeat.", "Lower to medium. Return all mushrooms, add garlic and thyme, and toss only until fragrant, 30 to 60 seconds. Remove from heat, add parsley, pepper, and optional lemon juice, then adjust salt.", "Serve immediately. For leftovers, divide into shallow covered containers and refrigerate promptly; reheat in a skillet until hot before serving."]
+  instructions: ["Choose labeled cultivated mushrooms sold for food and refrigerate them until preparation; keep them separate from raw animal foods.", "Trim visibly dry stem ends. Rinse under running water, then dry thoroughly and cut into even slices or quarters.", "Heat a 30 cm / 12 inch skillet over medium-high heat. Add 2 teaspoons oil and half the mushrooms in a loose layer; season with a small pinch of salt.", "Leave the mushrooms undisturbed until the first contact surfaces brown, then stir occasionally until tender and their released moisture has cooked away, about 6 to 8 minutes. Transfer to a bowl and repeat.", "Lower to medium. Return all mushrooms, add garlic and thyme, and toss only until fragrant, 30 to 60 seconds. Remove from heat, add parsley, pepper, and optional lemon juice, then adjust salt.", "Serve immediately. For leftovers, divide into shallow covered containers and refrigerate promptly; reheat in a skillet to 165°F (74°C) before serving."]
 ---
 
 **August 2026 cooking note:** This browning method now supports several quick recipes: [garlic mushroom toast](/recipes/mushroom-toast/), [crispy air fryer mushrooms](/recipes/air-fryer-mushrooms/), and [homemade mushroom gravy](/recipes/mushroom-gravy/).
@@ -129,19 +131,19 @@ Serve immediately on warm plates because sautéed mushrooms continue releasing m
 
 Cremini mushrooms are a reliable all-purpose choice because their shape holds up in a skillet. White button mushrooms use the same method. Oyster mushrooms are thinner and cook differently, so use the dedicated [garlic-butter oyster mushroom recipe](/recipes/garlic-butter-oyster-mushrooms/) when they are the main ingredient. Dense king oyster stems need the thicker cuts and two-stage finish in the [pan-seared king oyster method](/recipes/king-oyster-mushroom-skillet/).
 
-Rinse mushrooms briefly under running water or brush away debris, then dry them before they reach the skillet. FDA recommends keeping mushrooms refrigerated at **40°F / 4°C or below**, starting with clean hands and surfaces, and separating produce from raw animal foods. Do not use soap, detergent, or produce wash on mushrooms. See [FDA’s produce-safety guidance](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely) for the underlying handling advice.
+Rinse mushrooms under running water, then dry them before they reach the skillet. FDA recommends keeping mushrooms refrigerated at **40°F / 4°C or below**, starting with clean hands and surfaces, and separating produce from raw animal foods. Do not use soap, detergent, or produce wash on mushrooms. See [FDA’s produce-safety guidance](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely) for the underlying handling advice.
 
 Serve these mushrooms as a side, spoon them over toast, or add them to the final simmer of [mushroom barley soup](/recipes/mushroom-barley-soup/). If using soy sauce, broth, or cheese in a later dish, wait for the final taste before adding extra salt.
 
 ## Storage and reheating
 
-Refrigerate leftovers within two hours—within one hour when ambient temperature is above 90°F / 32°C. Use clean, shallow covered containers and keep the refrigerator at or below 40°F / 4°C. USDA FSIS recommends using refrigerated leftovers within **3 to 4 days**. Reheat only the portion needed until hot; discard food held outside the safe time window rather than relying on smell or appearance.
+Refrigerate leftovers within two hours—within one hour when ambient temperature is above 90°F / 32°C. Use clean, shallow covered containers and keep the refrigerator at or below 40°F / 4°C. USDA FSIS recommends using refrigerated leftovers within **3 to 4 days**. Reheat only the portion needed to [165°F (74°C) throughout](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures); discard food held outside the safe time window rather than relying on smell or appearance.
 
 Browse more [mushroom recipes](/recipes/) or learn about the cultivated species in the [mushroom encyclopedia](/mushrooms/).
 
 ## Prepare and store leftovers without losing all texture
 
-Cool sautéed mushrooms promptly in a shallow covered container rather than leaving the skillet at room temperature. Refrigerate at or below 40°F (4°C), label the preparation date, and follow local leftover guidance. Keep them separate from crisp toast or pastry.
+Label the container with the preparation date and store the mushrooms separately from crisp toast or pastry.
 
 Reheat only the portion needed in a wide skillet so released liquid can evaporate. A microwave works for convenience, but pause to stir and expect a softer result. Do not keep adding oil to compensate for moisture. Discard leftovers with mold, slime, off odor, or unsafe holding history.
 

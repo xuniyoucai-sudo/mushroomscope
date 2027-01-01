@@ -6,7 +6,7 @@ keywords: ["crispy roasted maitake", "roasted maitake mushrooms", "maitake recip
 category: recipes
 author: "MushroomScope Editorial Team"
 publishDate: 2026-09-10
-updatedDate: 2026-11-05
+updatedDate: 2027-01-01
 revisionSummary: "Added a cluster-density trial, oil-by-mass controls, rack-position calibration, and a measured re-crisping workflow for repeatable edge texture."
 coverImage: "../../assets/recipes/crispy-maitake-mushrooms-method.webp"
 coverAlt: "Cooking diagram: separate into clusters, space on the tray, check the frilled edges."
@@ -18,6 +18,8 @@ draft: false
 featured: false
 relatedEntries: ["mushrooms/maitake-mushroom-guide", "recipes/air-fryer-mushrooms", "recipes/sauteed-mushrooms-recipe"]
 sources:
+  - title: "FoodSafety.gov — Safe Minimum Internal Temperatures"
+    url: "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
   - title: "FDA — Selecting and Serving Produce Safely"
     url: "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
   - title: "USDA FSIS — Leftovers and Food Safety"
@@ -36,7 +38,7 @@ faq:
   - question: "Can crispy maitake be made in an air fryer?"
     answer: "Yes, but use a single layer and begin checking earlier because strong circulating heat can darken thin fronds faster than a conventional oven."
   - question: "How do I reheat roasted maitake?"
-    answer: "Spread leftovers on a tray and reheat in a hot oven or dry skillet until steaming; microwaving is convenient but softens the crisp edges."
+    answer: "Spread leftovers on a tray and reheat in a hot oven or dry skillet to 165°F (74°C) throughout; microwaving is convenient but softens the crisp edges."
 mushroomSpecies: ["Grifola frondosa"]
 dietaryTags: ["vegan", "gluten-free"]
 recipe:
@@ -87,7 +89,7 @@ Save clean small fragments separately. Add them for only the final eight to ten 
 
 ## Cleaning without waterlogging
 
-Cultivated maitake often needs only close inspection and a soft brush. Open the folds and remove loose substrate. FDA guidance advises washing produce under running water rather than with soap or commercial produce wash. If the cluster truly needs rinsing, use a gentle brief stream, drain between the branches, and pat with a clean towel.
+Open the folds, remove loose substrate with a clean brush, then rinse the maitake under running water and dry it well. FDA guidance advises washing produce under running water rather than with soap or commercial produce wash. When rinsing the cluster, use a gentle brief stream, drain between the branches, and pat with a clean towel.
 
 Do not soak the mushroom. The complicated structure holds water where a flat cap would drain. Extra retained water delays browning and can splash when the cluster meets a preheated tray.
 
@@ -199,8 +201,6 @@ Distribute oil with a large bowl and clean hands or a brush, lifting branches so
 
 Evaluate three zones before removal: the finest tips should be crisp and browned, mid-branches should bend before breaking, and the dense base should be hot and tender. Turn clusters by supporting the base rather than grabbing fragile fronds. Remove finished airy pieces early and give dense pieces additional contact time instead of forcing every shape to follow one timer.
 
-## References
-
 ## Run a cluster-density trial before scaling the recipe
 
 Maitake does not cook like a tray of identical slices. Dense central branches retain steam while thin outer fronds brown quickly. For a new supplier or unusually large cluster, divide 300 grams into three 100-gram groups: small open fronds, medium branched pieces, and dense core pieces. Keep oil and salt proportional to mass and place each group in a labeled third of the same preheated pan.
@@ -221,10 +221,12 @@ If the lower surface darkens before moisture escapes, move the rack upward or us
 
 ## Re-crisp leftovers with a mass checkpoint
 
-Cool leftovers promptly in a shallow container and refrigerate according to food-safety guidance. For reheating, weigh a portion, spread it without overlap on a preheated pan, and stop when the edges are dry and hot throughout. A before-and-after mass can reveal whether the batch is merely warm or has actually released retained moisture.
+Cool leftovers promptly in a shallow container and refrigerate according to food-safety guidance. For reheating, weigh a portion, spread it without overlap on a preheated pan, and check that the thickest portions reach 165°F (74°C). Dry edges are a texture cue. A before-and-after mass can reveal whether the batch is merely warm or has actually released retained moisture.
 
 Do not chase the original texture until thin tips burn. Refrigeration softens crisp surfaces as moisture redistributes, so reheating is a controlled compromise. Add fresh acid or herbs after the oven rather than soaking the stored mushrooms beforehand. Discard leftovers with off odor, slime, mold, or an unsafe storage history.
 
-FDA guidance supports cleaning, refrigeration, and kitchen-separation statements. USDA FSIS supports cooling, storage, and reheating limits. FoodData Central is the appropriate starting point for ingredient-matched nutrition rather than estimates. Cornell's material establishes the cultivated specialty-mushroom context. No independent logged kitchen test was performed or claimed; cluster weights, tray material, oven mode, timing, and weight loss are variables readers can record when calibrating their own equipment.
+## References
+
+[FDA produce guidance](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely) supports cleaning, refrigeration, and kitchen separation. The [FoodSafety.gov temperature chart](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures) gives the reheating temperature. USDA FSIS supports cooling, storage, and reheating limits. FoodData Central is the appropriate starting point for ingredient-matched nutrition rather than estimates. Cornell's material establishes the cultivated specialty-mushroom context. No independent logged kitchen test was performed or claimed; cluster weights, tray material, oven mode, timing, and weight loss are variables readers can record when calibrating their own equipment.
 
 *Editorial status: reviewed by the MushroomScope editorial team on September 28, 2026. No named chef or test kitchen independently validated the maitake cluster sizing, tray loading, or roast endpoints described here.*

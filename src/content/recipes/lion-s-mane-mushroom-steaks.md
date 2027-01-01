@@ -6,7 +6,7 @@ keywords: ["lion's mane mushroom steaks", "how to cook lion's mane", "lion's man
 category: recipes
 author: "MushroomScope Editorial Team"
 publishDate: 2026-09-12
-updatedDate: 2026-11-15
+updatedDate: 2027-01-01
 coverImage: "../../assets/recipes/lion-s-mane-mushroom-steaks-method.webp"
 coverAlt: "Cooking diagram: slice thick slabs, brown both faces, finish with lemon-herb butter."
 imageCredit: "MushroomScope Editorial Team"
@@ -15,6 +15,8 @@ draft: false
 featured: false
 relatedEntries: ["mushrooms/lion-s-mane-mushroom-guide", "growing/grow-lion-s-mane-home", "recipes/sauteed-mushrooms-recipe"]
 sources:
+  - title: "FoodSafety.gov — Safe Minimum Internal Temperatures"
+    url: "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
   - title: "FDA — Selecting and Serving Produce Safely"
     url: "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
   - title: "USDA FSIS — Leftovers and Food Safety"
@@ -33,7 +35,7 @@ faq:
   - question: "Can I make this recipe without dairy?"
     answer: "Yes. Use olive oil or a neutral high-heat oil for searing and finish with lemon, herbs, and a small amount of dairy-free butter if desired."
   - question: "How should cooked lion's mane steaks be stored?"
-    answer: "Refrigerate promptly in a shallow covered container, use within three to four days, and reheat in a skillet or hot oven until steaming throughout."
+    answer: "Refrigerate promptly in a shallow covered container, use within three to four days, and reheat in a skillet or hot oven to 165°F (74°C) throughout."
 mushroomSpecies: ["Hericium erinaceus"]
 dietaryTags: ["vegetarian", "gluten-free", "dairy-free option"]
 recipe:
@@ -53,7 +55,7 @@ recipe:
     - "1/2 teaspoon fine salt, divided"
     - "1/4 teaspoon black pepper"
   instructions:
-    - "Trim only the discolored base, brush away debris, and divide the cluster into two or three slabs about 1 1/4 inches thick. Pat all surfaces dry."
+    - "Trim the dirty base, rinse under running water, and divide the cluster into two or three slabs about 1 1/4 inches thick. Pat all surfaces dry."
     - "Heat a heavy skillet over medium-high heat. Add the mushroom slabs to the dry pan in one uncrowded layer and cook 3 to 4 minutes per side, pressing gently, until released moisture largely evaporates."
     - "Add oil around the pieces, season with half the salt and pepper, and sear 3 to 4 minutes per side until deeply golden. Reduce heat if the surface darkens before the center softens."
     - "Lower heat to medium-low. Add butter, garlic, and thyme; baste the steaks for 1 to 2 minutes without burning the garlic."
@@ -76,7 +78,7 @@ The first dry stage is not intended to dehydrate the center. It firms the slab, 
 
 Look for a cultivated cluster that is white to cream, springy, and dry on the surface. Fine teeth may be soft and slightly uneven. Avoid packages with sour odor, colored mold, heavy slime, or extensive yellow-brown wet patches. Mild cream coloring from age is different from a deteriorating slick surface, but freshness gives the cleanest texture.
 
-A single dense cluster is easier to slice than several loose lobes. If the base is woody or contains substrate particles, trim only that portion. Washing under a forceful stream can saturate the many branches; instead, inspect carefully and brush away clean cultivation debris. If rinsing is necessary, do it briefly under running water and pat thoroughly dry, consistent with FDA produce-handling guidance.
+A single dense cluster is easier to slice than several loose lobes. If the base is woody or contains substrate particles, trim only that portion. A forceful stream can saturate the many branches; inspect carefully and brush away clean cultivation debris. If rinsing is necessary, do it briefly under running water and pat thoroughly dry, consistent with FDA produce-handling guidance.
 
 ## Cutting slabs without making crumbs
 
@@ -98,7 +100,7 @@ Black pepper can scorch in an extremely hot dry pan, so add it with the oil or r
 
 ## Step 1: clean, portion, and dry
 
-Trim the base, remove visible debris, and cut the cluster. Lay the slabs on a clean towel and pat both broad surfaces. Keep raw animal foods and their utensils away from the mushroom-preparation area. The FDA recommends clean hands, clean surfaces, and running water rather than soap or commercial produce wash for produce.
+Trim the base, rinse the cluster under running water, then portion it. Lay the slabs on a clean towel and pat both broad surfaces. Keep raw animal foods and their utensils away from the mushroom-preparation area. The FDA recommends clean hands, clean surfaces, and running water rather than soap or commercial produce wash for produce.
 
 Allow refrigerated slabs to sit only while the skillet heats. There is no benefit to leaving perishable mushrooms at room temperature for an extended period.
 
@@ -154,7 +156,7 @@ The two-steak yield is appropriate as a light main course for two or a substanti
 
 Serve immediately for the strongest crust. For leftovers, USDA FSIS advises refrigerating perishable cooked food within two hours, using shallow covered containers, and generally using refrigerated leftovers within three to four days. Discard food left longer at room temperature or showing spoilage rather than relying on reheating.
 
-Reheat in a lightly oiled skillet over medium heat or a hot oven until steaming throughout. A microwave warms the center but softens the exterior. USDA guidance uses 165°F for reheated leftovers; check the thickest part when temperature verification is relevant.
+Reheat in a lightly oiled skillet over medium heat or a hot oven until steaming throughout. A microwave warms the center but softens the exterior. Use a food thermometer to verify [165°F (74°C)](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures) in the thickest part.
 
 ## Identification and editorial boundary
 

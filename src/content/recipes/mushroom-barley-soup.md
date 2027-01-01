@@ -6,7 +6,7 @@ keywords: ["mushroom barley soup", "mushroom barley soup recipe", "pearl barley 
 category: recipes
 author: "MushroomScope Editorial Team"
 publishDate: 2026-08-15
-updatedDate: 2026-09-28
+updatedDate: 2027-01-01
 revisionSummary: "Added barley hydration checkpoints, broth-reserve accounting, mushroom texture staging, and cooling geometry for predictable fresh and reheated soup."
 draft: false
 featured: false
@@ -18,6 +18,8 @@ imageSource: "Original locally rendered MushroomScope method diagram"
 imageLicense: "Original work; all rights reserved"
 imageNote: "Original text-only diagram summarizing the recipe method. It depicts no species or claimed test result."
 sources:
+  - title: "FoodSafety.gov — Safe Minimum Internal Temperatures"
+    url: "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
   - title: "FDA — Selecting and Serving Produce Safely"
     url: "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
   - title: "USDA FSIS — Leftovers and Food Safety"
@@ -28,7 +30,7 @@ faq:
   - question: "Do I need to soak pearl barley for mushroom barley soup?"
     answer: "No soaking is needed for standard pearl barley in this recipe. Rinse it, then simmer it until tender. Check the package because quick barley and hulled barley do not cook on the same schedule."
   - question: "Can mushroom barley soup be made ahead?"
-    answer: "Yes. The barley absorbs broth as it sits, so cool and refrigerate the soup safely, then add broth while reheating until it reaches the texture you prefer."
+    answer: "Yes. The barley absorbs broth as it sits, so cool and refrigerate the soup safely, then add broth while reheating to restore the texture. Bring the soup to a boil and verify 165°F (74°C) throughout."
   - question: "What mushrooms work best in mushroom barley soup?"
     answer: "Use labeled cultivated mushrooms sold for food, such as cremini, white button, or a mix with shiitake. A recipe cannot identify a wild mushroom or make an unidentified mushroom safe to eat."
 mushroomSpecies: ["cultivated cremini mushrooms"]
@@ -41,7 +43,7 @@ recipe:
   recipeCategory: "Soup"
   recipeCuisine: "American"
   ingredients: ["2 tablespoons olive oil", "450 g cultivated cremini mushrooms, sliced", "1 medium yellow onion, diced", "2 carrots, diced", "2 celery stalks, diced", "3 garlic cloves, minced", "1 tablespoon tomato paste", "150 g pearl barley, rinsed", "1.5 litres low-sodium vegetable broth, plus more for reheating", "2 teaspoons fresh thyme leaves or 3/4 teaspoon dried thyme", "1 bay leaf", "1 tablespoon soy sauce or tamari", "2 tablespoons chopped parsley", "salt and black pepper to taste"]
-  instructions: ["Buy labeled cultivated mushrooms from a reputable food seller; refrigerate them and keep them separate from raw animal foods.", "Heat 1 tablespoon oil in a wide soup pot over medium-high heat. Brown half the mushrooms in one layer, transfer to a bowl, and repeat with the remaining oil and mushrooms.", "Reduce to medium. Cook onion, carrots, celery, and a pinch of salt until softened, 7 to 9 minutes. Add garlic and tomato paste for 1 minute.", "Add barley, broth, thyme, bay, soy sauce, and most browned mushrooms. Bring to a boil, lower to a gentle simmer, and partially cover.", "Simmer, stirring occasionally, until the barley is tender, about 35 to 45 minutes. Remove the bay leaf, return reserved mushrooms, and season to taste.", "Stir in parsley and serve. Divide leftovers into shallow containers and refrigerate promptly; add broth when reheating because barley thickens the soup as it stands."]
+  instructions: ["Buy labeled cultivated mushrooms from a reputable food seller; refrigerate them and keep them separate from raw animal foods.", "Heat 1 tablespoon oil in a wide soup pot over medium-high heat. Brown half the mushrooms in one layer, transfer to a bowl, and repeat with the remaining oil and mushrooms.", "Reduce to medium. Cook onion, carrots, celery, and a pinch of salt until softened, 7 to 9 minutes. Add garlic and tomato paste for 1 minute.", "Add barley, broth, thyme, bay, soy sauce, and most browned mushrooms. Bring to a boil, lower to a gentle simmer, and partially cover.", "Simmer, stirring occasionally, until the barley is tender, about 35 to 45 minutes. Remove the bay leaf, return reserved mushrooms, and season to taste.", "Stir in parsley and serve. Divide leftovers into shallow containers and refrigerate promptly; add broth if needed and bring the portion to a boil when reheating. Verify that it reaches 165°F (74°C)."]
 ---
 
 ## What makes this mushroom barley soup work
@@ -122,7 +124,7 @@ Mushroom barley soup is well suited to making ahead, but it will thicken overnig
 
 USDA FSIS advises refrigerating perishable leftovers within two hours of cooking, or within one hour when the ambient temperature is above 90°F / 32°C. Divide soup into shallow covered containers so it cools rapidly, keep the refrigerator at 40°F / 4°C or below, and use refrigerated leftovers within **3 to 4 days**. Freeze portions you will not use in that window. [USDA’s leftovers guidance](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety) is the source for these cooling and storage limits.
 
-Reheat only the portion you plan to eat until steaming hot. Do not rely on smell or appearance to judge soup that was left at room temperature beyond the recommended window; discard it rather than trying to make it safe by boiling.
+Reheat only the portion you plan to eat. Stir and bring it to a boil, verifying [165°F (74°C) throughout](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures) with a food thermometer. Do not rely on smell or appearance to judge soup that was left at room temperature beyond the recommended window; discard it rather than trying to make it safe by boiling.
 
 ## Frequently asked questions
 

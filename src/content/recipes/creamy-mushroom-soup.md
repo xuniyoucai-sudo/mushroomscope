@@ -5,7 +5,7 @@ keywords: ["creamy mushroom soup from scratch", "mushroom recipe", "cremini mush
 category: recipes
 author: "MushroomScope Editorial Team"
 publishDate: 2026-07-31
-updatedDate: 2026-09-28
+updatedDate: 2027-01-01
 revisionSummary: "Added blending-fraction control, shear and temperature precautions, garnish reservation, viscosity checkpoints, and dairy finishing rules for repeatable soup texture."
 draft: false
 featured: false
@@ -17,6 +17,8 @@ imageSource: "Original locally rendered MushroomScope method diagram"
 imageLicense: "Original work; all rights reserved"
 imageNote: "Original text-only diagram summarizing the recipe method. It depicts no species or claimed test result."
 sources:
+  - title: "FoodSafety.gov — Safe Minimum Internal Temperatures"
+    url: "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
   - title: "FDA — Selecting and Serving Produce Safely"
     url: "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
   - title: "FDA — Are You Storing Food Safely?"
@@ -43,7 +45,7 @@ recipe:
   recipeYield: "4 servings"
   recipeCategory: "Main course"
   ingredients: ["450 g cremini mushrooms, sliced", "750 ml vegetable stock", "120 ml cream", "1 teaspoon thyme leaves", "1 small onion, chopped", "1 tablespoon olive oil", "salt and black pepper to taste"]
-  instructions: ["Buy identified cultivated mushrooms from a reputable food supplier and discard spoiled pieces.", "Clean mushrooms with a soft brush or brief rinse, dry well, and cut into even pieces.", "Brown mushrooms, simmer with stock, blend part of the soup, and finish with cream.", "Season to taste and serve while hot.", "Cool leftovers promptly in a shallow covered container and refrigerate."]
+  instructions: ["Buy identified cultivated mushrooms from a reputable food supplier and discard spoiled pieces.", "Rinse the mushrooms under running water, dry well, and slice evenly.", "Brown the mushrooms in batches. Soften the onion with thyme, add stock, then simmer with the mushrooms. Blend part of the soup and finish with cream.", "Season to taste and serve while hot.", "Cool leftovers promptly in a shallow covered container and refrigerate."]
 ---
 
 ## Why browning and partial blending work together
@@ -180,9 +182,9 @@ Do not partially cook mushrooms and leave them at room temperature for later ass
 
 Refrigerate soup within two hours of cooking, or within one hour when the ambient temperature is above 90°F (32°C). Divide it into clean shallow covered containers so it cools efficiently. Follow current local leftover-duration guidance and discard food held unsafely or showing spoilage.
 
-Reheat only the portion needed, stirring so the center heats evenly, until steaming hot. Add a splash of stock if refrigeration thickened the soup. Repeated cooling and reheating reduce quality and add handling opportunities.
+Reheat only the portion needed, stirring so the center heats evenly, and bring the soup to a boil. Verify [165°F (74°C) throughout](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures) with a food thermometer. Add a splash of stock if refrigeration thickened the soup. Repeated cooling and reheating reduce quality and add handling opportunities.
 
-Cream soups can separate after freezing. Freezing before adding cream gives a smoother result: thaw safely in the refrigerator, reheat the mushroom base, then add fresh cream over gentle heat. Never taste questionable leftovers to decide whether they are safe.
+Cream soups can separate after freezing. Freezing before adding cream gives a smoother result: thaw safely in the refrigerator, bring the mushroom base to a boil, then use it to finish a fresh serving with cream over gentle heat. Never taste questionable leftovers to decide whether they are safe.
 
 ## Control texture by blending a measured fraction
 

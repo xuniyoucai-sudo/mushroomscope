@@ -5,7 +5,7 @@ keywords: ["garlic butter oyster mushrooms", "mushroom recipe", "oyster mushroom
 category: recipes
 author: "MushroomScope Editorial Team"
 publishDate: 2026-07-31
-updatedDate: 2026-11-26
+updatedDate: 2027-01-01
 revisionSummary: "Added a short AI-generated skillet demonstration and clarified the butter, garlic, and lemon sequence in the recipe instructions."
 draft: false
 featured: false
@@ -17,6 +17,8 @@ imageSource: "Original locally rendered MushroomScope method diagram"
 imageLicense: "Original work; all rights reserved"
 imageNote: "Original text-only diagram summarizing the recipe method. It depicts no species or claimed test result."
 sources:
+  - title: "FoodSafety.gov — Safe Minimum Internal Temperatures"
+    url: "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
   - title: "FDA — Selecting and Serving Produce Safely"
     url: "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
   - title: "FDA — Are You Storing Food Safely?"
@@ -43,7 +45,7 @@ recipe:
   recipeYield: "4 servings"
   recipeCategory: "Main course"
   ingredients: ["450 g oyster mushrooms, torn into even pieces", "2 tablespoons unsalted butter", "2 garlic cloves, minced", "1 tablespoon fresh lemon juice", "salt and black pepper to taste"]
-  instructions: ["Buy identified cultivated mushrooms from a reputable food supplier and discard spoiled pieces.", "Clean mushrooms with a soft brush or brief rinse, dry well, and cut into even pieces.", "Sear torn oyster mushrooms in batches until browned. Lower the heat, melt the butter to coat the mushrooms, then add the garlic and toss briefly. Finish with lemon off high heat.", "Season to taste and serve while hot.", "Cool leftovers promptly in a shallow covered container and refrigerate."]
+  instructions: ["Buy identified cultivated mushrooms from a reputable food supplier and discard spoiled pieces.", "Rinse the mushrooms under running water, dry well, and tear into even pieces.", "Sear torn oyster mushrooms in batches until browned. Lower the heat, melt the butter to coat the mushrooms, then add the garlic and toss briefly. Finish with lemon off high heat.", "Season to taste and serve while hot.", "Cool leftovers promptly in a shallow covered container and refrigerate."]
   video:
     contentPath: "/videos/garlic-butter-oyster-mushrooms.mp4"
     thumbnailPath: "/videos/garlic-butter-oyster-mushrooms.jpg"
@@ -197,7 +199,7 @@ Never leave prepared mushrooms or butter sauce at room temperature beyond safe f
 
 Refrigerate within two hours, or within one hour when ambient temperature exceeds 90°F (32°C). Use a clean shallow covered container and keep the refrigerator at or below 40°F (4°C). Follow current local guidance for leftover duration.
 
-Reheat in a wide skillet over medium heat so moisture evaporates, stirring until steaming hot throughout. A microwave works but softens browned edges; spread the portion evenly and rotate or stir for uniform heating.
+Reheat in a wide skillet over medium heat so moisture evaporates, stirring until they reach [165°F (74°C) throughout](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures). A microwave works but softens browned edges; spread the portion evenly and rotate or stir for uniform heating.
 
 Reheat only what will be eaten. Discard food held unsafely or showing slime, mold, or an unpleasant odor. Never taste leftovers to decide whether they are safe.
 
