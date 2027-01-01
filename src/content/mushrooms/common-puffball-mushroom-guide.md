@@ -10,14 +10,18 @@ updatedDate: 2026-11-24
 revisionSummary: "Initial publication with surface, section, maturity, ecology, lookalike, and collection-record workflows."
 draft: false
 featured: false
-coverImage: "../../assets/species/common-puffball-editorial.png"
-coverAlt: "Original AI editorial image of pear-shaped common puffballs with fine spines and one mature apical pore on a woodland floor"
-imageCredit: "Original AI editorial illustration created for MushroomScope"
-imageSource: "MushroomScope editorial production"
-imageLicense: "Original work; all rights reserved"
-imageNote: "AI-generated editorial illustration; not a voucher photograph or sufficient evidence for identification or edibility."
+coverImage: "../../assets/species/common-puffball-mushroom-guide-field-259901624.jpg"
+coverAlt: "Pale pear-shaped puffball with fine spines and a narrowed base among leaf litter"
+imageCredit: "AdventureLisa"
+imageSource: "https://www.inaturalist.org/photos/259901624"
+imageSourceUrl: "https://www.inaturalist.org/photos/259901624"
+imageLicense: "CC0 1.0 Universal"
+imageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+imageNote: "iNaturalist observation 150697287, South Africa, 4 March 2023. This angle shows the cap-like upper body, tapering base and surface spines. Internal anatomy, edible status and substrate attachment are not established by this photograph."
 relatedEntries: ["mushrooms/puffball-mushroom-guide", "mushrooms/giant-puffball-mushroom-guide", "mushrooms/common-earthball-fungus-guide", "identification/mushroom-habitat-identification"]
 sources:
+  - title: "Naturalis Biodiversity Center — Lycoperdon perlatum"
+    url: "https://mushrooms.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=100019"
   - title: "GBIF — Lycoperdon perlatum"
     url: "https://www.gbif.org/species/5243258"
   - title: "NCBI Taxonomy Browser — Lycoperdon perlatum"

@@ -10,12 +10,18 @@ updatedDate: 2026-11-04
 revisionSummary: "Added host-confidence mapping, pore-and-flesh aging measurements, regional species-complex limits, and collection-level food-risk separation."
 draft: false
 featured: false
-coverImage: "../../assets/species/chicken-of-the-woods-editorial-v2.png"
-coverAlt: "Original AI-generated editorial illustration of layered orange and sulfur-yellow chicken of the woods shelves attached to a hardwood trunk"
-imageCredit: "Original MushroomScope AI-generated editorial illustration"
-imageNote: "Visual context only; this AI-generated illustration is not identification evidence or a specimen record."
+coverImage: "../../assets/species/chicken-of-the-woods-guide-field-431044176.jpg"
+coverAlt: "Orange upper surface and bright yellow underside of a fleshy bracket attached to wood"
+imageCredit: "Matej Frančeškin"
+imageSource: "https://commons.wikimedia.org/w/index.php?title=File:Laetiporus_sulphureus_431044176.jpg&oldid=1162940461"
+imageSourceUrl: "https://commons.wikimedia.org/w/index.php?title=File:Laetiporus_sulphureus_431044176.jpg&oldid=1162940461"
+imageLicense: "CC BY 4.0"
+imageLicenseUrl: "https://creativecommons.org/licenses/by/4.0/"
+imageNote: "iNaturalist observation 241824480, Slovenia, 15 September 2024. The image shows upper and lower color and attachment. The exact host and microscopic pore details are not resolved. Resized without altering the scene."
 relatedEntries: ["identification/how-to-identify-mushrooms", "identification/mushroom-identification-safety-checklist", "identification/mushroom-habitat-identification", "mushrooms/dryads-saddle-mushroom-guide"]
 sources:
+  - title: "Royal Botanic Gardens, Kew — Chicken of the Woods"
+    url: "https://www.kew.org/read-and-watch/chicken-of-the-woods"
   - title: "GBIF — Laetiporus sulphureus"
     url: "https://www.gbif.org/species/9072021"
   - title: "Missouri Department of Conservation — Sulfur-Colored Chicken of the Woods"
