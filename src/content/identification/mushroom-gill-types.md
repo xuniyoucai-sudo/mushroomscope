@@ -17,8 +17,8 @@ imageNote: "Text-only diagram for recording field evidence. It depicts no specie
 imageSource: "Original locally rendered MushroomScope workflow diagram"
 imageLicense: "Original work; all rights reserved"
 sources:
-  - title: "University of Florida IFAS — Oyster Mushrooms"
-    url: "https://ask.ifas.ufl.edu/publication/PP384"
+  - title: "Beaty Biodiversity Museum, UBC — Gill Attachments"
+    url: "https://explore.beatymuseum.ubc.ca/mushroomsup/gill_attachment.html"
   - title: "Iowa State University Extension — Tips for Collecting and Identifying Mushrooms"
     url: "https://yardandgarden.extension.iastate.edu/how-to/tips-collecting-and-identifying-mushrooms"
   - title: "North Carolina Poison Control — Mushrooms"
@@ -67,16 +67,16 @@ Gill attachment describes the relationship between the blade and the stem at the
 | **Free** | The gills stop short of the stem, leaving a visible gap. | A tight view may make a small gap difficult to see. |
 | **Adnexed** | The gills meet the stem by a narrow portion. | The distinction from broadly attached gills can be subtle and age-dependent. |
 | **Adnate** | The gills meet the stem along a broad, straight attachment. | Stem shape and shrinkage can change the apparent width. |
-| **Notched / sinuate** | A shallow notch or inward curve appears just before the gill meets the stem. | Photograph the actual junction; do not infer a notch from cap shape. |
+| **Notched** | A shallow notch or inward curve appears just before the gill meets the stem. | Photograph the actual junction; do not infer a notch from cap shape. |
 | **Decurrent** | The gills continue visibly down the stem. | Record how far they run; this one trait does not settle identity. |
 
 Before accepting any label, grade the junction itself as **readable, damaged, or obscured**. A readable junction shows continuous cap, gill, and stem tissue in at least two side views. A damaged junction retains a visible tear, insect channel, or compression mark. An obscured junction is hidden by angle, debris, overlapping tissue, or insufficient focus. Only the first category supports a measured attachment record; the others should remain unresolved rather than being repaired in software or inferred from a guide image.
 
-When a key makes attachment decisive, continue with the [mushroom gill-attachment measurement guide](/identification/mushroom-gill-attachment-guide/). It records the free gap, contact height, or descent distance in millimeters across two sectors, then checks the label against a central section and a blinded repeat review. That workflow separates short gills, which never reach the stem, from full-length blades that actually answer the attachment question.
+When a key makes attachment decisive, continue with the [mushroom gill-attachment measurement guide](/identification/mushroom-gill-attachment-guide/). It records the free gap, contact height, or descent distance in millimeters across two sectors, then checks the label against a central section and a blinded repeat review. That workflow distinguishes short gills from blades that extend to the inner gill zone. A full-length free gill still stops short of the stem.
 
 A compact handoff should state the denominator: “Five numbered fruit bodies examined; four junctions readable; three broadly attached over 2–3 mm and one shallowly notched; one excluded for stem tear.” This is more useful than selecting one ideal specimen and reporting “adnate.” Preserve the first-pass labels from both reviewers so disagreement remains visible.
 
-University of Florida's oyster mushroom material uses “decurrent” for gills that run down the stem. That concrete definition is helpful when describing a specimen, but it is not a shortcut from feature to species. An oyster-like fruit body also needs habitat, growth form, stem position, surface, spore information where relevant, and a locally appropriate comparison. See the [oyster mushroom guide](/mushrooms/oyster-mushroom-guide/) for species context, not an eating decision based on a gill word.
+The Beaty Biodiversity Museum illustrates the difference between down-running decurrent blades and attachment with an indentation near the stem. That concrete definition is helpful when describing a specimen, but it is not a shortcut from feature to species. An oyster-like fruit body also needs habitat, growth form, stem position, surface, spore information where relevant, and a locally appropriate comparison. See the [oyster mushroom guide](/mushrooms/oyster-mushroom-guide/) for species context, not an eating decision based on a gill word.
 
 ## Record gills in context
 
@@ -109,7 +109,7 @@ A repeatable set of photographs allows a local expert to assess what a single be
 5. Photograph young and mature fruit bodies separately, and note any change in color or attachment appearance.
 6. Keep original files and write location, date, habitat, and substrate while the details are fresh.
 
-Good photos document, but they do not replace physical examination. The University of Washington's identification guidance likewise emphasizes that mushroom identification is difficult and that potentially poisonous mushrooms should not be eaten based on a tentative match. Do not taste unidentified mushrooms to test a feature, and do not use an app's confidence score as an edible/not-edible verdict.
+Good photos document, but they do not replace physical examination. Iowa State University Extension explains why field photographs often miss diagnostic features and recommends considering the whole specimen. Do not taste unidentified mushrooms to test a feature, and do not use an app's confidence score as an edible/not-edible verdict.
 
 ## When one field word is not enough
 
@@ -158,8 +158,6 @@ The [deceiver mushroom guide](/mushrooms/deceiver-mushroom-guide/) is a worked e
 
 For a species-level example where attachment must be checked against cap mass, odor, spores, and litter ecology, use the [clouded agaric guide](/mushrooms/clouded-agaric-mushroom-guide/). Its gills can descend, but that single feature does not resolve gray woodland lookalikes.
 
-## References
-
 For a specialized attachment that does not fit the ordinary direct-to-stem categories, the [collared parachute guide](/mushrooms/collared-parachute-mushroom-guide/) shows how sparse gills terminate on a collarium around a wiry stem.
 
 
@@ -167,7 +165,9 @@ The [aniseed funnel guide](/mushrooms/aniseed-funnel-mushroom-guide/) applies de
 
 The [plums and custard guide](/mushrooms/plums-and-custard-mushroom-guide/) uses a direct stem-junction view and a mature spore deposit to separate yellow attached gills from rusty-spored wood-growing lookalikes.
 
-1. [University of Florida IFAS — Oyster Mushrooms](https://ask.ifas.ufl.edu/publication/PP384)
+## References
+
+1. [Beaty Biodiversity Museum, UBC — Gill Attachments](https://explore.beatymuseum.ubc.ca/mushroomsup/gill_attachment.html)
 2. [Iowa State University Extension — Tips for Collecting and Identifying Mushrooms](https://yardandgarden.extension.iastate.edu/how-to/tips-collecting-and-identifying-mushrooms)
 3. [North Carolina Poison Control — Mushrooms](https://www.ncpoisoncontrol.org/types-of-poisons/plants-and-mushrooms/mushrooms)
 Two useful structure-first comparisons are the [charcoal burner's unusually pliant crowded gills](/mushrooms/charcoal-burner-mushroom-guide/) and the [trooping funnel's strongly decurrent gills](/mushrooms/trooping-funnel-mushroom-guide/). Neither character is a one-step edibility test, but each shows how attachment and texture can narrow a documented comparison.

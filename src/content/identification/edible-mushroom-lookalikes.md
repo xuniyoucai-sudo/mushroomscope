@@ -20,14 +20,14 @@ spores: { printColor: ["obtain a deposit when the regional key requires it"], sh
 habitat: { summary: "Record substrate, host, growth pattern, region, elevation, and date as independent evidence.", substrates: ["soil", "leaf litter", "hardwood", "conifer wood", "buried wood", "dung"], associatedTrees: [], regions: ["Use a current regional key and qualified local expertise"] }
 safetyNotice: "This page cannot identify a wild mushroom or confirm edibility. Do not taste-test an unknown collection; obtain qualified local, specimen-based confirmation."
 sources:
-  - title: "Poison Help"
-    url: "https://poisonhelp.hrsa.gov/"
+  - title: "North Carolina Poison Control — Mushrooms"
+    url: "https://www.ncpoisoncontrol.org/types-of-poisons/plants-and-mushrooms/mushrooms"
   - title: "NAMA Mushroom Poisoning Syndromes"
     url: "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
   - title: "CDC wild mushroom poisoning report"
-    url: "https://www.cdc.gov/mmwr/volumes/66/wr/mm6633a1.htm"
-  - title: "Queensland mushroom poisoning guidance"
-    url: "https://www.poisonsinfo.health.qld.gov.au/plants-and-mushrooms"
+    url: "https://www.cdc.gov/mmwr/volumes/66/wr/mm6621a1.htm"
+  - title: "FDA — Investigation of Illnesses: Morel Mushrooms"
+    url: "https://www.fda.gov/food/outbreaks-foodborne-illness/investigation-illnesses-morel-mushrooms-may-2023"
 faq:
   - question: "Is there a universal test for an edible mushroom?"
     answer: "No. Color, animal feeding, cap peeling, silverware reactions, smell, and cooking are not universal edibility tests."
@@ -59,7 +59,7 @@ Time is evidence. Young gills can be a different color from mature gills; latex 
 
 ## Chanterelles versus orange true-gilled mushrooms
 
-True chanterelles have blunt, decurrent folds or ridges rather than thin, blade-like gills, but that distinction needs a side-lit close view and a cut specimen. The folds often fork and cross-connect; the interior flesh is typically pale and solid. Growth from soil in association with trees fits their mycorrhizal ecology. Color alone is weak because weather, age, camera white balance, and several unrelated orange fungi overlap.
+The undersides of true chanterelles range from nearly smooth to prominently folded. Where folds are present, they are blunt and continuous with the flesh rather than thin, separate blades, but that distinction needs a side-lit close view and a cut specimen. The folds often fork and cross-connect; the interior flesh is typically pale and solid. Growth from soil in association with trees fits their mycorrhizal ecology. Color alone is weak because weather, age, camera white balance, and several unrelated orange fungi overlap.
 
 Jack-o’-lantern mushrooms (*Omphalotus* species) have true gills and commonly fruit in dense clusters from wood, including buried roots. False chanterelles and other orange-gilled species add regional complexity. Bioluminescence is not a practical field test: it may be faint, condition-dependent, and absent from an ordinary observation. A responsible comparison uses hymenium structure, substrate, grouping, internal flesh, geography, and a regional key together. If the underside is missing, blurred, or not mature enough to interpret, the evidence set is incomplete.
 
@@ -67,7 +67,7 @@ Jack-o’-lantern mushrooms (*Omphalotus* species) have true gills and commonly 
 
 A true morel hypothesis should be tested with a full longitudinal section. Cap attachment, the relationship between cap and stem, and the internal cavity are more informative than a “brainlike” silhouette. Species and regional groups vary, so a single slogan such as “hollow means safe” is not sufficient. *Gyromitra* and other lookalikes can differ in chambering, attachment, lobing, and internal cottony tissue, yet weathered specimens and photographs can obscure those distinctions.
 
-Toxicity within false-morel groups is not resolved by a history of local consumption or by parboiling advice found online. Chemistry can vary by species, specimen, preparation, and region, and cooking fumes can matter for some toxins. Do not use this guide to authorize eating a morel-like collection. Preserve an intact specimen and cross-section for a local expert who knows the regional taxa.
+Toxicity within false-morel groups is not resolved by a history of local consumption or by parboiling advice found online. FDA distinguishes poisoning associated with true morels from the gyromitrin hazard in some false morels. An uncertain morel-like specimen belongs outside the kitchen. Do not use this guide to authorize eating a morel-like collection. Preserve an intact specimen and cross-section for a local expert who knows the regional taxa.
 
 The [false morel species guide](/mushrooms/false-morel-mushroom-guide/) provides a dedicated *Gyromitra esculenta* evidence record and poison-response boundary; it does not turn an image match into a food decision.
 
@@ -109,7 +109,7 @@ Choose the next observation by information value. If two candidates differ prima
 
 ## What to do after suspected poisoning
 
-Symptoms after wild-mushroom ingestion are a medical problem, not an identification contest. Contact emergency services or the relevant poison center promptly; in the United States, Poison Help is 1-800-222-1222. Do not wait for symptoms to become severe and do not induce vomiting unless a medical professional directs it.
+Call a poison center immediately after suspected ingestion of an unidentified wild mushroom, even if the person feels well. In the United States, Poison Help is 1-800-222-1222. Call emergency services for collapse, seizures, trouble breathing, or inability to wake the person. Do not induce vomiting unless a medical professional directs it.
 
 When safe, retain uncooked specimens, trimmings, cooked leftovers, packaging, photographs, collection location, meal time, symptom timeline, and a list of everyone who ate the meal. Keep material separated and refrigerated as directed so an expert can examine it. Do not rely on a social-media identification before seeking care. Different diners can have different onset and severity, and delayed syndromes can be especially serious.
 
@@ -137,7 +137,7 @@ Seek urgent professional help and, when safe, preserve specimens, leftovers, pho
 
 ## References
 
-1. U.S. Health Resources and Services Administration. [Poison Help](https://poisonhelp.hrsa.gov/). Immediate U.S. poison-center access and emergency guidance.
+1. [North Carolina Poison Control — Mushrooms](https://www.ncpoisoncontrol.org/types-of-poisons/plants-and-mushrooms/mushrooms). Immediate poison-center access and response guidance.
 2. North American Mycological Association. [Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Syndrome-oriented toxicology and response context.
-3. Centers for Disease Control and Prevention. [Wild mushroom poisoning outbreak report](https://www.cdc.gov/mmwr/volumes/66/wr/mm6633a1.htm). Evidence that informal identification can lead to severe poisoning.
-4. Queensland Poisons Information Centre. [Mushroom poisoning](https://www.poisonsinfo.health.qld.gov.au/plants-and-mushrooms). Public-health advice emphasizing prompt professional assessment.
+3. Centers for Disease Control and Prevention. [Wild mushroom poisoning outbreak report](https://www.cdc.gov/mmwr/volumes/66/wr/mm6621a1.htm). Evidence that informal identification can lead to severe poisoning.
+4. [FDA — Investigation of Illnesses: Morel Mushrooms](https://www.fda.gov/food/outbreaks-foodborne-illness/investigation-illnesses-morel-mushrooms-may-2023). Distinguishes true morel outbreak findings from false morel poisoning.

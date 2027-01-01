@@ -17,12 +17,12 @@ imageSource: "Original locally rendered MushroomScope workflow diagram"
 imageLicense: "Original work; all rights reserved"
 imageNote: "Text-only diagram for recording field evidence. It depicts no species and provides no identification or edibility evidence."
 sources:
-  - title: "NCBI Taxonomy Browser"
-    url: "https://www.ncbi.nlm.nih.gov/taxonomy"
-  - title: "Global Biodiversity Information Facility — Species Search"
-    url: "https://www.gbif.org/species/search"
-  - title: "Mushroom Observer"
-    url: "https://mushroomobserver.org/"
+  - title: "US Forest Service — Collecting and Describing Macrofungi"
+    url: "https://research.fs.usda.gov/treesearch/7111"
+  - title: "GBIF — Data Quality Recommendations"
+    url: "https://techdocs.gbif.org/en/data-publishing/data-quality-recommendations"
+  - title: "North Carolina Poison Control — Mushrooms"
+    url: "https://www.ncpoisoncontrol.org/types-of-poisons/plants-and-mushrooms/mushrooms"
 faq:
   - question: "Can using habitat to identify mushrooms confirm that a mushroom is edible?"
     answer: "No. This guide organizes observations only. Never eat a wild mushroom unless a qualified local expert has examined the complete specimen in person."
@@ -139,7 +139,7 @@ Use local conservation and foraging regulations. Some places prohibit collection
 
 Several unrelated fungi share lawns, wood chips, conifer logs, or oak woodland. Substrate narrows the question but does not confirm edibility, toxicity, or species. Microscopy, chemistry, DNA, or expert examination may still be necessary. A correct habitat note also cannot reveal environmental residues or individual food tolerance.
 
-Never eat a wild mushroom because it grew in a “clean” forest or beside the “right” tree. For a food decision, seek a qualified local expert who can examine the complete fresh collection and rule out relevant dangerous species. If exposure has already occurred and symptoms are possible, contact local poison-control or emergency services rather than waiting for habitat-based identification online.
+Never eat a wild mushroom because it grew in a “clean” forest or beside the “right” tree. For a food decision, seek a qualified local expert who can examine the complete fresh collection and rule out relevant dangerous species. If someone may have eaten an unidentified mushroom, call a poison center immediately, even without symptoms.
 
 ## Interpretation limits
 
@@ -171,14 +171,15 @@ For fungi of old, low-nutrient turf, the [scarlet waxcap guide](/mushrooms/scarl
 
 Wood and root-zone records pose different evidence problems. The [Common bonnet guide](/mushrooms/common-bonnet-mushroom-guide/) maps direct attachment to decaying hardwood, whereas the [Purple brittlegill guide](/mushrooms/purple-brittlegill-mushroom-guide/) separates probable oak or beech partnership from leaves that merely landed beside a fruit body. The [Matsutake guide](/mushrooms/matsutake-mushroom-guide/) extends that discipline to non-destructive shiro-edge transects and protected locality records.
 
-## References
-
 Minute wood decomposers make the substrate boundary especially easy to miss. The [collared parachute guide](/mushrooms/collared-parachute-mushroom-guide/) traces a hairlike stem through litter to its actual hardwood twig rather than naming the nearest leaf.
 
 
 The [meadow waxcap field guide](/mushrooms/meadow-waxcap-guide/) shows how turf management, moss cover, repeat surveys, and complete grassland context should remain attached to a species record.
 
-1. National Center for Biotechnology Information. [NCBI Taxonomy Browser](https://www.ncbi.nlm.nih.gov/taxonomy). Nomenclature and lineage context for checking the taxon attached to an ecological record.
-2. Global Biodiversity Information Facility. [Species Search](https://www.gbif.org/species/search). Occurrence records whose coordinates, date, basis of record, and identification quality must be evaluated before ecological use.
-3. Mushroom Observer. [Observation database](https://mushroomobserver.org/). Community records that can preserve habitat photographs and identification discussion when original evidence is supplied.
 Large arcs in woodland litter need the same caution as lawn rings. The [trooping funnel guide](/mushrooms/trooping-funnel-mushroom-guide/) records the pattern together with scale, a central umbo, decurrent gills, and full stem bases instead of treating the troop as an identity card.
+
+## References
+
+1. [US Forest Service — Collecting and Describing Macrofungi](https://research.fs.usda.gov/treesearch/7111)
+2. [GBIF — Data Quality Recommendations](https://techdocs.gbif.org/en/data-publishing/data-quality-recommendations)
+3. [North Carolina Poison Control — Mushrooms](https://www.ncpoisoncontrol.org/types-of-poisons/plants-and-mushrooms/mushrooms)

@@ -19,7 +19,7 @@ sources:
   - title: "Iowa State University Extension — Tips for Collecting and Identifying Mushrooms"
     url: "https://yardandgarden.extension.iastate.edu/how-to/tips-collecting-and-identifying-mushrooms"
   - title: "University of Florida IFAS Extension — Stinkhorn Mushrooms"
-    url: "https://ask.ifas.ufl.edu/publication/pp345"
+    url: "https://sfyl.ifas.ufl.edu/lawn-and-garden/stinkhorn/"
   - title: "CDC — Accidental Poisonous Mushroom Ingestions, United States, 2016–2018"
     url: "https://www.cdc.gov/mmwr/volumes/70/wr/mm7010a1.htm"
   - title: "Oregon Health Authority — Mushroom Safety"
@@ -54,7 +54,7 @@ Start with the evidence that disappears first. Before moving a specimen, photogr
 Then record odor in a short, non-diagnostic sentence:
 
 1. Note whether there was a noticeable odor at normal working distance before handling.
-2. If you make a closer observation, do it briefly in open air; do not press your face to the specimen, inhale deeply, or put any material in your mouth.
+2. Record only odors you notice during ordinary handling outdoors. If none is apparent, record “none noticed” or “not assessed.”
 3. Write a comparison rather than a conclusion: for example, “none noticed,” “earthy,” “sweet,” “phenolic/chemical-like,” or “carrion-like.” If the comparison is uncertain, write “uncertain.”
 4. Record **when** it was noticed: intact, after a cut, after bruising, or only after the specimen warmed in a container. Also record rain, dryness, age, and whether several specimens agreed.
 5. Keep the odor note separate from the provisional identification. A key may give odor weight only after decisive structural and ecological characters are present.
@@ -77,17 +77,17 @@ Conflicts are meaningful. A “right” smell cannot rescue a specimen whose sub
 
 ## Standardize the observation environment
 
-Record odor outdoors or in a well-ventilated space, away from perfume, smoke, food, cleaners, and other specimens. Smell the intact collection cautiously from a normal distance first. If a regional key requires it, expose a small fresh surface and waft air toward the nose rather than inhaling deeply. Stop if irritation, dizziness, nausea, or breathing symptoms occur.
+Record odor outdoors or in a well-ventilated space, away from perfume, smoke, food, cleaners, and other specimens. Record odors apparent at normal working distance. If you notice a change during sectioning done for another field character, describe it without bringing the material closer to your face.
 
 Use separate clean tools and containers so one strong-smelling collection does not contaminate another. Record whether the odor came from cap, gills, stem base, cut flesh, or the storage container. Temperature, wetness, age, and time since collection belong in the note because volatile compounds change.
 
-People with asthma, fragrance sensitivity, mold allergy, or another respiratory vulnerability should avoid deliberate odor assessment. A trained second observer can record the character without requiring exposure from the vulnerable person.
+People with asthma, fragrance sensitivity, mold allergy, or another respiratory vulnerability should avoid deliberate odor assessment. Leave odor unassessed wherever it cannot be recorded comfortably and safely.
 
 ## Write intensity, timing, and tissue location
 
 Avoid a single label such as “mushroomy.” Describe intensity—absent, faint, moderate, or strong—and when it appeared. Terms used in keys include floury, anise-like, almond-like, radish-like, phenolic, inky, fishy, earthy, or garlic-like, but observers map odors to different memories.
 
-“Moderate radish-like odor from cut stem base after 30 seconds” is more reproducible than “strange.” Do not place reference chemicals beside the specimen. Ask a second observer independently when safe and record both descriptions rather than forcing agreement.
+“Moderate radish-like odor from cut stem base after 30 seconds” is more reproducible than “strange.” Do not place reference chemicals beside the specimen. If another observer noticed an odor during the same fieldwork, preserve their description independently.
 
 Photographs cannot preserve odor, so link the text to a field number, habitat images, measurements, and full anatomy. A later expert needs to know whether the scent was clear, uncertain, or not assessed.
 
@@ -97,7 +97,7 @@ Volatile compounds vary with developmental stage, hydration, temperature, damage
 
 Foul, sour, ammonia-like, or rotten odor can reflect deterioration, but lack of bad odor does not prove freshness or safety. Poisonous mushrooms can smell pleasant or neutral. Food mushrooms with slime, mold, foul odor, or unsafe storage history should be discarded without tasting.
 
-Record the intact odor before bruising and again after a defined cut when a local key calls for it. Keep one specimen unhandled as a comparison. Do not heat, burn, microwave, or chemically treat an unknown mushroom to make its odor stronger; this can release irritants and destroy evidence.
+If an odor is already apparent, note whether it was detected before or after ordinary specimen handling. Do not heat, burn, microwave, or chemically treat an unknown mushroom to make its odor stronger; this can release irritants and destroy evidence.
 
 ## Combine odor with anatomy and ecology
 
@@ -139,27 +139,16 @@ For ordinary observation, return the specimen to the field or dispose of it safe
 
 The [clustered bonnet field guide](/mushrooms/clustered-bonnet-mushroom-guide/) shows how a reported rancid or farinaceous odor must stay attached to specimen age, hardwood growth form, cap and gill evidence, and a regional key.
 
-## References
-
 The [common stinkhorn guide](/mushrooms/common-stinkhorn-guide/) applies this odor protocol to a timed gleba-and-insect record, showing why wind, temperature, stage, and distance must accompany a carrion-like description.
 
-### Treat odor as a timed observation, not a label
+## Compare independent notes without a new exposure
 
-Odor records become more comparable when the observer notes where the sample was smelled, whether tissue was intact or freshly cut, the elapsed time after cutting, ambient temperature, and whether the specimen was wet, chilled, old, or stored in plastic. Smell the intact cap and stem first, then expose a small fresh surface outdoors or in a well-ventilated place. Do not inhale deeply, place tissue in the nose, taste an unknown mushroom, or deliberately smell a decomposed specimen. Write the first neutral description before reading a field-guide phrase; expectations can turn a faint general odor into an imagined “almond” or “anise” match.
+If two observers already noticed an odor during a survey, ask them to write their descriptions before consulting a key or one another. Record weather, tissue condition, and distance. Keep disagreements visible, and give greater weight to anatomy and substrate when the odor is uncertain.
 
-Use shared reference materials only as calibration aids. A fresh anise seed, phenolic product label, flour, cucumber peel, or radish can help two observers explain what they mean, but a household comparison does not prove the mushroom produces the same compound. If observers disagree, preserve both descriptions and prioritize the structural, ecological, spore, microscopic, or molecular characters that actually separate the candidate taxa.
-
-## Run a blind duplicate odor check
-
-When odor is important to a candidate key, use a small repeatability check instead of negotiating one memorable adjective. Assign the collection number first and place two labeled, ventilated containers apart from food and living areas. Put comparable fresh tissue from the same collection in each, leaving a third empty container as an environmental control. A second observer should record each container independently without seeing the first observer's words or the proposed identification.
-
-For every observation, record whether tissue was intact or freshly exposed, the anatomical source, time since collection, time since cutting, temperature, moisture, and container material. Open the container at arm's length in a ventilated place and approach only enough to notice an odor; do not inhale deeply. Stop if the material is moldy, decomposing, irritating, or otherwise unsafe to handle.
-
-Compare the records at the level they actually support. Agreement on “faint, earthy, only after cutting” is more defensible than forcing both notes into a key's “meal-like” phrase. Disagreement is data: retain both descriptions and downgrade the weight of odor. The empty control can reveal soap, paper, vehicle, refrigerator, or container odors that would otherwise be attributed to the mushroom.
-
-Link the check to a measurement record rather than a species claim. The [field measurement guide](/identification/mushroom-field-measurement-guide/) provides a collection-number template for specimen condition, elapsed time, and independent anatomical evidence. Odor may help test a hypothesis, but it cannot rescue missing measurements, an incomplete base, unknown substrate, or a contradictory spore deposit.
+## References
 
 1. [Iowa State University Extension — Tips for Collecting and Identifying Mushrooms](https://yardandgarden.extension.iastate.edu/how-to/tips-collecting-and-identifying-mushrooms)
-2. [University of Florida IFAS Extension — Stinkhorn Mushrooms](https://ask.ifas.ufl.edu/publication/pp345)
+2. [University of Florida IFAS Extension — Stinkhorn Mushrooms](https://sfyl.ifas.ufl.edu/lawn-and-garden/stinkhorn/)
 3. [CDC — Accidental Poisonous Mushroom Ingestions, United States, 2016–2018](https://www.cdc.gov/mmwr/volumes/70/wr/mm7010a1.htm)
 4. [Oregon Health Authority — Mushroom Safety](https://www.oregon.gov/oha/ph/diseasesconditions/communicabledisease/pages/fs-mushroom-safety.aspx)
+5. [MushroomExpert — The genus Amanita](https://www.mushroomexpert.com/amanita.html)

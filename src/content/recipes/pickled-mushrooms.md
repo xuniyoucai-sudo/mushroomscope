@@ -22,8 +22,8 @@ sources:
     url: "https://nchfp.uga.edu/publications/usda-publications"
   - title: "FoodSafety.gov — People at Risk of Food Poisoning"
     url: "https://www.foodsafety.gov/people-at-risk"
-  - title: "USDA FSIS — Botulism"
-    url: "https://www.fsis.usda.gov/food-safety/foodborne-illness-and-disease/illnesses-and-pathogens/botulism"
+  - title: "CDC — Home-Canned Foods and Botulism"
+    url: "https://www.cdc.gov/botulism/prevention/home-canned-foods.html"
 faq:
   - question: "Are these quick pickled mushrooms shelf-stable?"
     answer: "No. This is a refrigerator recipe, not a tested canning formula. Keep the mushrooms chilled and do not store the sealed jar in a pantry, gift it as shelf-stable food, or substitute it for an approved home-canning process."
@@ -54,14 +54,14 @@ recipe:
     - "Wash hands, clean the work surface, and wipe the mushrooms with a damp towel or rinse them quickly. Trim the stem ends, then halve or quarter larger mushrooms so the pieces are similar in size."
     - "Bring a small saucepan of water to a simmer. Add the mushrooms and cook just until they lose their raw firmness, about 3 to 5 minutes. Drain well."
     - "Return the saucepan to the heat with the vinegar, water, sugar, salt, garlic, peppercorns, dill, and bay leaf. Bring the mixture to a brief boil, stirring until the sugar and salt dissolve."
-    - "Put the warm mushrooms in a clean heat-safe jar or shallow container. Pour the hot brine over them, keeping the pieces submerged; leave the lid loose until the container has stopped steaming."
+    - "Divide the mushrooms and hot brine between clean shallow heat-safe containers. Cover and refrigerate promptly, without waiting for the mushrooms to cool on the counter."
     - "Refrigerate promptly. Let the flavor develop for at least 2 hours before serving, then use the mushrooms cold or at room temperature only for the immediate meal."
     - "Keep refrigerated and use within 4 days. Do not treat this recipe as shelf-stable canning or reuse the brine for another batch."
 ---
 
-These tangy mushrooms are a **refrigerator condiment**, not a pantry-preserving project. A short simmer softens firm cultivated mushrooms, and a hot 5% vinegar brine seasons them quickly. Spoon them onto toast, fold them into a grain bowl, or serve them beside cheese and crackers.
+These tangy mushrooms are a **refrigerator condiment**, not a pantry-preserving project. A short simmer softens firm cultivated mushrooms, and a hot brine made with 5%-acidity vinegar seasons them quickly. Spoon them onto toast, fold them into a grain bowl, or serve them beside cheese and crackers.
 
-The crucial distinction is storage: put the finished mushrooms in the refrigerator promptly and use them within four days. A jar that seals as it cools is not evidence that it is safe at room temperature. The National Center for Home Food Preservation says acid level and tested proportions matter for pickled foods, while USDA warns that low-oxygen storage of improperly processed food can support botulism risk. This recipe does **not** provide a tested canning process.
+The crucial distinction is storage: put the finished mushrooms in the refrigerator promptly and use them within four days. A jar that seals as it cools is not evidence that it is safe at room temperature. The National Center for Home Food Preservation says acid level and tested proportions matter for pickled foods, while CDC warns that low-oxygen storage of improperly processed food can support botulism risk. This recipe does **not** provide a tested canning process.
 
 ## What makes this a quick pickle
 
@@ -89,7 +89,7 @@ Do not reduce the vinegar because the brine tastes sharp. Add a pinch more sugar
 1. **Prepare even pieces.** Trim the stem ends and halve or quarter larger mushrooms. Equal pieces cook more evenly and are easier to keep below the brine.
 2. **Briefly simmer, then drain.** This recipe uses a short cook for a tender, less spongy texture. It is not a substitute for a prescribed canning heat process.
 3. **Boil the seasoned brine.** Dissolve the salt and sugar in the vinegar-water mixture, then pour it over the mushrooms while both are warm.
-4. **Cool safely.** Cover only after the container has stopped steaming, then refrigerate without delay. A shallow container can cool more quickly than a very deep one.
+4. **Chill promptly.** Divide the mushrooms and brine between shallow heat-safe containers. Cover and refrigerate them promptly without waiting for the steam to stop.
 5. **Let the flavor settle.** Two hours is enough for a lightly seasoned batch. Overnight gives a more integrated flavor, but it remains a chilled, short-storage food.
 
 The finished mushrooms should smell clean and vinegary, not yeasty, musty, or sour in an unexpected way. A sealed lid, a clear brine, or a strong vinegar smell cannot prove safety. Throw the batch away if you notice mold, slime, bubbling, a swollen container, or an off odor.
@@ -98,7 +98,7 @@ The finished mushrooms should smell clean and vinegary, not yeasty, musty, or so
 
 Use a clean heat-safe jar or shallow food container large enough to hold the mushrooms and brine without overflowing. Inspect glass for chips or cracks and follow its manufacturer’s temperature limits; do not pour boiling liquid into an unsuitable cold container. A wide container makes it easier to submerge pieces and remove a serving with a clean utensil.
 
-The lid is a refrigerator cover, not a canning closure. Leave it loose while visible steam dissipates according to the written method, then refrigerate promptly. Do not wait for the entire container to reach room temperature on the counter. Keep it upright where raw animal-food liquids cannot drip onto it and where refrigerator air can circulate.
+The lid is a refrigerator cover, not a canning closure. Cover the shallow containers and refrigerate promptly. Do not wait for the entire container to reach room temperature on the counter. Keep it upright where raw animal-food liquids cannot drip onto it and where refrigerator air can circulate.
 
 If a button or lid pulls inward as the jar cools, that physical seal does not create a tested shelf-stable product. Label the container “refrigerate” with the preparation date, and do not store it in a pantry, ship it without temperature control, or present it as home-canned food.
 
@@ -144,7 +144,7 @@ If a guest has a severe reaction, breathing difficulty, or other urgent symptoms
 
 ## Storage and food-safety boundaries
 
-Refrigerate the mushrooms within two hours of preparation; use one hour as the limit if the food has been above 90°F / 32°C. FoodSafety.gov advises using cooked leftovers within four days. Keep the brine-covered mushrooms cold, use a clean utensil for each serving, and return the container to the refrigerator rather than leaving it on a buffet.
+Refrigerate the mushrooms within two hours of preparation; use one hour as the limit if the surrounding air is above 90°F / 32°C. Keep the refrigerator at or below 40°F / 4°C. FoodSafety.gov advises using cooked leftovers within four days. Keep the brine-covered mushrooms cold, use a clean utensil for each serving, and return the container to the refrigerator rather than leaving it on a buffet.
 
 This is not a fermented pickle, pressure-canned mushroom recipe, or water-bath canning recipe. Do not process this jar, alter it for room-temperature storage, vacuum seal it for the pantry, or reuse its brine. Anyone who is pregnant, immunocompromised, older, or feeding young children should be especially careful with refrigerated leftovers and discard questionable food rather than taste-testing it.
 
@@ -178,16 +178,10 @@ Do not compensate for floating mushrooms by diluting the brine or packing in ext
 
 If garlic, herbs or chili are changed, record their masses and keep the vinegar-to-water formula fixed. Oil is not a substitute for brine and should not form a thick anaerobic layer over refrigerated vegetables. Discard a batch with gas, bulging, mold, ropey liquid or an unexpected odor rather than tasting it to diagnose the problem.
 
-## Compare crispness with one controlled cooling change
-
-Divide one cooked batch between two identical clean jars. Cool the first jar promptly in the refrigerator after the initial steam subsides; allow the second only the recipe's specified brief room-temperature settling period before refrigeration. Record jar temperature at filling, after 30 minutes and when fully cold, then compare mushroom firmness after 24 hours using pieces of the same size.
-
-This trial shows whether extra hot holding softens the mushrooms in your process without altering acidity. It must not be used to justify extended counter storage. Keep both jars refrigerated, label the preparation date, use clean utensils, and follow the conservative storage window in the recipe. For shelf-stable mushrooms, use a tested canning process from the National Center for Home Food Preservation rather than adapting this formula.
-
 ## References
 
 1. National Center for Home Food Preservation. [Complete Guide to Home Canning](https://nchfp.uga.edu/publications/usda-publications). Sections on pickled foods explain why tested proportions and known vinegar acidity matter.
 2. FoodSafety.gov. [People at Risk of Food Poisoning](https://www.foodsafety.gov/people-at-risk). Refrigeration and leftover timing guidance.
-3. USDA Food Safety and Inspection Service. [Botulism](https://www.fsis.usda.gov/food-safety/foodborne-illness-and-disease/illnesses-and-pathogens/botulism). Background on improper home processing and low-oxygen food storage.
+3. CDC. [Home-Canned Foods and Botulism](https://www.cdc.gov/botulism/prevention/home-canned-foods.html). Background on improper home processing and low-oxygen food storage.
 
 *Editorial note: reviewed September 28, 2026. This page intentionally does not provide a shelf-stable preservation method.*

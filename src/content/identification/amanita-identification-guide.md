@@ -22,7 +22,9 @@ sources:
   - title: "NAMA — Mushroom Poisoning Syndromes"
     url: "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
   - title: "GBIF — Amanita"
-    url: "https://www.gbif.org/species/6005964"
+    url: "https://api.gbif.org/v1/species/6005964"
+  - title: "MushroomExpert — The Genus Amanita"
+    url: "https://www.mushroomexpert.com/amanita.html"
 faq:
   - question: "What features should be checked when Amanita is possible?"
     answer: "Document the entire stem base, universal-veil remnants, partial veil or ring, free-gill attachment, spore color, cap margin, developmental stage, tree partners, region, and microscopic evidence."
@@ -150,7 +152,7 @@ Amatoxin illness can begin after a delay, and a person may seem to improve befor
 
 Red or orange caps with pale warts are associated in popular culture with *Amanita muscaria*, but cap color varies and related species differ by region. These mushrooms are linked to isoxazole compounds rather than the amatoxin syndrome.
 
-NAMA emphasizes that muscarine is not the relevant explanation for *A. muscaria* poisoning. This distinction belongs to clinicians and toxicologists; readers should not diagnose themselves from a common name or anticipated symptom list.
+NAMA attributes the characteristic neurologic syndrome chiefly to ibotenic acid and muscimol. This distinction belongs to clinicians and toxicologists; readers should not diagnose themselves from a common name or anticipated symptom list.
 
 ## Amanita smithiana and matsutake confusion
 
@@ -199,7 +201,7 @@ Use an app only to generate comparison candidates. Never use it to authorize eat
 
 ## Cooking does not solve Amanita toxicity
 
-CDC states that cooking does not remove or inactivate mushroom toxins. Recipes claiming boiling, soaking, drying, pickling, or discarding water makes an unknown *Amanita* safe should not be generalized. Some traditional practices concern specific expertly identified taxa and do not transfer across the genus.
+CDC reports that normal cooking does not inactivate amatoxins. Do not try to make an unknown Amanita safe to eat by cooking, soaking, drying, or discarding water.
 
 This page deliberately provides no edible-species list. The downside of a regional naming error includes irreversible organ injury.
 
@@ -217,9 +219,9 @@ Photograph before removal if safe. Trees can support recurring fruiting, so one 
 
 ## Image and editorial limits
 
-The cover is an original AI editorial illustration designed to show variation in universal-veil remnants, a partial-veil ring, white gills, and full bases. It was regenerated after the first candidate showed an overly regular base that could mislead. The accepted image remains illustrative, not a genus template or voucher.
+The cover is a text and geometric field-record diagram. It prompts the reader to record the complete base and preserve uncertainty. It shows no mushroom specimen.
 
-This draft has editorial review only; no named toxicologist, clinician, or taxonomist reviewed it. Medical statements are limited to public-health guidance and do not constitute treatment advice.
+This page received editorial review. No named toxicologist, clinician, or taxonomist reviewed it. Medical statements are limited to public-health guidance and do not constitute treatment advice.
 
 ## Score veil evidence across a developmental series
 
@@ -262,6 +264,8 @@ For applied examples, compare the red, warted, concentrically zoned base in the 
 1. Centers for Disease Control and Prevention. [Amanita Species Mushroom Poisonings — Northern California, November 2025–March 2026](https://www.cdc.gov/mmwr/volumes/75/wr/mm7520a2.htm). Public-health evidence for delayed amatoxin risk, visual misidentification limits, and immediate poison-control response.
 2. Centers for Disease Control and Prevention. [Health Care Utilization and Outcomes Associated with Accidental Poisonous Mushroom Ingestions — United States, 2016–2018](https://www.cdc.gov/mmwr/volumes/70/wr/mm7010a1.htm). National accidental-ingestion context.
 3. North American Mycological Association. [Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Syndrome context; not a substitute for emergency care.
-4. Global Biodiversity Information Facility. [*Amanita* genus record](https://www.gbif.org/species/6005964). Taxonomic and occurrence-data checkpoint, not a regional key.
+4. Global Biodiversity Information Facility. [*Amanita* genus record](https://api.gbif.org/v1/species/6005964). Taxonomic and occurrence-data checkpoint, not a regional key.
 
-*Editorial review: September 10, 2026. No named toxicologist, clinician, or taxonomist reviewed this page. Recheck public-health advice, poison-center access, taxonomy, and source links before acting on a real specimen.*
+5. Michael Kuo. [The Genus Amanita](https://www.mushroomexpert.com/amanita.html). Regional morphology, including universal- and partial-veil variation and limits of visual comparison.
+
+*Editorial review: January 1, 2027. No named toxicologist, clinician, or taxonomist reviewed this page. Recheck public-health advice, poison-center access, taxonomy, and source links before acting on a real specimen.*
