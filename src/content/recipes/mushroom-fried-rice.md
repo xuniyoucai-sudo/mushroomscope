@@ -11,12 +11,12 @@ revisionSummary: "Added rice surface-moisture tests, clump separation, shiitake 
 draft: false
 featured: false
 relatedEntries: ["mushrooms/shiitake-mushroom-guide", "recipes/shiitake-noodle-stir-fry", "health/mushroom-nutrition-guide"]
-coverImage: "../../assets/recipes/mushroom-fried-rice.jpg"
-coverAlt: "Bowl of mushroom fried rice with peas, carrots, egg, and scallions"
-imageCredit: "Original MushroomScope editorial illustration"
-imageSource: "MushroomScope editorial production"
+coverImage: "../../assets/recipes/mushroom-fried-rice-method.webp"
+coverAlt: "Cooking diagram: brown mushrooms separately, stir-fry the cooked rice, combine and season."
+imageCredit: "MushroomScope Editorial Team"
+imageSource: "Original locally rendered MushroomScope method diagram"
 imageLicense: "Original work; all rights reserved"
-imageNote: "Original MushroomScope editorial food illustration using cultivated culinary mushrooms."
+imageNote: "Original text-only diagram summarizing the recipe method. It depicts no species or claimed test result."
 sources:
   - title: "FDA — Selecting and Serving Produce Safely"
     url: "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"

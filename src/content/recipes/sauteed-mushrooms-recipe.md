@@ -11,12 +11,12 @@ revisionSummary: "Added pan-load calibration, cut-specific browning endpoints, f
 draft: false
 featured: false
 relatedEntries: ["mushrooms/cremini-mushroom-guide", "recipes/mushroom-barley-soup", "recipes/garlic-butter-oyster-mushrooms"]
-coverImage: "../../assets/recipes/sauteed-mushrooms-recipe.jpg"
-coverAlt: "Browned cultivated cremini mushrooms sautéed with garlic, parsley, and thyme in a wide skillet"
-imageCredit: "Original MushroomScope editorial illustration"
-imageSource: "MushroomScope editorial production"
+coverImage: "../../assets/recipes/sauteed-mushrooms-recipe-method.webp"
+coverAlt: "Cooking diagram: dry and slice evenly, brown without crowding, add garlic and herbs at the end."
+imageCredit: "MushroomScope Editorial Team"
+imageSource: "Original locally rendered MushroomScope method diagram"
 imageLicense: "Original work; all rights reserved"
-imageNote: "Original MushroomScope editorial food illustration using cultivated culinary mushrooms."
+imageNote: "Original text-only diagram summarizing the recipe method. It depicts no species or claimed test result."
 sources:
   - title: "FDA — Selecting and Serving Produce Safely"
     url: "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"

@@ -217,7 +217,7 @@ The [beginner growing guide](/growing/mushroom-growing-beginners/) provides safe
 
 ## Image and editorial limits
 
-The cover is an original AI editorial illustration checked for smooth gray clustered caps, radial grooves, woody substrate, pale stems, natural scale, and distinction from shaggy mane. It is not a voucher image and cannot determine identity or alcohol risk.
+The cover is Garrett Taylor’s field photograph from a community-reviewed iNaturalist observation. The close view records the cluster beside a tree base. Complete stem bases and microscopic characters are outside the frame, so the image cannot determine the identity or alcohol risk of a different collection.
 
 Review status is editorial. No named toxicologist or clinician reviewed this draft, and no passage should be read as diagnosis or treatment advice.
 

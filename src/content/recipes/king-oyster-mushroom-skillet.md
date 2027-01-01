@@ -9,12 +9,12 @@ publishDate: 2026-10-07
 draft: false
 featured: false
 relatedEntries: ["mushrooms/king-oyster-mushroom-guide", "recipes/sauteed-mushrooms-recipe", "recipes/garlic-butter-oyster-mushrooms"]
-coverImage: "../../assets/recipes/king-oyster-mushroom-skillet-v2.png"
-coverAlt: "Thick king oyster mushroom medallions and lengthwise slabs browned in a cast-iron skillet"
-imageCredit: "Original MushroomScope AI-assisted editorial image"
-imageSource: "MushroomScope editorial production with OpenAI image generation"
+coverImage: "../../assets/recipes/king-oyster-mushroom-skillet-method.webp"
+coverAlt: "Cooking diagram: cut even pieces, sear without crowding, season at the finish."
+imageCredit: "MushroomScope Editorial Team"
+imageSource: "Original locally rendered MushroomScope method diagram"
 imageLicense: "Original work; all rights reserved"
-imageNote: "AI-assisted culinary illustration using cultivated king oyster mushrooms; not identification evidence."
+imageNote: "Original text-only diagram summarizing the recipe method. It depicts no species or claimed test result."
 sources:
   - title: "FDA — Selecting and Serving Produce Safely"
     url: "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"

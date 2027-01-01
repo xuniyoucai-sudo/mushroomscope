@@ -8,12 +8,12 @@ author: "MushroomScope Editorial Team"
 publishDate: 2026-09-13
 updatedDate: 2026-11-15
 revisionSummary: "Added separate evaporation and egg-setting clocks plus a reproducible filling-placement map and tear-location diagnosis."
-coverImage: "../../assets/recipes/mushroom-omelet-editorial-v2.png"
-coverAlt: "AI editorial illustration of a folded golden omelet filled with browned cremini mushrooms and fresh herbs"
-imageCredit: "Original AI editorial illustration created for MushroomScope"
-imageSource: "MushroomScope editorial production"
+coverImage: "../../assets/recipes/mushroom-omelet-method.webp"
+coverAlt: "Cooking diagram: cook moisture out of the filling, set the eggs over gentle heat, fill and fold."
+imageCredit: "MushroomScope Editorial Team"
+imageSource: "Original locally rendered MushroomScope method diagram"
 imageLicense: "Original work; all rights reserved"
-imageNote: "AI-generated editorial illustration; not a photograph of a tested batch. Use the written egg-doneness and food-safety cues."
+imageNote: "Original text-only diagram summarizing the recipe method. It depicts no species or claimed test result."
 draft: false
 featured: false
 relatedEntries: ["recipes/sauteed-mushrooms-recipe", "mushrooms/cremini-mushroom-guide", "health/cooked-vs-raw-mushrooms"]
@@ -173,7 +173,7 @@ Reheat gently in a covered skillet with a teaspoon of water, then uncover, or us
 
 Use commercially sourced cultivated mushrooms or material confirmed by qualified local expertise. Cooking cannot correct a poisonous lookalike. Keep egg shells and any raw egg drips away from cooked filling and serving utensils, and wash hands after handling shells.
 
-The cover is an original AI editorial illustration checked for a plausible fold, browned cultivated mushroom filling, skillet geometry, and absence of raw-egg imagery. It is not evidence of a kitchen test. This is culinary education, not individualized medical or nutrition advice.
+The cover summarizes the written cooking method as a text diagram. No independent kitchen test is documented for this recipe.
 
 ## Frequently asked questions
 

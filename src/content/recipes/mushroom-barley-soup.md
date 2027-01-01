@@ -11,12 +11,12 @@ revisionSummary: "Added barley hydration checkpoints, broth-reserve accounting, 
 draft: false
 featured: false
 relatedEntries: ["recipes/creamy-mushroom-soup", "recipes/sauteed-mushrooms-recipe", "mushrooms/cremini-mushroom-guide"]
-coverImage: "../../assets/recipes/mushroom-barley-soup.png"
-coverAlt: "Bowl of mushroom barley soup with sliced brown mushrooms, pearl barley, carrots, celery, and parsley"
-imageCredit: "Original AI-assisted MushroomScope editorial image, generated 2026-08-15"
-imageSource: "MushroomScope editorial production"
+coverImage: "../../assets/recipes/mushroom-barley-soup-method.webp"
+coverAlt: "Cooking diagram: brown the mushrooms, simmer the pearl barley, adjust the broth at the end."
+imageCredit: "MushroomScope Editorial Team"
+imageSource: "Original locally rendered MushroomScope method diagram"
 imageLicense: "Original work; all rights reserved"
-imageNote: "Original illustrative food image showing cultivated culinary mushrooms; it is not a food-safety assessment or a guide to identifying wild mushrooms."
+imageNote: "Original text-only diagram summarizing the recipe method. It depicts no species or claimed test result."
 sources:
   - title: "FDA — Selecting and Serving Produce Safely"
     url: "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"

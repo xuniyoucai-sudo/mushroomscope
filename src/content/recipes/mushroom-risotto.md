@@ -11,12 +11,12 @@ revisionSummary: "Added stock-absorption logging, pan-width calibration, grain-c
 draft: false
 featured: false
 relatedEntries: ["recipes/sauteed-mushrooms-recipe", "mushrooms/cremini-mushroom-guide", "recipes/mushroom-pasta"]
-coverImage: "../../assets/recipes/mushroom-risotto.jpg"
-coverAlt: "Creamy mushroom risotto finished with parsley and browned cultivated mushrooms"
-imageCredit: "Original MushroomScope editorial illustration"
-imageSource: "MushroomScope editorial production"
+coverImage: "../../assets/recipes/mushroom-risotto-method.webp"
+coverAlt: "Cooking diagram: brown the cremini, add broth to the rice gradually, fold the mushrooms back in."
+imageCredit: "MushroomScope Editorial Team"
+imageSource: "Original locally rendered MushroomScope method diagram"
 imageLicense: "Original work; all rights reserved"
-imageNote: "Original MushroomScope editorial food illustration using cultivated culinary mushrooms. It is a serving image, not a recipe test record."
+imageNote: "Original text-only diagram summarizing the recipe method. It depicts no species or claimed test result."
 sources:
   - title: "FDA — Selecting and Serving Produce Safely"
     url: "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"

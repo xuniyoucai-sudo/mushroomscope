@@ -10,12 +10,12 @@ revisionSummary: "Added cap-thickness grouping, marinade uptake limits, grate-zo
 draft: false
 featured: false
 relatedEntries: ["mushrooms/cremini-mushroom-guide", "recipes/stuffed-portobello-mushrooms", "health/cooked-vs-raw-mushrooms"]
-coverImage: "../../assets/recipes/grilled-portobello-burgers.jpg"
-coverAlt: "Two grilled portobello mushroom burgers with lettuce, tomato, and red onion"
-imageCredit: "Original MushroomScope editorial illustration"
-imageSource: "MushroomScope editorial production"
+coverImage: "../../assets/recipes/grilled-portobello-burgers-method.webp"
+coverAlt: "Cooking diagram: prepare the caps, grill until tender, assemble on toasted buns."
+imageCredit: "MushroomScope Editorial Team"
+imageSource: "Original locally rendered MushroomScope method diagram"
 imageLicense: "Original work; all rights reserved"
-imageNote: "Original MushroomScope editorial food illustration using cultivated culinary mushrooms."
+imageNote: "Original text-only diagram summarizing the recipe method. It depicts no species or claimed test result."
 sources:
   - title: "FDA — Selecting and Serving Produce Safely"
     url: "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"

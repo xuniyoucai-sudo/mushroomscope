@@ -11,12 +11,12 @@ revisionSummary: "Added bread moisture barriers, topping-to-toast ratios, assemb
 draft: false
 featured: false
 relatedEntries: ["recipes/sauteed-mushrooms-recipe", "recipes/mushroom-pasta", "mushrooms/cremini-mushroom-guide"]
-coverImage: "../../assets/recipes/mushroom-toast-editorial-v2.jpg"
-coverAlt: "Two slices of toasted sourdough topped with browned cultivated mushrooms, a light spread, and thyme"
-imageCredit: "Original MushroomScope editorial illustration"
-imageSource: "MushroomScope editorial production"
+coverImage: "../../assets/recipes/mushroom-toast-method.webp"
+coverAlt: "Cooking diagram: brown the sliced mushrooms, toast bread separately, assemble just before serving."
+imageCredit: "MushroomScope Editorial Team"
+imageSource: "Original locally rendered MushroomScope method diagram"
 imageLicense: "Original work; all rights reserved"
-imageNote: "Original AI-generated MushroomScope editorial food image illustrating the finished mushroom toast."
+imageNote: "Original text-only diagram summarizing the recipe method. It depicts no species or claimed test result."
 sources:
   - title: "FDA — Selecting and Serving Produce Safely"
     url: "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"

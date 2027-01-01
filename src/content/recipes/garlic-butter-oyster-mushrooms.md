@@ -10,12 +10,12 @@ revisionSummary: "Added a short AI-generated skillet demonstration and clarified
 draft: false
 featured: false
 relatedEntries: ["mushrooms/oyster-mushroom-guide", "growing/grow-oyster-mushrooms-home", "recipes/sauteed-mushrooms-recipe"]
-coverImage: "../../assets/recipes/garlic-butter-oyster-mushrooms.jpg"
-coverAlt: "Garlic butter oyster mushrooms browned in a cast-iron skillet"
-imageCredit: "Original MushroomScope editorial illustration"
-imageSource: "MushroomScope editorial production"
+coverImage: "../../assets/recipes/garlic-butter-oyster-mushrooms-method.webp"
+coverAlt: "Cooking diagram: tear into broad strips, brown in a loose layer, finish with garlic butter."
+imageCredit: "MushroomScope Editorial Team"
+imageSource: "Original locally rendered MushroomScope method diagram"
 imageLicense: "Original work; all rights reserved"
-imageNote: "Original MushroomScope editorial food illustration using cultivated culinary mushrooms."
+imageNote: "Original text-only diagram summarizing the recipe method. It depicts no species or claimed test result."
 sources:
   - title: "FDA — Selecting and Serving Produce Safely"
     url: "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"

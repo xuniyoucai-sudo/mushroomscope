@@ -8,10 +8,10 @@ author: "MushroomScope Editorial Team"
 publishDate: 2026-09-11
 updatedDate: 2026-11-05
 revisionSummary: "Added species-specific pre-cooking lanes, a topping moisture ledger, dough-temperature controls, and a repeatable bake-position test."
-coverImage: "../../assets/recipes/wild-mushroom-pizza-editorial-v2.png"
-coverAlt: "AI editorial illustration of a thin-crust pizza topped with browned cremini, oyster, and maitake mushrooms"
-imageCredit: "Original AI editorial illustration created for MushroomScope"
-imageNote: "AI-generated editorial illustration; not a tested pizza photograph. The depicted mushrooms represent verified commercial products, not foraged specimens."
+coverImage: "../../assets/recipes/wild-mushroom-pizza-method.webp"
+coverAlt: "Cooking diagram: use labeled culinary mushrooms, cook off excess moisture, bake with thyme and mozzarella."
+imageCredit: "MushroomScope Editorial Team"
+imageNote: "Original text-only diagram summarizing the recipe method. It depicts no species or claimed test result."
 draft: false
 featured: false
 relatedEntries: ["recipes/sauteed-mushrooms-recipe", "mushrooms/oyster-mushroom-guide", "mushrooms/maitake-mushroom-guide"]
@@ -175,7 +175,7 @@ Reheat in a skillet over medium-low with a lid for the first few minutes to warm
 
 Cooking is not an identification method. A high-temperature pizza oven cannot make a poisonous mushroom safe, and one misidentified piece contaminates the mixed topping. Retain supplier labels when serving people who need allergen or ingredient information.
 
-The cover is an original AI editorial illustration checked for plausible cultivated mushroom forms, restrained moisture, pizza anatomy, and no wild-foraging implication. It is not a documented kitchen test. This page provides culinary education, not clinical or dietetic advice.
+The cover summarizes the written cooking method as a text diagram. No independent kitchen test is documented for this recipe.
 
 ## Frequently asked questions
 

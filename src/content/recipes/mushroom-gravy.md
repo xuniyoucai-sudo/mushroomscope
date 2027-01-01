@@ -11,12 +11,12 @@ revisionSummary: "Added roux hydration stages, reduction accounting, mushroom pa
 draft: false
 featured: false
 relatedEntries: ["recipes/sauteed-mushrooms-recipe", "recipes/mushroom-risotto", "mushrooms/cremini-mushroom-guide"]
-coverImage: "../../assets/recipes/mushroom-gravy-editorial-v2.jpg"
-coverAlt: "Brown mushroom gravy with sliced mushrooms in a ceramic gravy boat beside mashed potatoes"
-imageCredit: "Original MushroomScope editorial illustration"
-imageSource: "MushroomScope editorial production"
+coverImage: "../../assets/recipes/mushroom-gravy-method.webp"
+coverAlt: "Cooking diagram: brown sliced mushrooms, add stock gradually, simmer to serving thickness."
+imageCredit: "MushroomScope Editorial Team"
+imageSource: "Original locally rendered MushroomScope method diagram"
 imageLicense: "Original work; all rights reserved"
-imageNote: "Original AI-generated MushroomScope editorial food image illustrating the finished gravy and a serving context."
+imageNote: "Original text-only diagram summarizing the recipe method. It depicts no species or claimed test result."
 sources:
   - title: "FDA — Selecting and Serving Produce Safely"
     url: "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"

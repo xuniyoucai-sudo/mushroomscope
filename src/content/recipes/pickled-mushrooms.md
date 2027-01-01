@@ -11,12 +11,12 @@ revisionSummary: "Added a retained-brine mass check, a jar cooling curve, and a 
 draft: false
 featured: false
 relatedEntries: ["recipes/sauteed-mushrooms-recipe", "growing/store-homegrown-mushrooms", "mushrooms/cremini-mushroom-guide"]
-coverImage: "../../assets/recipes/quick-pickled-mushrooms.jpg"
-coverAlt: "Glass jar of sliced quick pickled button mushrooms with dill, garlic, and peppercorns beside a serving bowl"
-imageCredit: "Original MushroomScope editorial image generated with OpenAI image tools"
-imageSource: "MushroomScope editorial production"
+coverImage: "../../assets/recipes/pickled-mushrooms-method.webp"
+coverAlt: "Cooking diagram: prepare the refrigerator brine, cool and refrigerate, keep the finished batch cold."
+imageCredit: "MushroomScope Editorial Team"
+imageSource: "Original locally rendered MushroomScope method diagram"
 imageLicense: "Original work; all rights reserved"
-imageNote: "Original illustrative food image for MushroomScope. It shows a serving idea only; it is not a preservation method, recipe test record, or food-safety assessment."
+imageNote: "Original text-only diagram summarizing the recipe method. It depicts no species or claimed test result."
 sources:
   - title: "National Center for Home Food Preservation — Complete Guide to Home Canning"
     url: "https://nchfp.uga.edu/publications/usda-publications"

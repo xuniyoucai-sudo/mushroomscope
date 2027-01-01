@@ -11,11 +11,11 @@ revisionSummary: "Added a weighed cap-draining method, filling-ratio controls, g
 draft: false
 featured: false
 relatedEntries: ["mushrooms/cremini-mushroom-guide", "recipes/grilled-portobello-burgers", "health/cooked-vs-raw-mushrooms"]
-coverImage: "../../assets/recipes/stuffed-portobello-mushrooms.jpg"
-coverAlt: "Baked portobello mushrooms stuffed with spinach and a golden crumb topping"
-imageCredit: "Original MushroomScope editorial illustration"
-imageNote: "Original MushroomScope editorial food illustration using cultivated culinary mushrooms."
-imageSource: "MushroomScope editorial production"
+coverImage: "../../assets/recipes/stuffed-portobello-mushrooms-method.webp"
+coverAlt: "Cooking diagram: prepare the caps, add the filling, bake until tender."
+imageCredit: "MushroomScope Editorial Team"
+imageNote: "Original text-only diagram summarizing the recipe method. It depicts no species or claimed test result."
+imageSource: "Original locally rendered MushroomScope method diagram"
 imageLicense: "Original work; all rights reserved"
 sources:
   - title: "FDA — Selecting and Serving Produce Safely"

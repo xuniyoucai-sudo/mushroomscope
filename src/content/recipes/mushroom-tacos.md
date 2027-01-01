@@ -11,12 +11,12 @@ revisionSummary: "Added a measured pan-load test, soluble-seasoning timing, and 
 draft: false
 featured: false
 relatedEntries: ["recipes/sauteed-mushrooms-recipe", "mushrooms/cremini-mushroom-guide", "recipes/garlic-butter-oyster-mushrooms"]
-coverImage: "../../assets/recipes/mushroom-tacos-v2.png"
-coverAlt: "Three corn tortillas filled with browned cremini mushrooms, black beans, red cabbage, cilantro, and lime wedges on a terracotta plate"
-imageCredit: "Original MushroomScope editorial image generated with OpenAI image tools"
-imageSource: "MushroomScope editorial production"
+coverImage: "../../assets/recipes/mushroom-tacos-method.webp"
+coverAlt: "Cooking diagram: brown the mushroom filling, warm the black beans, finish with lime."
+imageCredit: "MushroomScope Editorial Team"
+imageSource: "Original locally rendered MushroomScope method diagram"
 imageLicense: "Original work; all rights reserved"
-imageNote: "Original AI-generated natural-light editorial food image for MushroomScope. It shows a serving idea only; it is not a recipe test record or food-safety assessment."
+imageNote: "Original text-only diagram summarizing the recipe method. It depicts no species or claimed test result."
 sources:
   - title: "FDA — Selecting and Serving Produce Safely"
     url: "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"

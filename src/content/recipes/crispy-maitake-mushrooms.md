@@ -8,12 +8,12 @@ author: "MushroomScope Editorial Team"
 publishDate: 2026-09-10
 updatedDate: 2026-11-05
 revisionSummary: "Added a cluster-density trial, oil-by-mass controls, rack-position calibration, and a measured re-crisping workflow for repeatable edge texture."
-coverImage: "../../assets/recipes/crispy-maitake-mushrooms-editorial-v2.png"
-coverAlt: "AI editorial illustration of browned maitake clusters with crisp frilled edges on a dark sheet pan"
-imageCredit: "Original AI editorial illustration created for MushroomScope"
-imageSource: "MushroomScope editorial production"
+coverImage: "../../assets/recipes/crispy-maitake-mushrooms-method.webp"
+coverAlt: "Cooking diagram: separate into clusters, space on the tray, check the frilled edges."
+imageCredit: "MushroomScope Editorial Team"
+imageSource: "Original locally rendered MushroomScope method diagram"
 imageLicense: "Original work; all rights reserved"
-imageNote: "AI-generated editorial illustration; not a photograph of a tested batch. Use the written browning and tenderness cues."
+imageNote: "Original text-only diagram summarizing the recipe method. It depicts no species or claimed test result."
 draft: false
 featured: false
 relatedEntries: ["mushrooms/maitake-mushroom-guide", "recipes/air-fryer-mushrooms", "recipes/sauteed-mushrooms-recipe"]
@@ -167,7 +167,7 @@ Reheat in a 425°F oven on an uncrowded tray for several minutes or in a dry ski
 
 Use authenticated cultivated maitake or a product confirmed for food by qualified local expertise. Cooking does not make a poisonous lookalike safe. Anyone with a known mushroom allergy or an individual dietary restriction should use appropriate professional advice; this recipe makes no disease-treatment or supplement claim.
 
-The cover is an original AI editorial illustration. It was checked for frilled maitake structure, credible tray browning, clear composition, and absence of misleading wild-harvest context. It is not proof of a kitchen test or exact final appearance.
+The cover summarizes the written cooking method as a text diagram. No independent kitchen test is documented for this recipe.
 
 ## Frequently asked questions
 

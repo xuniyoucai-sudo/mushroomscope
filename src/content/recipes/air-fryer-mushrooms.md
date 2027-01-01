@@ -11,12 +11,12 @@ revisionSummary: "Added basket-load calibration, coating pickup ratios, airflow 
 draft: false
 featured: false
 relatedEntries: ["recipes/sauteed-mushrooms-recipe", "recipes/garlic-butter-oyster-mushrooms", "mushrooms/oyster-mushroom-guide"]
-coverImage: "../../assets/recipes/air-fryer-mushrooms-editorial-v2.jpg"
-coverAlt: "Browned cremini mushroom halves in an open air-fryer basket with a serving bowl nearby"
-imageCredit: "Original MushroomScope editorial illustration"
-imageSource: "MushroomScope editorial production"
+coverImage: "../../assets/recipes/air-fryer-mushrooms-method.webp"
+coverAlt: "Cooking diagram: dry the surfaces, arrange in a loose layer, check browning before serving."
+imageCredit: "MushroomScope Editorial Team"
+imageSource: "Original locally rendered MushroomScope method diagram"
 imageLicense: "Original work; all rights reserved"
-imageNote: "Original AI-generated MushroomScope editorial food image illustrating the finished air-fryer preparation."
+imageNote: "Original text-only diagram summarizing the recipe method. It depicts no species or claimed test result."
 sources:
   - title: "FDA — Selecting and Serving Produce Safely"
     url: "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"

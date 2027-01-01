@@ -142,11 +142,9 @@ Do not bring unknown false-morel-like fungi into a food-preparation area. Use di
 
 If a pet may have eaten a mushroom, contact a veterinarian or animal poison service. Human poison-control instructions should not be improvised for an animal, and an internet photo should not delay professional triage.
 
-## Audit the editorial image and its boundary
+## Read the field photograph within its limits
 
-The 1536 × 1024 RGB cover is an original AI-generated editorial image. It was opened beside the site's Phoenix Oyster and Stubble Rosegill natural-light covers and checked for diffuse woodland light, restrained reddish-brown color, three separate complete bases, sandy conifer substrate, plausible broad folded caps, clean focus, and absence of text, watermark, logo, basket, food styling, collage seams, or true-morel honeycomb pits.
-
-The large left cap is deliberately shown as an irregular lobe mass, but no generated fold can authenticate a species. The image cannot provide a real section, spores, toxin measurement, locality, or exposure history. Its AI credit and non-identification note are required evidence boundaries.
+The cover is Andrew Melton’s licensed photograph from a community-reviewed iNaturalist observation. The visible folds and forest litter can help you decide which views to record next. The photograph does not show the internal structure. It cannot establish the identity or toxicity of another specimen, and community identification provides no food clearance.
 
 ## Build a safe, reviewable record
 
@@ -185,4 +183,4 @@ Record the time, amount, preparation, people exposed, symptoms, photographs, loc
 
 ### Is the cover image identification evidence?
 
-No. It is an original AI-generated editorial image, not a voucher, microscopic examination, toxin assay, locality record, or food clearance.
+The cover documents one community-identified observation. It does not authenticate another specimen, show its internal structure, or establish that it is safe to eat.

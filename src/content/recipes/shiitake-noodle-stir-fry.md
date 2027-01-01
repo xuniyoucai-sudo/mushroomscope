@@ -10,12 +10,12 @@ revisionSummary: "Added noodle carryover control, sauce concentration accounting
 draft: false
 featured: false
 relatedEntries: ["mushrooms/shiitake-mushroom-guide", "recipes/mushroom-fried-rice", "health/mushroom-nutrition-guide"]
-coverImage: "../../assets/recipes/shiitake-noodle-stir-fry.jpg"
-coverAlt: "Shiitake noodle stir-fry with bok choy, red pepper, and scallions"
-imageCredit: "Original MushroomScope editorial illustration"
-imageSource: "MushroomScope editorial production"
+coverImage: "../../assets/recipes/shiitake-noodle-stir-fry-method.webp"
+coverAlt: "Cooking diagram: slice the shiitake caps, cook noodles separately, toss together in the pan."
+imageCredit: "MushroomScope Editorial Team"
+imageSource: "Original locally rendered MushroomScope method diagram"
 imageLicense: "Original work; all rights reserved"
-imageNote: "Original MushroomScope editorial food illustration using cultivated culinary mushrooms."
+imageNote: "Original text-only diagram summarizing the recipe method. It depicts no species or claimed test result."
 sources:
   - title: "FDA — Selecting and Serving Produce Safely"
     url: "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"

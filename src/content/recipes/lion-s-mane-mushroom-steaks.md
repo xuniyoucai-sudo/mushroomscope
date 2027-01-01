@@ -7,10 +7,10 @@ category: recipes
 author: "MushroomScope Editorial Team"
 publishDate: 2026-09-12
 updatedDate: 2026-11-15
-coverImage: "../../assets/recipes/lion-s-mane-mushroom-steaks-editorial-v2.png"
-coverAlt: "AI editorial illustration of two golden seared lion's mane mushroom steaks with lemon-herb butter"
-imageCredit: "Original AI editorial illustration created for MushroomScope"
-imageNote: "AI-generated editorial illustration; not a photograph of a tested batch. Follow the written doneness and food-safety cues."
+coverImage: "../../assets/recipes/lion-s-mane-mushroom-steaks-method.webp"
+coverAlt: "Cooking diagram: slice thick slabs, brown both faces, finish with lemon-herb butter."
+imageCredit: "MushroomScope Editorial Team"
+imageNote: "Original text-only diagram summarizing the recipe method. It depicts no species or claimed test result."
 draft: false
 featured: false
 relatedEntries: ["mushrooms/lion-s-mane-mushroom-guide", "growing/grow-lion-s-mane-home", "recipes/sauteed-mushrooms-recipe"]
@@ -160,7 +160,7 @@ Reheat in a lightly oiled skillet over medium heat or a hot oven until steaming 
 
 Only use cultivated lion's mane sold for food or material identified in person by qualified local expertise. White toothed fungi include multiple species, and a web image cannot assess identity, contamination, allergies, or individual medical circumstances. The recipe makes no therapeutic claim about lion's mane.
 
-The cover image is an original AI editorial illustration. It was checked for plausible fibrous cut surfaces, browned faces, composition, and absence of misleading wild-identification context. It is not evidence that MushroomScope cooked the pictured batch. Editorial review is not a named chef, laboratory, or clinical review.
+The cover summarizes the written cooking method as a text diagram. No independent kitchen test is documented for this recipe.
 
 ## Frequently asked questions
 
