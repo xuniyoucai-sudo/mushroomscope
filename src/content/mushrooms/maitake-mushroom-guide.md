@@ -5,14 +5,18 @@ keywords: ["Grifola frondosa","maitake","mushroom identification","mushroom grow
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-07-31
-updatedDate: 2026-11-11
+updatedDate: 2027-01-01
 revisionSummary: "Added a root-zone recurrence map, matched blackening controls, and a harvest-window texture protocol that separates identification evidence from food quality."
 draft: false
 featured: false
-coverImage: "../../assets/species/maitake-mushroom.jpg"
-coverAlt: "Gray-brown maitake rosette growing at the base of an oak tree"
-imageCredit: "MushroomScope AI-generated editorial illustration"
-imageNote: "Visual context only; not evidence for identifying a wild specimen."
+coverImage: "../../assets/species/maitake-mushroom-guide-field-99085994.jpg"
+coverAlt: "Overlapping brown fan-shaped caps in a rosette at a tree base"
+imageCredit: "Bethany Teigen"
+imageSource: "https://www.inaturalist.org/photos/99085994"
+imageSourceUrl: "https://www.inaturalist.org/photos/99085994"
+imageLicense: "CC0 1.0 Universal"
+imageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+imageNote: "iNaturalist observation 61887392, Pennsylvania, USA, 6 October 2020. The photograph shows overlapping caps and a tree-base position. It does not establish the tree species, point of attachment, or pore characters."
 relatedEntries: ["identification/how-to-identify-mushrooms", "health/mushroom-beta-glucans", "recipes/mushroom-risotto"]
 sources:
   - title: "Missouri Department of Conservation — Hen of the Woods"
@@ -117,7 +121,7 @@ For *Meripilus sumstinei*, document a clean area before handling, then record wh
 
 Berkeley's polypore typically produces fewer, broader, paler fronds than the many smaller spoon-shaped caps expected in maitake, but overlap in age and weathering prevents a one-character decision. Compare the complete base, individual cap dimensions, pore surface, texture, host, season, staining, and spore deposit. Preserve an uncooked portion if a qualified identifier may need to examine it.
 
-The cover on this page is an editorial illustration, not a specimen record. A real identification requires your own uncropped habitat, attachment, upper-surface, underside, section, and timed-reaction photographs. The [mushroom photo checklist](/identification/mushroom-photo-checklist/) provides a repeatable sequence, and the [identification safety checklist](/identification/mushroom-identification-safety-checklist/) explains why an edible reputation never clears an unknown rosette for food.
+The field photograph shows overlapping caps and a tree-base position. It does not show enough of the underside to assess pores, and the tree species and attachment remain unconfirmed. A real identification requires your own uncropped habitat, attachment, upper-surface, underside, section, and timed-reaction photographs. The [mushroom photo checklist](/identification/mushroom-photo-checklist/) provides a repeatable sequence, and the [identification safety checklist](/identification/mushroom-identification-safety-checklist/) explains why an edible reputation never clears an unknown rosette for food.
 
 ## Scientific Classification
 
@@ -213,8 +217,6 @@ A wild rosette record asks which organism is fruiting at a particular root syste
 
 This separation protects the species guide from competing with the nutrition hub or the dedicated evidence article. Use this page for taxonomy, host ecology, morphology, lookalikes and cultivation variables; use the site's health resources for food composition and clinical-evidence boundaries.
 
-## References
-
 ## Map recurrence to the root zone, not just the trunk
 
 When a rosette returns in later years, photograph from the same fixed compass bearing and measure its distance from the trunk flare. Mark exposed roots, paving, irrigation, wounds, previous stump positions, and grade changes on a simple plan. Fruiting several meters from a trunk can still follow buried woody roots, while a cluster touching bark may arise from a buried stump beside the tree. The map should preserve uncertainty rather than convert proximity into proof of which tree is colonized.
@@ -253,6 +255,8 @@ Berkeley's polypore often develops fewer, broader, cream-to-tan caps from a mass
 
 Create three small observation windows on already damaged tissue: an untouched control, a gently pressed pore surface, and a clean cut edge. Photograph at zero, five, fifteen, and thirty minutes with the same lighting. Pair the response with frond dimensions, pore surface, host position, and rosette architecture. The [pore surface guide](/identification/mushroom-pore-surface-guide/) provides a structure-first vocabulary, while the [Berkeley's polypore guide](/mushrooms/berkeleys-polypore-guide/) covers the broad-cap comparison. Never use a staining result alone to decide that a wild collection is edible.
 
+## References
+
 1. National Center for Biotechnology Information. [NCBI Taxonomy Browser](https://www.ncbi.nlm.nih.gov/taxonomy). Used for a current lineage check; NCBI notes that nomenclature should also be assessed against specialist literature.
 2. U.S. Department of Agriculture. [FoodData Central](https://fdc.nal.usda.gov/). Food-composition reference; values vary by sample and preparation.
 3. Penn State Extension. [Mushroom Food Safety](https://extension.psu.edu/forage-and-food-crops/mushrooms/food-safety). Production hygiene and preventive-control context.
@@ -261,4 +265,4 @@ Create three small observation windows on already damaged tissue: an untouched c
 6. Missouri Department of Conservation. [Hen of the Woods (Maitake)](https://mdc.mo.gov/discover-nature/field-guide/hen-woods-maitake). Morphology, oak-base habitat, season, spore print, and black-staining-polypore comparison.
 7. UMass Extension. [Root and Butt Rot Caused by Grifola frondosa](https://www.umass.edu/agriculture-food-environment/landscape/fact-sheets/root-butt-rot-caused-by-grifola-frondosa-hen-of-woods). Host-decay context and arboricultural safety boundary.
 
-*Last editorial review: September 8, 2026. Substantive revision replaced generic species templates with a rosette-scale documentation protocol, process-based lookalike separation, oak-root position records, maitake-specific cultivation variables, preparation-matched evidence rules, and separate wild-food and supplement safety paths. Scientific names and public-health recommendations should be rechecked at every substantive update.*
+*Editorial review updated January 1, 2027. Field photography, morphology, host decay and food-use guidance were checked against the stated sources. No named field mycologist or clinician independently reviewed this article.*

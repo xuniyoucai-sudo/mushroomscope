@@ -6,14 +6,21 @@ keywords: ["wine cap mushroom", "Stropharia rugosoannulata", "wine cap identific
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-10-06
-coverImage: "../../assets/species/wine-cap-mushroom-editorial-v1.png"
-coverAlt: "AI editorial image of burgundy wine cap-like mushrooms with pale stems and rings in hardwood chips"
-imageCredit: "Original AI editorial image created for MushroomScope"
-imageNote: "AI-generated editorial illustration; not a field photograph, voucher specimen, or identification evidence."
+updatedDate: 2027-01-01
+coverImage: "../../assets/species/wine-cap-mushroom-guide-field-106162474.jpg"
+coverAlt: "A burgundy wine cap with a pale stem and torn ring in wood chips"
+imageCredit: "georgiasteel"
+imageSource: "https://www.inaturalist.org/photos/106162474"
+imageSourceUrl: "https://www.inaturalist.org/photos/106162474"
+imageLicense: "CC0 1.0 Universal"
+imageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+imageNote: "iNaturalist observation 65910553, New Zealand, 1 December 2020. The photograph shows a burgundy cap and torn ring. A second view in the observation documents the underside. Neither establishes food safety or site history."
 draft: false
 featured: false
 relatedEntries: ["growing/mushroom-growing-beginners", "identification/how-to-identify-mushrooms", "mushrooms/field-mushroom-guide"]
 sources:
+  - title: "Cornell Small Farms — Harvest to Market, Stropharia profile"
+    url: "https://smallfarms.cornell.edu/wp-content/uploads/2020/03/Harvest_to_Market_Final_May29_2019.pdf#page=29"
   - title: "GBIF — Stropharia rugosoannulata"
     url: "https://www.gbif.org/species/2533347"
   - title: "NCBI Taxonomy Browser — Stropharia rugosoannulata"
@@ -155,13 +162,13 @@ Do not spread colonized chips into natural habitat or across property boundaries
 
 Reports of edibility do not clear a specimen. Urban mulch can receive pesticides, pet waste, treated timber fragments, roadway deposition, or other contaminants. Site history matters independently of taxonomy. Old, waterlogged, moldy, or insect-damaged specimens should not be rescued by cooking.
 
-Only consider food after qualified local identification and a clean, traceable site. Cook thoroughly and begin conservatively within local guidance because individual gastrointestinal responses vary. If symptoms occur after mushroom consumption, contact emergency services or a poison center promptly and retain uncooked material, photographs, and meal timing.
+Use properly identified cultivated wine caps from a traceable source for recipes. An inoculated garden bed may contain unrelated fungi. Keep uncertain specimens out of food and seek a qualified local identification of the complete collection. If symptoms occur after mushroom consumption, contact emergency services or a poison center promptly and retain uncooked material, photographs, and meal timing.
 
 ## Evidence and image boundary
 
 GBIF and NCBI support nomenclature, occurrence context, and lineage. They do not validate a particular garden collection. Cultivation observations are system-specific, and this page deliberately avoids universal temperature, yield, or nutrition claims that lack a matched strain and method.
 
-The cover is an original AI editorial image. It was checked beside established natural-light species covers for crop, clarity, restrained color, mulch texture, coherent caps, gills, stems and rings, and no text or watermark. It is not a voucher or safe identification reference. Editorial review only; no named clinician or field mycologist reviewed this article.
+The field photograph shows a burgundy cap and torn ring on a pale stem. Another photo in the same observation documents the underside. Cornell Small Farms describes the ring, darkening gills and mulch habitat in its Stropharia profile. Color and ring shape alone cannot establish identity or the safety of a garden harvest.
 
 ## Frequently asked questions
 
@@ -197,4 +204,6 @@ For the production system rather than the species diagnosis, the [outdoor mushro
 3. [NAMA — Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Conservative poisoning-response context.
 4. [FDA — Selecting and Serving Produce Safely](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely). General handling principles for verified produce.
 
-Each source supports a defined claim and none serves as remote edibility approval. Editorial review completed October 6, 2026; no named clinical expert or field mycologist independently reviewed the page.
+5. [Cornell Small Farms — Harvest to Market, Stropharia profile](https://smallfarms.cornell.edu/wp-content/uploads/2020/03/Harvest_to_Market_Final_May29_2019.pdf#page=29). Gill maturation, veil and ring, spore color, habitat and comparison scope.
+
+Editorial review updated January 1, 2027; no named clinical expert or field mycologist independently reviewed the page.
