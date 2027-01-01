@@ -5,7 +5,7 @@ keywords: ["mushroom bruising","mushroom color change"]
 category: identification
 author: "MushroomScope Editorial Team"
 publishDate: 2026-09-23
-updatedDate: 2026-12-10
+updatedDate: 2027-01-01
 draft: false
 featured: false
 coverImage: "../../assets/identification/mushroom-bruising-reactions-workflow-method.webp"
@@ -29,12 +29,12 @@ faq:
   - question: "What mushroom bruising actually records?"
     answer: "Bruising is a color response after tissue is pressed, cut, or otherwise damaged. It often involves enzymatic oxidation of compounds exposed when cells rupture, but chemistry differs among fungal groups."
   - question: "Standardize pressure and cut observations?"
-    answer: "Use one uninjured specimen as a control. Apply gentle pressure to a defined cap or pore area and make one clean cut through a second section."
+    answer: "Leave a comparable area untouched as a control. Apply gentle pressure to a defined area and make a clean cut through a separate part of the tissue."
   - question: "Separate bruising from lookalike changes?"
     answer: "Darkening from age, waterlogging, frost, bacterial decay, or drying is not equivalent to a fresh bruise. Spore deposits can color caps below a cluster."
   - question: "How blue, yellow, and green reactions differ?"
     answer: "Many boletes blue in pores or flesh at different rates and intensities; both edible and toxic taxa occur among blue-staining groups. Some Agaricus show yellow at the cap margin or stem base, with odor and persistence adding context."
-  - question: "Why color cannot determine edibility?"
+  - question: "Can a color reaction determine edibility?"
     answer: "Never taste an unknown mushroom to test a reaction, and do not apply household chemicals. If ingestion is suspected, bruising notes may assist an expert but must not delay poison-center or medical contact."
 cap: { shape: ["record intact outline before injury"], color: ["record starting color and timed change in neutral light"], surface: ["distinguish pressure, scratch, cut, and exposed underlying pigment"], size: "Measure the tested specimen and identify the exact cap location." }
 stem: { shape: ["record complete stem and base before sectioning"], color: ["record cortex, context, and basal reactions separately"], surface: ["note soil, ornament, and pre-existing discoloration"], ring: "Document any ring before handling changes it.", volva: "Preserve and photograph the complete base; bruising never substitutes for basal anatomy." }
@@ -56,8 +56,6 @@ Bruising is best treated as a timed observation. The useful record is not only t
 
 ## Standardize pressure and cut observations
 
-Use one uninjured specimen as a control. Apply gentle pressure to a defined cap or pore area and make one clean cut through a second section. Photograph immediately and at consistent intervals in neutral light. Aggressive squeezing can mix soil, spores, and damaged layers, producing a result that another observer cannot reproduce.
-
 Choose a fresh, representative specimen and leave one comparable area untouched as a control. With clean tools, apply one gentle press to a defined cap, pore, gill, or stem location and make one clean lengthwise cut. Avoid crushing the whole specimen: pressure can mix layers, soil, spores, and fluids into a color that cannot be reproduced.
 
 Photograph the intact surface, immediately after injury, then at fixed intervals such as 30 seconds, two minutes, ten minutes, and thirty minutes. Slow reactions may justify a later frame. Keep light, white balance, angle, and exposure consistent, and include a scale and neutral color reference. The [mushroom photo checklist](/identification/mushroom-photo-checklist/) shows how to preserve anatomical context.
@@ -65,8 +63,6 @@ Photograph the intact surface, immediately after injury, then at fixed intervals
 Record ambient temperature and whether tissue is wet, dry, chilled, old, or waterlogged. Do not compare a refrigerated market specimen with a fresh field specimen as though reaction speed were controlled.
 
 ## Separate bruising from lookalike changes
-
-Darkening from age, waterlogging, frost, bacterial decay, or drying is not equivalent to a fresh bruise. Spore deposits can color caps below a cluster. Milkcap latex may change after exposure while the flesh behaves differently. A scraped cap surface may reveal underlying pigment without a chemical reaction. State which tissue changed rather than saying only that the mushroom turned blue.
 
 First ask whether the color begins exactly where fresh tissue was injured. Diffuse darkening already present before handling may reflect age or decay. A colored layer revealed by scraping is exposure, not necessarily a chemical change. Soil can stain a stem base; rusty or dark spores can dust lower caps in a cluster; colored latex can spread from cut gills into nearby flesh.
 
@@ -90,7 +86,7 @@ The [West Virginia Division of Natural Resources guide](https://wvdnr.gov/wp-con
 
 Identification also does not establish that a specimen is wholesome. Age, microbial spoilage, environmental contamination, allergy, and local collection rules are separate questions. Cooking does not correct a mistaken identification or neutralize every toxin.
 
-If ingestion may have occurred, do not wait for a bruise experiment. Contact the relevant poison center or emergency medical service, retain uncooked material and meal remnants, and record time, quantity, symptoms, preparation, and who ate it. In the United States, Poison Help routes calls at 1-800-222-1222.
+If ingestion may have occurred, do not wait for a bruise experiment. Call a poison center immediately, even without symptoms. Call emergency services if the person collapses, has a seizure, has trouble breathing, or cannot be awakened. If safe, retain uncooked material and meal remnants and record time, quantity, symptoms, preparation, and who ate it. In the United States, Poison Help routes calls at 1-800-222-1222.
 
 ## A useful photo and note protocol
 
@@ -147,7 +143,7 @@ Bruising is a color response after tissue is pressed, cut, or otherwise damaged.
 
 ### How should pressure and cut observations be standardized?
 
-Use one uninjured specimen as a control. Apply gentle pressure to a defined cap or pore area and make one clean cut through a second section.
+Leave a comparable area untouched as a control. Apply gentle pressure to a defined area and make a clean cut through a separate part of the tissue.
 
 ### How can bruising be separated from other color changes?
 
@@ -157,7 +153,7 @@ Darkening from age, waterlogging, frost, bacterial decay, or drying is not equiv
 
 Many boletes blue in pores or flesh at different rates and intensities; both edible and toxic taxa occur among blue-staining groups. Some Agaricus show yellow at the cap margin or stem base, with odor and persistence adding context.
 
-### Why color cannot determine edibility?
+### Can a color reaction determine edibility?
 
 Never taste an unknown mushroom to test a reaction, and do not apply household chemicals. If ingestion is suspected, bruising notes may assist an expert but must not delay poison-center or medical contact.
 
@@ -169,4 +165,4 @@ When damaged gills release liquid, use the [mushroom latex field guide](/identif
 2. [Fungal variegatic acid and site-specific generation of reactive oxygen species](https://academic.oup.com/jimb/article/44/3/329/5995795). Supports the limited variegatic-acid chemistry example; the study cannot assign chemistry or identity to a photograph.
 3. [U.S. Health Resources and Services Administration — Poison Help](https://poisonhelp.hrsa.gov/). Used for the U.S. poison-center contact pathway.
 
-*Editorial review: September 23, 2026. The timed-observation protocol, group-specific boundaries, emergency language, source roles, and image limitations were checked. No named expert reviewed this page.*
+*Editorial review: January 1, 2027. The timed-observation protocol, group-specific boundaries, emergency language, source roles, and image limitations were checked. No named expert reviewed this page.*

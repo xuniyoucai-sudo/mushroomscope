@@ -5,8 +5,8 @@ keywords: ["mushroom photography checklist for identification", "mushroom identi
 category: identification
 author: "MushroomScope Editorial Team"
 publishDate: 2026-07-31
-updatedDate: 2026-12-24
-revisionSummary: "Added frame-level acceptance checks, failure codes, and a handoff that links photographs to validation-ready observation records."
+updatedDate: 2027-01-01
+revisionSummary: "Linked the capture method to field documentation references and aligned exposure and poison-response instructions."
 draft: false
 featured: false
 relatedEntries: ["identification/how-to-identify-mushrooms", "identification/mushroom-habitat-identification", "identification/mushroom-identification-safety-checklist"]
@@ -17,6 +17,12 @@ imageSource: "Original locally rendered MushroomScope workflow diagram"
 imageLicense: "Original work; all rights reserved"
 imageNote: "Original text-only documentation diagram. It depicts no species and supplies no identification or edibility evidence."
 sources:
+  - title: "Canadian Wildlife Federation — iNaturalist Photo Guide, Fungi and Lichens"
+    url: "https://cwf-fcf.org/en/resources/downloads/booklets-handouts/iNaturalist-Photo-Guide-Final.pdf#page=23"
+  - title: "Sydney Fungal Studies Group — Guide to Collecting Macrofungi"
+    url: "https://sydneyfungalstudies.org.au/resources/Articles/SFSGI%20GUIDE%20TO%20COLLECTING%20MACROFUNGI.pdf#page=2"
+  - title: "National Capital Poison Center — Wild mushroom warning"
+    url: "https://www.poison.org/articles/wild-mushroom-warning"
   - title: "NCBI Taxonomy Browser"
     url: "https://www.ncbi.nlm.nih.gov/taxonomy"
   - title: "Global Biodiversity Information Facility — Species Search"
@@ -24,7 +30,7 @@ sources:
   - title: "Mushroom Observer"
     url: "https://mushroomobserver.org/"
 faq:
-  - question: "Can mushroom photography checklist for identification confirm that a mushroom is edible?"
+  - question: "Can a complete set of mushroom photographs confirm edibility?"
     answer: "No. This guide organizes observations only. Never eat a wild mushroom unless a qualified local expert has examined the complete specimen in person."
   - question: "Is one photograph enough for identification?"
     answer: "No. Photograph the cap, fertile surface, intact stem base, habitat, substrate, and several developmental stages, and record location and date."
@@ -70,7 +76,7 @@ Location services can document coordinates, but do not publicly reveal sensitive
 
 ## Photograph from habitat context to diagnostic detail
 
-Begin with a habitat frame showing the fruit bodies in place. Include the host log, soil surface, leaf litter, moss, grass, or nearby trees without clearing them first. Take a second frame closer to the group so solitary, scattered, fused, clustered, rosette, or shelf-like growth is visible. Only then move to an individual specimen.
+Begin with a habitat frame showing the fruit bodies in place. The [Canadian Wildlife Federation photo guide](https://cwf-fcf.org/en/resources/downloads/booklets-handouts/iNaturalist-Photo-Guide-Final.pdf#page=23) illustrates habitat, overall shape and underside as separate views. Include the host log, soil surface, leaf litter, moss, grass, or nearby trees without clearing them first. Take a second frame closer to the group so solitary, scattered, fused, clustered, rosette, or shelf-like growth is visible. Only then move to an individual specimen.
 
 Photograph the cap directly from above and from the side at cap level. The side view records profile, margin shape, stem position, and relative proportions that an overhead picture loses. Focus on the nearest diagnostic surface and take a second frame at a slightly different distance in case the first is soft.
 
@@ -78,7 +84,7 @@ Next document the fertile surface. For a gilled mushroom, show the entire unders
 
 ### Preserve and photograph the complete stem base
 
-A stem cut at soil level can remove a volva, bulb, rooting extension, attached cords, or substrate connection. Where collection is legal and ecologically appropriate, excavate around the base with a small tool and lift the entire specimen. Photograph it before brushing away loose soil, then take a cleaned view that retains tissue.
+A stem cut at soil level can remove a volva, bulb, rooting extension, attached cords, or substrate connection. The [Sydney Fungal Studies Group collecting guide](https://sydneyfungalstudies.org.au/resources/Articles/SFSGI%20GUIDE%20TO%20COLLECTING%20MACROFUNGI.pdf#page=2) explains why the photograph and voucher should preserve the complete base. Where collection is legal and ecologically appropriate, excavate around the base with a small tool and lift the entire specimen. Photograph it before brushing away loose soil, then take a cleaned view that retains tissue.
 
 Do not arrange a detached cap on an unrelated stem for a cleaner picture. Keep parts together under the field number. If the specimen breaks, photograph the break and label the pieces. The [stem-features guide](/identification/mushroom-stem-features/) explains rings, bases, texture, and attachment in more detail.
 
@@ -94,7 +100,7 @@ Use raking side light to reveal scales, fibrils, wrinkles, pits, viscid layers, 
 
 When a regional key calls for bruising or staining, photograph the untouched feature first. Make a small controlled scratch or cut with a clean tool, note the exact location, and take timed images immediately and after defined intervals. Keep lighting consistent. “Turned blue” without a time, starting color, and tissue location is incomplete; the [mushroom bruising guide](/identification/mushroom-bruising-reactions/) provides a repeatable field record and group-specific limits.
 
-Cut one representative specimen lengthwise through cap, stem, and base when collection is allowed. Photograph internal chambers, flesh thickness, larval damage, color zones, latex, and any change after exposure. Do not taste an unidentified mushroom. Avoid placing the face close to a specimen to smell it; waft cautiously only when an expert key requires odor and stop if irritation occurs.
+Cut one representative specimen lengthwise through cap, stem, and base when collection is allowed. Photograph internal chambers, flesh thickness, larval damage, color zones, latex, and any change after exposure. Do not taste an unidentified mushroom. If an odor is noticeable during ordinary handling, record it as an incidental observation. Skip the odor field if recording it would require deliberate exposure.
 
 Chemical spot tests should be used only by people trained in the method, with reagents handled and disposed of according to their safety documentation. A reagent reaction is not an edibility test, and treated tissue must never enter food.
 
@@ -159,7 +165,7 @@ Taxonomy changes as studies split or combine names. Record the name used, refere
 
 If a complete stem base was never photographed, colors are badly shifted, several collections were mixed, or substrate is unknown, the correct result may be “unidentified.” That is useful data because it prevents false certainty and shows what to capture next time.
 
-For suspected poisoning, contact emergency services or a poison center immediately. Preserve uncooked material, cooked leftovers, packaging, and photographs if it is safe to do so. Do not wait for a social-media identification.
+If someone may have swallowed an unknown wild mushroom, call a poison center immediately, even without symptoms. If the person collapses, has a seizure, has trouble breathing, or cannot be awakened, call emergency services immediately. Preserve uncooked material, cooked leftovers, packaging, and photographs if it is safe to do so. Do not wait for a social-media identification.
 
 ## Use the photographs in a conservative identification workflow
 
