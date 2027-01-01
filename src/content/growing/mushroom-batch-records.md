@@ -6,8 +6,8 @@ keywords: ["mushroom batch records", "mushroom farm traceability", "mushroom cul
 category: growing
 author: "MushroomScope Editorial Team"
 publishDate: 2026-09-15
-updatedDate: 2027-01-01
-revisionSummary: "Document unknown batch locations and reconcile backfilled sensor coverage without overwriting the original incident."
+updatedDate: 2027-01-02
+revisionSummary: "Preserve ambiguous parent links after a label discrepancy."
 draft: false
 featured: false
 coverOmissionReason: nonessential-rights-unverified
@@ -166,6 +166,12 @@ Set a retention period from applicable law, customer requirements, product life,
 Keep batch movement and logger corrections in separate event rows. If a tray is last documented in Room A at 10:00 and first observed in Room B at 10:40, its transfer lies somewhere within that interval. Mark both locations as possible during the unknown portion. A scheduled transfer and the time someone later entered it belong in their own fields. If part of the batch moved, retain separate IDs for the parent and the split trays.
 
 Link the [grow room data gap record](/growing/mushroom-grow-room-data-gaps/) by incident ID. Record the earliest and latest possible overlap and the evidence for each boundary. If a buffered file later fills part of the monitoring gap, add a dated reconciliation row linked to the original export. Retain the original observations and record which overlap bounds changed. A recovered file leaves any unknown transfer time unresolved. Keep harvest or disposal decisions under their own batch events.
+
+## Preserve competing parent IDs when labels disagree
+
+If a pack label says T17 and the packing sheet says T71, record both values with the time and record each came from. Keep the pack searchable under both provisional IDs while you compare the original tray label, pack sequence and recorded weights. A weight match can narrow the search, but two trays can weigh the same. Keep the parent unresolved until a separate record resolves it.
+
+For example, if five packs are confirmed for T17 and a sixth has a conflicting label, report five confirmed and one possible. Retain the original entries and append the identity correction with the supporting record and reviewer. The [traceability drill worksheet](/growing/mushroom-lot-traceability-drill/) shows how to test whether a second person can recover the same candidate pack list.
 
 ## References
 

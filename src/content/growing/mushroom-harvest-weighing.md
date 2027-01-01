@@ -5,6 +5,8 @@ keywords: ["mushroom harvest weighing", "mushroom harvest net weight", "mushroom
 category: growing
 author: "MushroomScope Editorial Team"
 publishDate: 2026-12-29
+updatedDate: 2027-01-02
+revisionSummary: "Reconcile a mixed pack using incremental readings and per-tray weights."
 draft: false
 featured: false
 coverOmissionReason: nonessential-rights-unverified
@@ -68,6 +70,12 @@ The daily first-weigh total in the example is 1,240 + 880 = 2,120 g. The 1,000 g
 ## Close the session
 
 Make sure every first-weigh event has an owner and a recorded disposition or remaining balance. If an initial reading is corrected, retain the original, update the corrected value with the reason and time, and rerun any subtotal that used it. Keep food-safety holds visible in the disposition record and handle them under the applicable procedure.
+
+## Weigh each contribution to a mixed pack
+
+When a pack draws from two harvest trays, record the change in weight after each addition. With the container tared, a reading of 180 g after adding tray A and 300 g after adding tray B means the second contribution was 120 g. Record both parent tray IDs on the packing sheet and reconcile each tray against its own harvest weight. Entering 300 g against both parents would count the pack twice.
+
+If the operator moved the pack to another scale between readings or tared again without logging it, keep the final weight on its own row and mark the per-tray split unknown until you have independent evidence. Do not allocate the split in proportion to estimated tray weights. Use the [lot traceability drill](/growing/mushroom-lot-traceability-drill/) to check that a pack can be found from either parent even when an exact split is unavailable.
 
 ## References
 
