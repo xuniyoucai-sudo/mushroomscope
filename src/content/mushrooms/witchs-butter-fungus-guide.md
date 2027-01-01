@@ -6,15 +6,21 @@ keywords: ["witch's butter fungus", "Tremella mesenterica", "yellow jelly fungus
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-09-05
-updatedDate: 2026-09-30
-coverImage: "../../assets/species/witchs-butter-editorial-v2.png"
-coverAlt: "AI editorial image of translucent yellow witch's butter jelly fungus growing from a rain-darkened hardwood branch"
-imageCredit: "Original MushroomScope AI editorial image"
-imageNote: "Source: MushroomScope editorial production. Original work; all rights reserved. AI-generated habitat context, not a field photograph or identification evidence."
+updatedDate: 2027-01-01
+coverImage: "../../assets/species/witchs-butter-fungus-guide-field-466584855.jpg"
+coverAlt: "Folded yellow jelly lobes beneath a branch with a dark crust-like patch"
+imageCredit: "Sim Elliott"
+imageSource: "https://www.inaturalist.org/photos/466584855"
+imageSourceUrl: "https://www.inaturalist.org/photos/466584855"
+imageLicense: "CC0 1.0 Universal"
+imageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+imageNote: "iNaturalist observation 259873839, England, 28 January 2025. The photograph shows folded yellow lobes and the branch context. The host crust and its relationship to the jelly cannot be established from this image."
 draft: false
 featured: false
 relatedEntries: ["mushrooms/wood-ear-mushroom-guide", "mushrooms/birch-polypore-mushroom-guide", "identification/mushroom-habitat-identification", "identification/mushroom-photo-checklist"]
 sources:
+  - title: "University of British Columbia E-Flora BC — Tremella mesenterica"
+    url: "https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?sciname=Tremella+mesenterica"
   - title: "GBIF — Tremella mesenterica"
     url: "https://www.gbif.org/species/11945016"
   - title: "NCBI Taxonomy Browser — Tremella mesenterica"
@@ -174,9 +180,9 @@ This species guide does not diagnose disease or recommend topical, internal, or 
 
 ## Keep ingestion behind a firm boundary
 
-Some informal references describe witch’s butter as edible but bland. This page makes no food recommendation. Close jelly fungi, substrate contaminants, polluted wood, microbial spoilage, and individual reactions are not resolved by a yellow photograph.
+Keep field-collected yellow jelly fungi out of food. Several species look similar, and a photograph cannot establish site contamination, condition or identity.
 
-Never sample a field jelly to test texture. Cooking cannot repair misidentification or remove every environmental contaminant. If illness follows wild fungus consumption, contact local emergency services or a poison center and retain specimens and timing details.
+Never sample a field jelly to test texture. Cooking cannot repair misidentification or remove every environmental contaminant. If someone swallowed an unknown fungus, contact a poison center promptly even before symptoms appear. Call emergency services for severe symptoms and keep any leftovers and timing details if this can be done without delaying care.
 
 ## Explain why cultivation is unusually complex
 
@@ -200,7 +206,7 @@ Label wet and dry measurements separately and record the interval since rain. If
 
 GBIF and NCBI provide taxonomic and occurrence checkpoints. The GBIF *Peniophora* record frames the host-fungus group but does not prove the host of an individual collection. NAMA supports conservative emergency communication.
 
-The cover is an original AI editorial image. It was checked for translucent yellow folded lobes, direct hardwood emergence, wet bark, natural light, realistic scale, clarity, and absence of text or watermark. It is not proof of host fungus, microscopy, or species. No named mycologist or clinician reviewed this page; its review status is editorial.
+The field photograph shows folded yellow lobes below a branch. The [E-Flora BC account](https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?sciname=Tremella+mesenterica) describes the variation in lobe shape, color and possible Peniophora associations. The dark patch near the lobes is not independently identified, and the photograph cannot establish parasitism. No named mycologist or clinician reviewed this article.
 
 ## Frequently asked field questions
 
@@ -249,4 +255,4 @@ For millimeter-scale amber cushions without the large folded form, compare the [
 3. [GBIF — *Peniophora*](https://www.gbif.org/species/2513703)
 4. [North American Mycological Association — Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/)
 
-*Editorial review: September 5, 2026. Taxonomy, host-fungus boundaries, source URLs, identification limits, and poison-response wording were checked. Corrections can be sent through the site contact page.*
+*Editorial review: January 1, 2027. Taxonomy, host-fungus boundaries, source URLs, identification limits, and poison-response wording were checked. Corrections can be sent through the site contact page.*

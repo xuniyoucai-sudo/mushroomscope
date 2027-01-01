@@ -6,27 +6,32 @@ keywords: ["oak bracket fungus", "Pseudoinonotus dryadeus", "weeping conk", "oak
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-11-20
+updatedDate: 2027-01-01
 draft: false
 featured: false
-coverImage: "../../assets/species/oak-bracket-editorial.png"
-coverAlt: "Original AI editorial image of an ochre oak bracket with amber droplets and a visible pore surface attached at a mature oak root flare"
-imageCredit: "Original MushroomScope AI editorial image"
-imageSource: "OpenAI image generation, directed and reviewed by MushroomScope"
-imageLicense: "Original editorial asset; all rights reserved"
-imageNote: "AI-generated editorial context, not a field photograph, fungal identification, or tree-risk assessment."
+coverImage: "../../assets/species/oak-bracket-fungus-guide-field-419102889.jpg"
+coverAlt: "Cream and ochre brackets with amber droplets at a tree base"
+imageCredit: "Phillip Salzinger"
+imageSource: "https://www.inaturalist.org/photos/419102889"
+imageSourceUrl: "https://www.inaturalist.org/photos/419102889"
+imageLicense: "CC0 1.0 Universal"
+imageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+imageNote: "iNaturalist observation 235641422, Georgia, USA, 13 August 2024. The close view shows fresh droplets and pale margins. It does not verify the host tree, quantify internal decay, or assess tree stability."
 relatedEntries: ["mushrooms/artists-conk-mushroom-guide", "mushrooms/beefsteak-fungus-guide", "identification/mushroom-habitat-identification"]
 sources:
+  - title: "NC State Mycological Herbarium — Inonotus dryadeus"
+    url: "https://ncslg.cals.ncsu.edu/inonotus-dryadeus-pers-murrill/"
   - title: "NCBI Taxonomy Browser — Pseudoinonotus dryadeus"
     url: "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Pseudoinonotus+dryadeus"
   - title: "GBIF species search — Pseudoinonotus dryadeus"
     url: "https://www.gbif.org/species/search?q=Pseudoinonotus%20dryadeus"
   - title: "First Nature — Pseudoinonotus dryadeus"
     url: "https://www.first-nature.com/fungi/pseudoinonotus-dryadeus.php"
-  - title: "Forest Research — Principal decay fungi of trees"
-    url: "https://www.forestresearch.gov.uk/tools-and-resources/fthr/pest-and-disease-resources/principal-decay-fungi-of-trees/"
+  - title: "USDA Forest Service — A Field Guide to Insects and Diseases of California Oaks"
+    url: "https://ucanr.edu/sites/default/files/2022-03/365212.pdf#page=140"
 faq:
   - question: "Where does oak bracket usually fruit?"
-    answer: "Fruit bodies typically arise low on the trunk, root flare, buttress roots, or apparently from soil above infected roots. Photograph the attachment and excavate only when lawful because the root context matters."
+    answer: "Fruit bodies typically arise low on the trunk, root flare, buttress roots, or apparently from soil above infected roots. Photograph the visible attachment from stable ground. Leave roots and soil undisturbed and refer any excavation to a qualified arborist."
   - question: "Do amber droplets prove Pseudoinonotus dryadeus?"
     answer: "No. Fresh brackets can exude amber droplets, but guttation occurs in other fungi and varies with weather and age. Attachment, host, structure, pores, spores, microscopy, and regional records must agree."
   - question: "Does one oak bracket mean a tree will fall?"
@@ -124,7 +129,7 @@ Host and position narrow the field but do not decide it. Compare the complete ar
 
 A fruit body indicates that a fungus has established a relationship with woody tissue. It does not measure the cross-section of remaining sound wood, root anchorage, crown load, soil failure, wind exposure, or likelihood of failure on a particular day. The visible bracket may represent only one part of a larger below-ground process.
 
-If the tree could reach people, buildings, roads, or play areas, document the site and contact a qualified arborist. A professional may integrate history, crown condition, root-zone changes, cavities, sounding, resistance drilling, tomography, excavation, or other methods as appropriate. Property owners should not drill or cut roots on the basis of a webpage.
+If the tree could reach people, buildings, roads, or play areas, keep clear of the potential fall area and contact a qualified arborist. Take photographs only from a safe position. A professional may integrate history, crown condition, root-zone changes, cavities, sounding, resistance drilling, tomography, excavation, or other methods as appropriate. Property owners should not drill or cut roots on the basis of a webpage.
 
 Record recent trenching, paving, compaction, flooding, drought, grade change, construction, pruning, and storm damage. These factors can affect roots and stability independently of the fungus. Keeping them separate prevents the common error of making the bracket explain every symptom.
 
@@ -134,11 +139,9 @@ Establish fixed photo points for the lower trunk, each fruit-body location, the 
 
 Monitoring is not a substitute for urgent action when movement, fresh cracking, hanging limbs, or other immediate hazards are present. Conversely, an old dark bracket alone does not justify a confident prediction or unqualified removal recommendation. Decisions belong to the owner and competent local professionals using site-specific evidence.
 
-## Audit the editorial image against bracket baselines
+## Read the field photograph
 
-The 1536 × 1024 cover is an original AI-assisted editorial image. It was reviewed beside MushroomScope's Smoky Bracket and Hairy Bracket natural-light photographs. It uses diffuse woodland light, restrained ochre and bark-brown color, a complete ground-level oak attachment, readable root flare, thick active margin, limited amber droplets, and a visible pore lobe. It has no text, watermark, logo, collage seam, stretching, or obvious floating attachment.
-
-The image remains illustrative. It cannot establish host identity, internal tree condition, geographic occurrence, pore measurements, microscopy, or failure risk. Field evidence and qualified assessment must stand independently.
+The field photograph shows fresh amber droplets and pale bracket margins near a tree base. The [NC State herbarium description](https://ncslg.cals.ncsu.edu/inonotus-dryadeus-pers-murrill/) connects fresh droplets with the pits they may leave as the bracket dries. The frame shows neither the full tree nor internal wood condition.
 
 ## Build a reviewable oak-bracket record
 
@@ -159,6 +162,6 @@ Keep the fungal record and the management record as separate files linked by dat
 - [NCBI Taxonomy Browser: *Pseudoinonotus dryadeus*](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Pseudoinonotus+dryadeus) — taxonomy and sequence-linked records.
 - [GBIF species search: *Pseudoinonotus dryadeus*](https://www.gbif.org/species/search?q=Pseudoinonotus%20dryadeus) — occurrence and voucher leads requiring record-level review.
 - [First Nature: *Pseudoinonotus dryadeus*](https://www.first-nature.com/fungi/pseudoinonotus-dryadeus.php) — morphology, oak association, season, and comparison characters.
-- [Forest Research: principal decay fungi of trees](https://www.forestresearch.gov.uk/tools-and-resources/fthr/pest-and-disease-resources/principal-decay-fungi-of-trees/) — professional context for decay-fungus evidence and tree assessment.
+- [USDA Forest Service: A Field Guide to Insects and Diseases of California Oaks](https://ucanr.edu/sites/default/files/2022-03/365212.pdf#page=140). Regional host records, white rot of roots and root crown, and the need for individual tree assessment.
 
-*Editorial status: reviewed by the MushroomScope editorial team on November 20, 2026; no named mycologist, arborist, pathologist, or clinician reviewed this page.*
+*Editorial status: updated by the MushroomScope editorial team on January 1, 2027; no named mycologist, arborist, pathologist, or clinician reviewed this page.*
