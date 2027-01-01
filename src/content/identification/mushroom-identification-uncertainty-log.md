@@ -18,12 +18,12 @@ imageNote: "Original text-only documentation diagram. It depicts no species and 
 sources:
   - title: "GBIF — Data Quality Recommendations"
     url: "https://techdocs.gbif.org/en/data-publishing/data-quality-recommendations"
-  - title: "iNaturalist — Identification Quality"
-    url: "https://www.inaturalist.org/pages/help#quality"
-  - title: "Mushroom Observer"
-    url: "https://mushroomobserver.org/"
-  - title: "NCBI Taxonomy Browser"
-    url: "https://www.ncbi.nlm.nih.gov/taxonomy"
+  - title: "iNaturalist — How Do Identifications Work?"
+    url: "https://help.inaturalist.org/en/support/solutions/articles/151000194901"
+  - title: "University of Kentucky Forestry — Tips for Taking Mushroom Photos for Identification"
+    url: "https://forestry.mgcafe.uky.edu/sites/forestry.ca.uky.edu/files/forfs%2024-10.pdf"
+  - title: "North Carolina Poison Control — Mushrooms"
+    url: "https://www.ncpoisoncontrol.org/types-of-poisons/plants-and-mushrooms/mushrooms"
 faq:
   - question: "What is a mushroom identification uncertainty log?"
     answer: "It is a versioned record of observed evidence, candidate names, contradictions, missing decisive characters, reviewer, confidence, and next action for one collection."
@@ -110,6 +110,6 @@ If poisoning may have occurred, contact emergency services or a poison center im
 ## References
 
 1. [GBIF — Data Quality Recommendations](https://techdocs.gbif.org/en/data-publishing/data-quality-recommendations)
-2. [iNaturalist — Identification Quality](https://www.inaturalist.org/pages/help#quality)
-3. [Mushroom Observer](https://mushroomobserver.org/)
-4. [NCBI Taxonomy Browser](https://www.ncbi.nlm.nih.gov/taxonomy)
+2. [iNaturalist — How Do Identifications Work?](https://help.inaturalist.org/en/support/solutions/articles/151000194901)
+3. [University of Kentucky Forestry — Tips for Taking Mushroom Photos for Identification](https://forestry.mgcafe.uky.edu/sites/forestry.ca.uky.edu/files/forfs%2024-10.pdf)
+4. [North Carolina Poison Control — Mushrooms](https://www.ncpoisoncontrol.org/types-of-poisons/plants-and-mushrooms/mushrooms)

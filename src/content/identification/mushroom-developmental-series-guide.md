@@ -16,12 +16,12 @@ imageSource: "Original locally rendered MushroomScope workflow diagram"
 imageLicense: "Original work; all rights reserved"
 imageNote: "Text-only diagram for recording field evidence. It depicts no species and provides no identification or edibility evidence."
 sources:
-  - title: "British Mycological Society — Fungi Identification"
-    url: "https://www.britmycolsoc.org.uk/field_mycology/identification"
+  - title: "Montana State University — Collecting Fungi and Mushrooms for Identification"
+    url: "https://urbanipm.montana.edu/resources/submitting-mushrooms.html"
   - title: "Queensland Herbarium — Collecting and Preserving Fungi Specimens"
     url: "https://www.qld.gov.au/__data/assets/pdf_file/0032/67478/fungi-coll-manual.pdf"
-  - title: "Global Biodiversity Information Facility — Occurrence Data"
-    url: "https://www.gbif.org/occurrence/search"
+  - title: "GBIF — Data Quality Recommendations for Occurrence Datasets"
+    url: "https://techdocs.gbif.org/en/data-publishing/data-quality-recommendations"
   - title: "North American Mycological Association — Mushroom Poisoning Syndromes"
     url: "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
 faq:
@@ -139,4 +139,4 @@ If ingestion may have occurred, contact the appropriate poison service or emerge
 
 ## References
 
-British Mycological Society identification guidance supports complete character records and expert confirmation. Queensland Herbarium collection guidance informs specimen labeling, field notes, and preservation. GBIF occurrence data can help check geographic plausibility but cannot identify a specimen from coordinates alone. NAMA poisoning resources support the conservative emergency boundary used here.
+Montana State University’s diagnostic lab guidance supports documenting a complete specimen, preserving the stem base, and comparing developmental stages when available. Queensland Herbarium collection guidance informs specimen labeling, field notes, and preservation. GBIF occurrence data can help check geographic plausibility but cannot identify a specimen from coordinates alone. NAMA poisoning resources support the conservative emergency boundary used here.
