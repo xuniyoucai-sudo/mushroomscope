@@ -6,17 +6,21 @@ keywords: ["artist’s conk", "Ganoderma applanatum", "artist’s conk identific
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-08-24
-updatedDate: 2026-12-21
+updatedDate: 2027-01-01
 draft: false
 featured: false
-coverImage: "../../assets/species/artists-conk-mushroom-editorial-v2.png"
-coverAlt: "Dull brown artist's conk brackets on a hardwood trunk, with one bracket showing its pale pore surface"
-imageCredit: "Original AI-generated MushroomScope editorial image"
-imageSource: "MushroomScope editorial production"
-imageLicense: "Original work; all rights reserved"
-imageNote: "Original AI-generated editorial image for habitat and bracket-structure context only; it is not a field record or identification evidence."
+coverImage: "../../assets/species/artists-conk-mushroom-guide-field-96256484.jpg"
+coverAlt: "Long brown bracket with pale margin and partly visible underside attached to a log"
+imageCredit: "Peter Gabler"
+imageSource: "https://www.inaturalist.org/photos/96256484"
+imageSourceUrl: "https://www.inaturalist.org/photos/96256484"
+imageLicense: "CC0 1.0 Universal"
+imageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+imageNote: "iNaturalist observation 60210729, Germany, 20 September 2020. The broad shelf, pale margin, attachment and partly visible underside can be compared. This photograph does not measure pores, tube layers, host identity or internal decay."
 relatedEntries: ["identification/how-to-identify-mushrooms", "identification/mushroom-identification-safety-checklist", "mushrooms/chanterelle-mushroom-guide", "identification/mushroom-habitat-identification"]
 sources:
+  - title: "NC State Mycological Herbarium — Ganoderma applanatum"
+    url: "https://ncslg.cals.ncsu.edu/ganoderma-applanatum-pers-pat/"
   - title: "First Nature — Ganoderma applanatum field description"
     url: "https://www.first-nature.com/fungi/ganoderma-applanatum.php"
   - title: "GBIF — Ganoderma applanatum"
@@ -105,7 +109,7 @@ The comparison set should include the dull versus varnished upper crust, whether
 
 Artist’s conk is not treated here as a culinary mushroom. Do not taste it or infer safety from traditional use, tea marketing, or the absence of an obvious warning label. Individual allergy, gastrointestinal intolerance, spoilage, environmental contamination, and cross-contamination remain possible. Cooking does not make a poisonous species safe.
 
-Because this woody conk is not presented as food, tasting or simmering an uncertain bracket adds risk without resolving identity. If any wild fungal preparation has been consumed and symptoms develop, contact emergency services or a poison center promptly. Retain the dry bracket, preparation, product label, host photographs, amount used, and symptom timeline for professional review.
+Because this woody conk is not presented as food, tasting or simmering an uncertain bracket adds risk without resolving identity. If an unidentified wild fungus or preparation may have been consumed, contact the local poison center promptly. For a medical emergency, call emergency services. Retain the dry bracket, preparation, product label, host photographs, amount used, and symptom timeline for professional review.
 
 ## Cultivation context
 
@@ -183,7 +187,7 @@ Layer counts are not guaranteed calendar ages. Growth can pause, resume, erode, 
 
 ## Build a bruise-response map rather than writing “draws brown”
 
-The pale pore surface is famous for accepting marks, but a useful observation controls pressure and time. On a detached specimen or a minimal permitted test area, draw three equal short lines with a blunt clean tool: one near the growing margin, one at mid-radius, and one near the attachment. Photograph immediately and at one, five, and thirty minutes under unchanged light.
+The NC State herbarium account describes young pore surfaces as pale and bruising brown. Its [specimen account](https://ncslg.cals.ncsu.edu/ganoderma-applanatum-pers-pat/) supports the comparison. Record any response with consistent pressure and timing. On a detached specimen or a minimal permitted test area, draw three equal short lines with a blunt clean tool: one near the growing margin, one at mid-radius, and one near the attachment. Photograph immediately and at one, five, and thirty minutes under unchanged light.
 
 Record whether each zone was fresh white, cream, weathered, or already stained. A rapid brown line on young pores supports the field concept, while an old dirty underside may respond weakly. The test does not identify a regional *Ganoderma* by itself, measure decay inside the tree, or establish medicinal value.
 

@@ -6,18 +6,22 @@ keywords: ["glistening inkcap", "mica cap mushroom", "Coprinellus micaceus", "gl
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-10-22
-updatedDate: 2026-10-22
+updatedDate: 2027-01-01
 revisionSummary: "Initial publication with developmental, substrate, deliquescence, microscopy, and lookalike documentation workflows."
 draft: false
 featured: false
-coverImage: "../../assets/species/glistening-inkcap-editorial.png"
-coverAlt: "Original AI editorial image of clustered glistening inkcaps on a decaying hardwood stump, with granular brown caps and one dark-gilled underside"
-imageCredit: "Original AI editorial illustration created for MushroomScope"
-imageSource: "MushroomScope editorial production"
-imageLicense: "Original work; all rights reserved"
-imageNote: "AI-generated editorial illustration; not a voucher photograph or sufficient evidence for identification or edibility."
+coverImage: "../../assets/species/glistening-inkcap-mushroom-guide-field-105579956.jpg"
+coverAlt: "Cluster of tan, striated bell-shaped caps with slender pale stems"
+imageCredit: "Jens Ullenius"
+imageSource: "https://commons.wikimedia.org/w/index.php?title=File:Coprinellus_micaceus_105579956.jpg&oldid=1034817462"
+imageSourceUrl: "https://commons.wikimedia.org/w/index.php?title=File:Coprinellus_micaceus_105579956.jpg&oldid=1034817462"
+imageLicense: "CC0 1.0 Universal"
+imageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+imageNote: "iNaturalist observation 65581673, Sweden, 25 November 2020. This view shows cap shape, grooves and clustered growth. The fine veil grains, gill development and microscopic characters are not resolved."
 relatedEntries: ["mushrooms/inky-cap-mushroom-guide", "identification/how-to-make-spore-print", "identification/mushroom-gill-types", "identification/mushroom-habitat-identification"]
 sources:
+  - title: "E-Flora BC — Coprinellus micaceus"
+    url: "https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?NoTransfer=1&sciname=Coprinellus+micaceus"
   - title: "NCBI Taxonomy Browser — Coprinellus micaceus"
     url: "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=71717&lvl=0"
   - title: "Missouri Department of Conservation — Mica Cap"
@@ -147,7 +151,7 @@ Some regional field guides describe mica caps as edible when young, but that sta
 
 Cooking cannot correct an incorrect name or remove every environmental contaminant. Never use an AI image, this page, or a single field character to authorize ingestion.
 
-If symptoms follow a wild-mushroom exposure, contact local poison-control or emergency medical services. Preserve photographs, uncooked mushrooms, trimmings, meal remains, the amount eaten, preparation, alcohol timing, and symptom onset. Do not wait for an online identification when symptoms are severe.
+If a poisonous or unidentified wild mushroom may have been eaten, contact the local poison center promptly even without symptoms. For a medical emergency, call emergency services. Preserve photographs, uncooked mushrooms, trimmings, meal remains, the amount eaten, preparation, alcohol timing, and symptom onset. Do not wait for an online identification when symptoms are severe.
 
 ## Build a repeatable cluster record
 
@@ -167,9 +171,9 @@ NCBI and biodiversity databases confirm that the name is widely used, but map po
 
 Regional absence from a portal does not prove biological absence, and a dense cluster photographed in a new country does not by itself establish *C. micaceus*. Keep the observable record separate from the taxonomic conclusion.
 
-## Use the cover image only as editorial orientation
+## What the mica cap field photograph shows
 
-The cover is an original AI-generated editorial image. It was checked against existing natural-light field-guide covers for landscape composition, restrained color, sharp cap and gill texture, visible wood attachment, complete stems, and absence of text or watermark. It shows the intended micaceus-group concept, but the veil grains are illustrative and no anatomy in the image should be measured or used to clear a real specimen.
+The cover shows clustered tan caps and radial grooves. The [E-Flora BC species account](https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?NoTransfer=1&sciname=Coprinellus+micaceus) describes shiny young veil remnants that can wash away in rain. Do not infer their presence or absence from this photograph.
 
 ## Frequently asked questions in context
 
