@@ -17,14 +17,12 @@ imageSource: "Original locally rendered MushroomScope workflow diagram"
 imageLicense: "Original work; all rights reserved"
 imageNote: "Text-only diagram for recording field evidence. It depicts no species and provides no identification or edibility evidence."
 sources:
-  - title: "British Mycological Society — Resources"
-    url: "https://www.britmycolsoc.org.uk/resources"
   - title: "Queensland Herbarium — Collecting and Preserving Fungi"
     url: "https://www.qld.gov.au/__data/assets/pdf_file/0032/67478/fungi-coll-manual.pdf"
-  - title: "NCBI Taxonomy Browser"
-    url: "https://www.ncbi.nlm.nih.gov/taxonomy"
-  - title: "Global Biodiversity Information Facility — Species Search"
-    url: "https://www.gbif.org/species/search"
+  - title: "Buckinghamshire Fungus Group — Mushroom Microscopy"
+    url: "https://www.bucksfungusgroup.org.uk/Documents/2022/Microscopy%20general%20tips.pdf"
+  - title: "North Carolina Poison Control — Mushrooms"
+    url: "https://www.ncpoisoncontrol.org/types-of-poisons/plants-and-mushrooms/mushrooms"
 faq:
   - question: "Can mushroom microscopy prove a wild mushroom is edible?"
     answer: "No. Microscopic characters can test an identification hypothesis, but they do not establish edibility or replace qualified local, in-person review."
@@ -58,7 +56,7 @@ Before viewing, decide which objects qualify for measurement. Exclude visibly co
 
 ## Calibrate the exact optical path
 
-Pixel counts are not micrometers. Calibrate with a stage micrometer at every objective, camera configuration, adapter, resolution, and digital zoom used for measurement. Focus the micrometer and record how many image pixels correspond to its known distance. Save the calibration image with the scale and setup metadata visible or linked.
+For example, if 100 µm on the stage micrometer spans 250 pixels, each pixel represents 0.4 µm in that setup. A 25-pixel length then represents 10 µm. Recalculate after changing the objective, acquisition size, or camera adapter. Calibrate with a stage micrometer at every objective, camera configuration, adapter, resolution, and digital zoom used for measurement. Focus the micrometer and record how many image pixels correspond to its known distance. Save the calibration image with the scale and setup metadata visible or linked.
 
 Do not reuse a calibration after changing the camera crop, eyepiece, relay lens, binning, or export resizing. A scale bar pasted onto a resized image can be wrong even if it looks professional. Verify calibration again at the end of a session when measurements are consequential; a mismatch should invalidate or repeat the affected batch.
 
@@ -106,7 +104,7 @@ Microscopic overlap is common. Return the result to substrate, host, region, sea
 
 Use the [spore print color guide](/identification/mushroom-spore-colors/) to keep mass-deposit color separate from an individual spore's transmitted-light appearance. For oyster-like clusters, the [oyster lookalikes guide](/identification/oyster-mushroom-lookalikes/) shows why pale spores alone do not establish *Pleurotus* and why host, form, and microscopic evidence must stay linked.
 
-Check current names and regional occurrence only after documenting characters. NCBI and GBIF can provide taxonomic and distribution context, but database records do not determine the specimen on the slide. Record the key, edition or access date, name used, confidence, conflicts, and remaining missing evidence.
+Check current names and regional occurrence only after documenting characters. Use nomenclatural and occurrence databases for context after comparing the slide and voucher against a key. Record the key, edition or access date, name used, confidence, conflicts, and remaining missing evidence.
 
 ## Stop when the method cannot support the claim
 
@@ -122,7 +120,6 @@ The record is successful even when the result is unresolved. It preserves exactl
 
 ## References
 
-1. British Mycological Society. [Resources](https://www.britmycolsoc.org.uk/resources).
-2. Queensland Herbarium. [Collecting and preserving fungi specimens](https://www.qld.gov.au/__data/assets/pdf_file/0032/67478/fungi-coll-manual.pdf).
-3. National Center for Biotechnology Information. [NCBI Taxonomy Browser](https://www.ncbi.nlm.nih.gov/taxonomy).
-4. Global Biodiversity Information Facility. [Species Search](https://www.gbif.org/species/search).
+1. [Queensland Herbarium — Collecting and Preserving Fungi](https://www.qld.gov.au/__data/assets/pdf_file/0032/67478/fungi-coll-manual.pdf)
+2. [Buckinghamshire Fungus Group — Mushroom Microscopy](https://www.bucksfungusgroup.org.uk/Documents/2022/Microscopy%20general%20tips.pdf)
+3. [North Carolina Poison Control — Mushrooms](https://www.ncpoisoncontrol.org/types-of-poisons/plants-and-mushrooms/mushrooms)

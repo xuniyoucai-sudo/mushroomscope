@@ -19,12 +19,10 @@ imageNote: "Text-only diagram for recording field evidence. It depicts no specie
 sources:
   - title: "Queensland Herbarium — Collecting and Preserving Fungi"
     url: "https://www.qld.gov.au/__data/assets/pdf_file/0032/67478/fungi-coll-manual.pdf"
-  - title: "British Mycological Society — Resources"
-    url: "https://www.britmycolsoc.org.uk/resources"
-  - title: "NCBI Taxonomy Browser"
-    url: "https://www.ncbi.nlm.nih.gov/taxonomy"
-  - title: "Global Biodiversity Information Facility — Species Search"
-    url: "https://www.gbif.org/species/search"
+  - title: "Buckinghamshire Fungus Group — Mushroom Microscopy"
+    url: "https://www.bucksfungusgroup.org.uk/Documents/2022/Microscopy%20general%20tips.pdf"
+  - title: "North Carolina Poison Control — Mushrooms"
+    url: "https://www.ncpoisoncontrol.org/types-of-poisons/plants-and-mushrooms/mushrooms"
 faq:
   - question: "What part of a mushroom should I put on a microscope slide?"
     answer: "Use the exact tissue and sampling location required by a current regional key. A spore deposit, gill edge, gill face, cap skin, pore tissue, and stem surface answer different questions and must not be treated as interchangeable."
@@ -70,7 +68,7 @@ Separate collections on the work surface. Clean the stage, forceps, needles, bla
 
 Begin with a blank mount or clean-field check when contamination would change the conclusion. Examine the mount medium and coverslip without specimen tissue. Record unexpected fibers, crystals, spores, or debris. A blank containing lookalike spores means the specimen mount cannot support a presence claim until the source is corrected.
 
-Handle stains and reagents only with training, current safety information, suitable ventilation, protective equipment, labels, and approved disposal. Do not improvise household chemical tests. Keep treated material out of food areas and never return a sampled specimen to a food collection.
+Use forceps to position a coverslip, and put damaged glass and used blades into the lab’s designated sharps container. Handle stains and reagents only with training, current safety information, suitable ventilation, protective equipment, labels, and approved disposal. Do not improvise household chemical tests. Keep treated material out of food areas and never return a sampled specimen to a food collection.
 
 ## Use the smallest informative sample
 
@@ -118,7 +116,7 @@ At the end of the session, reconcile every slide and file to the parent record. 
 
 Microscopy is one line of evidence. Compare it with cap, fertile surface, stem, complete base, veil, section, mass spore color, substrate, host, region, season, and developmental stage. The [spore print guide](/identification/mushroom-spore-colors/) helps keep a mass deposit attached to the correct fruit body, while the [cross-section guide](/identification/mushroom-cross-section-guide/) records internal tissue before small fragments lose their orientation.
 
-NCBI and GBIF can help check current names and geographic context, but a database label does not determine the material on a slide. Record conflicts and uncertainty. A well-labeled unresolved preparation is more valuable than an attractive micrograph attached to the wrong tissue or specimen.
+Use a current regional key for the determination and consult nomenclatural databases for name and distribution context. Record conflicts and uncertainty. A well-labeled unresolved preparation is more valuable than an attractive micrograph attached to the wrong tissue or specimen.
 
 ## Safety boundary
 
@@ -126,7 +124,6 @@ Slide preparation does not prove that a mushroom is edible. It cannot recover a 
 
 ## References
 
-1. Queensland Herbarium. [Collecting and preserving fungi specimens](https://www.qld.gov.au/__data/assets/pdf_file/0032/67478/fungi-coll-manual.pdf).
-2. British Mycological Society. [Resources](https://www.britmycolsoc.org.uk/resources).
-3. National Center for Biotechnology Information. [NCBI Taxonomy Browser](https://www.ncbi.nlm.nih.gov/taxonomy).
-4. Global Biodiversity Information Facility. [Species Search](https://www.gbif.org/species/search).
+1. [Queensland Herbarium — Collecting and Preserving Fungi](https://www.qld.gov.au/__data/assets/pdf_file/0032/67478/fungi-coll-manual.pdf)
+2. [Buckinghamshire Fungus Group — Mushroom Microscopy](https://www.bucksfungusgroup.org.uk/Documents/2022/Microscopy%20general%20tips.pdf)
+3. [North Carolina Poison Control — Mushrooms](https://www.ncpoisoncontrol.org/types-of-poisons/plants-and-mushrooms/mushrooms)
