@@ -8,14 +8,18 @@ author: "MushroomScope Editorial Team"
 publishDate: 2026-11-10
 draft: false
 featured: false
-coverImage: "../../assets/species/bleeding-tooth-fungus-editorial.png"
-coverAlt: "Original AI editorial image of pale pink bleeding tooth fungus with red guttation droplets and a visible toothed underside on a conifer forest floor"
-imageCredit: "Original MushroomScope AI editorial image"
-imageSource: "OpenAI image generation, directed and reviewed by MushroomScope"
-imageLicense: "Original editorial asset; all rights reserved"
-imageNote: "AI-generated editorial context, not a voucher photograph or identification evidence."
+coverImage: "../../assets/species/bleeding-tooth-fungus-guide-field-98004391.jpg"
+coverAlt: "Pale irregular cap surfaces with dark red droplets among forest litter"
+imageCredit: "Randal"
+imageSource: "https://commons.wikimedia.org/w/index.php?title=File:Hydnellum_peckii_98004391.jpg&oldid=1305905191"
+imageSourceUrl: "https://commons.wikimedia.org/w/index.php?title=File:Hydnellum_peckii_98004391.jpg&oldid=1305905191"
+imageLicense: "CC0 1.0 Universal"
+imageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+imageNote: "iNaturalist observation 61258451, British Columbia, Canada, 29 September 2020. This top view records pigmented droplets on a pale cap and surrounding litter. Teeth, exact host and microscopic characters are not visible."
 relatedEntries: ["mushrooms/hedgehog-mushroom-guide", "identification/mushroom-habitat-identification", "identification/mushroom-spore-colors", "mushrooms/deadly-webcap-mushroom-guide"]
 sources:
+  - title: "E-Flora BC — Hydnellum peckii"
+    url: "https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?sciname=Hydnellum+peckii"
   - title: "GBIF species search — Hydnellum peckii"
     url: "https://www.gbif.org/species/search?q=Hydnellum%20peckii"
   - title: "NCBI Taxonomy Browser — Hydnellum peckii"
@@ -32,7 +36,7 @@ faq:
   - question: "Where does bleeding tooth fungus grow?"
     answer: "It is an ectomycorrhizal forest fungus associated mainly with conifers. Records should connect the fruit body to nearby potential hosts, soil and litter rather than simply naming the nearest tree."
   - question: "Is every pale fungus with red drops Hydnellum peckii?"
-    answer: "No. Guttation occurs in several fungi, and red liquid is not species-specific. Cap texture, teeth, flesh, odor, taste records made by qualified workers, host, region, spores and current keys must agree."
+    answer: "No. Guttation occurs in several fungi, and red liquid is not species-specific. Cap texture, teeth, flesh, host, region, spores and current keys must agree."
   - question: "Is bleeding tooth fungus edible?"
     answer: "It is generally described as inedible because of its tough texture and intensely bitter context. This field guide does not authorize tasting or eating a wild collection."
 scientificName: "Hydnellum peckii"
@@ -138,7 +142,7 @@ The organism's relationship with trees also means that ordinary “grow kit” a
 
 Bleeding tooth fungus is generally treated as inedible because it is tough and extremely bitter. That statement is not an invitation to taste-test a specimen. Guttation color cannot diagnose toxicity, and the lack of a famous poisoning syndrome cannot establish safety.
 
-If any wild fungus is eaten and symptoms occur, contact the appropriate poison center or medical service. Retain uncooked material, photographs, location, timing and preparation details. Online identification should not delay professional care.
+If someone may have eaten an unidentified wild fungus, [contact the local poison center promptly](https://www.poison.org/articles/wild-mushroom-warning). For a medical emergency, call emergency services. Retain uncooked material, photographs, location, timing and preparation details. Online identification should not delay professional care.
 
 ## Build a reviewable field record
 
@@ -154,11 +158,9 @@ This workflow remains useful when the red droplets are absent. It replaces a vir
 
 It also preserves negative evidence: missing teeth, an unattached base, soft flesh, or a hardwood-decay habit should remain explicit contradictions rather than being edited out of the final identification note.
 
-## Audit the editorial image
+## What the field photograph documents
 
-The 1536 by 1024 RGB cover is an original AI editorial image reviewed beside the site's Hedgehog Mushroom and Deadly Webcap natural-light covers. It shows complete soil attachments, restrained conifer-floor color, diffuse daylight, a visible field of teeth and age variation from pale pink margins to a brown center. Sharpness is concentrated on the fruit bodies without halos; there is no text, logo, watermark or collage.
-
-The image deliberately illustrates guttation and tooth structure but cannot establish scale, spore characters, host identity or species. Its droplets and morphology are not field evidence, and the alt text labels it as an original AI editorial asset.
+The cover shows red droplets and pale cap surfaces in a British Columbia observation. [E-Flora BC](https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?sciname=Hydnellum+peckii) documents how these cap features can vary with development. The underside, microscopic characters and tree association still need independent evidence.
 
 ## References
 

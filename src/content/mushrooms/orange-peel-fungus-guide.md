@@ -6,16 +6,22 @@ keywords: ["orange peel fungus", "Aleuria aurantia", "orange cup fungus", "orang
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-10-04
-updatedDate: 2026-11-06
+updatedDate: 2027-01-01
 revisionSummary: "Added an ascospore maturity protocol, paired disturbance controls, and a measured post-rain persistence record for soil-fruiting colonies."
-coverImage: "../../assets/species/orange-peel-fungus-editorial-v2.png"
-coverAlt: "AI editorial image of irregular bright orange peel fungus cups fruiting on damp disturbed mineral soil"
-imageCredit: "Original MushroomScope AI editorial image"
-imageNote: "Source: MushroomScope editorial production. Original work; all rights reserved. AI-generated habitat context, not a voucher photograph or food-identification aid."
+coverImage: "../../assets/species/orange-peel-fungus-guide-field-44697533.jpg"
+coverAlt: "Irregular bright orange cup growing among sparse grass at a bare soil edge"
+imageCredit: "hammondz"
+imageSource: "https://commons.wikimedia.org/w/index.php?title=File:Aleuria_aurantia_44697533.jpg&oldid=1030177904"
+imageSourceUrl: "https://commons.wikimedia.org/w/index.php?title=File:Aleuria_aurantia_44697533.jpg&oldid=1030177904"
+imageLicense: "CC0 1.0 Universal"
+imageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+imageNote: "iNaturalist observation 28663260, New Zealand, 28 May 2019. The in-situ view shows an irregular orange cup and surrounding ground. A scale, cup exterior and microscopy are absent."
 draft: false
 featured: false
 relatedEntries: ["mushrooms/black-trumpet-mushroom-guide", "identification/mushroom-cap-shapes", "identification/mushroom-habitat-identification", "identification/mushroom-season-guide"]
 sources:
+  - title: "Naturalis Biodiversity Center — Orange Peel Fungus"
+    url: "https://mushrooms.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=99847"
   - title: "GBIF — Aleuria aurantia"
     url: "https://www.gbif.org/species/5258678"
   - title: "NCBI Taxonomy Browser — Aleuria aurantia"
@@ -181,7 +187,7 @@ That uncertainty is one reason this page does not convert a possible edible-hist
 
 Do not taste an orange cup to confirm identity. Similar fungi, dirty substrate, pesticides, heavy metals, animal waste, microbial spoilage, and personal reactions remain separate hazards. Cooking cannot resolve a false name or every pollutant.
 
-If illness follows wild fungus consumption, contact local emergency services or a poison center and retain specimens, photographs, site details, preparation, and timing.
+If someone may have eaten an unidentified wild fungus, [contact the local poison center promptly](https://www.poison.org/articles/wild-mushroom-warning) even before symptoms. Call emergency services in a medical emergency. Preserve photographs or material only if doing so does not delay care.
 
 ## Avoid medicinal extrapolation
 
@@ -213,7 +219,7 @@ Record drainage after both light and sustained rain, because a surface that look
 
 GBIF and NCBI support name and occurrence checkpoints. USDA NRCS supports soil-context tools, not a contamination test. NAMA supports conservative poisoning response.
 
-The cover is an original AI editorial image checked for irregular orange cups, smooth inner surfaces, paler textured exteriors, stemless soil attachment, varied stages, realistic scale, natural light, and no text, watermark, or literal citrus. It is not a voucher. No named mycologist, soil scientist, toxicologist, or clinician reviewed this draft.
+The cover records one field observation from New Zealand. [Naturalis](https://mushrooms.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=99847) describes irregular cups that can flatten, and documents occurrences on bare ground. The photograph shows those broad cues only. The substrate material and species still require their own evidence.
 
 ## Map disturbed-soil succession at one site
 
