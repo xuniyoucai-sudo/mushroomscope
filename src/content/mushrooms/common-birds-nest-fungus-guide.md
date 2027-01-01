@@ -6,18 +6,23 @@ keywords: ["common bird's nest fungus", "Crucibulum laeve", "bird's nest fungus 
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-11-17
+updatedDate: 2027-01-01
 draft: false
 featured: false
-coverImage: "../../assets/species/common-birds-nest-fungus-editorial.png"
-coverAlt: "Original AI editorial image of tan common bird's nest fungus cups with smooth inner walls and pale peridioles on damp decaying wood"
-imageCredit: "Original MushroomScope AI editorial image"
-imageSource: "OpenAI image generation, directed and reviewed by MushroomScope"
-imageLicense: "Original editorial asset; all rights reserved"
-imageNote: "AI-generated editorial context, not a voucher photograph or identification evidence."
+coverImage: "../../assets/species/common-birds-nest-fungus-guide-field-433229641.jpg"
+coverAlt: "Open tan cups with pale peridioles beside yellow lidded cups among wood fragments"
+imageCredit: "Christine Braaten"
+imageSource: "https://www.inaturalist.org/photos/433229641"
+imageSourceUrl: "https://www.inaturalist.org/photos/433229641"
+imageLicense: "CC0 1.0 Universal"
+imageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+imageNote: "iNaturalist observation 242986923, Tennessee, USA, 20 September 2024. The photo shows closed and open cups, pale peridioles and smooth inner walls. It does not resolve spore dimensions or document a dispersal event."
 relatedEntries: ["mushrooms/fluted-birds-nest-fungus-guide", "identification/mushroom-habitat-identification", "mushrooms/common-puffball-mushroom-guide"]
 sources:
-  - title: "GBIF species search — Crucibulum laeve"
-    url: "https://www.gbif.org/species/search?q=Crucibulum%20laeve"
+  - title: "Omphalina — Crucibulum laeve description, Memorial University Digital Archives"
+    url: "https://dai.mun.ca/pdfs/omphalina/Volume15No2.pdf#page=14"
+  - title: "GBIF species record — Crucibulum laeve"
+    url: "https://www.gbif.org/species/5243575"
   - title: "NCBI Taxonomy Browser — Crucibulum laeve"
     url: "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Crucibulum+laeve"
   - title: "First Nature — Crucibulum laeve"
@@ -148,11 +153,9 @@ Common bird's nest fruit bodies are tiny and tough, with no practical reason to 
 
 If a child or animal may have swallowed an unknown fungus, preserve material and photographs and contact an appropriate poison-control, veterinary, or medical service. Do not wait for a social-media identification. Record time, estimated amount, symptoms, location, and any treatment already given.
 
-## Audit the editorial image
+## Read the field photograph
 
-The 1536 × 1024 cover is an original AI-assisted editorial image. It was opened beside the site's Fluted Bird's Nest and Hairy Curtain Crust baselines. The accepted frame uses diffuse woodland light, restrained browns and greens, damp fibrous wood, complete attachments, mixed developmental stages, smooth mature cup interiors, and pale lens-shaped peridioles. It contains no text, watermark, logo, collage seam, stretch, banding, or obvious repeated colony geometry.
-
-The picture deliberately avoids the conspicuous inner ribs of *C. striatus*, but it remains an illustration rather than a voucher. It cannot prove dimensions, microscopy, substrate identity, distribution, or safety. Its role is to show which evidence a real observation should preserve.
+The field photograph shows yellow-lidded young cups and open cups with pale peridioles on wood fragments. The [published species description](https://dai.mun.ca/pdfs/omphalina/Volume15No2.pdf#page=14) describes the yellow-to-orange juvenile lid, smooth inner wall and creamy peridioles. Keep a scale and specimen-linked microscopy separate from what the cover can document.
 
 ## Build a reviewable common bird's nest record
 
@@ -169,9 +172,9 @@ The useful search image is not merely a miniature nest. It is a small, woody-deb
 
 ## References
 
-- [GBIF species search: *Crucibulum laeve*](https://www.gbif.org/species/search?q=Crucibulum%20laeve) — occurrence, voucher, and nomenclatural leads that require record-level checking.
+- [GBIF species record: *Crucibulum laeve*](https://www.gbif.org/species/5243575) — occurrence, voucher, and nomenclatural leads that require record-level checking.
 - [NCBI Taxonomy Browser: *Crucibulum laeve*](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Crucibulum+laeve) — taxonomy and sequence-linked context.
 - [First Nature: *Crucibulum laeve*](https://www.first-nature.com/fungi/crucibulum-laeve.php) — cup development, peridioles, habitat, season, and comparison characters.
 - [North American Mycological Association: mushroom poisoning syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/) — conservative response guidance after suspected ingestion.
 
-*Editorial status: reviewed by the MushroomScope editorial team on November 17, 2026; no named mycologist, toxicologist, clinician, or food-safety expert reviewed this page.*
+*Editorial status: updated by the MushroomScope editorial team on January 1, 2027; no named mycologist, toxicologist, clinician, or food-safety expert reviewed this page.*

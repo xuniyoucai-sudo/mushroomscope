@@ -6,16 +6,22 @@ keywords: ["collared earthstar", "Geastrum triplex", "earthstar fungus identific
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-09-03
-updatedDate: 2026-11-15
+updatedDate: 2027-01-01
 revisionSummary: "Added a specimen-linked developmental sequence and a matched litter-patch control alongside the existing collar, mouth, and hydration methods."
-coverImage: "../../assets/species/collared-earthstar-editorial-v2.png"
-coverAlt: "AI editorial image of three collared earthstars with split rays and central spore sacs on woodland litter"
-imageCredit: "Original MushroomScope AI editorial image"
-imageNote: "Source: MushroomScope editorial production. Original work; all rights reserved. AI-generated field context, not a voucher photograph or identification evidence."
+coverImage: "../../assets/species/collared-earthstar-guide-field-437092767.jpg"
+coverAlt: "Two central spore sacs framed by raised collars and thick rays in woodland litter"
+imageCredit: "Sigrid Jakob"
+imageSource: "https://www.inaturalist.org/photos/437092767"
+imageSourceUrl: "https://www.inaturalist.org/photos/437092767"
+imageLicense: "CC0 1.0 Universal"
+imageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+imageNote: "iNaturalist observation 244988194, New York, USA, 30 September 2024. The overhead photograph shows both collars and apical openings. Moisture response, sac attachment and microscopic characters require other observations."
 draft: false
 featured: false
 relatedEntries: ["mushrooms/puffball-mushroom-guide", "identification/mushroom-stem-features", "identification/mushroom-spore-colors", "identification/mushroom-season-guide"]
 sources:
+  - title: "Naturalis Biodiversity Center — Geastrum triplex"
+    url: "https://mushrooms.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/nsr_taxon.php?epi=137&id=99996"
   - title: "GBIF — Geastrum triplex"
     url: "https://www.gbif.org/species/2554367"
   - title: "NCBI Taxonomy Browser — Geastrum triplex"
@@ -101,7 +107,7 @@ Record whether the rim is genuinely formed from a broken layer or merely a fold 
 
 The round inner sac sits above the rays without a conventional cap or stem. Describe its diameter, color, texture, and attachment. A mature sac develops a defined opening at the top through which spores escape.
 
-Avoid squeezing it for a dramatic cloud. Uncontrolled pressure destroys structure and spreads spores toward the camera. Natural raindrop impact or a gentle documented tap on a permitted mature specimen is enough to demonstrate the release mechanism.
+Leave the sac intact and record release only if it occurs naturally. Keep your face away from dry spore dust.
 
 ## Describe the apical mouth precisely
 
@@ -173,7 +179,7 @@ Do not slice unknown balls as a casual culinary test. The puffball guide explain
 
 ## Handle accidental exposure conservatively
 
-If a wild fungus is swallowed and symptoms occur, contact local emergency services or a poison center. Preserve material and photographs, including a section of any closed specimen. Do not rely on an app’s “earthstar” result to dismiss risk.
+If someone swallowed an unknown wild fungus, contact a poison center promptly even if symptoms have not started. Call emergency services for severe symptoms. Set aside intact leftovers and any existing photographs if doing so does not delay care.
 
 Powder released near the face may also irritate sensitive people. Avoid deliberately inhaling spores and wash hands after handling old dusty fruit bodies.
 
@@ -193,13 +199,7 @@ Where a rare or sensitive species is possible, share precise coordinates with an
 
 GBIF and NCBI support taxonomic and occurrence checkpoints. GBIF genus records help frame diversity, but database maps include uneven sampling and historical determinations. NAMA supports a conservative poisoning-response boundary.
 
-The AI editorial cover was checked for thick split rays, central sacs, a visible collar and apical pore, natural litter, clarity, restrained color, and no text or watermark. It intentionally shows a plausible field concept rather than a diagnostic specimen. No named mycologist or clinician reviewed this draft.
-
-## Run a fixed-angle hydration trial
-
-Choose three naturally detached or non-protected fruit bodies rather than uprooting an intact population. Place each on the same inert surface, photograph it dry from a fixed overhead mount, then expose the rays to a measured mist without wetting the spore sac directly. Record ray-tip distance, overall diameter, and time at five-minute intervals. Stop if tissue begins to tear.
-
-This trial documents movement in those specimens only. It must not be used to force a distinction between *Geastrum* and hygroscopic false earthstars without anatomy. Record whether the rays merely soften, arch, close around the sac, or remain fixed. Return specimens to their exact collection context only where local rules and hygiene permit.
+The field photograph shows two raised collars and the central openings in the spore sacs. The [Naturalis description](https://mushrooms.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/nsr_taxon.php?epi=137&id=99996) connects the collar to the split outer wall. Use a side view to document sac attachment, and separate what can be seen from moisture response and microscopic traits.
 
 ## Map collar fractures instead of checking a yes-or-no box
 
@@ -266,4 +266,4 @@ The paired observation can reveal whether fruiting repeatedly concentrates in a 
 3. Global Biodiversity Information Facility. [*Geastrum* genus record](https://www.gbif.org/species/2525056). Genus-level diversity and occurrence context used to avoid treating one earthstar form as species proof.
 4. North American Mycological Association. [Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Conservative response guidance for an uncertain wild-fungus exposure.
 
-*Editorial review: November 15, 2026. Taxonomy, regional keys, source URLs, and poison-response guidance should be rechecked at every substantive update. No named mycologist or clinician reviewed this article.*
+*Editorial review: January 1, 2027. Morphology, field-photo scope and poison-response guidance were checked against the listed references. No named mycologist or clinician reviewed this article.*
