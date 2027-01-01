@@ -6,17 +6,21 @@ keywords: ["birch mazegill", "Lenzites betulina", "maze gill fungus", "birch bra
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-11-11
-updatedDate: 2026-11-11
+updatedDate: 2027-01-01
 draft: false
 featured: false
-coverImage: "../../assets/species/birch-mazegill-editorial.png"
-coverAlt: "Original AI editorial image of zoned hairy birch mazegill brackets with maze-like undersides attached to a fallen birch log"
-imageCredit: "Original MushroomScope AI editorial image"
-imageSource: "OpenAI image generation, directed and reviewed by MushroomScope"
-imageLicense: "Original editorial asset; all rights reserved"
-imageNote: "AI-generated habitat context, not a field photograph or identification evidence."
+coverImage: "../../assets/species/birch-mazegill-guide-field-53246655.jpg"
+coverAlt: "Wood-attached fans with pale branching gill-like plates"
+imageCredit: "pynklynx"
+imageSource: "https://www.inaturalist.org/photos/53246655"
+imageSourceUrl: "https://www.inaturalist.org/photos/53246655"
+imageLicense: "CC0 1.0 Universal"
+imageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+imageNote: "iNaturalist observation 33871960, Tennessee, USA, 3 October 2019. The cover shows the plate-like underside. A second view records the zoned tops. Neither verifies the host species."
 relatedEntries: ["mushrooms/oak-mazegill-guide", "mushrooms/birch-polypore-mushroom-guide", "mushrooms/turkey-tail-mushroom-guide", "identification/mushroom-pore-surface-guide"]
 sources:
+  - title: "NC State Mycological Herbarium — Lenzites betulina"
+    url: "https://ncslg.cals.ncsu.edu/lenzites-betulina-fr-fr/"
   - title: "GBIF — Lenzites betulinus (birch mazegill)"
     url: "https://www.gbif.org/species/5465199"
   - title: "NCBI Taxonomy Browser — Lenzites betulina"
@@ -60,7 +64,7 @@ edibility:
   status: inedible
   notes: "Tough corky fruit bodies are not recommended as food, and wild identity cannot be established from a photograph."
 toxicity:
-  level: low
+  level: unknown
   notes: "No characteristic severe toxin syndrome is asserted; the practical boundary is inedibility, contamination, and mistaken identity."
 nutrition:
   summary: "No culinary serving or representative nutrient profile is asserted."
@@ -174,7 +178,7 @@ Check regional literature and preserve the name used by each cited record. If ge
 
 Birch mazegill is tough and not recommended as food in this guide. The more important safety point is that a website cannot confirm an unknown bracket. Never taste a shelf to distinguish it from turkey tail, and do not brew an unidentified persistent fungus as tea.
 
-If illness follows consumption of a wild fungus, contact local emergency or poison-control services. Retain photographs, leftovers, preparation details, amount, and symptom timing. NAMA supports conservative poisoning communication, not image identification.
+If someone swallowed an unknown fungus, contact a poison center promptly even if symptoms have not started. Call emergency services for severe symptoms. Retain photographs, leftovers, preparation details, amount, and symptom timing. NAMA supports conservative poisoning communication, not image identification.
 
 ## Build a reproducible field record
 
@@ -190,7 +194,7 @@ This sequence makes the name falsifiable. A record can remain at “mazegill-lik
 
 ## Image and evidence limits
 
-The cover is an original 1536×1024 RGB AI editorial image. It was reviewed beside Scarlet Waxcap and Purple Brittlegill reference covers for natural woodland light, restrained color, clear substrate attachment, complete fruit bodies, plausible scale, sharp texture, and modest depth of field. The distinctive underside is visible, and there is no text, watermark, logo, collage seam, stretching, or obvious repeated malformed shelf. It remains illustrative context, not a voucher.
+The field photograph shows branching plates under a series of wood-attached fans. Another view in the same observation shows the pale zoned tops. The [NC State herbarium account](https://ncslg.cals.ncsu.edu/lenzites-betulina-fr-fr/) describes the combination of a hairy zoned cap, a plate-like fertile surface and dead hardwood. The photograph cannot establish which hardwood is present.
 
 First Nature provides a regional field account; GBIF and NCBI support taxonomic checkpoints; NAMA supports emergency-response context. No named mycologist or clinician reviewed this page. Review status is editorial.
 

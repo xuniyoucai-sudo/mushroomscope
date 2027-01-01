@@ -6,23 +6,25 @@ keywords: ["Crimped gill fungus", "Plicaturopsis crispa", "Crimped gill fungus i
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-10-13
-updatedDate: 2026-11-19
-coverImage: "../../assets/species/crimped-gill-fungus-editorial.png"
-coverAlt: "Original AI editorial image of crimped gill fungus showing thin hairy fans and forked wrinkled undersides on fallen hardwood"
-imageCredit: "Original MushroomScope AI editorial image"
-imageSource: "OpenAI image generation, directed and reviewed by MushroomScope"
-imageLicense: "Original editorial asset; all rights reserved"
-imageNote: "AI-generated habitat context, not a field photograph, specimen record, or identification proof."
+updatedDate: 2027-01-01
+coverImage: "../../assets/species/crimped-gill-fungus-guide-field-445585777.jpg"
+coverAlt: "Pale wood fans with branching and interconnected underside folds"
+imageCredit: "Jean-Paul Boerekamps"
+imageSource: "https://www.inaturalist.org/photos/445585777"
+imageSourceUrl: "https://www.inaturalist.org/photos/445585777"
+imageLicense: "CC0 1.0 Universal"
+imageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+imageNote: "iNaturalist observation 249282940, North Holland, Netherlands, 26 October 2024. The cover shows crowded, branching folds and wood attachment. Fine hairs, dimensions and the host species require additional evidence."
 draft: false
 featured: false
 relatedEntries: ["identification/mushroom-habitat-identification", "identification/mushroom-pore-surface-guide", "identification/mushroom-identification-safety-checklist"]
 sources:
+  - title: "Naturalis Biodiversity Center — Plicaturopsis crispa"
+    url: "https://mushrooms.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/nsr_taxon.php?id=100708"
   - title: "GBIF Species Search — Plicaturopsis crispa"
     url: "https://www.gbif.org/species/search?q=Plicaturopsis%20crispa"
   - title: "NCBI Taxonomy Browser — Plicaturopsis crispa"
     url: "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Plicaturopsis%20crispa"
-  - title: "USDA Forest Service — Fungi research"
-    url: "https://research.fs.usda.gov/"
   - title: "North American Mycological Association — Mushroom Poisoning Syndromes"
     url: "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
   - title: "Poison Control — Wild Mushroom Warning"
@@ -42,12 +44,12 @@ scientificName: "Plicaturopsis crispa"
 commonNames: ["Crimped gill fungus"]
 taxonomy: { kingdom: Fungi, phylum: Basidiomycota, class: Agaricomycetes, order: Amylocorticiales, family: Amylocorticiaceae, genus: Plicaturopsis }
 identification:
-  summary: "Small, thin, overlapping cream-to-tan fans on dead hardwood, with a hairy zoned upper surface and a forked, crimped, vein-like fertile underside rather than ordinary blade gills."
+  summary: "It forms small, overlapping cream-to-tan fans on dead hardwood. The hairy upper surface and forked folds beneath each fan are worth documenting together."
   keyFeatures: ["Thin overlapping fans on dead hardwood", "Hairy cream-to-tan zoned upper surface", "Forked wrinkled underside folds", "No distinct stem", "Tough flexible flesh"]
 appearance:
   cap: "Thin fan- or shell-shaped caps, cream to buff or pale brown, often faintly zoned and finely hairy, with wavy or scalloped margins."
   hymenium: "Radiating, repeatedly forked, crimped folds or veins that may resemble shallow gills but lack the regular blade architecture of oyster mushrooms."
-  stem: "Absent; fruit bodies attach laterally or broadly to wood."
+  stem: "Very short or inconspicuous at the lateral attachment to wood."
   flesh: "Thin, flexible to leathery, and not succulent like a culinary oyster mushroom."
   sporePrint: "White to pale; microscopic characters and a regional key may be needed."
 habitat:
@@ -61,7 +63,7 @@ edibility:
   status: inedible
   notes: "Not presented as food. This page cannot authenticate a wild specimen or clear it for consumption."
 toxicity:
-  level: low
+  level: unknown
   notes: "No food recommendation is made; avoid deliberate exposure and seek professional help after any suspected harmful ingestion."
 nutrition:
   summary: "No nutrition profile is asserted because this species is not presented as food."
@@ -117,7 +119,7 @@ Occurrence databases help establish where named records have been reported, but 
 
 ## Keep food and exposure claims conservative
 
-This page makes no recommendation to eat crimped gill fungus. Small tough wood fungi are easy to mix, and the condition of an exposed branch adds contamination, mold, and debris concerns. Do not taste an unresolved specimen. People with asthma, lung disease, or immune compromise should avoid deliberate spore clouds and indoor culture experiments with unidentified fungi. If illness follows a wild mushroom exposure, contact a poison center or medical service promptly and preserve photographs, leftovers, timing, and collection details.
+This page makes no recommendation to eat crimped gill fungus. Small tough wood fungi are easy to mix, and the condition of an exposed branch adds contamination, mold, and debris concerns. Do not taste an unresolved specimen. People with asthma, lung disease, or immune compromise should avoid deliberate spore clouds and indoor culture experiments with unidentified fungi. After suspected ingestion of an unknown fungus, contact a poison center promptly even before symptoms appear. Call emergency services for severe symptoms. Preserve existing photographs and remnants when this does not delay care.
 
 ## Build a reproducible collection record
 
@@ -127,7 +129,7 @@ A checkable record contains a colony overview, scale, upper surface, several und
 
 Review the image set as if the branch were no longer available. At least one frame should prove scale, one should establish the direct wood attachment, and two should show the underside from different angles. Reject frames whose sharpening invents false ridges or whose denoising erases the fine hairs. Preserve an unedited original beside every cropped or color-corrected derivative, and record any focus stacking. A stacked macro can explain fold structure, but it must not be represented as a single field exposure.
 
-Before publishing a species label, ask whether an independent reader could distinguish forked crimped folds from split lamellae or true oyster-like gills. If not, caption the observation descriptively and invite review instead of increasing certainty. This evidence audit is especially important for AI-assisted editorial covers: the cover on this page illustrates the evidence categories, but it is not an occurrence record and cannot replace authenticated photographs or a voucher.
+Before publishing a species label, ask whether an independent reader could distinguish forked crimped folds from split lamellae or true oyster-like gills. If not, caption the observation descriptively and invite review instead of increasing certainty. The field photograph shows branched folds on overlapping fans. The photographer recorded the same colony from other angles. Use a scale, tree features and a linked voucher to investigate characters the cover cannot establish.
 
 ## Understand its role in hardwood decomposition
 
@@ -179,7 +181,7 @@ When folds are difficult to interpret, photograph one undamaged underside dry an
 
 1. Global Biodiversity Information Facility. [Species search for *Plicaturopsis crispa*](https://www.gbif.org/species/search?q=Plicaturopsis%20crispa). Nomenclature and occurrence context.
 2. National Center for Biotechnology Information. [Taxonomy browser for *Plicaturopsis crispa*](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Plicaturopsis%20crispa). Taxonomic and sequence-linked context.
-3. USDA Forest Service. [Fungi research](https://research.fs.usda.gov/). Forest fungal ecology and wood-decay context.
+3. Naturalis Biodiversity Center. [Species description](https://mushrooms.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/nsr_taxon.php?id=100708). Fan shape, forked and interconnected folds, short lateral attachment, and recorded hardwood substrates.
 4. North American Mycological Association. [Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Poisoning patterns and response context.
 5. Poison Control. [Wild mushroom warning](https://www.poison.org/articles/wild-mushroom-warning). Immediate-response principles after suspected ingestion.
 
