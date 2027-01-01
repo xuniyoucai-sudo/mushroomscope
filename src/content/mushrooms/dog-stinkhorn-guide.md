@@ -209,7 +209,7 @@ For a garden log, record the number of eggs, newly emerged columns, gleba-bearin
 
 GBIF and NCBI support taxonomic checkpoints. Penn State Extension supports practical stinkhorn and landscape context, while NAMA supports poisoning communication. None can identify an egg photographed without development.
 
-The cover is an original AI editorial image checked for slender porous columns, pink-orange upper tissue, modest olive gleba, white volvas, realistic litter scale, clarity, and no text or watermark. It is not an egg-section key. No named mycologist, toxicologist, veterinarian, or horticulturist reviewed this draft.
+The field photograph shows slender columns with dark olive tips and pale basal cups. It records expanded fruit bodies. A separate time series is needed to document development from the enclosed egg. No named field mycologist, clinician or veterinarian independently reviewed this article.
 
 ## Frequently asked field questions
 

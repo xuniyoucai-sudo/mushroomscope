@@ -219,7 +219,7 @@ Where the substrate is a heritage tree, coordinate sampling with the land manage
 
 GBIF and NCBI support taxonomic checkpoints. The USDA wood reference supports material-property boundaries, not an online tree-risk conclusion. NAMA supports emergency communication after ingestion.
 
-The cover is an original AI editorial image checked for irregular club-shaped stromata, gray-powdered young tips, black mature surfaces, hardwood origin, realistic scale, clarity, and no text, anatomy, gore, or watermark. It is not a voucher or arboricultural diagnosis. No named mycologist, chemist, clinician, or arborist reviewed this draft.
+The field photograph shows a cluster of blunt young stromata with a gray coating. The Missouri Department of Conservation guide describes how the fruit bodies darken with maturity. The cover does not show a section, mature spore structures or internal wood condition.
 
 ## Frequently asked field questions
 

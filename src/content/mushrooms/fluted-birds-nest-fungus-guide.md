@@ -197,7 +197,7 @@ A controlled ecological observation can place clean collection cards at measured
 
 GBIF name search and NCBI support taxonomic checkpoints; neither confirms a photographed cup. The USDA wood reference supports general wood-and-moisture context, not a structural diagnosis. NAMA supports conservative poisoning communication.
 
-The cover is an original AI editorial image checked for realistic millimeter-scale cups, fluted walls, shaggy closed stages, disk-like peridioles, wood attachment, clarity, restrained color, and no text or watermark. It is not a field voucher. No named mycologist or building professional reviewed this draft.
+The field photograph shows fluted walls and pale gray packets in open cups. The Naturalis species profile describes both characters. Pale packets also occur in smooth-walled bird’s nests, so compare the mature inner wall and other features together. No named mycologist independently reviewed this article.
 
 ## Frequently asked field questions
 
