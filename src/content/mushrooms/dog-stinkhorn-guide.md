@@ -6,18 +6,22 @@ keywords: ["dog stinkhorn", "Mutinus caninus", "dog stinkhorn identification", "
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-10-03
-coverImage: "../../assets/species/dog-stinkhorn-editorial-v2.png"
-coverAlt: "AI editorial image of three slender dog stinkhorns with olive gleba and white egg remnants in woodland litter"
-imageCredit: "Original MushroomScope AI editorial image"
-imageNote: "Source: MushroomScope editorial production. Original work; all rights reserved. AI-generated habitat context, not a field photograph or food-identification aid."
+coverImage: "../../assets/species/dog-stinkhorn-guide-field-243093500.jpg"
+coverAlt: "Two slender yellowish stinkhorn columns with olive tips and pale basal cups"
+imageCredit: "Piermario Maculan"
+imageSource: "https://www.inaturalist.org/photos/243093500"
+imageSourceUrl: "https://www.inaturalist.org/photos/243093500"
+imageLicense: "CC0 1.0 Universal"
+imageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+imageNote: "iNaturalist observation 141846997, England, 12 November 2022. The specimen view shows the pale basal cups and restricted dark olive tips. It does not show the specimens before emergence or establish food use."
 draft: false
-updatedDate: 2026-10-25
+updatedDate: 2027-01-01
 revisionSummary: "Published with egg-to-column development, gleba placement, insect dispersal, substrate, and lookalike evidence boundaries."
-imageSource: "MushroomScope editorial production"
-imageLicense: "Original work; all rights reserved"
 featured: false
 relatedEntries: ["mushrooms/puffball-mushroom-guide", "identification/mushroom-odor-identification", "identification/mushroom-stem-features", "identification/mushroom-photo-checklist"]
 sources:
+  - title: "First Nature — Mutinus caninus"
+    url: "https://www.first-nature.com/fungi/mutinus-caninus.php"
   - title: "GBIF — Mutinus caninus"
     url: "https://www.gbif.org/species/5239473"
   - title: "NCBI Taxonomy Browser — Mutinus caninus"
@@ -28,7 +32,7 @@ sources:
     url: "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
 faq:
   - question: "What does a dog stinkhorn look like before it emerges?"
-    answer: "It begins inside a small whitish egg-like structure with a gelatinous layer; sectioning shows organized internal tissue rather than the uniform white interior expected of an edible puffball."
+    answer: "It begins inside a small whitish egg-like structure with a gelatinous layer; a documented section can show organized internal tissue. White color or a simple-looking section cannot clear an unknown egg for food."
   - question: "Why does the tip have dark slime?"
     answer: "The olive-brown gleba contains spores and odor-producing material that attracts insects, which carry spores away as they visit and feed."
   - question: "How fast can Mutinus caninus appear?"
@@ -38,7 +42,7 @@ faq:
   - question: "Is the dog stinkhorn edible?"
     answer: "This guide makes no food recommendation. Egg stages can be confused with other fungi, mature material is short-lived, and substrate contamination is often unknown."
 scientificName: "Mutinus caninus"
-commonNames: ["Dog stinkhorn", "Devil's dipstick"]
+commonNames: ["Dog stinkhorn"]
 externalIds: { gbif: "5239473" }
 taxonomy: { kingdom: Fungi, phylum: Basidiomycota, class: Agaricomycetes, order: Phallales, family: Phallaceae, genus: Mutinus }
 identification:
@@ -227,7 +231,7 @@ No. They support the dispersal interpretation but are not exclusive to one speci
 
 ### Can I compost removed stinkhorns?
 
-Bagging is preferable where preventing spread or pet access is the goal. Composting may redistribute colonized material and peridioles are not involved in this species.
+Bagging is preferable where preventing spread or pet access is the goal. Keep discarded material away from children and pets.
 
 ## Trace the egg-to-column sequence without guessing
 
@@ -252,4 +256,4 @@ For the larger white-stemmed comparison with a separate pitted cap, follow the [
 3. Penn State Extension. [Stinkhorn Mushrooms](https://extension.psu.edu/stinkhorn-mushrooms). Egg development, gleba, insect dispersal, and landscape context.
 4. North American Mycological Association. [Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Exposure-response context.
 
-*Editorial review: October 3, 2026. No named mycologist, toxicologist, veterinarian, or horticulturist reviewed this page; recheck regional lookalikes and poison-response contacts before acting on a specimen.*
+*Editorial review: January 1, 2027. No named mycologist, toxicologist, veterinarian, or horticulturist reviewed this page; recheck regional lookalikes and poison-response contacts before acting on a specimen.*

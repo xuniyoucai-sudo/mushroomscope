@@ -6,16 +6,22 @@ keywords: ["coral tooth fungus", "Hericium coralloides", "coral tooth mushroom i
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-08-26
-updatedDate: 2026-10-16
+updatedDate: 2027-01-01
 revisionSummary: "Added branch-and-tooth transects, wood-interface evidence, Hericium separation, age-condition scoring, and specimen-linked microscopy."
 draft: false
 featured: false
-coverImage: "../../assets/species/coral-tooth-mushroom-editorial-v2.png"
-coverAlt: "AI editorial image of a branching coral tooth fungus with hanging teeth on a fallen hardwood log"
-imageCredit: "Original MushroomScope AI-generated editorial image"
-imageNote: "Created for visual context; not a field photograph, specimen record, or identification proof."
+coverImage: "../../assets/species/coral-tooth-mushroom-guide-field-165476383.jpg"
+coverAlt: "Pale repeated branches with short clustered teeth against dark wood"
+imageCredit: "Piermario Maculan"
+imageSource: "https://www.inaturalist.org/photos/165476383"
+imageSourceUrl: "https://www.inaturalist.org/photos/165476383"
+imageLicense: "CC0 1.0 Universal"
+imageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+imageNote: "iNaturalist observation 99284175, England, 24 October 2021. The cover shows branched architecture and short pendant teeth. The observer did not document wood identity in this frame, and the photo does not establish food use."
 relatedEntries: ["mushrooms/lion-s-mane-mushroom-guide", "mushrooms/crown-tipped-coral-fungus-guide", "identification/mushroom-photo-checklist", "identification/mushroom-identification-safety-checklist", "identification/how-to-make-spore-print"]
 sources:
+  - title: "Naturalis Biodiversity Center — Hericium coralloides"
+    url: "https://mushrooms.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/nsr_taxon.php?epi=137&id=100655"
   - title: "GBIF — Hericium coralloides"
     url: "https://www.gbif.org/species/5248532"
   - title: "USDA Forest Service — Ecology and Management of Early Successional Habitats"
@@ -62,10 +68,10 @@ season:
   summary: "Fruiting depends on rainfall, temperature, wood condition, region, and elevation; late-summer and autumn records are common in temperate areas."
   months: ["August", "September", "October", "November"]
 edibility:
-  status: edible
+  status: conditional
   notes: "Reported food use is not remote clearance. Confirm identity in person and consider freshness, contamination, local rules, and individual reaction."
 toxicity:
-  level: none-known
+  level: unknown
   notes: "Practical risks include misidentification, spoilage, contamination, and individual allergy or intolerance."
 nutrition:
   summary: "No species-specific nutrient value is asserted without a matched laboratory sample; composition varies with strain, substrate, maturity, water content, and preparation."
@@ -88,7 +94,7 @@ similarSpecies:
 
 The common name can mislead. “Coral mushroom” is used for unrelated branching fungi, especially *Ramaria* and *Clavulina*. Those fungi do not become *Hericium* because their silhouette resembles coral. A young or damaged coral tooth may not yet show every expected character, either. Identification must follow structures, ecology, region, and developmental stage rather than one name or photograph.
 
-This page is a species guide and documentation aid. It cannot authenticate a specimen or decide whether it is edible. If food use is contemplated, obtain in-person confirmation from someone qualified to evaluate the intact collection locally.
+The field photograph shows repeated branches with short teeth. The wood species and internal characters need separate evidence. For recipes, use verified cultivated products from a traceable supplier.
 
 ## Read the fruit body from attachment to tooth tips
 
@@ -136,9 +142,9 @@ The fruit body is temporary evidence of a longer wood-decay process. It does not
 
 Coral tooth has a food-use reputation, particularly while young and fresh, but edibility statements assume correct identification and legal collection from an uncontaminated site. A roadside log, treated timber, industrial property, sprayed landscape, or flood-debris pile adds exposure questions cooking cannot resolve. A known edible species can also spoil.
 
-If qualified local expertise confirms a legal collection, retain an uncooked portion and photographs, cook it thoroughly, and begin with a modest portion. Allergy or gastrointestinal intolerance remains possible. Never serve a first-time wild collection to someone unable to communicate symptoms clearly. The FDA source below supplies general produce hygiene, not wild-mushroom certification.
+Keep unresolved wild collections out of food. Choose traceable cultivated material from a reputable supplier. Follow local collection rules when documenting wild fruit bodies, and leave specimens undisturbed where protection applies.
 
-For symptoms after an unidentified or wild mushroom, contact local emergency services or a poison center promptly. Preserve uncooked material, trimmings, packaging, photographs, location, and the time eaten. Do not wait for social-media identification or induce vomiting unless a medical professional directs it. NAMA's syndrome overview explains why symptom timing helps responders but is not a home diagnostic tool.
+If someone swallowed an unknown mushroom, contact a poison center promptly even before symptoms appear. Call emergency services for severe symptoms. Preserve uncooked material, trimmings, packaging, photographs, location, and the time eaten. Do not wait for social-media identification or induce vomiting unless a medical professional directs it. NAMA's syndrome overview explains why symptom timing helps responders but is not a home diagnostic tool.
 
 ## Cultivation starts with authenticated culture
 
@@ -160,8 +166,6 @@ The [violet coral fungus guide](/mushrooms/violet-coral-fungus-guide/) covers a 
 
 Do not confuse branched teeth with a coral fungus whose branch surface is smooth. The [crown-tipped coral fungus guide](/mushrooms/crown-tipped-coral-fungus-guide/) shows a hardwood species with repeated cup-shaped terminal crowns instead of pendant teeth.
 
-## References
-
 ## Measure branches and teeth along a fixed transect
 
 Choose an undamaged branch from base to tip and photograph it beside a scale. At three marked positions, record branch diameter, tooth length, tooth density across one centimeter, and the direction in which teeth hang. Repeat on a second branch. Coral tooth should combine a branched *Hericium* architecture with many pendent teeth; a single close-up of spines cannot show how the fruit body is organized.
@@ -182,9 +186,11 @@ If microscopy is needed, tie the spore deposit and tissue mount to the photograp
 
 For a ground-dwelling toothed comparison, the [hedgehog mushroom guide](/mushrooms/hedgehog-mushroom-guide/) explains how cap-and-stem form, decurrent teeth, tree context, and measured tooth density separate *Hydnum* records from branching wood-attached *Hericium*.
 
+## References
+
 1. Global Biodiversity Information Facility. [*Hericium coralloides* species record](https://www.gbif.org/species/5248532). Taxonomic backbone and occurrence context; individual records still require evaluation.
 2. U.S. Forest Service. [Ecology and Management of Early Successional Habitats in the Central Hardwood Region](https://research.fs.usda.gov/treesearch/56332). Broader dead-wood and hardwood-habitat management context, not a species key.
 3. North American Mycological Association. [Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Conservative poison-response context.
 4. U.S. Food and Drug Administration. [Selecting and Serving Produce Safely](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely). General handling boundaries; it does not certify wild food.
 
-*Editorial review: August 26, 2026. This page has editorial review only and has not been reviewed by a named mycologist or clinician. Taxonomy, distribution, and poison-response contacts should be rechecked at every substantive update.*
+*Editorial review: January 1, 2027. This page has editorial review only and has not been reviewed by a named mycologist or clinician. Taxonomy, distribution, and poison-response contacts should be rechecked at every substantive update.*

@@ -6,16 +6,21 @@ keywords: ["silver leaf fungus", "Chondrostereum purpureum", "silver leaf diseas
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-11-17
+updatedDate: 2027-01-01
 draft: false
 featured: false
-coverImage: "../../assets/species/silver-leaf-fungus-editorial.png"
-coverAlt: "Original AI editorial image of silver leaf fungus forming thin hairy gray-brown shelves with smooth violet undersides on cut hardwood"
-imageCredit: "Original MushroomScope AI editorial image"
-imageSource: "OpenAI image generation, directed and reviewed by MushroomScope"
-imageLicense: "Original editorial asset; all rights reserved"
-imageNote: "AI-generated editorial context, not a voucher photograph, plant diagnosis, or identification evidence."
+coverImage: "../../assets/species/silver-leaf-fungus-guide-field-103763768.jpg"
+coverAlt: "Violet irregular crust and shelf edges attached to mossy wood"
+imageCredit: "Thomas (amigolimax)"
+imageSource: "https://www.inaturalist.org/photos/103763768"
+imageSourceUrl: "https://www.inaturalist.org/photos/103763768"
+imageLicense: "CC0 1.0 Universal"
+imageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+imageNote: "iNaturalist observation 64532086, Germany, 9 November 2020. The cover shows violet crusts and lifted edges. A wider observation view documents the trunk. The image cannot establish a living tree’s diagnosis."
 relatedEntries: ["mushrooms/hairy-curtain-crust-fungus-guide", "mushrooms/smoky-bracket-fungus-guide", "identification/mushroom-pore-surface-guide"]
 sources:
+  - title: "UC Statewide IPM Program — Silver Leaf"
+    url: "https://ipm.ucanr.edu/agriculture/almond/silver-leaf/"
   - title: "GBIF species search — Chondrostereum purpureum"
     url: "https://www.gbif.org/species/search?q=Chondrostereum%20purpureum"
   - title: "NCBI Taxonomy Browser — Chondrostereum purpureum"
@@ -160,13 +165,11 @@ This grading is particularly important in orchards, where removed wood, chipped 
 
 The thin leathery fruit bodies are not recommended as food. Purple color, smooth texture, or lack of a known poisoning report does not establish edibility. Wood may also carry sprays, paint, preservatives, road contaminants, or animal waste.
 
-If an unknown fungus has been eaten and symptoms occur, contact local poison-control or medical services promptly. Preserve uncooked material, photographs, site details, preparation, amount, and symptom times. A plant-disease discussion should never delay care.
+If someone swallowed an unknown fungus, contact a poison center promptly even before symptoms start. Call emergency services for severe symptoms. Preserve uncooked material, photographs, site details, preparation, amount, and symptom times. A plant-disease discussion should never delay care.
 
-## Audit the editorial image
+## Read the field photograph
 
-The 1536 × 1024 cover is an original AI-assisted editorial image. It was opened beside the site's Hairy Curtain Crust and Fluted Bird's Nest natural-light baselines. The accepted frame uses diffuse woodland light, restrained violet-gray and brown color, wet cut hardwood, thin complete attachments, pale wavy margins, hairy upper surfaces, and visible smooth purple fertile faces. It contains no text, watermark, logo, collage seam, stretch, banding, gills, pores, or obvious duplicated shelves.
-
-The frame is illustrative. It cannot diagnose a tree, prove the host, show internal staining, establish dimensions, or replace microscopy. It intentionally keeps silvered foliage out of the main subject so that fruit-body evidence and plant symptoms are not visually conflated.
+The field photograph shows violet crusts and lifted shelf edges on mossy wood. The observer reported birch. [UC IPM](https://ipm.ucanr.edu/agriculture/almond/silver-leaf/) describes the shelf-shaped fruit bodies and the distinction between fungal growth on wood and disease symptoms in the canopy. A close view of the crust cannot diagnose the living tree.
 
 ## Build a reviewable silver leaf record
 
@@ -191,4 +194,4 @@ For millimeter-scale coral-pink cushions and red perithecia on dead twigs, use t
 - [Wisconsin Horticulture Extension: silver leaf](https://hort.extension.wisc.edu/articles/silver-leaf/) — diagnostic distinctions, susceptible plants, and regional management context.
 - [Forest Research: silver leaf](https://www.forestresearch.gov.uk/tools-and-resources/pests-and-diseases/database/silver-leaf-chondrostereum-purpureum) — causal fungus, hosts, symptoms, and forest-health context.
 
-*Editorial status: reviewed by the MushroomScope editorial team on November 17, 2026; no named mycologist, plant pathologist, arborist, toxicologist, clinician, or food-safety expert reviewed this page.*
+*Editorial status: updated by the MushroomScope editorial team on January 1, 2027; no named mycologist, plant pathologist, arborist, toxicologist, clinician, or food-safety expert reviewed this page.*

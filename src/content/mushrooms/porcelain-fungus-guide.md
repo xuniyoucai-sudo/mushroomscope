@@ -6,18 +6,22 @@ keywords: ["porcelain fungus", "Mucidula mucida", "Oudemansiella mucida", "porce
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-10-02
-updatedDate: 2026-11-11
+updatedDate: 2027-01-01
 revisionSummary: "Added a beech-canopy host-confidence record, cap-mucilage recovery series, and gravity-aware stem-orientation test for fallen branches."
 draft: false
 featured: false
-coverImage: "../../assets/species/porcelain-fungus-editorial-v2.png"
-coverAlt: "Original AI-assisted editorial image of translucent white porcelain fungi with white gills and rings on wet beech wood"
-imageCredit: "Original MushroomScope AI-assisted editorial image"
-imageSource: "OpenAI image generation, directed and reviewed by MushroomScope"
-imageLicense: "Original editorial asset; all rights reserved"
-imageNote: "Illustrative context only; this is not a field specimen or identification evidence."
+coverImage: "../../assets/species/porcelain-fungus-guide-field-163849211.jpg"
+coverAlt: "Glossy pale cap with white gills and a membranous ring"
+imageCredit: "Pieter Huybrechts"
+imageSource: "https://www.inaturalist.org/photos/163849211"
+imageSourceUrl: "https://www.inaturalist.org/photos/163849211"
+imageLicense: "CC0 1.0 Universal"
+imageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+imageNote: "iNaturalist observation 98417241, Belgium, 16 October 2021. The cover shows the glossy cap, pale gills and ring. A second view shows wood attachment. Neither certifies the wood species or food safety."
 relatedEntries: ["identification/mushroom-gill-types", "identification/mushroom-veils-rings-guide", "identification/mushroom-habitat-identification", "mushrooms/velvet-shank-mushroom-guide"]
 sources:
+  - title: "Naturalis Biodiversity Center — Oudemansiella mucida"
+    url: "https://mushrooms.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/nsr_taxon.php?id=100417"
   - title: "GBIF — Mucidula mucida"
     url: "https://www.gbif.org/species/2537081"
   - title: "Woodland Trust — Porcelain Fungus"
@@ -65,10 +69,10 @@ season:
   months: ["August", "September", "October", "November"]
 edibility:
   status: conditional
-  notes: "A food-use history exists in some regional sources, but identity, slime removal, cooking, freshness, contamination, and individual tolerance remain separate requirements."
+  notes: "Regional food-use reports do not clear a wild collection. Washing the cap or cooking cannot correct a mistaken identification."
 toxicity:
-  level: low
-  notes: "No major intrinsic poison syndrome is emphasized in the cited sources; the practical risks are mistaken identity, spoiled material, and individual reaction."
+  level: unknown
+  notes: "The cited guides do not establish a toxicity threshold. Keep uncertain wild finds out of food."
 nutrition:
   summary: "No representative nutrient profile is asserted for wild porcelain fungus."
 growingDifficulty:
@@ -87,7 +91,7 @@ similarSpecies:
 
 Porcelain fungus is memorable because rain makes its ivory cap gleam like wet ceramic. That visual shortcut is useful for noticing a cluster but unsafe for naming one. A defensible record combines a translucent, mucilaginous cap; white gills; a slender white stem with a delicate ring; a white spore deposit; and direct attachment to dead beech wood. In its best-documented European range, the host relationship is one of the highest-value clues.
 
-Photograph the whole branch or trunk before making close-ups. Show whether it is standing, fallen, or still attached to a living beech. Record the height, orientation, bark, decay stage, and whether fruit bodies occur above, below, or around the wood. Then photograph caps, gills, rings, stems, and attachments across several ages. The cover image on this page is an original AI-assisted editorial illustration and is not a specimen record.
+Photograph the whole branch or trunk before making close-ups. Show whether it is standing, fallen, or still attached to a living beech. Record the height, orientation, bark, decay stage, and whether fruit bodies occur above, below, or around the wood. Then photograph caps, gills, rings, stems, and attachments across several ages. The field photograph shows a glossy cap, pale gills and a membranous ring. A second image in the observation shows wood attachment. The host species requires independent confirmation.
 
 ## How moisture changes the cap
 
@@ -137,7 +141,7 @@ Compounds produced by this fungus helped inspire the strobilurin class of agricu
 
 Some regional sources describe porcelain fungus as edible after removing slime and cooking. That statement does not verify a collection. First establish identity with local evidence. Then assess freshness, pollution, lawful collection, allergen exposure, cross-contamination, and preparation. Material from roadside trees, treated timber, contaminated sites, or advanced decay should not be reframed as food simply because a field guide uses an edible label.
 
-This page cannot clear a wild specimen for consumption. Do not taste an unidentified mushroom, and do not assume cooking neutralizes a lookalike. For symptoms after a mushroom exposure, contact emergency services or a poison center and retain uncooked material, trimmings, photographs, packaging, and timing details.
+This page cannot clear a wild specimen for consumption. Do not taste an unidentified mushroom, and do not assume cooking neutralizes a lookalike. If someone has swallowed an unknown fungus, contact a poison center promptly even if symptoms have not started. Call emergency services for severe symptoms and retain existing evidence if it does not delay care.
 
 ## Field record checklist
 
@@ -182,8 +186,6 @@ Choose three fresh caps at different exposures and photograph them at fixed dist
 
 This sequence prevents “not slimy today” from becoming a false exclusion. It also distinguishes normal dehydration from collapse, bacterial deterioration, or slug damage. Never spray a wild colony to manufacture the expected appearance. If a comparison specimen is collected lawfully, keep the field observation separate from any controlled hydration trial and label the treatment clearly.
 
-## References
-
 ## Grade beech evidence from canopy to bark
 
 Host confidence should not rest on smooth gray bark alone. Photograph the complete tree or fallen crown, retained leaves and buds, branching pattern, bark at several diameters, and connection between the fruiting branch and its source. On a mixed woodland floor, loose beech branches can lie beneath another species, while a pale branch may have lost diagnostic bark.
@@ -202,9 +204,11 @@ Porcelain fungi on the underside of a branch often curve so caps become more hor
 
 Do not rotate a loose branch merely to create a familiar photograph. Record its position first, then document any controlled repositioning. This gravity-aware record can explain curved stems while preserving the difference between growth response and a taxonomic character.
 
+## References
+
 1. Global Biodiversity Information Facility. [*Mucidula mucida* species record](https://www.gbif.org/species/2537081). Taxonomic and occurrence context.
 2. Woodland Trust. [Porcelain fungus (*Oudemansiella mucida*)](https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/fungi-and-lichens/porcelain-fungus/). Beech habitat, morphology, season, and ecological context.
 3. National Center for Biotechnology Information. [NCBI Taxonomy Browser](https://www.ncbi.nlm.nih.gov/taxonomy). Independent nomenclature checkpoint.
 4. North American Mycological Association. [Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Poison-response context.
 
-*Editorial review: October 2, 2026. No named clinical or taxonomic expert reviewed this article; taxonomy, range, and emergency contacts should be rechecked at substantive updates.*
+*Editorial review: January 1, 2027. No named clinical or taxonomic expert reviewed this article; taxonomy, range, and emergency contacts should be rechecked at substantive updates.*
