@@ -1,26 +1,30 @@
 ---
 title: "Leafy Brain Fungus: Gelatinous Lobes, Wood Hosts, and Lookalikes"
 seoTitle: "Leafy Brain Fungus Identification Guide"
-description: "Document leafy brain fungus by thin brown gelatinous lobes, wet-dry changes, hardwood attachment, host fungus context, microscopy, taxonomy, and lookalikes."
+description: "Document leafy brain fungus by thin brown gelatinous lobes, wet-dry changes, conifer wood and fungal hosts, host fungus context, microscopy, taxonomy, and lookalikes."
 keywords: ["leafy brain fungus", "Phaeotremella foliacea", "brown jelly fungus", "leafy jelly fungus"]
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-11-12
-updatedDate: 2026-11-12
+updatedDate: 2027-01-01
 draft: false
 featured: false
-coverImage: "../../assets/species/leafy-brain-fungus-editorial.png"
-coverAlt: "Original AI editorial macro image of translucent brown leafy brain fungus lobes attached to a damp fallen hardwood branch"
-imageCredit: "Original MushroomScope AI editorial image"
-imageSource: "OpenAI image generation, directed and reviewed by MushroomScope"
-imageLicense: "Original editorial asset; all rights reserved"
-imageNote: "AI-generated woodland context, not a field photograph or identification evidence."
+coverImage: "../../assets/species/leafy-brain-fungus-guide-field-54598531.jpg"
+coverAlt: "Thin, folded brown lobes on conifer bark with pine needles nearby"
+imageCredit: "Garrett Taylor"
+imageSource: "https://www.inaturalist.org/photos/54598531"
+imageSourceUrl: "https://www.inaturalist.org/photos/54598531"
+imageLicense: "CC0 1.0 Universal"
+imageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+imageNote: "iNaturalist observation 34674424, New York, USA, 20 October 2019. Folded lobes against conifer bark. The observer reported white pine. The photo cannot establish which Stereum species was present."
 relatedEntries: ["mushrooms/witchs-butter-fungus-guide", "mushrooms/cloud-ear-mushroom-guide", "mushrooms/apricot-jelly-fungus-guide", "identification/mushroom-habitat-identification"]
 sources:
   - title: "NCBI Taxonomy Browser — Phaeotremella foliacea"
     url: "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Phaeotremella+foliacea"
-  - title: "First Nature — Phaeotremella foliacea"
-    url: "https://www.first-nature.com/fungi/phaeotremella-foliacea.php"
+  - title: "University of British Columbia E-Flora BC — Phaeotremella foliacea"
+    url: "https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?sciname=Phaeotremella+foliacea"
+  - title: "Spirin et al. — Studies in the Phaeotremella foliacea group"
+    url: "https://doi.org/10.1007/s11557-017-1371-4"
   - title: "Fungal Records Database of Britain and Ireland"
     url: "https://frdbi.info/"
   - title: "NAMA — Mushroom Poisoning Syndromes"
@@ -38,7 +42,7 @@ faq:
     answer: "This guide makes no food recommendation. Remote identity, contamination, taxonomy, and individual response cannot be established from a photograph."
 scientificName: "Phaeotremella foliacea"
 commonNames: ["leafy brain fungus", "leafy jelly fungus", "brown witch's butter"]
-taxonomy: { kingdom: Fungi, phylum: Basidiomycota, class: Tremellomycetes, order: Tremellales, family: Tremellaceae, genus: Phaeotremella }
+taxonomy: { kingdom: Fungi, phylum: Basidiomycota, class: Tremellomycetes, order: Tremellales, family: Phaeotremellaceae, genus: Phaeotremella }
 identification:
   summary: "A clustered brown jelly fungus made of numerous thin, wavy, leaf-like lobes attached to decaying wood and changing strongly with hydration."
   keyFeatures: ["Brown to amber color", "Thin leaf-like gelatinous lobes", "Clustered rosette-like mass", "Direct wood emergence", "Strong wet-dry change"]
@@ -49,9 +53,9 @@ appearance:
   flesh: "Soft, elastic and gelatinous when wet, shrinking and toughening when dry."
   sporePrint: "Pale; microscopy is more useful than a conventional print for species separation."
 habitat:
-  summary: "Occurs on decaying wood in association with other wood-inhabiting fungi, often in damp woodland after rain."
+  summary: "Under the modern narrow species concept, it is associated with Stereum sanguinolentum on conifer wood. Similar leafy jellies on hardwood require a different comparison."
   regions: ["European records", "North American records under changing species concepts", "other regions requiring current verification"]
-  substrates: ["fallen hardwood", "dead branch", "decorticated log", "wood bearing associated crust fungi"]
+  substrates: ["dead conifer wood", "branches with Stereum sanguinolentum", "conifer logs"]
 season:
   summary: "Hydrated fruit bodies are conspicuous after wet weather; dried tissue may persist and re-expand."
   months: ["January", "March", "September", "October", "December"]
@@ -59,8 +63,8 @@ edibility:
   status: unknown
   notes: "No food recommendation is made; species limits, remote identity, and substrate cleanliness remain unresolved."
 toxicity:
-  level: low
-  notes: "No characteristic poisoning syndrome is asserted, but unknown jelly fungi should not be tasted."
+  level: unknown
+  notes: "Do not taste unidentified jelly fungi. The absence of a well-characterized syndrome does not establish safety."
 nutrition:
   summary: "No representative food composition is asserted for this taxonomic and material context."
 growingDifficulty:
@@ -77,7 +81,7 @@ similarSpecies:
 
 Leafy brain fungus is a wet-weather shape-shifter. After rain it can form a conspicuous brown rosette of thin translucent folds. During dry weather the same body shrinks, darkens, stiffens, and may become difficult to recognize. A reliable record therefore treats hydration as part of the observation rather than assuming the freshest photograph is the permanent form.
 
-The name also carries taxonomic history. Material once grouped broadly under *Tremella foliacea* has been revised, and regional records may not all represent the same modern concept. This guide uses *Phaeotremella foliacea* cautiously and prioritizes voucher-linked characters, associated fungi, microscopy, region, and current literature.
+The name also carries taxonomic history. Material once grouped broadly under *Tremella foliacea* has been revised, and regional records may not all represent the same modern concept. The [current species treatment](https://doi.org/10.1007/s11557-017-1371-4) separates *P. foliacea* in the narrow sense, which is associated with *Stereum sanguinolentum* on conifers, from *P. frondosa* associated with other *Stereum* species, often on hardwood. Neither a brown color nor the broad historical name resolves the identification.
 
 ## Photograph the whole gelatinous mass before touching it
 
@@ -107,7 +111,7 @@ Color is a supporting character, not a species verdict. Algae, sediment, decay, 
 
 Follow the shared base to bark, exposed wood, or a neighboring crust. Photograph before sampling and record wood decay, diameter, soil contact, and host confidence. The [habitat guide](/identification/mushroom-habitat-identification/) helps distinguish the colonized substrate from nearby leaves.
 
-Use “dead hardwood” when tree identity is uncertain. Transported firewood and flood debris can separate a branch from its original tree.
+Use “unidentified dead wood” when the substrate is uncertain. Record conifer or hardwood only when independent evidence supports it. Transported firewood and flood debris can separate a branch from its original tree.
 
 ## Search for the associated fungus
 
@@ -173,7 +177,7 @@ Never taste a jelly to separate it. Cooking does not authenticate an unknown fun
 
 ## Respond conservatively to ingestion
 
-If illness follows wild-fungus consumption, contact local emergency or poison-control services. Retain photographs, raw and cooked remnants, amount, preparation, meal time, and symptom onset. Do not wait for crowd-sourced identification before seeking care.
+If someone swallowed an unknown fungus, call a poison center promptly even before symptoms begin. Call emergency services for severe symptoms. Retain photographs, raw and cooked remnants, amount, preparation, meal time, and symptom onset. Do not wait for crowd-sourced identification before seeking care.
 
 NAMA's syndrome resource supports emergency communication, not remote confirmation of this species.
 
@@ -207,10 +211,12 @@ This page owns the taxonomic and ecological problem of a brown leafy jelly assoc
 
 ## Image and editorial limits
 
-The cover is an original 1536×1024 RGB AI editorial image opened at full size and compared with the Scarlet Waxcap and Purple Brittlegill natural-light references. It passed checks for complete hardwood attachment, thin brown translucent leafy lobes, realistic wet texture, habitat scale, clarity, restrained color, modest depth of field, and absence of text, watermark, logo, collage seams, stretching, animal anatomy, or obvious repeated malformed folds. It is illustrative context, not a voucher.
+The field photograph shows thin folded lobes against bark and pine needles. The observer identified the substrate as white pine. Microscopy or a separate specimen is needed to identify the associated crust fungus.
 
 No named mycologist or clinician reviewed this page. Review status is editorial, and corrections should identify the claim, evidence, and date.
 
 ## References
 
-See the linked NCBI, First Nature, Fungal Records Database, and NAMA sources listed above.
+- [Spirin et al., Studies in the Phaeotremella foliacea group](https://doi.org/10.1007/s11557-017-1371-4). Narrow species concept and associated Stereum groups.
+- [UBC E-Flora BC](https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?sciname=Phaeotremella+foliacea). Conifer substrate, lobe structure and microscopy.
+- [NAMA poisoning syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Exposure-response context.
