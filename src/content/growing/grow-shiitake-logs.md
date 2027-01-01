@@ -5,12 +5,16 @@ keywords: ["how to grow shiitake mushrooms on logs", "mushroom cultivation", "ho
 category: growing
 author: "MushroomScope Editorial Team"
 publishDate: 2026-07-31
-updatedDate: 2026-08-23
+updatedDate: 2027-01-01
 revisionSummary: "Expanded the log-cultivation guide with wood selection, inoculation geometry, sealing, incubation, fruiting, harvest, recordkeeping, and contamination decisions."
 draft: false
 featured: false
 relatedEntries: ["mushrooms/shiitake-mushroom-guide", "growing/mushroom-substrate-guide", "growing/when-to-harvest-mushrooms"]
 sources:
+  - title: "Cornell Small Farms — Inoculating Logs"
+    url: "https://smallfarms.cornell.edu/es/recursos/methods-of-commercial-mushroom-cultivation-in-the-northeastern-united-states/3-inoculating-logs/"
+  - title: "Cornell Small Farms — Forcing Bolts"
+    url: "https://smallfarms.cornell.edu/resources/methods-of-commercial-mushroom-cultivation-in-the-northeastern-united-states/5-forcing-bolts/"
   - title: "Cornell Small Farms — Specialty Mushroom Cultivation"
     url: "https://smallfarms.cornell.edu/projects/mushrooms/"
   - title: "Penn State Extension — Mushroom Food Safety"
@@ -66,7 +70,7 @@ A manageable log must still have enough diameter to retain moisture. Very thin p
 
 ## Time cutting and inoculation carefully
 
-Many established methods cut logs during tree dormancy and allow a short rest before inoculation. The rest lets natural antifungal defenses decline, but a long delay allows logs to dry and competitors to enter. Exact timing varies with tree species, weather, and supplier protocol.
+In its regional [log inoculation guide](https://smallfarms.cornell.edu/es/recursos/methods-of-commercial-mushroom-cultivation-in-the-northeastern-united-states/3-inoculating-logs/), Cornell recommends selecting sound hardwood and avoiding a long delay between cutting and inoculation. The rest lets natural antifungal defenses decline, but a long delay allows logs to dry and competitors to enter. Exact timing varies with tree species, weather, and supplier protocol.
 
 Record the tree-cutting date and inoculation date separately. Store waiting logs off bare soil, shaded from direct sun, protected from drying wind, and arranged for airflow. Do not wrap them in airtight plastic.
 
@@ -118,11 +122,11 @@ Shiitake log incubation is usually measured in months, not weeks. Smaller logs m
 
 Healthy signs can include intact bark, gradual light-colored colonization at log ends, and eventual shiitake primordia under suitable conditions. Warning signs include widespread bark loss, soft decay, persistent foul odor, slime, and prolific fruiting of an obvious competitor fungus.
 
-Do not eat an unknown mushroom merely because it grew from an inoculated log. Wild spores can colonize the same wood. Confirm that harvested fruit bodies match the authenticated crop and supplier expectations.
+Do not eat an unknown mushroom merely because it grew from an inoculated log. Wild spores can colonize the same wood. Keep unexpected growth out of the food harvest. A log label records the introduced culture without establishing the identity of every fruit body on it.
 
 ## Natural fruiting and managed soaking
 
-Fully colonized logs may fruit after seasonal temperature and moisture changes. Some established systems use soaking to trigger a flush, but forcing an incompletely colonized log can stress it and reduce performance. Follow the supplier's minimum incubation signs and seasonal limits.
+Fully colonized logs may fruit after seasonal temperature and moisture changes. [Cornell’s shiitake forcing examples](https://smallfarms.cornell.edu/resources/methods-of-commercial-mushroom-cultivation-in-the-northeastern-united-states/5-forcing-bolts/) use managed soaking on logs already ready to fruit, but forcing an incompletely colonized log can stress it and reduce performance. Follow the supplier's minimum incubation signs and seasonal limits.
 
 Use clean water suitable for the food-growing workflow and a container that has not held chemicals. Keep logs submerged only for the protocol's specified duration. Extremely cold or hot water, prolonged soaking, and repeated forcing can damage the crop or wood.
 

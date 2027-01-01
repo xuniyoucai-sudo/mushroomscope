@@ -6,7 +6,7 @@ keywords: ["how to start a wine cap mushroom bed", "wine cap mushroom bed", "out
 category: growing
 author: "MushroomScope Editorial Team"
 publishDate: 2026-08-10
-updatedDate: 2026-11-14
+updatedDate: 2027-01-01
 revisionSummary: "Added a bed-zone moisture map, matched chip-source comparison, and seasonal yield-denominator protocol for a more auditable outdoor wine-cap project."
 draft: false
 featured: false
@@ -15,7 +15,7 @@ sources:
   - title: "Cornell Small Farms — Outdoor Production"
     url: "https://smallfarms.cornell.edu/es/recursos/outdoor-production/"
   - title: "Cornell Small Farms — Mushrooms in Urban Farming"
-    url: "https://smallfarms.cornell.edu/es/recursos/guide-to-urban-farming/mushrooms/"
+    url: "https://smallfarms.cornell.edu/resources/guide-to-urban-farming/mushrooms/"
   - title: "Cornell Vegetable Program — Things to Consider When Adding Specialty Mushrooms to Your Farm"
     url: "https://cvp.cce.cornell.edu/submission.php?crumb=crops%7Ccrops%7Cmushrooms%7Ccrop%2A53&id=938"
   - title: "Penn State Extension — Mushroom Food Safety"
@@ -77,7 +77,7 @@ Cornell notes that wine caps can be integrated into mulched garden areas when th
 
 ## Start with known inputs and a written baseline
 
-Traceability makes a small outdoor project easier to assess. Keep the spawn packaging or take a photograph of its label, then write down the culture name, supplier, order or batch information if provided, chip source, inoculation date, and site. Cornell's production overview frames cultivation as linked stages: substrate preparation, inoculation, a spawn run, then fruiting. A date-stamped record gives each stage some context.
+Traceability makes a small outdoor project easier to assess. Keep the spawn packaging or take a photograph of its label, then write down the culture name, supplier, order or batch information if provided, chip source, inoculation date, and site. The [Cornell urban farming guide](https://smallfarms.cornell.edu/resources/guide-to-urban-farming/mushrooms/) describes wine caps grown in wood chips or straw and flags contaminant history as a concern for food production. A date-stamped record gives each stage some context.
 
 Use mixed hardwood chips from a known **untreated** source and follow the spawn supplier's instructions for chip condition, bed depth, layering, spawn quantity, and seasonal timing. This guide intentionally does not supply a universal rate or a precise water schedule. Different suppliers, chip sizes, climates, and sites change those decisions; copying a number meant for someone else's bed makes the result harder to understand.
 
@@ -87,7 +87,7 @@ Do not use material from painted, pressure-treated, or otherwise unknown wood. L
 
 Observe the proposed location through at least one ordinary watering or rainfall event. Note where roof runoff, downspouts, slopes, irrigation, foot traffic, pets, and garden tools affect the area. A site that holds standing water, receives contaminated runoff, repeatedly dries to dust, or cannot be protected from digging may be a poor bed location even when it looks shaded in one photograph.
 
-Check the site's known history. Avoid former dumping areas, chemically treated wood borders, roadside splash zones, industrial fill, or soil with an uncertain contamination history. Fungi should not be used as an assumed cleanup step for a food crop. When site suitability cannot be established, choose a contained non-food experiment or a different location with documented materials rather than representing the harvest as edible.
+Check the site's known history. Avoid former dumping areas, chemically treated wood borders, roadside splash zones, industrial fill, or soil with an uncertain contamination history. Fungi should not be used as an assumed cleanup step for a food crop. When site suitability cannot be established, move the food project to a location with documented materials and a known site history.
 
 Map the shade across the day and season. A fence or deciduous canopy may shade the bed in spring but expose it during summer heat, while dense cover can also slow drying after heavy rain. Record the pattern instead of assigning the site a single “shady” label. Make sure the bed remains accessible for observation and does not require stepping on the substrate.
 
@@ -165,7 +165,7 @@ The [wine-cap species guide](/mushrooms/wine-cap-mushroom-guide/) remains respon
 ## References
 
 1. [Cornell Small Farms — Outdoor Production](https://smallfarms.cornell.edu/es/recursos/outdoor-production/)
-2. [Cornell Small Farms — Mushrooms in Urban Farming](https://smallfarms.cornell.edu/es/recursos/guide-to-urban-farming/mushrooms/)
+2. [Cornell Small Farms — Mushrooms in Urban Farming](https://smallfarms.cornell.edu/resources/guide-to-urban-farming/mushrooms/)
 3. [Cornell Vegetable Program — Things to Consider When Adding Specialty Mushrooms to Your Farm](https://cvp.cce.cornell.edu/submission.php?crumb=crops%7Ccrops%7Cmushrooms%7Ccrop%2A53&id=938)
 4. [Penn State Extension — Mushroom Food Safety](https://extension.psu.edu/forage-and-food-crops/mushrooms/food-safety)
 5. [FDA — Selecting and Serving Produce Safely](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely)

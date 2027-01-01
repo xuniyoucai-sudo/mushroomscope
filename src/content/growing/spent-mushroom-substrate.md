@@ -5,7 +5,7 @@ keywords: ["spent mushroom substrate reuse","spent mushroom blocks compost","mus
 category: growing
 author: "MushroomScope Editorial Team"
 publishDate: 2026-09-21
-updatedDate: 2026-10-17
+updatedDate: 2027-01-01
 revisionSummary: "Added input-provenance sorting, salt and stability screening, matched soil-amendment trials, and destination-specific release gates."
 draft: false
 featured: false
@@ -54,11 +54,11 @@ Weigh a representative bag and record wet mass, original dry ingredients, supple
 
 ## Separate clean exhaustion from contamination
 
-A clean, fully colonized block that simply yields less is different from a bag with green mold, foul liquid, insect infestation, or unknown contamination. Do not break suspect material in the grow room or clean work area. Seal and remove it according to local waste rules. Home composting is not a validated kill step for every mushroom pest, pathogen, or contaminant.
+A clean, fully colonized block that simply yields less is different from a bag with green mold, foul liquid, insect infestation, or unknown contamination. Do not break suspect material in the grow room or clean work area. Seal and remove it according to local waste rules. Keep suspect blocks out of home compost. The cited process applies to known material and cannot certify a contaminated home block for reuse.
 
 ### Use a quarantine screen, not a color-only mold rule
 
-Inspect the sealed block under good light and record odor without opening suspect material indoors. Green sporulation, black growth, sour liquid, unusual heat, larvae, or a breached filter changes the handling route. Mycelial metabolites and bruising can also change color, so photographs alone do not identify a contaminant. When the cause is uncertain, isolation and sealed disposal are safer than spreading the block through a home compost pile.
+Inspect the unopened block under good light. Record odors only if noticed incidentally and keep suspect material closed. Green sporulation, black growth, sour liquid, unusual heat, larvae, or a breached filter changes the handling route. Mycelial metabolites and bruising can also change color, so photographs alone do not identify a contaminant. When the cause is uncertain, isolation and sealed disposal are safer than spreading the block through a home compost pile.
 
 ## Decide whether another flush is worthwhile
 
@@ -82,7 +82,7 @@ Weathered, clean spent substrate is sometimes used as mulch, but fine material c
 
 ### Compare infiltration and plant response against an untreated strip
 
-Apply a measured thin layer to one small bed and leave an adjacent strip untreated. After irrigation, compare infiltration time, surface crusting, moisture below the layer, odor, slug activity, weeds, and plant symptoms on the same dates. This paired layout distinguishes a substrate effect from weather or an existing soil problem. Stop the trial if the material mats, remains anaerobic, contacts stems, or produces persistent runoff.
+Apply a measured thin layer to one small bed and leave an adjacent strip untreated. After irrigation, compare infiltration time, surface crusting, moisture below the layer, odor, slug activity, weeds, and plant symptoms on the same dates. A nearby untreated strip helps interpret shared weather effects. Record pre-existing differences and repeat before attributing a change to the substrate. Stop the trial if the material mats, remains anaerobic, contacts stems, or produces persistent runoff.
 
 ## Soil amendment rates require context
 

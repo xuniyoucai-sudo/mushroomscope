@@ -5,11 +5,13 @@ keywords: ["beginner's guide to growing mushrooms at home", "first mushroom grow
 category: growing
 author: "MushroomScope Editorial Team"
 publishDate: 2026-07-31
-updatedDate: 2026-08-24
+updatedDate: 2027-01-01
 draft: false
 featured: false
 relatedEntries: ["growing/mushroom-growing-troubleshooting", "growing/mushroom-contamination-guide", "growing/store-homegrown-mushrooms"]
 sources:
+  - title: "Cornell Small Farms — Indoor Production"
+    url: "https://smallfarms.cornell.edu/resources/indoor-production/"
   - title: "Cornell Small Farms — Specialty Mushroom Cultivation"
     url: "https://smallfarms.cornell.edu/projects/mushrooms/"
   - title: "North Carolina Department of Agriculture and Consumer Services — Mushroom Produce Safety Fact Sheet"
@@ -59,14 +61,14 @@ coverOmissionReason: nonessential-rights-unverified
 
 The best first home mushroom grow is not the cheapest material or the most elaborate setup. It is a small, **authenticated ready-to-fruit block** with a readable label and written supplier instructions. That choice removes two difficult variables—making sterile culture and preparing a high-risk substrate—so you can learn to observe a fruiting environment without pretending that one generic temperature or humidity number fits every strain.
 
-Cornell Small Farms treats specialty mushroom cultivation as a system of species, substrate, environment, hygiene, and market handling. For a first grow, reduce that system: choose one labeled culture, record what the supplier says, and change only one thing at a time. This page is about cultivated food mushrooms, not cloning, identifying, or eating a wild specimen.
+The [Cornell Small Farms indoor production guide](https://smallfarms.cornell.edu/resources/indoor-production/) explains how commercial growers match their crop, block and environment. The same distinction helps you choose a first home kit. For a first grow, reduce that system: choose one labeled culture, record what the supplier says, and change only one thing at a time. This page is about cultivated food mushrooms, not cloning, identifying, or eating a wild specimen.
 
 ## Choose your first route deliberately
 
 | Starting route | What it teaches well | What it leaves unresolved | Best use for a first grow |
 | --- | --- | --- | --- |
 | Ready-to-fruit block | Fruiting observations, harvest handling, and a small condition log | How to make sterile culture or prepare substrate | Recommended starting point when the supplier provides clear instructions |
-| Spawn plus a documented low-complexity substrate | More of the production sequence and batch labeling | More opportunities for hydration, heat-treatment, and contamination errors | A second project after you can log and evaluate a block |
+| Spawn plus a documented low-complexity substrate | More of the production sequence and batch labeling | More opportunities for hydration, heat-treatment, and contamination errors | A second project after you can track a crop through fruiting, discard decisions and safe storage |
 | Spores, liquid culture, or an unknown wild culture | Specialized laboratory or identification questions | Reliable food-production workflow and clean attribution of failures | Not a beginner food-growing route |
 
 Do not buy a culture solely because an online image looks familiar. “Oyster,” “shiitake,” or another common name is not a complete operating instruction. Save the supplier's culture label, arrival date, substrate description, and written fruiting range. If those are missing, choose a different supplier rather than filling the gaps with broad internet advice.
@@ -126,7 +128,7 @@ Food safety also continues after a normal harvest. FDA guidance lists mushrooms 
 
 ## Plan the harvest before pins enlarge
 
-Read the supplier's harvest cue in advance because maturity markers vary by cultivated species and strain. Prepare a clean container and decide how the mushrooms will be cooled before cutting or twisting anything. Do not place a harvest into a container that held raw animal food, compost, spent substrate, or cleaning chemicals. Remove obvious substrate debris without washing the crop merely to make it look finished; follow the recipe's preparation method when it is time to cook.
+Read the supplier's harvest cue in advance because maturity markers vary by cultivated species and strain. Prepare a clean container and decide how the mushrooms will be cooled before cutting or twisting anything. Do not place a harvest into a container that held raw animal food, compost, spent substrate, or cleaning chemicals. Remove visible substrate without soaking the stored mushrooms. Before cooking, rinse under running water and dry them with a clean towel.
 
 Keep the crop label with the harvested batch. If several blocks are fruiting, separate their containers and dates so a later quality concern can be traced to one source. Discard mushrooms that you already regard as spoiled or contaminated rather than mixing them into a sound batch. Home cultivation does not remove the need to cook an edible cultivated species appropriately or to consider individual allergies and intolerances.
 
