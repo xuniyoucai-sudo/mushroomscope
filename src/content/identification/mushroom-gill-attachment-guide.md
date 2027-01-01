@@ -16,10 +16,10 @@ relatedEntries: ["identification/mushroom-gill-types", "identification/mushroom-
 sources:
   - title: "Queensland Herbarium — Collecting and Preserving Fungi Specimens"
     url: "https://www.qld.gov.au/__data/assets/pdf_file/0032/67478/fungi-coll-manual.pdf#page=28"
-  - title: "University of Florida IFAS — Oyster Mushrooms"
-    url: "https://ask.ifas.ufl.edu/publication/PP384"
-  - title: "British Mycological Society — Fungi Identification"
-    url: "https://www.britmycolsoc.org.uk/field_mycology/identification"
+  - title: "Beaty Biodiversity Museum, UBC — Gill Attachments"
+    url: "https://explore.beatymuseum.ubc.ca/mushroomsup/gill_attachment.html"
+  - title: "University of Saskatchewan — Fungi Glossary"
+    url: "https://biolwww.usask.ca/fungi/glossary.html"
   - title: "North Carolina Poison Control — Mushrooms"
     url: "https://www.ncpoisoncontrol.org/types-of-poisons/plants-and-mushrooms/mushrooms"
 faq:
@@ -58,8 +58,10 @@ Assign the fruit body a collection number and keep every image, section, and not
 | Free | Gill ends before the stem, leaving a continuous visible gap. | A torn stem, shrinkage, or an oblique photograph. |
 | Adnexed | A narrow part of the gill reaches the stem. | A broad attachment hidden by angle or damage. |
 | Adnate | A comparatively broad gill edge meets the stem directly. | A compressed junction or cap that has not expanded. |
-| Notched or sinuate | The lower gill edge curves upward just before meeting the stem. | A tear, insect loss, or one uneven blade. |
+| Notched | The gill edge forms an indentation near the stem before making contact. | A tear, insect loss, or one uneven blade. |
 | Decurrent | Gill tissue continues visibly down the stem. | A fold, ridge, streak of color, or tissue pressed against the stem. |
+
+Terms such as sinuate and emarginate are used differently across keys. Describe the shape of the indentation and whether the blade then descends down the stem. Use the definition in the key you are applying.
 
 Write the plain observation beside the term. “Gill continues 4–7 mm down the upper stem on four of five mature specimens” can be checked later. “Decurrent” alone cannot show distance, variation, or uncertainty.
 
@@ -132,4 +134,4 @@ If an unknown mushroom may have been eaten, contact the appropriate poison cente
 
 ## References
 
-Queensland Herbarium guidance supports complete, specimen-linked descriptions and preservation. University of Florida IFAS supplies a concrete use of “decurrent” for oyster mushrooms without turning that feature into a one-step identification. British Mycological Society guidance supports evidence-led identification and expert checking. North Carolina Poison Control supports the conservative ingestion boundary. None of these sources authenticates a submitted photograph or grants food clearance.
+Queensland Herbarium guidance supports complete, specimen-linked descriptions and preservation. The Beaty Biodiversity Museum illustrates attachment profiles and distinctions between sinuate and sinuate-decurrent shapes. The University of Saskatchewan glossary supports the definition of narrow adnexed attachment. North Carolina Poison Control supports the conservative ingestion boundary. None of these sources authenticates a submitted photograph or grants food clearance.

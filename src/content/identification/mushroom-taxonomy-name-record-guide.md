@@ -18,14 +18,14 @@ imageSource: "Original locally rendered MushroomScope workflow diagram"
 imageLicense: "Original work; all rights reserved"
 imageNote: "Original text-only documentation diagram. It depicts no species and supplies no identification or edibility evidence."
 sources:
-  - title: "NCBI Taxonomy Browser"
-    url: "https://www.ncbi.nlm.nih.gov/taxonomy"
-  - title: "GBIF Species Matching"
-    url: "https://www.gbif.org/tools/species-lookup"
-  - title: "MycoBank Database"
-    url: "https://www.mycobank.org/"
-  - title: "Index Fungorum"
-    url: "https://www.indexfungorum.org/"
+  - title: "GBIF — Data Publishing"
+    url: "https://techdocs.gbif.org/en/data-publishing/"
+  - title: "Darwin Core Quick Reference Guide"
+    url: "https://dwc.tdwg.org/terms/"
+  - title: "Queensland Herbarium — Collecting and Preserving Fungi Specimens"
+    url: "https://www.qld.gov.au/__data/assets/pdf_file/0032/67478/fungi-coll-manual.pdf"
+  - title: "North Carolina Poison Control — Mushrooms"
+    url: "https://www.ncpoisoncontrol.org/types-of-poisons/plants-and-mushrooms/mushrooms"
 faq:
   - question: "Why can one mushroom have several scientific names?"
     answer: "Names may change when evidence supports a different genus or species concept, while older literature retains earlier combinations. Record the original name, current name, source, and lookup date."
@@ -53,7 +53,7 @@ Identification asks, “What taxon does this evidence support?” Nomenclature a
 
 A proposed identification should begin with observable characters and a regional key: fruit-body construction, fertile surface, complete base, spore deposit, substrate, associated organisms, geography, development, and microscopic or molecular evidence when required. Only after the evidence supports a taxon should name databases be used to reconcile spelling, current combinations, and synonyms.
 
-Database agreement is not independent specimen confirmation. NCBI, GBIF, MycoBank, and Index Fungorum serve different purposes and may update on different schedules. A result can include accepted names, synonyms, inherited records, and names at several ranks. Save the exact source and date rather than writing that “the internet says” a name is current.
+Database agreement is not independent specimen confirmation. A GBIF name-matching result reflects the backbone or checklist used for that query. A regional key or revision may use a different classification or define the taxon differently. A result can include accepted names, synonyms, inherited records, and names at several ranks. Save the exact source and date rather than writing that “the internet says” a name is current.
 
 ## Match the rank to the evidence
 
@@ -162,7 +162,7 @@ For suspected poisoning, contact emergency services or a poison center immediate
 
 ## References
 
-1. [NCBI Taxonomy Browser](https://www.ncbi.nlm.nih.gov/taxonomy) — lineage and sequence-linked context.
-2. [GBIF Species Matching](https://www.gbif.org/tools/species-lookup) — name matching and occurrence normalization context.
-3. [MycoBank](https://www.mycobank.org/) — fungal names, registration, and nomenclatural records.
-4. [Index Fungorum](https://www.indexfungorum.org/) — fungal nomenclature and name records.
+1. [GBIF — Data Publishing](https://techdocs.gbif.org/en/data-publishing/) explains name matching, APIs and dataset validation.
+2. [Darwin Core Quick Reference Guide](https://dwc.tdwg.org/terms/) defines identification and taxon fields.
+3. [Queensland Herbarium](https://www.qld.gov.au/__data/assets/pdf_file/0032/67478/fungi-coll-manual.pdf) describes specimen documentation and preservation.
+4. [North Carolina Poison Control](https://www.ncpoisoncontrol.org/types-of-poisons/plants-and-mushrooms/mushrooms) provides ingestion-response guidance.
