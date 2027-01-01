@@ -11,11 +11,12 @@ revisionSummary: "Added replicate disagreement handling, conversion provenance, 
 draft: false
 featured: false
 relatedEntries: ["identification/mushroom-observation-data-dictionary", "identification/mushroom-bruising-reactions", "identification/mushroom-voucher-specimen-guide"]
-coverImage: "../../assets/identification/mushroom-voucher-specimen-editorial.png"
-coverAlt: "Numbered mushroom specimen record beside a scale, notebook, packet, and dried specimen"
-imageCredit: "Original MushroomScope editorial illustration generated with OpenAI image tools"
-imageSource: "MushroomScope editorial production, generated from a text prompt"
-imageNote: "AI-generated documentation scene reused from the voucher workflow. It is not a real specimen, measurement record, or identification reference."
+coverImage: "../../assets/identification/mushroom-voucher-record-method.webp"
+coverAlt: "Workflow diagram showing collection numbering, recorded observations and linked specimen evidence"
+imageCredit: "MushroomScope Editorial Team"
+imageSource: "Original locally rendered MushroomScope workflow diagram"
+imageLicense: "Original work; all rights reserved"
+imageNote: "Text-only workflow diagram for linking a specimen record to its evidence. It depicts no species and supplies no identification or edibility evidence."
 sources:
   - title: "US Forest Service Research — Collecting and Describing Macrofungi"
     url: "https://research.fs.usda.gov/treesearch/7111"

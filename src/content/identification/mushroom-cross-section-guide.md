@@ -8,12 +8,12 @@ author: "MushroomScope Editorial Team"
 publishDate: 2026-12-14
 draft: false
 featured: false
-coverImage: "../../assets/identification/mushroom-voucher-specimen-editorial.png"
-coverAlt: "Editorial field-work illustration of a documented mushroom specimen beside notes and measuring tools"
-imageCredit: "Original AI-generated MushroomScope editorial illustration"
-imageSource: "MushroomScope editorial production"
+coverImage: "../../assets/identification/mushroom-voucher-record-method.webp"
+coverAlt: "Workflow diagram showing collection numbering, recorded observations and linked specimen evidence"
+imageCredit: "MushroomScope Editorial Team"
+imageSource: "Original locally rendered MushroomScope workflow diagram"
 imageLicense: "Original work; all rights reserved"
-imageNote: "Existing original editorial illustration reused as workflow context; it is not a diagnostic specimen image or edibility test."
+imageNote: "Text-only workflow diagram for linking a specimen record to its evidence. It depicts no species and supplies no identification or edibility evidence."
 relatedEntries: ["identification/mushroom-field-measurement-guide", "identification/mushroom-stem-features", "identification/how-to-identify-mushrooms", "identification/mushroom-photo-checklist"]
 sources:
   - title: "Queensland Herbarium — Collecting and Preserving Fungi Specimens"

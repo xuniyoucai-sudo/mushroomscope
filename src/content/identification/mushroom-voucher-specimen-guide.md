@@ -8,11 +8,12 @@ publishDate: 2026-12-09
 updatedDate: 2026-12-19
 revisionSummary: "Added a destructive-sampling ledger that keeps slide preparations, failed mounts, retained fragments, and handoff material reconciled to the parent voucher."
 draft: false
-coverImage: "../../assets/identification/mushroom-voucher-specimen-editorial.png"
-coverAlt: "Dried mushroom in an open paper packet beside a numbered packet, notebook, and scale"
-imageCredit: "Original MushroomScope editorial illustration generated with OpenAI image tools"
-imageSource: "MushroomScope editorial production, generated from a text prompt"
-imageNote: "AI-generated editorial scene with a fictional collection number. It does not document a real voucher or establish species identity or edibility."
+coverImage: "../../assets/identification/mushroom-voucher-record-method.webp"
+coverAlt: "Workflow diagram showing collection numbering, recorded observations and linked specimen evidence"
+imageCredit: "MushroomScope Editorial Team"
+imageSource: "Original locally rendered MushroomScope workflow diagram"
+imageLicense: "Original work; all rights reserved"
+imageNote: "Text-only workflow diagram for linking a specimen record to its evidence. It depicts no species and supplies no identification or edibility evidence."
 relatedEntries: ["identification/bolete-identification-guide", "identification/mushroom-spore-colors", "identification/mushroom-photo-checklist"]
 cap: { shape: ["photograph and describe before drying"], color: ["record fresh color in neutral light"], surface: ["record moisture and texture before preservation"], size: "Measure the fresh specimen and keep the measurement with its collection number." }
 stem: { shape: ["retain the complete base where lawful"], color: ["record fresh color zones"], surface: ["record ornamentation before drying"], ring: "Record position and condition before handling.", volva: "Document the intact base; do not infer an absent structure from a broken stem." }
