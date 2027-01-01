@@ -18,12 +18,10 @@ imageNote: "Original text-only diagram summarizing the recipe method. It depicts
 sources:
   - title: "FDA — Selecting and Serving Produce Safely"
     url: "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
-  - title: "USDA FSIS — Leftovers and Food Safety"
-    url: "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety"
-  - title: "USDA FSIS — Refrigeration and Food Safety"
-    url: "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/refrigeration"
-  - title: "USDA FoodData Central"
-    url: "https://fdc.nal.usda.gov/"
+  - title: "FoodSafety.gov — Game Day Food Safety Tips"
+    url: "https://www.foodsafety.gov/blog/game-day-food-safety-tips"
+  - title: "FDA — Are You Storing Food Safely?"
+    url: "https://www.fda.gov/consumers/consumer-updates/are-you-storing-food-safely"
 faq:
   - question: "Should king oyster mushrooms be sliced lengthwise or into rounds?"
     answer: "Both work. Thick rounds maximize broad browned faces, while lengthwise slabs preserve the cap and give a more varied bite; keep each batch one shape and thickness for predictable cooking."
@@ -34,7 +32,7 @@ faq:
   - question: "Can I use wild king oyster mushrooms?"
     answer: "Use cultivated mushrooms sold as food by a reputable supplier. A recipe and photograph cannot authenticate a wild specimen."
   - question: "How should leftovers be stored?"
-    answer: "Cool promptly in a shallow covered container, refrigerate at 40°F (4°C) or below, and follow USDA guidance to use refrigerated leftovers within 3 to 4 days."
+    answer: "Cool promptly in a shallow covered container, refrigerate at 40°F (4°C) or below, and follow federal guidance to use refrigerated leftovers within 3 to 4 days."
 mushroomSpecies: ["king oyster mushrooms"]
 dietaryTags: ["vegan", "gluten-free"]
 recipe:
@@ -44,7 +42,6 @@ recipe:
   recipeYield: "4 side-dish servings"
   recipeCategory: "Side dish"
   recipeCuisine: "Contemporary"
-  calories: "110 calories"
   ingredients: ["450 g cultivated king oyster mushrooms", "2 tablespoons olive oil, divided", "1/2 teaspoon kosher salt", "1/4 teaspoon black pepper", "1 teaspoon fresh thyme leaves", "1 garlic clove, finely grated", "2 teaspoons lemon juice"]
   instructions: ["Choose firm cultivated king oyster mushrooms sold for food; refrigerate until preparation and keep separate from raw animal foods.", "Trim dry stem ends. Wipe or briefly rinse, dry thoroughly, then cut stems into 2 cm rounds or lengthwise slabs of even thickness.", "Heat a 30 cm / 12 inch skillet over medium-high heat. Add half the oil and one loose layer of mushrooms.", "Cook without moving until the first faces are deep gold, 3 to 5 minutes. Turn, salt lightly, and brown the second faces.", "Lower heat to medium. If centers remain firm, add 1 tablespoon water and cover for 60 to 90 seconds; uncover and evaporate all water.", "Repeat with the remaining mushrooms. Return all pieces, add garlic and thyme for 30 seconds, remove from heat, and finish with pepper and lemon."]
 ---
@@ -119,9 +116,9 @@ The same pan principles appear in the [general sautéed mushroom method](/recipe
 
 ## Serving, cooling, and reheating
 
-Serve immediately, when the contact faces are driest. Pair the mushrooms with beans, eggs, tofu, grains, or another appropriate component instead of assuming they replace the protein of a main dish. USDA FoodData Central can be used for food-specific nutrient records, but composition depends on product, water loss, oil uptake, and serving size.
+Serve immediately, when the contact faces are driest. Pair the mushrooms with beans, eggs, tofu, grains, or another appropriate component instead of assuming they replace the protein of a main dish.
 
-Cool leftovers promptly in a shallow covered container. USDA FSIS recommends refrigerating perishable leftovers within two hours, or one hour above 90°F / 32°C, at 40°F / 4°C or below. Use refrigerated leftovers within three to four days. Reheat only the portion needed in a wide skillet; a teaspoon of water can warm the center, followed by an uncovered minute to restore the surface. Discard food with mold, slime, an off odor, or uncertain holding history rather than tasting it to decide.
+Cool leftovers promptly in a shallow covered container. Federal food-safety guidance recommends refrigerating perishable leftovers within two hours, or one hour above 90°F / 32°C, at 40°F / 4°C or below. Use refrigerated leftovers within three to four days. Reheat only the portion needed to 165°F (74°C) throughout, then uncover briefly to dry the browned faces. Discard food with mold, slime, an off odor, or uncertain holding history rather than tasting it to decide.
 
 ## Frequently asked questions
 
@@ -143,11 +140,10 @@ This recipe assumes cultivated, labeled food. It cannot authenticate a wild spec
 
 ### How should leftovers be stored?
 
-Refrigerate promptly in a shallow covered container at 40°F / 4°C or below and follow the USDA three-to-four-day window.
+Refrigerate promptly in a shallow covered container at 40°F / 4°C or below and use within three to four days.
 
 ## References
 
 1. U.S. Food and Drug Administration. [Selecting and Serving Produce Safely](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely). Produce washing and cross-contamination boundaries.
-2. USDA Food Safety and Inspection Service. [Leftovers and Food Safety](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety). Cooling and refrigerated-use windows.
-3. USDA Food Safety and Inspection Service. [Refrigeration and Food Safety](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/refrigeration). Refrigerator temperature and storage context.
-4. USDA Agricultural Research Service. [FoodData Central](https://fdc.nal.usda.gov/). Food-composition records and serving-basis context.
+2. FoodSafety.gov. [Game Day Food Safety Tips](https://www.foodsafety.gov/blog/game-day-food-safety-tips). Cooling and refrigerated-use windows.
+3. FDA. [Are You Storing Food Safely?](https://www.fda.gov/consumers/consumer-updates/are-you-storing-food-safely). Refrigerator temperature and storage context.

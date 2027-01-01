@@ -6,12 +6,14 @@ keywords: ["shaggy parasol mushroom", "Chlorophyllum rhacodes", "shaggy parasol 
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-10-09
-coverImage: "../../assets/species/shaggy-parasol-editorial-v2.png"
-coverAlt: "Original AI editorial image of three shaggy parasol mushrooms with coarse cap scales, pale free gills, thick rings, and plain stems in woodland litter"
-imageCredit: "Original MushroomScope AI editorial image"
-imageSource: "MushroomScope editorial production"
-imageLicense: "Original work; all rights reserved"
-imageNote: "AI-generated habitat context, not a field photograph, specimen record, or identification proof."
+coverImage: "../../assets/species/shaggy-parasol-field-773074579.jpg"
+coverAlt: "Overhead view of a pale mushroom cap with broad raised scales and a darker center"
+imageCredit: "iNaturalist contributor pilmar"
+imageSource: "https://www.inaturalist.org/photos/773074579"
+imageLicense: "CC0 1.0 Universal"
+imageSourceUrl: "https://www.inaturalist.org/photos/773074579"
+imageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+imageNote: "The photograph shows the cap surface. It does not show gill attachment, ring, stem base, or bruising. Community identification is contextual evidence. Do not use this image for a food decision."
 draft: false
 featured: false
 relatedEntries: ["mushrooms/parasol-mushroom-guide", "mushrooms/field-mushroom-guide", "identification/mushroom-veils-rings-guide", "identification/poisonous-mushroom-warning-signs"]

@@ -23,7 +23,7 @@ sources:
   - title: "National Capital Poison Center: Wild Mushroom Warning"
     url: "https://www.poison.org/articles/wild-mushroom-warning"
 faq:
-  - question: "Can chanterelle vs. jack-o-lantern mushrooms: key differences confirm that a mushroom is edible?"
+  - question: "Can this comparison confirm that a mushroom is edible?"
     answer: "No. This guide organizes observations only. Never eat a wild mushroom unless a qualified local expert has examined the complete specimen in person."
   - question: "Is one photograph enough for identification?"
     answer: "No. Photograph the cap, fertile surface, intact stem base, habitat, substrate, and several developmental stages, and record location and date."
@@ -76,7 +76,7 @@ Both groups occur in more than one species and region. Color, season, host assoc
 
 If the underside has crowded, repeatedly forked orange blades but the cluster and wood attachment do not fit jack-o'-lantern, compare the complete record with the [false chanterelle species guide](/mushrooms/false-chanterelle-mushroom-guide/). That third intent is narrower than this high-consequence two-way comparison and still requires substrate, flesh, region, and mature spores.
 
-The underside is the most useful visible comparison. Chanterelles have blunt, shallow, forked ridges or folds that are part of the cap tissue and usually run down the stem. They can look wrinkled or vein-like. Jack-o'-lanterns have numerous thin, sharp-edged, separable true gills with a more regular blade structure.
+In this comparison, inspect the underside and the substrate together. Chanterelle undersides can range from nearly smooth to strongly folded. When present, the blunt folds are continuous with the cap tissue and often run down the stem. Jack-o'-lanterns have numerous thin, sharp-edged, separable true gills with a more regular blade structure.
 
 Photograph the underside straight on and in side light. Focus close enough to show whether the structures are blunt folds or thin blades, and include where they meet the stem. Do not rely on an oversharpened or compressed image; digital processing can turn soft ridges into false sharp lines.
 
@@ -131,8 +131,6 @@ The [poisonous mushroom warning guide](/identification/poisonous-mushroom-warnin
 ## Interpretation limits
 
 Remote reviewers can point out a visible wood attachment or blade-like gills, but they cannot restore a discarded base, test whether folds are integral to the cap, or verify that every mushroom in a mixed basket came from one patch. Sequence data are meaningful only when tied to a documented voucher and trustworthy reference. For this comparison, confidence should fall sharply whenever substrate, complete underside, longitudinal section, or region is missing—regardless of how many people recognize the color.
-
-Because jack-o'-lantern ingestion can produce severe gastrointestinal illness, call the local poison center or emergency service promptly after a suspected exposure rather than waiting for a crowd-sourced name. Keep specimens from the original patch, cleaning scraps, cooked food, photographs of the attachment, meal timing, and the number of people exposed. Do not induce vomiting unless a medical professional instructs you to do so.
 
 ## Continue the dangerous-lookalike workflow
 

@@ -9,12 +9,14 @@ publishDate: 2026-11-03
 updatedDate: 2026-11-21
 draft: false
 featured: false
-coverImage: "../../assets/species/blue-roundhead-editorial.png"
-coverAlt: "Original AI editorial image of pale blue-green blue roundhead mushrooms in grassy woodland litter, including mature brown-purple gills"
-imageCredit: "Original MushroomScope AI editorial image"
-imageSource: "OpenAI image generation, directed and reviewed by MushroomScope"
-imageLicense: "Original editorial asset; all rights reserved"
-imageNote: "AI-generated habitat context, not a field photograph, specimen record, or identification proof."
+coverImage: "../../assets/species/blue-roundhead-field-764077702.jpg"
+coverAlt: "Blue-green mushroom caps and a pale stem among leaf litter"
+imageCredit: "iNaturalist contributor pilmar"
+imageSource: "https://www.inaturalist.org/photos/764077702"
+imageLicense: "CC0 1.0 Universal"
+imageSourceUrl: "https://www.inaturalist.org/photos/764077702"
+imageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+imageNote: "The photograph shows cap color and part of the stem and underside. It does not show a spore deposit, calibrated scale, or diagnostic microscopy. Community identification is contextual evidence. Do not use this image for a food decision."
 relatedEntries: ["mushrooms/verdigris-agaric-mushroom-guide", "mushrooms/wine-cap-mushroom-guide", "identification/mushroom-veils-rings-guide", "identification/how-to-make-spore-print"]
 sources:
   - title: "GBIF Species Search — Stropharia caerulea"
@@ -172,7 +174,7 @@ The [identification safety checklist](/identification/mushroom-identification-sa
 
 ## Image and evidence limits
 
-The 1536 × 1024 cover is an original AI editorial image. It was opened beside the site's purple brittlegill and scarlet waxcap natural-light baselines and compared directly with the newly generated verdigris image. It passed review for paler blue-green caps, sparse rather than abundant scales, brown-purple gills, complete bases, restrained daylight, realistic wet texture, clean crop, sharpness, and absence of text, watermark, logo, or obvious fused anatomy. The visible ring zones are teaching context, not specimen evidence.
+The cover is a field photograph linked to a community-reviewed iNaturalist observation. The photograph shows cap color and part of the stem and underside. It does not show a spore deposit, calibrated scale, or diagnostic microscopy.
 
 ## Audit scale loss and veil position by cap sector
 

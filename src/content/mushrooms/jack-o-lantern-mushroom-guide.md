@@ -28,9 +28,9 @@ sources:
   - title: "MushroomExpert — Omphalotus illudens"
     url: "https://www.mushroomexpert.com/omphalotus_illudens.html"
   - title: "GBIF — Omphalotus illudens"
-    url: "https://www.gbif.org/species/2538084"
+    url: "https://api.gbif.org/v1/species/2538084"
   - title: "UC IPM — Mushrooms and Other Nuisance Fungi in Lawns"
-    url: "https://ipm.ucanr.edu/PMG/PESTNOTES/pn74100.html"
+    url: "https://ipm.ucanr.edu/home-and-landscape/mushrooms-in-lawns/"
 faq:
   - question: "How do jack-o'-lantern mushrooms differ from chanterelles?"
     answer: "Jack-o'-lanterns have thin, sharp true gills and usually grow in clusters from wood or buried roots. Chanterelles have blunt folds and a different ecology, but a local expert should resolve uncertain specimens."
@@ -60,9 +60,9 @@ appearance:
   hymenium: "Crowded, sharp-edged true gills descending the stem, orange to yellow-orange and sometimes faintly bioluminescent."
   stem: "Orange, firm, often tapered or curved, with several stems commonly joined at a shared woody base; no volva."
   flesh: "Orange to yellow-orange, firm and fibrous, without the pale interior typical of many unrelated orange mushrooms."
-  sporePrint: "White to pale cream."
+  sporePrint: "White to cream or pale yellow."
 habitat:
-  summary: "Saprotrophic or weakly parasitic on hardwood stumps, roots, buried wood, and woody debris."
+  summary: "Reported principally from hardwood stumps, buried roots, and decaying wood."
   regions: ["eastern North America", "temperate hardwood forests and urban plantings"]
   substrates: ["oak stumps", "buried hardwood roots", "decaying hardwood"]
 season:
@@ -120,7 +120,7 @@ Record odor without tasting. Words such as “mushroom-like” or “woodsy” v
 
 ## Regional species boundaries matter
 
-The name *Omphalotus illudens* is most appropriate in eastern North America. Western North America has *O. olivascens* and related regional concepts, while Europe and the Mediterranean include *O. olearius* and other taxa. Color, host preferences, and microscopic details vary. A page about one species should not silently convert every orange wood-growing cluster worldwide into that name.
+This guide focuses on eastern North American records of *Omphalotus illudens*. It is also reported from Mexico and parts of Europe. Western North American collections may belong to *O. olivascens*, and Mediterranean collections may belong to *O. olearius*. Color, host preferences, and microscopic details vary. A page about one species should not silently convert every orange wood-growing cluster worldwide into that name.
 
 Record country, state or province, elevation, habitat, host, and date. Consult a current regional key or herbarium record rather than importing a field mark from another continent. When the evidence supports only the genus, “*Omphalotus* species” is more accurate than a forced species determination.
 
@@ -146,7 +146,7 @@ Do not use visible luminescence as required proof, and never eat a mushroom beca
 
 Contact a local poison center or emergency service promptly after a suspected ingestion. In the United States, Poison Control provides phone and online guidance; elsewhere use the official regional service. Do not induce vomiting unless instructed by a clinician. Urgent medical assessment is especially important for severe symptoms, dehydration, altered consciousness, breathing difficulty, children, older adults, pregnancy, or significant underlying illness.
 
-Save uncooked mushrooms, cooked leftovers, trimmings, photographs, and packaging. Write down the time eaten, estimated amount, preparation, number of diners, symptom onset, and other foods or medicines. Keep suspected material away from additional diners and pets. Online groups can assist with documentation but must not delay care.
+After calling, save uncooked mushrooms, cooked leftovers, trimmings, photographs, and packaging if safe. Write down the time eaten, estimated amount, preparation, number of diners, symptom onset, and other foods or medicines. Keep suspected material away from additional diners and pets. Online groups can assist with documentation but must not delay care.
 
 ## Build a defensible field record
 
@@ -161,20 +161,7 @@ The strongest conclusion may be genus-level. A local mycological society, herbar
 1. North American Mycological Association. [Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Syndrome and response context.
 2. Poison Control. [Wild mushroom warning](https://www.poison.org/articles/wild-mushroom-warning). Immediate poisoning guidance.
 3. Kuo M. [*Omphalotus illudens*](https://www.mushroomexpert.com/omphalotus_illudens.html). North American morphology, ecology, and comparisons.
-4. Global Biodiversity Information Facility. [*Omphalotus illudens* species record](https://www.gbif.org/species/2538084). Taxonomic and occurrence context.
-5. University of California Integrated Pest Management. [Mushrooms and Other Nuisance Fungi in Lawns](https://ipm.ucanr.edu/PMG/PESTNOTES/pn74100.html). Buried wood and lawn-fruiting context.
+4. Global Biodiversity Information Facility. [*Omphalotus illudens* species record](https://api.gbif.org/v1/species/2538084). Exact accepted-name record and classification.
+5. University of California Integrated Pest Management. [Mushrooms and Other Nuisance Fungi in Lawns](https://ipm.ucanr.edu/home-and-landscape/mushrooms-in-lawns/). Buried wood and lawn-fruiting context.
 
 *Editorial review dated October 18, 2026. No named mycologist or clinician reviewed this page; taxonomy, regional lookalikes, and poison-response contacts should be rechecked at each substantive revision.*
-## Audit a cluster from buried wood to gill edge
-
-Treat the cluster as a three-dimensional attachment problem. Place numbered markers beside each stem, then expose only enough soil to determine whether stems join one buried root, several wood fragments, or compact litter. Photograph the intact cluster, the common attachment, and a cleaned cross-section. Record host evidence separately: bark and wood anatomy are stronger than the nearest standing tree.
-
-For each numbered cap, measure diameter, stem offset, gill depth, gill spacing at mid-radius, and the distance the gills descend. A chanterelle comparison should use the same views. True jack-o'-lantern gills are thin blades with sharp edges and measurable spaces; chanterelle ridges are blunt folds that fork and merge with the cap flesh. The [chanterelle comparison](/identification/chanterelle-vs-jack-o-lantern/) explains that structural test without relying on orange color.
-
-Cut one fruit body vertically from cap center through the full stem and attachment. Photograph the orange internal tissue under neutral light and record any insect tunnels or color changes. Do not combine the brightest cap, deepest gills, and most fused base from different clusters into one idealized specimen description.
-
-## Test glow claims without using darkness as clearance
-
-Bioluminescence varies with species, tissue, age, temperature, moisture, camera sensitivity, and exposure. If documenting it, place a fresh gill-side sample in a dark controlled enclosure beside a nonluminescent reference, allow eyes and camera to adapt, and record exposure settings. Take a matched lights-on frame without moving the specimen. Long exposures can reveal weak emission that a person could not see, while sensor noise can manufacture colored speckles.
-
-A failed glow test does not exclude *Omphalotus*, and a bright digital image does not confirm it. The result belongs in the observation record only after cluster architecture, wood attachment, true decurrent gills, regional range, and orange tissue have been documented. Never delay poisoning response to perform this experiment.

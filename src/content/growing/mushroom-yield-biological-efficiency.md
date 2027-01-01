@@ -17,8 +17,8 @@ sources:
     url: "https://smallfarms.cornell.edu/resources/harvest-to-market-guide/24199-2/"
   - title: "Cornell DIY substrate experiment"
     url: "https://smallfarms.cornell.edu/2025/04/the-science-of-diy-mushroom-substrates/"
-  - title: "Penn State production and harvesting"
-    url: "https://extension.psu.edu/forage-and-food-crops/mushrooms/production-and-harvesting"
+  - title: "SARE — Substrate Trial and Biological Efficiency Calculation"
+    url: "https://projects.sare.org/project-reports/fne14-795/"
 faq:
   - question: "What is biological efficiency?"
     answer: "Fresh mushroom mass divided by dry substrate mass, multiplied by 100 percent."
@@ -47,7 +47,7 @@ This guide builds a record that another grower can audit. It separates water fro
 
 ## The biological-efficiency formula
 
-Use:
+The [SARE substrate trial](https://projects.sare.org/project-reports/fne14-795/) uses this dry-substrate convention. Use:
 
 **BE (%) = fresh mushroom harvest mass ÷ dry substrate mass × 100**
 
@@ -82,7 +82,7 @@ Check the scale on the measurement day, use the same tared containers, and choos
 
 Suppose a batch uses 800 grams of pellets documented at 8 percent moisture and 200 grams of supplement at 10 percent moisture. The dry contributions are 736 grams and 180 grams, for 916 grams total before any consistently defined dry spawn contribution. If the agreed harvest window produces 824 grams of fresh mushrooms, BE is 824 divided by 916, multiplied by 100: about 90 percent. Report the unrounded inputs and denominator convention, not only the result.
 
-Now separate operational outcomes. If 40 grams were trimmed with substrate, 60 grams were damaged, and 724 grams met the chosen saleable grade, gross fresh yield, trim, discard, and saleable yield should occupy different fields. The saleable-yield ratio is 724 ÷ 916, or about 79 percent. That is not a replacement for BE; it is a second, explicitly named result.
+Now separate operational outcomes. If 40 grams were trimmed with substrate, 60 grams were damaged, and 724 grams met the chosen saleable grade, gross fresh yield, trim, discard, and saleable yield should occupy different fields. The saleable-yield ratio is 724 ÷ 916, or about 79 percent. Report this second ratio as saleable yield per dry substrate alongside gross BE.
 
 If a third flush adds 70 grams but holds the room for twelve more days, cumulative BE rises while yield per room-day may fall. Both results are true. Record the decision to end a crop before seeing the result; otherwise one treatment can be granted extra time simply because its early yield was disappointing.
 
@@ -122,7 +122,6 @@ If water content is the suspected cause, return to the measured additions, ingre
 
 When publishing a result, include species and strain, culture source, number of units started, failures, recipe and lots, dry-matter method, spawn convention, bag mass and geometry, heat treatment, fruiting conditions, harvest boundary, flush window, mean, variation, and quality definition. Include raw per-unit results or a usable table where possible. These details let another grower decide whether the comparison applies instead of copying a percentage without its production boundary.
 
-The cover image is an original AI-assisted editorial scene of oyster clusters, production bags, ingredients, a scale, and a blank batch notebook. It was visually checked against the site’s substrate and batch-record photography for natural light, restrained color, realistic work surfaces, clear crop, and absence of text or watermarks. It illustrates measurement; it is not evidence of a sterile facility, authenticated strain, calibrated scale, or achieved yield.
 
 ## Audit the denominator at unit level
 
@@ -160,8 +159,6 @@ No. Time, labor, energy, contamination, quality, and saleable yield also matter.
 
 For comparisons across rooms or strains, retain both the wet harvest log and the original dry-substrate calculation. A percentage copied without those two records cannot be audited, and changing the denominator between batches can create an apparent improvement even when the actual fresh harvest is unchanged.
 
-## References
-
 ## Validate the dry-substrate denominator with a retained sample
 
 A biological-efficiency calculation is only as comparable as its dry-mass denominator. For each new substrate formula, retain representative material before inoculation, weigh it on the same class of balance used for batching, dry it to constant mass with a documented method, cool it in a moisture-controlled container, and reweigh. Repeat enough subsamples to expose mixing variation rather than selecting one convenient scoop.
@@ -182,6 +179,8 @@ Before analysis, compare actual inoculum, supplement, container tare, hydration,
 
 This stop rule protects future learning. A clearly invalid comparison is cheaper than a false strain or recipe decision propagated through production. Keep the raw masses and formulas so a corrected analysis can be reproduced without overwriting the original record.
 
+## References
+
 1. [Cornell harvest-to-market business planning](https://smallfarms.cornell.edu/resources/harvest-to-market-guide/24199-2/)
 2. [Cornell DIY substrate experiment](https://smallfarms.cornell.edu/2025/04/the-science-of-diy-mushroom-substrates/)
-3. [Penn State production and harvesting](https://extension.psu.edu/forage-and-food-crops/mushrooms/production-and-harvesting)
+3. [SARE — Substrate Trial and Biological Efficiency Calculation](https://projects.sare.org/project-reports/fne14-795/)

@@ -23,6 +23,8 @@ sources:
     url: "https://www.cdc.gov/mmwr/volumes/70/wr/mm7010a1.htm"
   - title: "Oregon Health Authority — Mushroom Safety"
     url: "https://www.oregon.gov/oha/ph/diseasesconditions/communicabledisease/pages/fs-mushroom-safety.aspx"
+  - title: "North Carolina Poison Control — Mushrooms"
+    url: "https://www.ncpoisoncontrol.org/types-of-poisons/plants-and-mushrooms/mushrooms"
 faq:
   - question: "How long should I leave a mushroom cap for a spore print?"
     answer: "An overnight rest is a practical starting point. A mature, fresh cap may leave a deposit sooner, while an immature, old, dry, or damaged specimen may leave little or no visible print."
@@ -116,16 +118,16 @@ When the print is paired with an attachment question, link it to the same specim
 - **Printing before taking photographs:** this can sacrifice the intact stem, base, and underside views that another identifier needs.
 - **Using one background only:** a pale or dark deposit may be nearly invisible against the wrong color.
 - **Calling a faint smear a precise color:** record uncertainty and lighting conditions instead of selecting a color category by force.
-- **Treating a cap-shaped deposit as an identification:** the radial pattern shows that spores fell from a cap; it does not distinguish all possible species.
+- **Treating a cap-shaped deposit as an identification:** a radial pattern can support an observation, but first rule out wet marks and debris, and keep the deposit linked to the original cap.
 - **Discarding habitat information:** whether a mushroom grew from soil, leaf litter, living wood, or dead wood can matter as much as the print.
 
 The [mushroom photo checklist](/identification/mushroom-photo-checklist/) can help preserve those details before you make any destructive observation.
 
 ## Safety limits and what to do after an exposure
 
-No online article, photo set, spore print, or color result can verify that a wild mushroom is edible. The CDC states that wild mushrooms should not be consumed unless identified by an expert, and Oregon Health Authority likewise warns that cooking does not make a toxic mushroom safe. Keep specimens and leftovers away from food until their status is clear.
+No online article, photo set, spore print, or color result can verify that a wild mushroom is edible. The CDC states that wild mushrooms should not be consumed unless identified by an expert, and Oregon Health Authority likewise warns that cooking does not make a toxic mushroom safe. Keep study specimens and suspected leftovers away from food, children, and pets.
 
-If someone may have eaten a wild mushroom, seek urgent local medical or poison-control advice rather than waiting for a print or an online identification. If it is safe to do so, retain uncooked material, cooked leftovers, packaging, and photographs for professionals. Do not induce vomiting unless a clinician or poison center specifically directs it.
+If an unknown wild mushroom may have been eaten, immediately call a local poison center. Call emergency services if the person is unconscious, struggling to breathe, or having a seizure. Do not wait for a print, symptoms, or an online identification. If it is safe to do so, retain uncooked material, cooked leftovers, packaging, and photographs for professionals. Do not induce vomiting unless a clinician or poison center specifically directs it.
 
 ## Use the print with the complete collection
 
@@ -139,3 +141,4 @@ A pink-brown deposit likewise needs anatomy and substrate. The [deer mushroom re
 2. [UF/IFAS Extension — How to Make a Mushroom Spore Print](https://blogs.ifas.ufl.edu/orangeco/2024/10/30/how-to-make-a-mushroom-spore-print/)
 3. [CDC — Accidental poisonous mushroom ingestions](https://www.cdc.gov/mmwr/volumes/70/wr/mm7010a1.htm)
 4. [Oregon Health Authority — Mushroom Safety](https://www.oregon.gov/oha/ph/diseasesconditions/communicabledisease/pages/fs-mushroom-safety.aspx)
+5. [North Carolina Poison Control — Mushrooms](https://www.ncpoisoncontrol.org/types-of-poisons/plants-and-mushrooms/mushrooms)

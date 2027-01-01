@@ -16,8 +16,8 @@ relatedEntries: ["identification/mushroom-gill-types", "identification/mushroom-
 sources:
   - title: "Queensland Herbarium — Collecting and Preserving Fungi Specimens"
     url: "https://www.qld.gov.au/__data/assets/pdf_file/0032/67478/fungi-coll-manual.pdf"
-  - title: "British Mycological Society — Fungi Identification"
-    url: "https://www.britmycolsoc.org.uk/field_mycology/identification"
+  - title: "University of Kentucky Forestry — Tips for Taking Mushroom Photos for Identification"
+    url: "https://forestry.mgcafe.uky.edu/sites/forestry.ca.uky.edu/files/forfs%2024-10.pdf"
   - title: "US Forest Service Research — Collecting and describing macrofungi"
     url: "https://research.fs.usda.gov/treesearch/7111"
   - title: "North Carolina Poison Control — Mushrooms"
@@ -67,7 +67,7 @@ Repeat the same method in at least three sectors. Avoid a torn, compressed, inse
 
 ## Count primary and short gills separately
 
-Count blades that reach the stem or central attachment zone as full-length gills for the purpose of the worksheet. Count blades that end before that zone as short gills, sometimes called lamellulae. If the stem is lateral or absent, define the inner reference boundary in plain language and preserve it in the photograph.
+For the worksheet, count the blades spanning the margin to the inner gill zone as full-length. A free gill can be full-length even though a gap separates it from the stem. Count shorter blades that stop well before that inner zone as lamellulae. If the stem is lateral or absent, define the inner reference boundary in plain language and preserve it in the photograph.
 
 At the chosen arc, record how many full-length and short blades cross the line. A fork crossing the arc as two branches should be noted as a fork, not silently converted into two unrelated gills. Record fused blades, cross-veins, and breaks separately. The goal is not a perfect single number; it is a transparent account of the structure that produced the number.
 
@@ -138,4 +138,4 @@ If an unknown wild mushroom may have been eaten, contact the appropriate poison 
 
 ## References
 
-The Queensland Herbarium and US Forest Service collection guidance support complete, specimen-linked descriptions and preservation. British Mycological Society guidance supports evidence-led identification and expert checking. North Carolina Poison Control supports the conservative ingestion boundary. None of these sources authenticates a submitted photograph or grants food clearance.
+The Queensland Herbarium and US Forest Service collection guidance support complete, specimen-linked descriptions and preservation. University of Kentucky Forestry supports the scale, underside and intact-base photo views, and explains when photographs are insufficient. North Carolina Poison Control supports the conservative ingestion boundary. None of these sources authenticates a submitted photograph or grants food clearance.
