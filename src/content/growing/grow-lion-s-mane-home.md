@@ -6,12 +6,14 @@ keywords: ["how to grow lion's mane mushrooms at home", "mushroom cultivation", 
 category: growing
 author: "MushroomScope Editorial Team"
 publishDate: 2026-07-31
-updatedDate: 2026-12-06
+updatedDate: 2027-01-01
 revisionSummary: "Added a paired opening-orientation trial, block-mass water ledger, and morphology response clock for separating humidity, drying, and fresh-air problems."
 draft: false
 featured: false
 relatedEntries: ["mushrooms/lion-s-mane-mushroom-guide", "growing/mushroom-grow-bag-guide", "growing/mushroom-contamination-guide"]
 sources:
+  - title: "Cornell Small Farms — Seven Stages of Cultivation"
+    url: "https://smallfarms.cornell.edu/resources/methods-of-commercial-mushroom-cultivation-in-the-northeastern-united-states/2-seven-stages-of-cultivation/"
   - title: "Cornell Small Farms — Specialty Mushroom Cultivation"
     url: "https://smallfarms.cornell.edu/projects/mushrooms/"
   - title: "Penn State Extension — Mushroom Food Safety"
@@ -73,7 +75,7 @@ Do not open a clearly suspect package in the main growing area. Isolate it insid
 
 ## Make the fruiting opening specified by the supplier
 
-Lion's mane commonly fruits from a controlled side opening that encourages one compact mass. Some commercial blocks arrive pre-cut; others specify an X-shaped slit or a small flap. Follow that exact product's directions. Removing the entire bag can expose too much substrate, increase drying, and create many small fruiting points. Cutting many experimental holes also makes it harder to interpret the result.
+[Cornell Small Farms](https://smallfarms.cornell.edu/resources/methods-of-commercial-mushroom-cultivation-in-the-northeastern-united-states/2-seven-stages-of-cultivation/) describes cutting small openings in colonized bags to initiate fruiting in lion’s mane and several other species. For a purchased block, the supplier determines the opening and orientation. Some commercial blocks arrive pre-cut; others specify an X-shaped slit or a small flap. Follow that exact product's directions. Removing the entire bag can expose too much substrate, increase drying, and create many small fruiting points. Cutting many experimental holes also makes it harder to interpret the result.
 
 Use clean hands and a clean tool. Avoid slicing deeply into the colonized substrate. Fold or secure excess plastic only as directed so water cannot collect against exposed material. Put the block on the clean tray with the fruiting opening unobstructed and label the date.
 
@@ -85,7 +87,7 @@ Lion's mane needs humid air to prevent the developing tissue from drying, yet sa
 
 Aim water at the chamber walls or use the supplier's humidification method rather than repeatedly soaking the fruit body. Remove pooled water from trays. Droplets sitting on developing tissue, yellow wet patches, or a persistently waterlogged opening suggest the system needs review. At the other extreme, browning tips, cracking, or stalled growth can accompany dry air or direct airflow.
 
-Carbon dioxide is not normally measured accurately by looking at a generic room value. Coral-like branching, elongated growth, or a loose structure can point toward insufficient exchange near the block, but strain, opening design, temperature, and humidity also influence form. Document the symptom, verify vents are not blocked, and change one control at a time.
+A sensor across the room may miss air conditions at the block. If measuring carbon dioxide, record sensor location and compare readings at the same position over time. Coral-like branching, elongated growth, or a loose structure can point toward insufficient exchange near the block, but strain, opening design, temperature, and humidity also influence form. Document the symptom, verify vents are not blocked, and change one control at a time.
 
 ### Use light and temperature as stable cues
 
@@ -181,11 +183,11 @@ Record harvest mass, trimmed loss, days from opening, and block mass after harve
 
 Lion's Mane morphology responds visibly to the balance between humidity and fresh-air exchange. To isolate that variable, fruit two blocks from the same authenticated strain and substrate lot in adjacent chambers. Keep temperature, light, cut size, block position, and measured humidity equivalent; change only the scheduled air-exchange rate. Photograph each opening at the same distance every 12 hours and log carbon dioxide near, but not directly against, the fruit body.
 
-Score compactness, branch extension, tooth initiation, tip color, and fresh mass separately. Long coral-like branching with delayed teeth can indicate excess carbon dioxide, but heat, drying, weak colonization, and genetics can create overlapping symptoms. A paired control prevents a single unusual flush from becoming a universal setting recommendation.
+Score compactness, branch extension, tooth initiation, tip color, and fresh mass separately. Long coral-like branching with delayed teeth can indicate excess carbon dioxide, but heat, drying, weak colonization, and genetics can create overlapping symptoms. Treat one matched pair as an observation of that setup. Repeat with other matched blocks before drawing a general conclusion.
 
 ## Calculate moisture from weights, not a vague recipe
 
-Record the dry mass of hardwood fuel pellets or sawdust and supplements before adding water. Record total hydrated mass and any water lost during treatment. After sterilization and cooling, weigh a representative sealed bag; after harvest, weigh the remaining block under the same conditions. These measurements make moisture and biological-efficiency calculations auditable across batches.
+Record the dry mass of hardwood fuel pellets or sawdust and supplements before adding water. Record total hydrated mass and any water lost during treatment. If a documented supplier method calls for making your own blocks, weigh a representative sealed bag after treatment and cooling; after harvest, weigh the remaining block under the same conditions. These measurements make moisture and biological-efficiency calculations auditable across batches.
 
 Do not copy a percentage without specifying whether it is wet-basis moisture or water-to-dry-substrate ratio. If bacterial odor, uncolonized wet pockets, or greasy metabolites appear, quarantine the bag rather than increasing ventilation in the fruiting room. The [contamination guide](/growing/mushroom-contamination-guide/) separates observation and disposal decisions from attempts to rescue a food crop.
 

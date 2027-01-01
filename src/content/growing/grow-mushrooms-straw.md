@@ -5,7 +5,7 @@ keywords: ["how to grow oyster mushrooms on straw", "oyster mushroom straw subst
 category: growing
 author: "MushroomScope Editorial Team"
 publishDate: 2026-08-06
-updatedDate: 2026-10-31
+updatedDate: 2027-01-01
 revisionSummary: "Added straw sourcing and hydration controls, a stage-by-stage batch record, bag-opening boundaries, cluster observation, respiratory precautions, and harvest and later-flush decisions."
 draft: false
 featured: false
@@ -77,7 +77,7 @@ Measure the starting amount and record how it was cut. Piece length influences p
 
 ## A documented wheat-straw sequence
 
-UF/IFAS describes cutting wheat straw into four- to five-inch pieces, soaking it overnight, draining it, and holding it in a 165°F water bath for one to two hours. In that specific workflow, the prepared straw is then drained, cooled, and inoculated promptly in a clean workspace. Its stated spawn rate is 5–10% by volume or weight, and it describes either mixing spawn through the straw or layering it in the bag.
+The [UF/IFAS wheat-straw protocol](https://ask.ifas.ufl.edu/publication/SS662.pdf) describes cutting wheat straw into four- to five-inch pieces, soaking it overnight, draining it, and holding it in a 165°F water bath for one to two hours. In that specific workflow, the prepared straw is then drained, cooled, and inoculated promptly in a clean workspace. Its stated spawn rate is 5–10% by volume or weight, and it describes either mixing spawn through the straw or layering it in the bag.
 
 Those details are useful because they belong together: straw size, hydration, heat treatment, bag handling, and the post-treatment handoff are part of one method. They are not a license to improvise with pressure equipment, chemicals, or an unrelated substrate. Follow manufacturer safety instructions for any heat equipment and the supplier’s instructions for the purchased culture.
 
@@ -91,7 +91,7 @@ Do not leave treated wet straw unlabelled while preparing other batches. If timi
 
 ### Pack for observation, not perfection
 
-The IFAS example packs the inoculated straw into bags and makes small openings for later growth. For a home batch, the key practical rule is to use a container compatible with the method you chose and to label it before it leaves the clean work area. Avoid repeatedly opening it to inspect the interior; each unnecessary opening changes the handling conditions you are trying to evaluate.
+The IFAS example packs inoculated straw into bags and provides a specific perforation pattern. Match the instructions to the chosen bag and method before filling. For a home batch, the key practical rule is to use a container compatible with the method you chose and to label it before it leaves the clean work area. Avoid repeatedly opening it to inspect the interior; each unnecessary opening changes the handling conditions you are trying to evaluate.
 
 If you use a bag system, consult the [mushroom grow-bag guide](/growing/mushroom-grow-bag-guide/) for container context. It does not replace the method source, and the container alone does not establish that the substrate was correctly prepared.
 
@@ -127,7 +127,7 @@ If the method supports another flush, record the post-harvest bag condition and 
 
 ## Food and personal-safety boundaries
 
-Growing a culinary species does not remove normal food-safety responsibilities. Harvest cleanly, avoid soaking fruit bodies, keep harvested mushrooms cool, and follow FDA produce-handling guidance. Do not eat from a batch you have designated as contaminated or suspect. If an unknown wild mushroom was involved at any stage, do not use this page to identify it or decide whether it is edible.
+Growing a culinary species does not remove normal food-safety responsibilities. Harvest into a clean food-safe container and refrigerate promptly at or below [40°F (4°C)](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely). Wash under running water before preparation and keep the crop separate from raw animal foods. Do not eat from a batch you have designated as contaminated or suspect. If an unknown wild mushroom was involved at any stage, do not use this page to identify it or decide whether it is edible.
 
 For a first project, a ready-to-fruit block is often the better answer. It lets you practice fruiting and harvest handling while deferring the substrate-preparation steps. A controlled straw batch becomes more useful once you can maintain records and follow one source from preparation through harvest.
 

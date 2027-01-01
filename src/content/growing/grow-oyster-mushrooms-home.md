@@ -6,13 +6,15 @@ keywords: ["grow oyster mushrooms at home", "oyster mushroom fruiting block", "o
 category: growing
 author: "MushroomScope Editorial Team"
 publishDate: 2026-07-31
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 revisionSummary: "Added a pre-pick tray allocation and block-to-refrigerator handoff."
 draft: false
 featured: false
 coverOmissionReason: nonessential-rights-unverified
 relatedEntries: ["mushrooms/oyster-mushroom-guide", "growing/mushroom-fruiting-conditions", "growing/when-to-harvest-mushrooms", "growing/store-homegrown-mushrooms", "growing/mushroom-grain-spawn-guide"]
 sources:
+  - title: "Cornell Small Farms — Indoor Production"
+    url: "https://smallfarms.cornell.edu/resources/indoor-production/"
   - title: "Cornell Small Farms — Producing Specialty Mushrooms: Outdoor vs. Indoor Systems"
     url: "https://smallfarms.cornell.edu/2019/04/producing-specialty-mushrooms-outdoor-vs-indoor-systems/"
   - title: "Cornell Small Farms — The Three Sectors of the Specialty Mushroom Industry"
@@ -84,7 +86,7 @@ Place the block where it can follow its own documented light and fresh-air guida
 
 If the supplied culture is labeled golden oyster, consult the [golden oyster species guide](/mushrooms/golden-oyster-mushroom-guide/) for strain-specific color, warm-growing context and containment concerns instead of assuming every oyster block has the same environmental or disposal profile.
 
-Oyster mushrooms are a group of cultivated strains, not a single home-growing setting. Temperature, humidity, light, and fresh-air exchange interact with the block, the room, and the supplier's production method. Cornell's indoor-cultivation overview likewise treats substrate, inoculation, incubation, and fruiting as distinct stages rather than one universal recipe.
+Oyster mushrooms are a group of cultivated strains, not a single home-growing setting. Temperature, humidity, light, and fresh-air exchange interact with the block, the room, and the supplier's production method. The [Cornell Small Farms indoor production guide](https://smallfarms.cornell.edu/resources/indoor-production/) links differences in ventilation and humidity to the species, strain and production system. Use its monitoring principles and the block supplier’s actual settings.
 
 Use the supplier's stage-specific instructions. If a block needs an adjustment, change one documented variable, date the change, and observe its result before changing another. More water does not automatically solve a fruiting problem, and more air can dry a block. The [fruiting conditions guide](/growing/mushroom-fruiting-conditions/) explains why those signals must be read together.
 
@@ -129,7 +131,7 @@ Condensation is also easy to misread. Droplets on a bag or chamber wall show tha
 
 ## Harvest only a known, sound crop
 
-Harvest according to the supplier's maturity cues for the particular oyster culture. Use clean hands or a clean tool and place the crop in a clean container. Prompt refrigeration, separation from raw animal foods, and a harvest-date note are practical food-handling steps for a normal crop. For storage limits and handling details, use the [homegrown mushroom storage guide](/growing/store-homegrown-mushrooms/).
+Harvest according to the supplier's maturity cues for the particular oyster culture. Use clean hands or a clean tool and place the crop in a clean container. Prompt refrigeration at or below [40°F (4°C)](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely), separation from raw animal foods, and a harvest-date note are practical food-handling steps for a normal crop. For storage limits and handling details, use the [homegrown mushroom storage guide](/growing/store-homegrown-mushrooms/).
 
 Penn State's mushroom food-safety resources emphasize sanitation and documented controls in production. FDA produce guidance also supports clean handling and keeping produce apart from raw animal foods. Neither source says that ordinary kitchen hygiene can make an unknown or suspicious culture safe.
 
@@ -161,7 +163,7 @@ When two authenticated blocks of the same culture, supplier lot, substrate, size
 
 Before fruiting, photograph each block, record mass if the supplier permits non-destructive weighing, and mark the fruiting face in the image rather than on living tissue. Fix front and side camera positions. At the same local time each day, record pins, largest cluster width, cap-edge position, stem length for three preselected fruit bodies, visible surface drying, room temperature, relative-humidity trend, and any supplier-directed action. The [gill-spacing measurement guide](/identification/mushroom-gill-spacing-guide/) provides a separate repeatable method if underside development is being documented; gill appearance is never a food-safety clearance.
 
-Hide the block label on duplicate photo sets and ask a second reviewer to score the predeclared visual fields. Keep the first scores and disagreements. Do not increase misting in one zone to compensate for a suspected airflow effect, because that creates a second difference. Stop normal observation and isolate a block if it develops unexpected growth, slime, persistent foul odor, pests, leakage, or unclear identity; never keep a questionable crop in the comparison merely to complete the table.
+Hide the block label on duplicate photo sets and ask a second reviewer to score the predeclared visual fields. Keep the first scores and disagreements. If either block needs a supplier-directed adjustment, make it and mark the comparison as interrupted. Document the time and reason before resuming observation. Stop normal observation and isolate a block if it develops unexpected growth, slime, persistent foul odor, pests, leakage, or unclear identity; never keep a questionable crop in the comparison merely to complete the table.
 
 At harvest, follow each block's supplier cue and record fresh mass only for normal, accepted clusters. Use the original number of blocks as the denominator: excluded or failed blocks remain in the result with their reason rather than disappearing from the comparison. Report first-flush mass, days to first pins, days to accepted harvest, the planned observations, and every deviation. A one-pair result can improve the next setup, but it cannot establish a general optimum for oyster mushrooms.
 

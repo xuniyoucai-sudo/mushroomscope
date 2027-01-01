@@ -6,7 +6,7 @@ keywords: ["grow mushrooms on coffee grounds", "coffee grounds mushroom growing"
 category: growing
 author: "MushroomScope Editorial Team"
 publishDate: 2026-08-15
-updatedDate: 2026-10-11
+updatedDate: 2027-01-01
 revisionSummary: "Added a measured moisture and spawn-rate trial, heat-history controls, batch stop rules, and a decision framework separating waste reuse from reliable food production."
 draft: false
 featured: false
@@ -79,7 +79,7 @@ Use spawn, not a wild mushroom cap. Pieces of grocery mushrooms or wild finds ar
 
 ## Freshness and moisture control
 
-Fresh grounds are safer than old grounds, but "fresh" does not make the project sterile. Collect grounds promptly after brewing, cool them cleanly, and use them soon. If grounds smell sour, look fuzzy, feel slimy, or have been stored wet for an uncertain period, discard them.
+[Cornell Small Farms](https://smallfarms.cornell.edu/resources/methods-of-commercial-mushroom-cultivation-in-the-northeastern-united-states/2-seven-stages-of-cultivation/) explains that competitors can grow quickly because spent grounds contain readily available nutrients. Brewing and prompt handling do not establish sterility. Collect grounds promptly after brewing, cool them cleanly, and use them soon. If grounds smell sour, look fuzzy, feel slimy, or have been stored wet for an uncertain period, discard them.
 
 Moisture should be present but not pooled. Coffee grounds can look damp enough while still being dense and poorly aerated. If water collects at the bottom of the container, the batch is likely too wet. If the surface dries hard, colonization can slow. This is one reason small batches are better: you can learn the moisture behavior without losing much material.
 
@@ -117,7 +117,7 @@ If the surface looks too wet, resist the urge to open, stir, and handle it repea
 
 ## Contamination boundaries
 
-A coffee-ground batch is not a place to practice optimism. Green, black, pink, orange, or fuzzy growth that does not match normal mycelium should trigger isolation. So should sour odor, slime, insects, leakage, or wet decay. Do not harvest from suspect material, and do not try to cut away a problem area for food.
+A coffee-ground batch is not a place to practice optimism. Green, black, pink, orange, or fuzzy growth that does not match the supplier’s description should trigger isolation. So should sour odor, slime, insects, leakage, or wet decay. Do not harvest from suspect material, and do not try to cut away a problem area for food.
 
 The safest response is to close or contain the batch, move it away from clean projects, dispose of it responsibly, and clean reusable surfaces. Record what happened before throwing it out. The notes are valuable because they can show patterns such as grounds stored too long, too much water, low spawn rate, or poor container exchange.
 
@@ -131,7 +131,7 @@ The goal is not to prove that coffee grounds can never work. The goal is to avoi
 
 ## What success should look like
 
-A successful small batch should colonize evenly, smell normal for the culture, and move to fruiting only when the supplier's guidance and visible condition support it. Fruiting bodies should look normal for the authenticated oyster culture. Harvest should be clean, prompt, and followed by refrigeration if the mushrooms are not cooked right away.
+An evenly colonized, traceable batch can proceed to fruiting only if the supplier supports the method and there has been no contamination or handling deviation. Do not open a suspect container to check its odor. Fruiting bodies should look normal for the authenticated oyster culture. Harvest should be clean, prompt, and followed by refrigeration if the mushrooms are not cooked right away.
 
 Even with success, keep expectations modest. Coffee-ground yields can be inconsistent. Treat the project as a learning experiment rather than a dependable food source. If you want repeated harvests, move toward a more controlled substrate and a documented process.
 
@@ -163,7 +163,7 @@ Common causes include old grounds, excess moisture, too little spawn, poor air e
 
 A useful coffee-ground experiment changes one variable instead of treating every failed tub as a mystery. Prepare three small containers from grounds collected during the same short session. Weigh each empty container, cooled grounds, added structural material, and spawn. Record wet substrate mass and spawn mass rather than using handfuls. Keep container size, hole pattern, strain, inoculation time, and incubation position constant.
 
-Use the first container as the planned recipe. In the second, reduce the coffee fraction with pasteurized chopped straw or a supplier-supported hardwood material to test whether structure and air space improve colonization. In the third, keep the recipe but use a higher spawn fraction within the supplier's practical guidance. This is not a universal formula: it is a comparison that reveals whether dense wet grounds or slow establishment is the stronger limitation in your room.
+Use the first container as the planned recipe. In the second, reduce the coffee fraction with pasteurized chopped straw or a supplier-supported hardwood material to test whether structure and air space improve colonization. In the third, keep the recipe but use a higher spawn fraction within the supplier's practical guidance. This is not a universal formula: it is a comparison that reveals whether dense wet grounds or slow establishment is a useful hypothesis for a later replicated trial. One container per condition cannot distinguish a treatment effect from chance.
 
 Photograph each batch through the same clear side at the same time daily. Log room temperature, visible colonized area, condensation, liquid pooling, odor without opening unnecessarily, and the first sign of abnormal color. Do not combine surviving material from a suspect container with a clean one. Independent containers preserve the meaning of the trial and cap the amount lost to one contamination event.
 
