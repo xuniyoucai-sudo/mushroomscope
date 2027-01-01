@@ -1,23 +1,27 @@
 ---
 title: "Beefsteak Fungus: Oak Ecology, Pores, and Lookalikes"
 seoTitle: "Beefsteak Fungus Identification and Oak Ecology"
-description: "Document beefsteak fungus by its red tongue-shaped brackets, separate tubes, pale pores, oak or chestnut host, white rot, and regional lookalikes."
+description: "Document beefsteak fungus by its red tongue-shaped brackets, separate tubes, pale pores, oak or chestnut host, brown rot, and regional lookalikes."
 keywords: ["beefsteak fungus", "Fistulina hepatica", "beefsteak mushroom identification", "oak bracket fungus"]
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-09-01
-updatedDate: 2026-10-24
-revisionSummary: "Added tube-bundle sampling, host-decay boundary mapping, exudate controls, and direct separation from pink reticulate wood mushrooms."
-coverImage: "../../assets/species/beefsteak-fungus-editorial-v2.png"
-coverAlt: "AI editorial image of two red tongue-shaped beefsteak fungus brackets attached to an old oak trunk"
-imageCredit: "Original MushroomScope AI editorial image"
-imageSource: "MushroomScope editorial production"
-imageLicense: "Original work; all rights reserved"
-imageNote: "Source: MushroomScope editorial production. Original work; all rights reserved. AI-generated habitat context, not a field photograph or identification evidence."
+updatedDate: 2027-01-01
+revisionSummary: "Replaced the historical illustration with a documented field photograph and aligned the page description with the brown-rot evidence."
+coverImage: "../../assets/species/beefsteak-fungus-field-borthwood.jpg"
+coverAlt: "Reddish beefsteak fungus brackets projecting from a tree trunk at Borthwood Lynch"
+imageCredit: "Shlumble, Wikimedia Commons"
+imageSource: "https://commons.wikimedia.org/w/index.php?title=File:Beefsteak_fungus_(Fistulina_hepatica)_at_Borthwood_Lynch_(1).jpg&oldid=1271842699"
+imageLicense: "CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/)"
+imageNote: "Field photograph from Borthwood Lynch, Isle of Wight, UK. Cropped and resized. The bracket and tree attachment are visible. Individual tubes, host identity, and edibility cannot be checked from this view."
 draft: false
 featured: false
 relatedEntries: ["mushrooms/dryads-saddle-mushroom-guide", "mushrooms/artists-conk-mushroom-guide", "identification/mushroom-habitat-identification", "identification/mushroom-identification-safety-checklist"]
 sources:
+  - title: "Woodland Trust — Beefsteak Fungus"
+    url: "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/fungi-and-lichens/beefsteak-fungus"
+  - title: "Naturalis Biodiversity Center — Beefsteak Polypore"
+    url: "https://mushrooms.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=100636"
   - title: "GBIF — Fistulina hepatica"
     url: "https://www.gbif.org/species/2531012"
   - title: "NCBI Taxonomy Browser — Fistulina hepatica"
@@ -99,7 +103,7 @@ Measure width, projection, and thickness. Photograph a young and mature bracket 
 
 The fertile underside is pale cream to pinkish and covered with small round pores. In section, those pores lead into many short tubes. The tubes are notable because they remain comparatively distinct and can separate more readily than the tightly fused tube layer of many polypores.
 
-Use a macro photograph with scale and side light. Record pore color, density, bruising, and whether the surface is damaged or insect grazed. Never infer pores from the outline of an AI cover or a distant field photograph. The underside is a required observation.
+Use a macro photograph with scale and side light. Record pore color, density, bruising, and whether the surface is damaged or insect grazed. Never infer pores from the outline of a distant field photograph. The underside is a required observation.
 
 ## Section one permitted specimen
 
@@ -157,7 +161,7 @@ Do not taste an unknown specimen to confirm sourness. If material has been ident
 
 ## Respond conservatively to symptoms
 
-Gastrointestinal upset, allergy, contamination, and mistaken identity can overlap in early presentation. If illness follows wild mushroom consumption, contact local emergency services or a poison center promptly. Keep uncooked material, trimmings, photographs, preparation details, and meal timing for responders.
+Gastrointestinal upset, allergy, contamination, and mistaken identity can overlap in early presentation. If someone may have swallowed an unknown wild mushroom, call a poison center immediately, even before symptoms appear. Keep uncooked material, trimmings, photographs, preparation details, and meal timing for responders.
 
 Do not wait for a web page to match symptoms, induce vomiting unless directed, or rely on a common name supplied by an app. NAMA’s syndrome overview supports communication but does not replace clinical assessment.
 
@@ -171,7 +175,7 @@ Any experiment should use legally obtained authenticated material, contained dea
 
 GBIF and NCBI support the accepted-name and lineage checkpoints. Host and season statements are bounded to verified regional records. The USDA wood reference supports general material-property limits, not a diagnosis of a tree photographed online. NAMA and FDA support emergency communication and handling of already verified produce.
 
-The cover is original AI-generated editorial habitat context. It was checked against natural-light MushroomScope references for red tongue-shaped brackets, pale pores, oak attachment, crop, clarity, and absence of text or watermark. It is not a voucher specimen. No named mycologist, arborist, clinician, or chef reviewed this draft.
+The cover shows reddish brackets attached to a tree at Borthwood Lynch. Individual tubes and the tree species cannot be verified from this angle. The photograph is illustrative and has no linked physical voucher. No named mycologist, arborist, or clinician reviewed this page.
 
 ## Read the separate tubes as a mechanical character
 
