@@ -6,16 +6,21 @@ keywords: ["resinous polypore", "Ischnoderma resinosum", "resinous bracket fungu
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-11-30
+updatedDate: 2027-01-01
 draft: false
 featured: false
-coverImage: "../../assets/species/resinous-polypore-editorial.png"
-coverAlt: "Original AI editorial image of thick cinnamon-brown resinous polypore shelves with pale margins on a damp hardwood log"
-imageCredit: "Original AI editorial image created for MushroomScope"
-imageSource: "OpenAI image generation, directed and reviewed by MushroomScope"
-imageLicense: "Original editorial asset; all rights reserved"
-imageNote: "AI-generated habitat illustration; not a field photograph, voucher specimen, or identification evidence."
+coverImage: "../../assets/species/resinous-polypore-fungus-guide-field-457059453.jpg"
+coverAlt: "Brown shelves with a pale pore layer and rounded margins at their wood attachment"
+imageCredit: "Jeffrey Mcdavitt"
+imageSource: "https://www.inaturalist.org/photos/457059453"
+imageSourceUrl: "https://www.inaturalist.org/photos/457059453"
+imageLicense: "CC0 1.0 Universal"
+imageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+imageNote: "iNaturalist observation 255088153, Massachusetts, USA, 14 December 2024. The observer recorded oak. The image shows a pale pore surface and age-related darkening but does not establish a stain response or the tree’s condition."
 relatedEntries: ["mushrooms/artists-conk-mushroom-guide", "mushrooms/hairy-bracket-fungus-guide", "identification/mushroom-pore-surface-guide"]
 sources:
+  - title: "Missouri Department of Conservation — Resinous Polypore"
+    url: "https://mdc.mo.gov/discover-nature/field-guide/resinous-polypore"
   - title: "NCBI Taxonomy Browser — Ischnoderma resinosum"
     url: "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Ischnoderma+resinosum"
   - title: "GBIF — Ischnoderma resinosum"
@@ -150,7 +155,7 @@ The label should include host confidence, location, date, dimensions, developmen
 
 This guide does not recommend resinous polypore as food. Reports about very young texture do not authenticate a real collection, and old fruit bodies become tough. Mixed species, decay, insects, polluted wood, and individual reactions remain concerns. Do not taste unknown tissue as an identification method.
 
-If symptoms follow mushroom exposure, contact local emergency or poison-control services promptly and retain uncooked material, photographs, and timing. Online consensus should not delay care. This necessary response statement remains accessible even on a page focused on wood-decay observation.
+If someone swallowed an unknown fungus, contact a poison center promptly even before symptoms begin. Call emergency services for severe symptoms. Retain existing material, photographs and timing if that does not delay care. Online consensus should not delay care. This necessary response statement remains accessible even on a page focused on wood-decay observation.
 
 ## Build an auditable observation
 
@@ -164,7 +169,7 @@ The [hairy bracket guide](/mushrooms/hairy-bracket-fungus-guide/) provides a thi
 
 This article has editorial review only and no named mycologist, forest pathologist, toxicologist, or clinician reviewer. NCBI and GBIF support taxonomy and occurrence context; iNaturalist provides observation context that still requires independent verification; NAMA supports conservative emergency response. None authorizes ingestion or remote confirmation.
 
-The original AI editorial image was compared with Smoky Bracket and Tinder Fungus site baselines. It passed full-frame checks for diffuse natural light, restrained cinnamon color, plausible broad attachments, visible cream pores, limited resin droplets, realistic hardwood texture, sharp primary subjects, and absence of text, watermark, logo, collage, or obvious morphological artifacts. It remains an illustration, not a voucher photograph.
+The field photograph shows brown shelves, one with a visible pale pore layer. The observer reported oak. The [Missouri field guide](https://mdc.mo.gov/discover-nature/field-guide/resinous-polypore) describes how the cap darkens with age and how the young surface may exude droplets. The cover does not record the droplet phase or the condition of the whole tree.
 
 ## References
 

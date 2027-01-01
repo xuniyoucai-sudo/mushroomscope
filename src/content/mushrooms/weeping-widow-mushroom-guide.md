@@ -6,18 +6,22 @@ keywords: ["weeping widow mushroom", "Lacrymaria lacrymabunda", "weeping widow i
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-10-21
-updatedDate: 2026-10-21
+updatedDate: 2027-01-01
 revisionSummary: "Initial publication with cap-fiber, veil, gill-droplet, spore, substrate, and lookalike documentation workflows."
 draft: false
 featured: false
-coverImage: "../../assets/species/weeping-widow-editorial.png"
-coverAlt: "Original AI editorial image of fibrous brown weeping widow mushrooms with ragged veil remnants and dark droplets on mature gill edges"
-imageCredit: "Original AI editorial illustration created for MushroomScope"
-imageSource: "MushroomScope editorial production"
-imageLicense: "Original work; all rights reserved"
-imageNote: "AI-generated editorial illustration; not a voucher photograph or sufficient evidence for identification or edibility."
+coverImage: "../../assets/species/weeping-widow-mushroom-guide-field-399391641.jpg"
+coverAlt: "Fibrous tawny caps and dark gills in a grassland patch"
+imageCredit: "Uilleam Uir"
+imageSource: "https://www.inaturalist.org/photos/399391641"
+imageSourceUrl: "https://www.inaturalist.org/photos/399391641"
+imageLicense: "CC0 1.0 Universal"
+imageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+imageNote: "iNaturalist observation 225278213, Scotland, 26 June 2024. The cover shows the cap texture and dark crowded gills. It does not document droplets, the color of a spore deposit or the safety of a specimen."
 relatedEntries: ["identification/mushroom-gill-types", "identification/mushroom-veils-rings-guide", "identification/how-to-make-spore-print", "mushrooms/inky-cap-mushroom-guide"]
 sources:
+  - title: "First Nature — Lacrymaria lacrymabunda"
+    url: "https://www.first-nature.com/fungi/lacrymaria-lacrymabunda.php"
   - title: "GBIF — Lacrymaria lacrymabunda"
     url: "https://www.gbif.org/species/5242798"
   - title: "NCBI Taxonomy Browser — Lacrymaria lacrymabunda"
@@ -46,7 +50,7 @@ identification:
   keyFeatures: ["Tawny radially fibrous cap", "Ragged pale veil on young margin", "Fragile ring or ring zone", "Mottled darkening gills", "Dark droplets on gill edges"]
 appearance:
   cap: "Convex to bell-shaped, later broadly convex, tawny to brown, densely radially fibrillose or woolly, often darker at the center with pale veil remnants at the margin."
-  hymenium: "Crowded attached gills begin pale gray-brown, become mottled and dark, and may carry watery droplets that darken with mature spores."
+  hymenium: "Crowded gills attached narrowly or nearly free begin pale gray-brown, become mottled and dark, and may carry watery droplets that darken with mature spores."
   stem: "Pale tan to brownish, fibrous, fragile, sometimes slightly thicker below, with a fleeting fibrillose ring or dark spore-stained ring zone."
   flesh: "Thin, pale brownish, fragile, and hygrophanous, without the organized cap dissolution of a true deliquescing inkcap."
   sporePrint: "Very dark brown to blackish brown."
@@ -61,7 +65,7 @@ edibility:
   status: inedible
   notes: "Treated here as unsuitable for food because fragile dark-spored lookalikes and variable descriptions make a conservative boundary appropriate."
 toxicity:
-  level: low
+  level: unknown
   notes: "Misidentification, contamination, spoilage, and individual gastrointestinal reactions remain possible; unknown exposures need local poison guidance."
 nutrition:
   summary: "No nutritional claim is made because this species profile is about field documentation and does not recommend food use."
@@ -82,6 +86,8 @@ Weeping widow is named for a striking but easily overvalued observation: droplet
 This species also clarifies an important family-level distinction. It belongs to Psathyrellaceae with many fragile dark-spored mushrooms, but it does not normally dissolve its cap into black liquid as common inky cap does. Documenting that negative character requires time: a fresh intact cap and a later observation are more useful than a single wet old specimen.
 
 ## Start with cap fibers before rain flattens them
+
+The field photograph shows tawny fibrous caps and dark gills in the same patch. In the [regional field description](https://www.first-nature.com/fungi/lacrymaria-lacrymabunda.php), droplets are associated with moist conditions. Their absence from this image is a reason to seek a closer gill-edge view when useful.
 
 Young caps are convex to bell-shaped and tawny, cinnamon-brown, or ochre-brown. Dense radial fibers or fine woolly fibrils run from the darker center toward the margin. Moisture can deepen the color; drying can make the cap paler and emphasize zones. Photograph several ages under neutral light before handling or rain mats the surface.
 
@@ -147,7 +153,7 @@ Widely mapped names can conceal uncertain or historical identifications. Before 
 
 Edibility labels for this species vary among popular sources, while the mushroom is fragile, difficult to separate from other dark-spored taxa, and often grows in contaminated disturbed ground. MushroomScope therefore treats it as unsuitable for food. That boundary is not a claim that every exposure causes poisoning; it is a decision not to convert uncertain identification into dietary advice.
 
-Cooking does not repair a wrong name or remove every hazard. If illness follows an unknown mushroom exposure, contact local poison services or medical care and preserve uncooked specimens, trimmings, meal remains, photographs, location, amount, and timing. Severe symptoms require emergency care rather than an online identification.
+Cooking does not repair a wrong name or remove every hazard. After suspected ingestion of an unknown mushroom, contact a poison center promptly even before symptoms begin. Preserve existing specimens and exposure details if that does not delay care. Severe symptoms require emergency care rather than an online identification.
 
 ## Build an auditable collection record
 
