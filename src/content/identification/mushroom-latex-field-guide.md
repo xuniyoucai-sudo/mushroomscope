@@ -6,8 +6,8 @@ keywords: ["mushroom latex", "milkcap identification", "Lactarius latex", "Lacti
 category: identification
 author: "MushroomScope Editorial Team"
 publishDate: 2026-09-30
-updatedDate: 2026-12-11
-revisionSummary: "Added a substrate-transfer control and a blinded image-review worksheet for separating latex change from debris and tissue staining."
+updatedDate: 2027-01-01
+revisionSummary: "Linked species-level observation limits to peer-reviewed evidence and clarified immediate poison-center instructions."
 coverImage: "../../assets/identification/mushroom-latex-field-guide-workflow-method.webp"
 coverAlt: "Field documentation diagram: record the tissue and time, describe the observed change, keep the specimen identity tentative."
 imageCredit: "MushroomScope Editorial Team"
@@ -18,6 +18,8 @@ draft: false
 featured: false
 relatedEntries: ["identification/mushroom-bruising-reactions", "identification/mushroom-gill-types", "identification/mushroom-photo-checklist", "mushrooms/saffron-milk-cap-mushroom-guide"]
 sources:
+  - title: "De Crop et al. — A short story of nearly everything in Lactifluus"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8166210/"
   - title: "MushroomExpert — Milky Caps: Lactarius and Lactifluus"
     url: "https://www.mushroomexpert.com/lactarius.html"
   - title: "National Capital Poison Center — Wild Mushroom Warning"
@@ -38,7 +40,7 @@ faq:
   - question: "Why should latex color be timed?"
     answer: "Some latex stays white while other latex or stained tissue changes over seconds or minutes. A photograph without elapsed time can confuse initial color with oxidation or drying."
   - question: "Can taste identify a milkcap?"
-    answer: "This guide does not recommend tasting unknown mushrooms. Acridity varies with tissue, age, and observer, and tasting cannot establish edibility or species identity."
+    answer: "Do not taste an unknown mushroom. Any flavor description in a specialist key cannot determine whether a specimen is safe to eat."
   - question: "Does white latex mean a mushroom is edible?"
     answer: "No. Latex color is one character among morphology, ecology, region, microscopy, and expert comparison; it is not an edibility test."
 cap: { shape: ["convex, flat, or depressed; record rather than infer"], color: ["record in diffuse daylight"], surface: ["dry, viscid, zoned, hairy, or smooth"], size: "Measure diameter and margin thickness in millimeters." }
@@ -53,7 +55,7 @@ The [MushroomExpert milky-cap treatment](https://www.mushroomexpert.com/lactariu
 
 This guide treats latex as a timed field character. It separates liquid color from tissue staining, shows how specimen condition alters the result, and connects the observation to gills, cap texture, host trees, region, and microscopy.
 
-> **Safety boundary:** A web guide cannot confirm that a wild mushroom is edible. Do not use latex color, folklore, animal feeding, or a taste test as permission to eat a collection. If a potentially poisonous or unidentified mushroom may have been eaten, promptly contact a poison center or emergency service without waiting for symptoms. Retain uncooked material only when safe.
+> **Safety boundary:** A web guide cannot confirm that a wild mushroom is edible. Do not use latex color, folklore, animal feeding, or a taste test as permission to eat a collection. If a potentially poisonous or unidentified mushroom may have been eaten, call a poison center immediately, even without symptoms. Call emergency services if the person collapses, has a seizure, has trouble breathing, or cannot be awakened. Retain uncooked material only when safe.
 
 ## Confirm that the liquid comes from mushroom tissue
 
@@ -87,7 +89,7 @@ Use the [gill-types guide](/identification/mushroom-gill-types/) for attachment 
 
 ## Test brittleness as a documented character
 
-Many Russulaceae have rounded cells that make the flesh break with a crisp, chalk-like fracture instead of splitting into long fibers. Photograph a naturally broken edge before deliberately snapping anything. If a small sample is permitted, show the fracture surface beside an unbroken control.
+A [peer-reviewed Russulaceae account](https://pmc.ncbi.nlm.nih.gov/articles/PMC8166210/) links rounded cells called sphaerocytes to brittle flesh in several groups. Their presence and location vary among taxa. Photograph a naturally broken edge before deliberately snapping anything. If a small sample is permitted, show the fracture surface beside an unbroken control.
 
 Brittleness is supportive at family level, not a reliable genus or species verdict. Waterlogged flesh may bend, dry flesh may crumble, and insect galleries weaken tissue. Stem texture, cap flesh, and gills can also behave differently, so name the tissue tested.
 
@@ -117,7 +119,7 @@ Do not label every orange-latex mushroom *L. deliciosus*. Record whether latex b
 
 ## Treat white latex as a starting point, not an answer
 
-White latex occurs across many taxa. Some remains white, some turns cream, yellow, gray, or another color, and some stains the gills after a delay. A white droplet therefore narrows nothing safely by itself. Cap texture, odor, latex behavior, taste data from qualified protocols, spore ornamentation, pileipellis structure, host, and distribution may all matter.
+White latex occurs across many taxa. Some remains white, some turns cream, yellow, gray, or another color, and some stains the gills after a delay. A white droplet therefore narrows nothing safely by itself. Cap texture, incidentally observed odor, latex behavior, spore ornamentation, cap-skin structure, host, and distribution may all matter.
 
 Do not infer mildness or food safety from white latex. Even a confident genus-level placement leaves species, condition, contaminants, preparation, and individual reaction unresolved.
 
@@ -179,7 +181,7 @@ Keep the original files and camera settings. White balance, exposure, compressio
 
 ## Link chemistry and microscopy to the exact voucher
 
-Reagents and microscopy refine a milkcap record only when the tested fragment is tied to the photographed fruit body. Assign a specimen code before sectioning. Label the gill fragment, cap-skin section, spore deposit, and any reagent test with that code, concentration, date, and operator. Include an untreated control beside every reagent spot.
+For trained users working under the relevant reagent safety documentation, microscopy or reagent observations can refine a milkcap record only when the tested fragment is tied to the photographed fruit body. Assign a specimen code before sectioning. Label the gill fragment, cap-skin section, spore deposit, and any reagent test with that code, concentration, date, and operator. Include an untreated control beside every reagent spot.
 
 Record spore ornamentation, amyloid reaction, cap-cuticle construction, and cystidia only through a current regional key and calibrated setup. A latex-color table copied from another continent cannot repair missing microscopy or an uncertain host. Preserve contradictions: if milk behavior points one way and spores another, retain the voucher at genus or group level rather than forcing a species name.
 

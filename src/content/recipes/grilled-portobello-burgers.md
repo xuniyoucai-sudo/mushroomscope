@@ -5,8 +5,8 @@ keywords: ["grilled portobello mushroom burgers", "mushroom recipe", "portobello
 category: recipes
 author: "MushroomScope Editorial Team"
 publishDate: 2026-07-31
-updatedDate: 2026-09-28
-revisionSummary: "Added cap-thickness grouping, marinade uptake limits, grate-zone management, draining orientation, and bun assembly controls for a less watery burger."
+updatedDate: 2027-01-01
+revisionSummary: "Matched the recipe instructions to grilling whole caps and verified refrigeration and reheating guidance."
 draft: false
 featured: false
 relatedEntries: ["mushrooms/cremini-mushroom-guide", "recipes/stuffed-portobello-mushrooms", "health/cooked-vs-raw-mushrooms"]
@@ -21,13 +21,15 @@ sources:
     url: "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
   - title: "FDA — Are You Storing Food Safely?"
     url: "https://www.fda.gov/consumers/consumer-updates/are-you-storing-food-safely"
+  - title: "USDA FSIS — Safe reheating methods"
+    url: "https://ask.fsis.usda.gov/article/What-methods-of-reheating-food-are-safe"
   - title: "USDA FoodData Central"
     url: "https://fdc.nal.usda.gov/"
 faq:
   - question: "Which mushrooms work best for grilled portobello mushroom burgers?"
     answer: "Use cultivated portobello mushrooms from a reputable food supplier. Do not substitute an unidentified wild mushroom."
   - question: "Can the mushrooms be prepared in advance?"
-    answer: "They can be cleaned and cut shortly before cooking. Keep prepared mushrooms refrigerated and prevent cross-contamination with raw animal foods."
+    answer: "Clean the caps and trim the stems shortly before cooking, keeping the caps whole. Keep prepared mushrooms refrigerated and prevent cross-contamination with raw animal foods."
   - question: "How should leftovers be stored?"
     answer: "Refrigerate promptly in a clean covered shallow container, keep the refrigerator at or below 40°F (4°C), and follow local leftover guidance."
   - question: "How do I keep a portobello burger from becoming soggy?"
@@ -43,7 +45,11 @@ recipe:
   recipeYield: "4 servings"
   recipeCategory: "Main course"
   ingredients: ["4 large cultivated portobello caps", "4 burger buns", "2 tablespoons olive oil", "2 tablespoons balsamic vinegar", "lettuce and sliced tomato for serving", "salt and black pepper to taste"]
-  instructions: ["Buy identified cultivated mushrooms from a reputable food supplier and discard spoiled pieces.", "Clean mushrooms with a soft brush or brief rinse, dry well, and cut into even pieces.", "Marinate briefly, grill until tender, and serve promptly on toasted buns.", "Season to taste and serve while hot.", "Cool leftovers promptly in a shallow covered container and refrigerate."]
+  instructions:
+    - "Clean and dry four cultivated portobello caps, remove the stems, and keep the caps whole."
+    - "Brush with olive oil, balsamic vinegar, salt, and black pepper. Marinate 10 to 15 minutes while the grill preheats, then drain."
+    - "Grill gill-side down until the caps release cleanly. Turn with clean tongs and finish until the centers are hot and tender."
+    - "Drain on a clean rack for two to three minutes. Toast the buns and assemble with clean, dry toppings."
 ---
 
 ## Why a portobello cap works as a burger filling
@@ -130,23 +136,21 @@ These alternatives will not create the same smoke aroma, but the same moisture c
 
 Serve cooked caps promptly. The FDA advises refrigerating perishables within two hours, or within one hour when the surrounding temperature is above 90°F (32°C). Place leftover caps in a clean, shallow covered container and keep the refrigerator at or below 40°F (4°C). Store buns and crisp toppings separately so they do not become wet.
 
-Reheat only the portion needed until it is steaming hot throughout, using a skillet, oven, or microwave as appropriate. A re-grilled cap may become firmer, so gentler reheating is usually better. Discard food left out beyond safe limits or showing slime, mold, or an off odor; tasting is not a safe spoilage test.
+Reheat only the portion needed to 165°F (74°C) throughout, following [USDA FSIS reheating guidance](https://ask.fsis.usda.gov/article/What-methods-of-reheating-food-are-safe). A re-grilled cap may become firmer, so gentler reheating is usually better. Discard food left out beyond safe limits or showing slime, mold, or an off odor; tasting is not a safe spoilage test.
 
-If mushrooms cause unexpected symptoms, stop eating and seek appropriate medical advice. For a suspected wild-mushroom exposure, contact local poison-control or emergency services and preserve the remaining material and photographs. This recipe's handling advice applies only to cultivated mushrooms sold for food.
+If mushrooms cause unexpected symptoms, stop eating and seek appropriate medical advice. For a suspected wild-mushroom exposure, call a poison center immediately, even without symptoms. Preserve the remaining material and photographs if safe. This recipe's handling advice applies only to cultivated mushrooms sold for food.
 
-Browse more tested [mushroom recipes](/recipes/) and review the evidence-based distinction between [cooked and raw mushrooms](/health/cooked-vs-raw-mushrooms/).
+Browse more [mushroom recipes](/recipes/) and review the evidence-based distinction between [cooked and raw mushrooms](/health/cooked-vs-raw-mushrooms/).
 
 ## Match cap thickness to a grill zone
 
 Measure the thickest center and group caps of similar diameter and depth. A broad thin cap can finish before a compact thick one becomes tender. Preheat a hotter direct zone for initial marks and a moderate zone for finishing. Begin gill-side down only long enough to set the surface, then turn and monitor the dense center rather than chasing dark grate lines.
 
-Brush on a measured marinade instead of soaking the caps. Portobellos already contain substantial water; a long bath fills the gills and makes the burger release more liquid during cooking. Reserve used marinade only if it has not contacted raw animal foods and will be cooked appropriately; otherwise discard it. Do not keep brushing cool marinade onto a cap just before service.
-
-After grilling, rest each cap gill-side down on a rack for a minute so free liquid drains away from the bun. Toast the cut faces and place wet condiments above a barrier such as lettuce or a thin spread. Assemble cap, crisp vegetables, and sauce only at service. A tall stack traps steam and slides, so use one cap that fits the bun rather than layering several smaller watery pieces.
+Set aside any portion of dressing intended for serving before brushing the mushrooms. Discard the used marinade and assemble only when the buns and drained caps are ready.
 
 ## References
 
-For a mixed cultivated-mushroom topping rather than a whole cap, the [wild mushroom pizza guide](/recipes/wild-mushroom-pizza/) records cooked-mass loss, sauce and cheese moisture, dough temperature, and bake position.
+For a mixed cultivated-mushroom topping rather than a whole cap, the [mixed mushroom pizza guide](/recipes/wild-mushroom-pizza/) records cooked-mass loss, sauce and cheese moisture, dough temperature, and bake position.
 
 Use the [portobello selection and cooking guide](/mushrooms/portobello-mushroom-guide/) for maturity-stage provenance, moisture endpoints, and raw-to-cooked mass accounting before adapting this recipe.
 

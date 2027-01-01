@@ -6,9 +6,9 @@ keywords: ["deadly webcap", "Cortinarius rubellus", "orellanine mushroom poisoni
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-10-19
-updatedDate: 2026-12-21
+updatedDate: 2027-01-01
 reviewStatus: editorial
-revisionSummary: "Replaced synthetic imagery with a traceable community field photograph and explicit observation limitations."
+revisionSummary: "Corrected the taxonomy accession and linked the distinct habitat and delayed-kidney-injury claims to regional and clinical references."
 draft: false
 featured: false
 coverImage: "../../assets/species/deadly-webcap-field-93384549.jpg"
@@ -21,14 +21,18 @@ imageLicenseUrl: "https://creativecommons.org/licenses/by/4.0/"
 imageNote: "iNaturalist observation 58488538, 2020-09-01, research-grade community identification. Several orange-brown webcaps among moss and conifer debris; gills and microscopic characters are not visible. Resized for web display; no independent specialist determination. Never use a photograph alone for identification or food clearance."
 relatedEntries: ["identification/mushroom-veils-rings-guide", "mushrooms/funeral-bell-mushroom-guide", "identification/poisonous-mushroom-warning-signs"]
 sources:
+  - title: "Norwegian Poisons Information Centre — Poisonous mushrooms in Norway"
+    url: "https://www.helsenorge.no/en/poison-information/poisonous-mushrooms"
+  - title: "National Capital Poison Center — Wild mushroom warning"
+    url: "https://www.poison.org/articles/wild-mushroom-warning"
   - title: "First Nature — Cortinarius rubellus field account"
     url: "https://www.first-nature.com/fungi/cortinarius-rubellus.php"
   - title: "NCBI Taxonomy — Cortinarius rubellus"
-    url: "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=326983"
+    url: "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=86073"
   - title: "Flament et al. — Human Poisoning from Poisonous Higher Fungi"
     url: "https://www.mdpi.com/1424-8247/13/12/454"
   - title: "Hedman et al. — Long-term clinical outcome of orellanine poisoning"
-    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5379567/"
+    url: "https://pubmed.ncbi.nlm.nih.gov/28372584/"
   - title: "NAMA — Mushroom Poisoning Syndromes"
     url: "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
 faq:
@@ -39,12 +43,12 @@ faq:
   - question: "Does cooking make deadly webcap safe?"
     answer: "No. Cooking, drying, freezing, or soaking should not be expected to make an orellanine-containing mushroom safe."
   - question: "What should I do after possible ingestion?"
-    answer: "Contact a poison center or emergency medical service immediately, even without symptoms. Preserve specimens, photographs, leftovers, timing, and meal details."
+    answer: "Call a poison center immediately, even without symptoms. Call emergency services if the person collapses, has a seizure, has trouble breathing, or cannot be awakened. Preserve specimens, photographs, leftovers, timing, and meal details."
   - question: "Can an app identify deadly webcap?"
     answer: "No. Cortinarius is diverse, the cortina is temporary, colors overlap, and consequential identification requires regional expertise and sometimes microscopy or DNA."
 scientificName: "Cortinarius rubellus"
 commonNames: ["Deadly webcap", "Deadly cort"]
-externalIds: { ncbi: "326983" }
+externalIds: { ncbi: "86073" }
 taxonomy:
   kingdom: Fungi
   phylum: Basidiomycota
@@ -57,7 +61,7 @@ identification:
   keyFeatures: ["Dry conical orange-brown cap with pointed umbo", "Rusty-brown mature gills and spores", "Yellow-orange stem with irregular bands", "Cobwebby cortina on young fruit bodies"]
 appearance:
   cap: "Conical to bell-shaped, later more expanded but retaining a pointed umbo, orange-brown to tawny and finely fibrillose."
-  hymenium: "Attached gills, orange to cinnamon when young and increasingly rusty brown as spores mature."
+  hymenium: "Attached gills, yellowish to cinnamon when young and increasingly rusty brown as spores mature."
   stem: "Slender, yellow-orange to tawny, often with irregular paler bands and fleeting rusty cortina remnants rather than a durable skirt ring."
   flesh: "Yellowish to orange-brown, with no reliable field reaction that establishes safety."
   sporePrint: "Rusty brown."
@@ -66,7 +70,7 @@ habitat:
   regions: ["northern Europe", "central Europe", "temperate and boreal conifer regions"]
   substrates: ["acidic soil beneath spruce", "mossy conifer woodland", "spruce root zones"]
 season:
-  summary: "Usually fruits from late summer into autumn, with local moisture and temperature controlling timing."
+  summary: "The British field account records August to November. Check local guides for other regions."
   months: ["August", "September", "October", "November"]
 edibility:
   status: inedible
@@ -90,7 +94,7 @@ similarSpecies:
 
 ## Treat possible ingestion as urgent before symptoms begin
 
-Deadly webcap, *Cortinarius rubellus*, is an orellanine-containing mushroom associated with severe delayed kidney injury. The essential rule is temporal: a person may feel well for days after ingestion while injury develops. If this species or any unknown orange-brown webcap may have been eaten, contact a poison center or emergency medical service immediately. Do not wait for thirst, nausea, flank pain, reduced urine, or laboratory abnormalities.
+Deadly webcap, *Cortinarius rubellus*, is an orellanine-containing mushroom associated with severe delayed kidney injury. The essential rule is temporal: a person may feel well for days after ingestion while injury develops. If this species or any unknown orange-brown webcap may have been eaten, call a poison center immediately, even without symptoms. Call emergency services if the person collapses, has a seizure, has trouble breathing, or cannot be awakened. Do not wait for thirst, nausea, flank pain, reduced urine, or laboratory abnormalities.
 
 Cooking does not create a safety pathway. Frying, boiling, drying, freezing, soaking, or discarding water should not be expected to remove the hazard. Do not taste a specimen. Keep children and pets away from collected material, prevent it from mixing with food mushrooms, and wash tools and surfaces after documentation.
 
@@ -114,7 +118,7 @@ Excavate the entire base when collection is permitted. Record shape, rooting, my
 
 ## Follow gills and spores to rusty maturity
 
-Young gills are orange to cinnamon and become rusty brown as spores mature. They are attached to the stem. Photograph the underside without forcing an immature cap. Describe spacing, attachment, edge color, and any unevenness across multiple specimens. A single camera angle cannot establish whether gills are truly attached.
+Young gills may be pale yellowish to cinnamon and become rusty brown as spores mature. They are attached to the stem. Photograph the underside without forcing an immature cap. Describe spacing, attachment, edge color, and any unevenness across multiple specimens. A single camera angle cannot establish whether gills are truly attached.
 
 A mature spore deposit is rusty brown, a defining genus-level clue for many webcaps. Make the print on contrasting surfaces and keep it linked to the specimen number. Rusty spores can collect on cortina fibers and create a band on the stem. That natural staining differs from a solid ring made of veil tissue.
 
@@ -130,7 +134,7 @@ Range information changes prior probability, not morphology. The name is well es
 
 ## Compare deadly webcap with Cortinarius orellanus
 
-The fool's webcap, *Cortinarius orellanus*, is another orellanine-containing deadly species. It is often associated with broadleaf woodland rather than the spruce-centered ecology typical of *C. rubellus*, and its cap proportions and surface may differ. These are expert distinctions, not safety filters. If an orange-brown *Cortinarius* could belong to either toxic group, the correct food decision is the same: do not consume it.
+The fool's webcap, *Cortinarius orellanus*, is another orellanine-containing deadly species. The [Norwegian Poisons Information Centre](https://www.helsenorge.no/en/poison-information/poisonous-mushrooms) describes fool’s webcap in deciduous woodland in Norway and warns that deadly webcaps can share habitat with trumpet chanterelles. These are expert distinctions, not safety filters. If an orange-brown *Cortinarius* could belong to either toxic group, the correct food decision is the same: do not consume it.
 
 Other webcaps can be yellow, red-brown, olive, violet, or gray and may share a pointed cap, banded stem, and rusty deposit. Some names have changed as DNA studies reorganize the genus. A regional key must match current nomenclature and geography. Old field-guide statements about edibility are especially unsafe because both taxonomy and poisoning knowledge have evolved.
 
@@ -146,7 +150,7 @@ Edible chanterelles do not have true blade-like rusty gills, rusty spore deposit
 
 ## Understand the delayed kidney-injury pattern
 
-[NAMA describes a delayed orellanine syndrome](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/), including a reported exposure in Québec. A [follow-up study of patients with deadly webcap poisoning](https://pmc.ncbi.nlm.nih.gov/articles/PMC5379567/) documents long-term kidney injury in some patients. Orellanine toxicity can have a long latent period. Gastrointestinal discomfort, thirst, headache, weakness, flank pain, and changes in urination may be delayed for days, and the presentation varies. By the time symptoms are obvious, kidney injury may already be substantial. Published case series report acute and chronic renal injury, with some patients requiring dialysis or transplantation.
+[NAMA describes a delayed orellanine syndrome](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/), including a reported exposure in Québec. A [follow-up study of patients with deadly webcap poisoning](https://pubmed.ncbi.nlm.nih.gov/28372584/) documents long-term kidney injury in some patients. Orellanine toxicity can have a long latent period. Gastrointestinal discomfort, thirst, headache, weakness, flank pain, and changes in urination may be delayed for days, and the presentation varies. By the time symptoms are obvious, kidney injury may already be substantial. Published case series report acute and chronic renal injury, with some patients requiring dialysis or transplantation.
 
 The absence of early vomiting does not rule out a dangerous exposure. That differs from several rapid gastrointestinal mushroom syndromes and explains why clinicians need the meal history even when the patient initially appears well. Dose, species, preparation, patient factors, and time to assessment influence the course; a website cannot calculate individual risk.
 
@@ -172,9 +176,9 @@ For a non-gilled conifer-floor comparison, the [bleeding tooth fungus guide](/mu
 
 ## References
 
-1. National Center for Biotechnology Information. [*Cortinarius rubellus* taxonomy record](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=326983). Name and lineage context.
+1. National Center for Biotechnology Information. [*Cortinarius rubellus* taxonomy record](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=86073). Name and lineage context.
 2. Flament et al. [Human Poisoning from Poisonous Higher Fungi](https://www.mdpi.com/1424-8247/13/12/454). Orellanine mechanism and delayed renal syndrome.
-3. Hedman et al. [Long-term clinical outcome of orellanine poisoning](https://pmc.ncbi.nlm.nih.gov/articles/PMC5379567/). Long-term clinical follow-up after orellanine-related kidney injury.
+3. Hedman et al. [Long-term clinical outcome of orellanine poisoning](https://pubmed.ncbi.nlm.nih.gov/28372584/). Long-term clinical follow-up after orellanine-related kidney injury.
 4. North American Mycological Association. [Mushroom poisoning syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Poison-response context and syndrome overview.
 
 ## Frequently asked questions
@@ -193,7 +197,7 @@ No. Cooking, soaking, freezing, and drying do not provide a safe preparation met
 
 ### What should I do after possible ingestion?
 
-Contact a poison center or emergency medical service immediately, even without symptoms. Preserve specimens, leftovers, photographs, times, and meal details.
+Call a poison center immediately, even without symptoms. Call emergency services if the person collapses, has a seizure, has trouble breathing, or cannot be awakened. Preserve specimens, leftovers, photographs, times, and meal details.
 
 ### Can an app identify it?
 

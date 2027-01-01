@@ -6,7 +6,7 @@ keywords: ["mushroom veil", "mushroom ring identification", "partial veil", "uni
 category: identification
 author: "MushroomScope Editorial Team"
 publishDate: 2026-09-29
-updatedDate: 2026-12-17
+updatedDate: 2027-01-01
 draft: false
 featured: false
 relatedEntries: ["identification/mushroom-stem-features", "identification/mushroom-cap-shapes", "identification/amanita-identification-guide", "identification/mushroom-photo-checklist"]
@@ -17,12 +17,12 @@ imageSource: "Original locally rendered MushroomScope workflow diagram"
 imageLicense: "Original work; all rights reserved"
 imageNote: "Text-only diagram for recording field evidence. It depicts no species and provides no identification or edibility evidence."
 sources:
-  - title: "MushroomExpert — The genus Amanita"
-    url: "https://www.mushroomexpert.com/amanita.html"
-  - title: "British Mycological Society — Fungi Identification"
-    url: "https://www.britmycolsoc.org.uk/field_mycology/identification"
-  - title: "USDA Forest Service — Celebrating Wildflowers: Fungi"
-    url: "https://www.fs.usda.gov/wildflowers/beauty/fungi/index.shtml"
+  - title: "USDA Forest Service — Mushrooms of the National Forests in Alaska: Amanita"
+    url: "https://www.fs.usda.gov/media/225912#page=9"
+  - title: "USDA Forest Service — Mushrooms of the National Forests in Alaska: cortina"
+    url: "https://www.fs.usda.gov/media/225912#page=19"
+  - title: "National Capital Poison Center — Wild mushroom warning"
+    url: "https://www.poison.org/articles/wild-mushroom-warning"
   - title: "North American Mycological Association — Mushroom Poisoning Syndromes"
     url: "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
   - title: "GBIF — Species Search"
@@ -52,7 +52,7 @@ Mushroom veils protect immature tissues and then tear as the fruit body expands.
 
 The useful question is therefore not simply “does it have a ring?” Ask what tissue was connected, where it broke, how it changed, and which developmental stages support that interpretation. Photograph unopened and opened fruit bodies from the same colony when possible. Preserve the whole base. Combine veil evidence with gill or pore structure, spore deposit, substrate, associated trees, geography, and a current key.
 
-[MushroomExpert’s Amanita treatment](https://www.mushroomexpert.com/amanita.html) describes different basal veil remnants and absence of rings in the *Amanita vaginata* group. Neither a ring nor its absence determines edibility. Deadly *Amanita* species can bear rings and volvas; many unrelated mushrooms also have rings; weather can remove normally persistent tissue. This guide organizes observation and cannot certify a wild mushroom for food.
+The [USDA Forest Service Alaska guide](https://www.fs.usda.gov/media/225912#page=9) illustrates different basal veil remnants and describes ringless *Amanita* examples. Neither a ring nor its absence determines edibility. Deadly *Amanita* species can bear rings and volvas; many unrelated mushrooms also have rings; weather can remove normally persistent tissue. This guide organizes observation and cannot certify a wild mushroom for food.
 
 ## Distinguish partial and universal veils
 
@@ -76,7 +76,7 @@ Record three alternative explanations for every apparent loss of veil tissue: no
 
 ### Build a developmental sequence
 
-Choose several fruit bodies that clearly belong to the same emergence, but keep each specimen numbered. Photograph a closed button, an expanding cap, a newly ruptured veil, and a mature cap. Include front, underside, profile, and intact-base views. A millimeter scale and neutral color reference make comparisons more useful.
+Select several nearby fruit bodies as a provisional series. Number each specimen and keep the series tentative until independent features agree. Photograph a closed button, an expanding cap, a newly ruptured veil, and a mature cap. Include front, underside, profile, and intact-base views. A millimeter scale and neutral color reference make comparisons more useful.
 
 Do not peel the veil away for the first image. Record where it joins the cap and stem, whether the surface is smooth or radial, and whether droplets, fibers, scales, or color changes are present. Then, where collection is permitted, section one representative vertically to show the cap, fertile surface, veil, stem, and base in one plane.
 
@@ -106,7 +106,7 @@ Before testing ring mobility, photograph its original position. Move it only if 
 
 ## Recognize a cortina and spore-stained fibers
 
-A cortina is a fine, cobweb-like partial veil. It stretches from cap margin to stem in young fruit bodies and often tears into sparse fibers. Backlighting can reveal strands that frontal flash misses. Photograph the junction at high resolution without adding artificial fibers from leaf litter or actual spider webs.
+A cortina is a fine, cobweb-like partial veil. The [USDA Forest Service webcap section](https://www.fs.usda.gov/media/225912#page=19) shows how this feature sits on immature fruit bodies. It stretches from cap margin to stem in young fruit bodies and often tears into sparse fibers. Backlighting can reveal strands that frontal flash misses. Photograph the junction at high resolution without adding artificial fibers from leaf litter or actual spider webs.
 
 As spores mature, they may coat cortina remnants and the upper stem. Record the deposit color and compare it with a controlled spore print when appropriate. Rusty fibers can be important in *Cortinarius*, but one rusty zone does not establish the genus. Gill attachment, cap and stem texture, ecology, odor, microscopic characters, and local taxonomy remain necessary.
 
@@ -136,7 +136,7 @@ Veil interpretation becomes stronger when independent characters agree. Photogra
 
 Record whether the mushroom is attached to soil, dung, litter, buried wood, standing wood, or a log. Identify nearby trees with evidence rather than proximity alone. Note region, elevation, season, and growth pattern. A ringed mushroom from enriched grass presents a different candidate set from a cortinate mushroom under conifers.
 
-Odor, staining, latex, and microscopy may be required, but none should be improvised as a taste test. Chemical reagents require trained handling and treated material must never enter food.
+Record odor only if noticeable during ordinary handling. Some keys use staining, latex, or microscopic characters. Do not taste unidentified mushrooms. Chemical reagents require trained handling and treated material must never enter food.
 
 ## Avoid common veil-recording errors
 
@@ -165,7 +165,7 @@ Write observations before choosing a name: “thin white descending ring, 18 mm 
 
 No arrangement of ring, patches, or volva clears a mushroom for eating. Do not consume a wild specimen based on an app, photograph, or web description. Keep unknown collections away from children, pets, and food preparation surfaces, and wash hands after handling degraded material.
 
-If ingestion may have occurred, promptly contact the relevant poison service or emergency medical provider. Preserve uncooked specimens, cooked leftovers, photographs, collection location, and times. Do not wait for symptoms or crowdsourced identification, and do not induce vomiting unless directed by a medical professional.
+If a person may have swallowed an unidentified wild mushroom, call a poison center immediately, even without symptoms. Call emergency services if they collapse, have a seizure, have trouble breathing, or cannot be awakened. Preserve uncooked specimens, cooked leftovers, photographs, collection location, and times. Do not wait for symptoms or crowdsourced identification, and do not induce vomiting unless directed by a medical professional.
 
 For a small-ring example where the veil may collapse before maturity, the [stinking dapperling field guide](/mushrooms/stinking-dapperling-mushroom-guide/) records the cap, free gills, fragile ring, complete base, spores, and hazardous small-*Lepiota* boundary together.
 
@@ -173,5 +173,5 @@ For a small-ring example where the veil may collapse before maturity, the [stink
 
 The [porcelain fungus guide](/mushrooms/porcelain-fungus-guide/) shows why a delicate ring must be recorded across several ages and interpreted with cap mucilage, gills, beech wood, and growth orientation.
 
-British Mycological Society guidance supports complete records and expert verification. USDA Forest Service fungal resources provide ecological context, while GBIF helps check names and regional occurrence records. NAMA poisoning resources support conservative emergency action. Species-level veil terminology should be checked against current regional monographs because both visible remnants and accepted names vary by lineage and geography.
+USDA Forest Service references illustrate basal and partial veil characters. GBIF helps check names and regional occurrence records. Poison Control supports immediate poison-center contact after suspected ingestion. Species-level veil terminology should be checked against current regional monographs because both visible remnants and accepted names vary by lineage and geography.
 For a wood-associated example in which coarse universal-veil patches sit on a rapidly changing cap, the [scaly inkcap guide](/mushrooms/scaly-inkcap-mushroom-guide/) follows those remnants from closed bells through darkening gills and deliquescence.

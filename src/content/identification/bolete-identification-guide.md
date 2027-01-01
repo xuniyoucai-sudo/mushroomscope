@@ -6,8 +6,8 @@ keywords: ["bolete identification", "bolete pores", "blue staining bolete", "bol
 category: identification
 author: "MushroomScope Editorial Team"
 publishDate: 2026-08-14
-updatedDate: 2026-12-21
-revisionSummary: "Replaced AI specimen imagery with a source-backed text concept diagram for safer observation and response."
+updatedDate: 2027-01-01
+revisionSummary: "Clarified the limits of staining evidence and the first action after possible ingestion."
 draft: false
 featured: false
 relatedEntries: ["identification/how-to-identify-mushrooms", "identification/mushroom-photo-checklist", "identification/mushroom-spore-colors"]
@@ -19,9 +19,9 @@ imageLicense: "Original MushroomScope diagram; all rights reserved"
 imageNote: "Original concept diagram created from the cited safety guidance; contains no specimen photograph or species depiction and cannot establish identity or edibility."
 sources:
   - title: "USDA Forest Service — Commercially Harvested Mushrooms of the Pacific Northwest"
-    url: "https://www.fs.usda.gov/pnw/pubs/pnw_gtr309.pdf"
-  - title: "Michigan State University Extension — Don’t Pick Poison! (E-2777; Marquette County mirror)"
-    url: "https://cms4files.revize.com/marquettemi/departments/health_department/archives/docs/PDFs/MSU_MushroomBrochure.pdf"
+    url: "https://www.fs.usda.gov/pnw/pubs/pnw_gtr309.pdf#page=17"
+  - title: "West Virginia Division of Natural Resources — Mushrooms of West Virginia"
+    url: "https://wvdnr.gov/wp-content/uploads/2021/05/mushrooms-of-WV.pdf"
   - title: "Montana State University — Collecting Fungi and Mushrooms for Identification"
     url: "https://urbanipm.montana.edu/resources/submitting-mushrooms.html"
   - title: "Poison Control — Wild Mushroom Warning"
@@ -56,7 +56,8 @@ Turn the mushroom over before judging the cap. Photograph the underside in even 
 - **Cap and stem:** Measure the cap and stem, then note texture, net-like reticulation, dots, or color zones.
 - **Flesh reaction:** Make one fresh cut, photograph it immediately and again after a short interval, and state exactly where any color appears.
 
-Color shifts are characters, not safety labels. [MSU Extension bulletin E-2777](https://cms4files.revize.com/marquettemi/departments/health_department/archives/docs/PDFs/MSU_MushroomBrochure.pdf) specifically warns against red-pored and blue-staining boletes; it does not establish that other boletes are safe. The USDA Forest Service description of king bolete includes pale young pores and the absence of blue bruising, but that combination belongs to a complete species description rather than a universal edibility rule. A reaction—or its absence—cannot settle a species name by itself.
+The Forest Service’s regional king bolete account uses pale young pores and a lack of blue bruising among several descriptive traits. Pore color and staining are comparisons to document for a regional key. Their presence or absence cannot establish edibility.
+
 
 Readers evaluating a pale-pored, reticulate-stemmed candidate can use the [porcini field guide](/mushrooms/porcini-mushroom-guide/) to document tube depth, the stem network, living-tree context, and regional *Boletus edulis* complex limits. It remains a comparison record, not an edibility clearance.
 
@@ -86,7 +87,7 @@ The [mushroom photo checklist](/identification/mushroom-photo-checklist/) expand
 
 Pressing pores or cutting flesh can produce a reaction immediately, slowly, weakly, or not at all. Record the initial color, the location of contact, elapsed time, and light conditions. Avoid repeated bruising, which can make a subtle reaction look stronger or muddy the color.
 
-Michigan State University Extension notes that some bolete descriptions use red-to-orange pores and blue staining as cautionary features for collectors. That is conservative field advice, not a universal identification key. It does not mean every blue-staining bolete is toxic, every non-blue bolete is edible, or that a phone image can replace a regional identification. Do not taste-test or cook a specimen to resolve uncertainty.
+The [West Virginia Division of Natural Resources guide](https://wvdnr.gov/wp-content/uploads/2021/05/mushrooms-of-WV.pdf) explains that blue staining cannot distinguish edible from toxic boletes. Do not taste or cook an unidentified specimen to resolve a stain pattern.
 
 Create a timed sequence rather than writing only “stains blue.” Photograph the untouched pore surface and flesh, the same area immediately after pressure or cutting, and the reaction again at a recorded interval. State whether color began in the pores, tube layer, cap flesh, or stem flesh. Note whether it spread, darkened, faded, or remained local. Keep the lighting and camera angle as consistent as practical. The broader [bruising and color-change protocol](/identification/mushroom-bruising-reactions/) separates injury reactions from spores, exposed pigments, latex, age, and decay.
 
@@ -124,7 +125,7 @@ If two candidates remain separated by spore dimensions, microscopic ornamentatio
 
 Montana State University's submission guidance emphasizes complete material and supporting information. Contact the local herbarium, extension office, mycological society, or other qualified identifier before mailing or delivering anything, because submission rules differ. Ask whether fresh or dried material is accepted, how specimens should be packaged, and which location and habitat fields are required.
 
-Keep photographs linked to a specimen code. Include collection date, general locality, substrate, nearby trees, measurements, odor recorded without tasting, staining sequence, and collector contact information. Do not seal fresh mushrooms in plastic for an extended period unless the receiving expert specifically instructs it; deterioration can erase useful characters and create a handling problem.
+Keep photographs linked to a specimen code. Include collection date, general locality, substrate, nearby trees, measurements, odor noticed during ordinary handling, staining sequence, and collector contact information. Do not seal fresh mushrooms in plastic for an extended period unless the receiving expert specifically instructs it; deterioration can erase useful characters and create a handling problem.
 
 An expert identification is not automatically permission to eat. The reviewer may be assessing taxonomy only, and edibility guidance can depend on local species concepts, condition, preparation, individual sensitivity, and legal or institutional policy. Ask what level of determination was reached and preserve uncertainty in any public record.
 
@@ -142,7 +143,7 @@ When a later name is supplied, append the determiner, date, confidence, and meth
 
 Never use pores, a blue reaction, a popular rule of thumb, an app score, or a social-media consensus as an edibility test. Poison Control advises that wild mushrooms should not be eaten unless identified by an expert; lookalikes can be convincing, and cooking does not make a poisonous mushroom safe.
 
-If someone may have eaten an unidentified mushroom, contact local emergency services or a poison center promptly. Preserve uncooked material, leftovers, packaging, and photographs only if it is safe to do so. Do not wait for an online identification before seeking help.
+If someone may have eaten an unidentified mushroom, call a poison center immediately, even without symptoms. Call emergency services if the person collapses, has a seizure, has trouble breathing, or cannot be awakened. Preserve uncooked material, leftovers, packaging, and photographs only if it is safe to do so. Do not wait for an online identification before seeking help.
 
 The [slippery jack guide](/mushrooms/slippery-jack-mushroom-guide/) applies pore, veil, glandular-dot, and timed weather observations to a pine-associated *Suillus* species.
 
@@ -152,8 +153,8 @@ The [pine bolete guide](/mushrooms/pine-bolete-mushroom-guide/) applies this wor
 
 The [bay bolete species guide](/mushrooms/bay-bolete-mushroom-guide/) applies this workflow to timed pore bruising, stem ornamentation, woodland host evidence, and separation from the *Boletus edulis* complex.
 
-1. [USDA Forest Service — Commercially Harvested Mushrooms of the Pacific Northwest](https://www.fs.usda.gov/pnw/pubs/pnw_gtr309.pdf)
-2. [Michigan State University Extension — Don’t Pick Poison! (E-2777; Marquette County mirror)](https://cms4files.revize.com/marquettemi/departments/health_department/archives/docs/PDFs/MSU_MushroomBrochure.pdf)
+1. [USDA Forest Service — Commercially Harvested Mushrooms of the Pacific Northwest](https://www.fs.usda.gov/pnw/pubs/pnw_gtr309.pdf#page=17)
+2. [West Virginia Division of Natural Resources — Mushrooms of West Virginia](https://wvdnr.gov/wp-content/uploads/2021/05/mushrooms-of-WV.pdf)
 3. [Montana State University — Collecting Fungi and Mushrooms for Identification](https://urbanipm.montana.edu/resources/submitting-mushrooms.html)
 4. [Poison Control — Wild Mushroom Warning](https://www.poison.org/articles/wild-mushroom-warning)
 The dedicated [mushroom pore-surface guide](/identification/mushroom-pore-surface-guide/) explains how to measure pore density, section tube layers, and record bruising by tissue zone before applying a regional bolete key.

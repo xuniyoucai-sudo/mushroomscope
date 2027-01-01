@@ -12,7 +12,9 @@ coverImage: "../../assets/species/beefsteak-fungus-field-borthwood.jpg"
 coverAlt: "Reddish beefsteak fungus brackets projecting from a tree trunk at Borthwood Lynch"
 imageCredit: "Shlumble, Wikimedia Commons"
 imageSource: "https://commons.wikimedia.org/w/index.php?title=File:Beefsteak_fungus_(Fistulina_hepatica)_at_Borthwood_Lynch_(1).jpg&oldid=1271842699"
-imageLicense: "CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/)"
+imageSourceUrl: "https://commons.wikimedia.org/w/index.php?title=File:Beefsteak_fungus_(Fistulina_hepatica)_at_Borthwood_Lynch_(1).jpg&oldid=1271842699"
+imageLicense: "CC0 1.0 Universal"
+imageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
 imageNote: "Field photograph from Borthwood Lynch, Isle of Wight, UK. Cropped and resized. The bracket and tree attachment are visible. Individual tubes, host identity, and edibility cannot be checked from this view."
 draft: false
 featured: false

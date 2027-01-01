@@ -5,24 +5,24 @@ keywords: ["turkey tail lookalikes","Trametes versicolor identification"]
 category: identification
 author: "MushroomScope Editorial Team"
 publishDate: 2026-07-31
-updatedDate: 2026-12-21
-revisionSummary: "Replaced AI specimen imagery with a source-backed text concept diagram for safer observation and response."
+updatedDate: 2027-01-01
+revisionSummary: "Linked underside comparisons to herbarium and forest-service evidence, and aligned poisoning guidance with poison-center advice."
 draft: false
 featured: false
 relatedEntries: ["mushrooms/turkey-tail-mushroom-guide", "identification/mushroom-pore-surface-guide", "identification/mushroom-photo-checklist", "mushrooms/artists-conk-mushroom-guide"]
 sources:
-  - title: "MushroomExpert — Trametes versicolor"
-    url: "https://www.mushroomexpert.com/trametes_versicolor.html"
-  - title: "Gary Emberger — False turkey tail (Stereum; North American placeholder name)"
-    url: "https://mushroomexpert.com/fungionwood/crust%20and%20parchment/species%20pages/Stereum%20ostrea.htm"
+  - title: "University of Washington Burke Herbarium — Trametes versicolor"
+    url: "https://www.burkeherbarium.org/imagecollection/taxon.php?Taxon=Trametes+versicolor"
+  - title: "USDA Forest Service — Decay fungi of oaks and associated hardwoods"
+    url: "https://www.nrs.fs.usda.gov/pubs/jrnl/2010/nrs_2010_glaeser_003.pdf#page=14"
   - title: "GBIF — Trametes versicolor"
     url: "https://www.gbif.org/species/2548311"
   - title: "NCBI Taxonomy Browser — Trametes versicolor"
     url: "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=5325"
   - title: "GBIF — Stereum"
     url: "https://www.gbif.org/species/2513764"
-  - title: "NAMA — Mushroom Poisoning Syndromes"
-    url: "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
+  - title: "National Capital Poison Center — Wild mushroom warning"
+    url: "https://www.poison.org/articles/wild-mushroom-warning"
 coverImage: "../../assets/identification/turkey-tail-underside-evidence-chart.png"
 coverAlt: "Text concept diagram showing underside documentation, unresolved photos and local identification."
 imageCredit: "Original MushroomScope text and geometry diagram"
@@ -31,9 +31,9 @@ imageLicense: "Original MushroomScope diagram; all rights reserved"
 imageNote: "Original concept diagram created from the cited safety guidance; contains no specimen photograph or species depiction and cannot establish identity or edibility."
 reviewStatus: editorial
 faq:
-  - question: "What turkey tail evidence matters most??"
+  - question: "What turkey tail evidence matters most?"
     answer: "True turkey tail, Trametes versicolor, is a thin, flexible wood-decaying bracket with a distinctly zoned upper surface and a pale underside formed by minute pores. The underside is the decisive starting point because several unrelated crusts and brackets can reproduce attractive concentric colors."
-  - question: "Why color bands cannot identify turkey tail?"
+  - question: "Why are color bands insufficient to identify turkey tail?"
     answer: "Stereum species commonly called false turkey tail form colorful, leathery fans but have a smooth fertile surface rather than a pore layer. Trametes hirsuta and Trametes pubescens are pore-bearing relatives that tend to be thicker, paler, or more coarsely hairy."
   - question: "False turkey tail and other close comparisons?"
     answer: "Examine the attachment, thickness, flexibility, upper-surface hairs, band boundaries, margin, and underside with a hand lens. Photograph the colony in place, the host wood, a side profile, and an undamaged underside."
@@ -53,7 +53,7 @@ safetyNotice: "A zoned bracket or porous underside cannot establish edibility. U
 
 ## Begin underneath the bracket
 
-Turkey tail, *Trametes versicolor*, earns attention through its concentric bands, but the colorful upper surface is not the best first test. Turn an undamaged mature bracket over. A [turkey tail field treatment](https://www.mushroomexpert.com/trametes_versicolor.html) describes a real, finely poroid fertile surface. A [false turkey tail comparison](https://mushroomexpert.com/fungionwood/crust%20and%20parchment/species%20pages/Stereum%20ostrea.htm) describes the smooth fertile underside of *Stereum* and notes uncertainty around North American use of the name *S. ostrea*. A bracket with gills, teeth, folds, or conspicuously large angular pores belongs on another branch of the key.
+Turkey tail, *Trametes versicolor*, earns attention through its concentric bands, but the colorful upper surface is not the best first test. Turn an undamaged mature bracket over. The [Burke Herbarium turkey tail account](https://www.burkeherbarium.org/imagecollection/taxon.php?Taxon=Trametes+versicolor) describes the small pale pores. A [USDA Forest Service comparison](https://www.nrs.fs.usda.gov/pubs/jrnl/2010/nrs_2010_glaeser_003.pdf#page=14) describes smooth, poreless undersides in *Stereum*. Keep an uncertain lookalike at genus level until a regional key resolves the species. A bracket with gills, teeth, folds, or conspicuously large angular pores belongs on another branch of the key.
 
 Use a hand lens and measure pore density across several fresh areas. Do not count where insects, algae, abrasion, or age have damaged the surface. Make a close photograph with a millimeter scale held in the same plane. Then cut a narrow radial section through one bracket. The section should show a real tube layer beneath the upper context rather than pigment or surface pits that merely resemble pores.
 
@@ -119,7 +119,7 @@ Identification and health-product claims are separate intents. A field record of
 
 No zoned cap, pore surface, or online comparison certifies edibility. Brackets can be contaminated, degraded, incorrectly identified, or unsuitable for an individual. Do not make tea or extracts from a photograph-based identification. For any contemplated use, seek qualified local, in-person expertise and follow local collection rules.
 
-If symptoms follow mushroom ingestion, contact a poison center or medical service rather than waiting for a social-media identification. Preserve specimens, photographs, leftovers, meal times, quantities, and symptom onset. Do not induce vomiting or self-treat unless a professional directs it. The necessary emergency statement remains even though this page's main task is morphological separation.
+If someone may have swallowed an unidentified wild mushroom, call a poison center immediately, even without symptoms. If they collapse, have a seizure, have trouble breathing, or cannot be awakened, call emergency services. Preserve specimens, photographs, leftovers, meal times, quantities, and symptom onset. Do not induce vomiting or self-treat unless a professional directs it.
 
 ## Frequently asked questions
 
@@ -127,7 +127,7 @@ If symptoms follow mushroom ingestion, contact a poison center or medical servic
 
 True turkey tail, Trametes versicolor, is a thin, flexible wood-decaying bracket with a distinctly zoned upper surface and a pale underside formed by minute pores. The underside is the decisive starting point because several unrelated crusts and brackets can reproduce attractive concentric colors.
 
-### Why color bands cannot identify turkey tail?
+### Why are color bands insufficient to identify turkey tail?
 
 Stereum species commonly called false turkey tail form colorful, leathery fans but have a smooth fertile surface rather than a pore layer. Trametes hirsuta and Trametes pubescens are pore-bearing relatives that tend to be thicker, paler, or more coarsely hairy.
 
@@ -175,4 +175,4 @@ Finally, match every coded underside to its upper surface, side profile, attachm
 
 - [GBIF — Trametes versicolor](https://www.gbif.org/species/2548311)
 - [NCBI Taxonomy — Trametes versicolor](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=5325)
-- [Authoritative source 3](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/)
+- [National Capital Poison Center — Wild mushroom warning](https://www.poison.org/articles/wild-mushroom-warning)

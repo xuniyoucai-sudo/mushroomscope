@@ -6,8 +6,8 @@ keywords: ["mushroom omelet", "mushroom and herb omelet", "fluffy mushroom omele
 category: recipes
 author: "MushroomScope Editorial Team"
 publishDate: 2026-09-13
-updatedDate: 2026-11-15
-revisionSummary: "Added separate evaporation and egg-setting clocks plus a reproducible filling-placement map and tear-location diagnosis."
+updatedDate: 2027-01-01
+revisionSummary: "Applied verified egg and leftover temperatures consistently to the recipe steps and removed conflicting soft-egg cues."
 coverImage: "../../assets/recipes/mushroom-omelet-method.webp"
 coverAlt: "Cooking diagram: cook moisture out of the filling, set the eggs over gentle heat, fill and fold."
 imageCredit: "MushroomScope Editorial Team"
@@ -32,11 +32,11 @@ faq:
   - question: "Should mushrooms be cooked before adding them to an omelet?"
     answer: "Yes. Pre-cooking concentrates flavor, removes excess water, and avoids leaving mushroom pieces undercooked during the egg's short pan time."
   - question: "How do I keep an omelet fluffy rather than rubbery?"
-    answer: "Beat just until uniform, use moderate heat, move the first curds gently, stop when the top is moist but not liquid, and fold without prolonged cooking."
+    answer: "Beat just until uniform, use moderate heat, move the first curds gently, fold when the egg can support the filling, then finish at 160°F (71°C) in the thickest part."
   - question: "What pan size works for a three-egg omelet?"
     answer: "An eight- to ten-inch nonstick or well-seasoned skillet gives enough area for a thin tender layer without making the eggs spread too far."
   - question: "Can cooked mushroom omelet be refrigerated?"
-    answer: "Yes, refrigerate promptly and use within three to four days, though texture is best fresh. Reheat until hot throughout without repeatedly cooling and reheating."
+    answer: "Yes, refrigerate promptly and use within three to four days, though texture is best fresh. Reheat only the portion needed to 165°F (74°C) throughout."
 mushroomSpecies: ["Agaricus bisporus"]
 dietaryTags: ["vegetarian", "gluten-free"]
 recipe:
@@ -50,19 +50,19 @@ recipe:
     - "4 ounces cremini mushrooms, sliced 1/4 inch thick"
     - "3 large eggs"
     - "1 tablespoon water"
-    - "1 tablespoon unsalted butter, divided"
+    - "1 tablespoon unsalted butter"
     - "1 teaspoon olive oil"
     - "1 tablespoon chopped chives"
     - "1 tablespoon chopped parsley"
     - "1/4 teaspoon fine salt, divided"
     - "Black pepper to taste"
-    - "1 ounce grated cheese, optional"
+    - "1 ounce grated vegetarian cheese, optional"
   instructions:
     - "Clean and dry the mushrooms. Heat oil in an 8- to 10-inch skillet over medium-high and brown the slices in one layer for 5 to 7 minutes, seasoning near the end. Transfer to a plate."
     - "Beat eggs, water, half the salt, pepper, and half the herbs just until no separate whites remain."
     - "Wipe the pan if needed, lower heat to medium, and melt butter without browning it. Add eggs and stir broad curds toward the center while tilting uncooked egg to the edges."
     - "When the base is set and the surface remains moist but not liquid, place mushrooms and optional cheese over one half."
-    - "Fold the bare half over the filling, cook 30 to 60 seconds more, slide onto a warm plate, and finish with remaining herbs."
+    - "Fold the bare half over the filling and cook gently until the thickest part reaches 160°F (71°C). Slide onto a warm plate and finish with the remaining herbs."
 ---
 
 A mushroom omelet fails most often because two ingredients with different timing are asked to cook together. Mushrooms need enough heat and exposed pan area to release water and brown. Eggs need gentler heat and a short cook to remain tender. Browning the filling first, removing it, and then cooking the eggs turns that conflict into a predictable sequence.
@@ -123,19 +123,13 @@ The mushrooms should be warm but not steaming wet. If liquid collected on their 
 
 ## Fold and finish at the correct moment
 
-Run the spatula around the perimeter, lift the unfilled half, and fold it over the mushrooms. Cook thirty to sixty seconds, then slide onto a warm plate. The omelet should hold its shape while remaining tender inside.
+Run the spatula around the perimeter, lift the unfilled half, and fold it over the mushrooms. Continue gently until the thickest part reaches 160°F (71°C), then slide onto a warm plate. The omelet should hold its shape while remaining tender inside.
 
-USDA FSIS lists 160°F as the safe minimum for egg dishes. People who need a verified endpoint should measure the thickest filled portion with a clean instant-read thermometer rather than judging only a glossy surface.
-
-## Doneness for different diners
-
-Classic French omelets may be very soft, but risk tolerance is not universal. Pregnant people, young children, older adults, and immunocompromised diners may need more conservative handling and fully cooked eggs based on current professional guidance.
-
-Pasteurized shell eggs can reduce risk in preparations intended to remain softer, but they do not remove the need for refrigeration, clean utensils, or avoidance of cross-contamination.
+USDA FSIS lists 160°F (71°C) as the safe minimum for egg dishes. Measure the thickest filled portion with a clean instant-read thermometer. A glossy surface is a texture cue.
 
 ## Herb, cheese, and mushroom variations
 
-Chives and parsley keep the basic version bright. Tarragon is stronger and should be used sparingly. Thyme belongs with the mushrooms during their final minute rather than raw egg. Soft goat cheese creates pockets; Gruyère melts evenly; Parmesan intensifies salt.
+Chives and parsley keep the basic version bright. Tarragon is stronger and should be used sparingly. Thyme belongs with the mushrooms during their final minute rather than raw egg. Soft goat cheese creates pockets; Gruyère melts evenly; A vegetarian hard cheese adds a sharper, saltier finish.
 
 Oyster mushrooms should be torn and browned until their edges color. Shiitake caps work when sliced, with tough stems saved for stock. Maitake should be divided into small fans. Each substitute must be a verified food product, and each should finish releasing water before the eggs begin.
 
@@ -161,17 +155,17 @@ For two people, make two separate three-egg omelets instead of one six-egg versi
 
 **Dry small curds:** the egg was stirred continuously like a scramble. Use broad strokes and stop once a base forms.
 
-**Raw center:** the omelet was filled too early or too heavily. Return briefly over low heat and verify temperature when needed.
+**Raw center:** the omelet was filled too early or too heavily. Return briefly over low heat and verify 160°F (71°C).
 
 ## Storage and reheating
 
-Fresh is best. USDA FSIS advises refrigerating cooked perishables within two hours and generally using leftovers within three to four days. Store in a shallow covered container. Discard an omelet left at room temperature beyond the recommended window.
+Fresh is best. USDA FSIS advises refrigerating cooked perishables within two hours or within one hour above 90°F (32°C), and using leftovers within three to four days. Store in a shallow covered container. Discard an omelet left at room temperature beyond the recommended window.
 
-Reheat gently in a covered skillet with a teaspoon of water, then uncover, or use short microwave intervals. Heat until hot throughout; USDA guidance uses 165°F for reheated leftovers. Repeated reheating toughens eggs and increases handling opportunities, so warm only the portion needed.
+Reheat gently in a covered skillet with a teaspoon of water, then uncover, or use short microwave intervals. Reheat to 165°F (74°C) throughout. Repeated reheating toughens eggs and increases handling opportunities, so warm only the portion needed.
 
 ## Safety and editorial disclosure
 
-Use commercially sourced cultivated mushrooms or material confirmed by qualified local expertise. Cooking cannot correct a poisonous lookalike. Keep egg shells and any raw egg drips away from cooked filling and serving utensils, and wash hands after handling shells.
+Use only cultivated mushrooms sold for food. Cooking cannot correct a poisonous lookalike. Keep egg shells and any raw egg drips away from cooked filling and serving utensils, and wash hands after handling shells.
 
 The cover summarizes the written cooking method as a text diagram. No independent kitchen test is documented for this recipe.
 
@@ -203,11 +197,11 @@ Weighing is optional at home, but the yield explains many failures. About 115 g 
 
 Add the egg mixture only after butter foams gently without browning. Pull broad curds from the edge toward the center while tilting uncooked egg into the gaps, then stop stirring before the surface is dry. The base must be strong enough to release, while the top remains moist but not freely liquid. Filling placed too early sinks through weak curds; filling placed after the surface dries prevents a clean fold and produces a rubbery seam.
 
-Use residual heat deliberately. Fold, remove the pan from the burner, and allow a brief rest before sliding the omelet onto a warm plate. Carryover finishes the inner layer, so waiting for every visible patch to look dry in the pan overshoots the endpoint. For diners who need fully set eggs, use a food thermometer at the thickest filled section and follow current food-safety guidance rather than judging only the exterior color.
+Keep heat gentle after the fold and verify the 160°F (71°C) endpoint before serving. If the eggs firm up too quickly, use lower heat for the next omelet.
 
 ## Separate mushroom evaporation from egg setting
 
-Run the two stages as separate clocks. For the filling, weigh the raw mushrooms, record pan diameter and load, and note mass when visible pooling stops. For the eggs, reset the clean skillet to gentle foaming butter, start a new timer, and record when curds first hold a track, when filling is added, when the fold releases, and the thickest-point temperature when required. One continuous recipe time hides the transition that causes most watery omelets.
+Run the two stages as separate clocks. For the filling, weigh the raw mushrooms, record pan diameter and load, and note mass when visible pooling stops. For the eggs, reset the clean skillet to gentle foaming butter, start a new timer, and record when curds first hold a track, when filling is added, when the fold releases, and the thickest-point temperature. One continuous recipe time hides the transition that causes most watery omelets.
 
 Repeat with the same mushroom mass but two slice thicknesses. Keep egg count, pan, burner setting, and seasoning constant. Compare filling mass after cooking, liquid on the holding plate, fold integrity, center moisture, and total egg-stage time. The experiment identifies which cut works in that kitchen; it does not justify a universal minute mark because mushroom species, water content, cookware, and burner recovery differ.
 
@@ -221,4 +215,4 @@ If the omelet tears, record the tear location. A perimeter tear suggests stickin
 
 USDA FSIS supports the egg-temperature and leftover statements. FDA guidance supports produce washing and clean preparation. FoodData Central is the basis for ingredient-specific nutrient calculation. The editorial team did not conduct or claim an independent logged kitchen test; pan diameter, mushroom yield, burner response, fold timing, and thick-point temperature remain useful variables for readers to record in their own kitchen.
 
-*Editorial status: reviewed by the MushroomScope editorial team on November 15, 2026; no named chef or test kitchen independently validated this recipe.*
+*Editorial status: reviewed by the MushroomScope editorial team on January 1, 2027; no named chef or test kitchen independently validated this recipe.*

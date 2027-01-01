@@ -5,8 +5,8 @@ keywords: ["when to harvest cultivated mushrooms", "mushroom cultivation", "home
 category: growing
 author: "MushroomScope Editorial Team"
 publishDate: 2026-07-31
-updatedDate: 2026-12-29
-revisionSummary: "Added a split-harvest and cooling record for mixed-maturity clusters."
+updatedDate: 2027-01-01
+revisionSummary: "Aligned the structured steps with the maturity, harvest and cooling decisions described in the guide."
 draft: false
 featured: false
 coverOmissionReason: nonessential-rights-unverified
@@ -14,8 +14,8 @@ relatedEntries: ["growing/mushroom-fruiting-conditions", "growing/grow-oyster-mu
 sources:
   - title: "Cornell Small Farms — Specialty Mushroom Cultivation"
     url: "https://smallfarms.cornell.edu/projects/mushrooms/"
-  - title: "Penn State Extension — Mushroom Food Safety"
-    url: "https://extension.psu.edu/forage-and-food-crops/mushrooms/food-safety"
+  - title: "North Carolina Department of Agriculture — Mushroom Produce Safety Fact Sheet"
+    url: "https://www.ncagr.gov/divisions/food-drug-protection/produce-safety-program/NC-Mushroom-Produce-Safety-Fact-Sheet/open"
   - title: "FDA — Selecting and Serving Produce Safely"
     url: "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
   - title: "Cornell Small Farms — Harvesting Shiitake"
@@ -23,8 +23,8 @@ sources:
   - title: "Cornell Small Farms — Post-Harvesting Handling"
     url: "https://smallfarms.cornell.edu/resources/harvest-to-market-guide/post-harvesting-handling/"
 faq:
-  - question: "Is when to harvest cultivated mushrooms suitable for beginners?"
-    answer: "This guide rates the method easy. A reputable ready-to-fruit block is simpler than preparing sterile cultures or supplemented substrate."
+  - question: "How can a beginner judge the right harvest time?"
+    answer: "Start with a labeled ready-to-fruit block. Compare the cap margin or tooth development with the supplier’s cues and refrigerate the crop promptly after harvest."
   - question: "What should I do with unusual mold or odor?"
     answer: "Isolate the material, stop handling it near other cultures, and do not eat from it. Follow supplier or local disposal guidance."
   - question: "Can I clone a wild mushroom for food production?"
@@ -41,7 +41,15 @@ conditions: { colonizationTemperature: "Follow the strain supplier's range.", fr
 timeline: { colonization: "Varies with species, strain, substrate, and temperature.", fruiting: "Begin only after complete healthy colonization.", total: "Record each batch rather than relying on a universal schedule." }
 equipment: ["authenticated spawn or fruiting block", "cleanable work surface", "labels", "clean water", "species-appropriate fruiting space"]
 contaminationRisks: [{ name: "Unexpected mold, bacteria, or competitor fungi", prevention: "Separate clean and dirty work, label batches, and discard suspect material rather than attempting food salvage." }]
-steps: [{ title: "Verify the culture", instruction: "Use authenticated spawn and retain the supplier instructions." }, { title: "Prepare the substrate", instruction: "Use a proven treatment and hydration method appropriate to the substrate." }, { title: "Inoculate cleanly", instruction: "Minimize exposure and label the species, strain, batch, and date." }, { title: "Monitor colonization", instruction: "Keep conditions within the supplier range and isolate abnormalities." }, { title: "Fruit and harvest", instruction: "Provide species-appropriate air, humidity, light, and temperature, then cool culinary crops promptly." }]
+steps:
+  - title: "Prepare the harvest station"
+    instruction: "Confirm the labeled culture and prepare clean food-safe containers, tools and refrigerator space."
+  - title: "Check maturity and block condition"
+    instruction: "Compare cap margins, gill exposure or tooth development with the supplier’s cues. Isolate a batch with unexplained growth, slime or foul odor."
+  - title: "Harvest and label each pass"
+    instruction: "Remove the mature crop with the supplier’s recommended technique. Keep trays separate and label the block ID and picking time."
+  - title: "Cool promptly"
+    instruction: "Move mushrooms to clean refrigerated storage at or below 40°F (4°C) and record the time each tray enters cooling."
 ---
 
 ## Why harvest timing cannot be reduced to a calendar date
@@ -96,7 +104,7 @@ Cornell's log-production guidance makes the maturity test more reproducible: gil
 
 A photograph labeled “ready” is useful only when its viewpoint, scale, and culture are known. Build a short maturity series for each authenticated strain. Photograph the same cluster at a fixed distance at least once per day as it approaches harvest, and record the traits that actually changed: cap-edge position for oysters and shiitake, tooth development and color for lion's mane, attachment firmness, surface moisture, and visible defects. Keep environmental readings beside the observation rather than treating them as substitutes for morphology.
 
-For lion's mane, Cornell's post-harvest guide gives a practical production reference: teeth about 1 cm long and hanging downward. Treat that as a documented commercial cue, not a taxonomic rule or an exact threshold for every strain. A dense, white, firm fruit with downward teeth may be at a useful quality stage; yellowing, drying, softening, or branchy growth still needs to be interpreted alongside the supplier's strain guidance and the recorded fruiting environment.
+For lion’s mane, [Cornell’s illustrated harvest guide](https://smallfarms.cornell.edu/wp-content/uploads/2020/03/Harvest_to_Market_Final_May29_2019.pdf#page=10) gives a practical production reference: teeth about 1 cm long and hanging downward. Treat that as a documented commercial cue, not a taxonomic rule or an exact threshold for every strain. A dense, white, firm fruit with downward teeth may be at a useful quality stage; yellowing, drying, softening, or branchy growth still needs to be interpreted alongside the supplier's strain guidance and the recorded fruiting environment.
 
 For oyster mushrooms, track the proportion of the cluster whose cap margins remain rolled, have just flattened, or have turned upward. The cluster can pass its best handling window while a few inner pins remain small. For shiitake, record gill visibility and the margin as tightly curled, slightly curled, level, or upturned. These ordinal stages are more repeatable than “small,” “medium,” and “large,” and they let a grower compare shelf quality and yield without pretending that size alone measures maturity.
 
@@ -209,7 +217,7 @@ At the next inspection, use the original block ID to connect the later pick with
 ## References
 
 1. [Cornell Small Farms — Specialty Mushroom Cultivation](https://smallfarms.cornell.edu/projects/mushrooms/)
-2. [Penn State Extension — Mushroom Food Safety](https://extension.psu.edu/forage-and-food-crops/mushrooms/food-safety)
+2. [North Carolina Department of Agriculture — Mushroom Produce Safety Fact Sheet](https://www.ncagr.gov/divisions/food-drug-protection/produce-safety-program/NC-Mushroom-Produce-Safety-Fact-Sheet/open)
 3. [FDA — Selecting and Serving Produce Safely](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely)
 4. [Cornell Small Farms — Harvesting Shiitake](https://smallfarms.cornell.edu/resources/methods-of-commercial-mushroom-cultivation-in-the-northeastern-united-states/6-harvesting-shiitake/)
 5. [Cornell Small Farms — Post-Harvesting Handling](https://smallfarms.cornell.edu/resources/harvest-to-market-guide/post-harvesting-handling/)

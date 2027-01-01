@@ -6,8 +6,8 @@ keywords: ["oyster mushroom lookalikes", "oyster mushroom identification", "mush
 category: identification
 author: "MushroomScope Editorial Team"
 publishDate: 2026-08-15
-updatedDate: 2026-12-21
-revisionSummary: "Replaced AI specimen imagery with a source-backed text concept diagram for safer observation and response."
+updatedDate: 2027-01-01
+revisionSummary: "Linked angel wings and jack-o’-lantern comparisons to claim-specific references and clarified poison-response timing."
 draft: false
 featured: false
 relatedEntries: ["mushrooms/oyster-mushroom-guide", "identification/how-to-identify-mushrooms", "identification/mushroom-gill-types"]
@@ -18,6 +18,12 @@ imageSource: "MushroomScope reproducible diagram source: scripts/create-evidence
 imageLicense: "Original MushroomScope diagram; all rights reserved"
 imageNote: "Original concept diagram created from the cited safety guidance; contains no specimen photograph or species depiction and cannot establish identity or edibility."
 sources:
+  - title: "Burke Herbarium — Pleurocybella porrigens"
+    url: "https://www.burkeherbarium.org/imagecollection/taxon.php?Taxon=Pleurocybella+porrigens"
+  - title: "Clinical analysis of encephalopathy reports after angel wings ingestion in Yamagata"
+    url: "https://pubmed.ncbi.nlm.nih.gov/15729876/"
+  - title: "Missouri Department of Conservation — Jack-o’-lantern"
+    url: "https://mdc.mo.gov/discover-nature/field-guide/jack-o-lantern"
   - title: "North American Mycological Association — Mushroom Poisoning Syndromes"
     url: "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
   - title: "Montana State University — Collecting fungi and mushrooms for identification"
@@ -85,7 +91,7 @@ If a specimen has orange tones, an unusual ring or veil tissue, growth away from
 
 Many field descriptions mention odor or texture, but neither should be treated as a safety test. Odor is subjective, changes with age, and can be hard to describe. Some people perceive anise-like, mushroomy, mild, or unpleasant notes differently. Texture also changes with maturity and weather.
 
-If odor is part of your local key, record it gently without close inhalation, especially if the specimen is decaying or unknown. Do not taste an unidentified mushroom as an identification shortcut. Tasting is not needed for beginner oyster-like documentation and can create unnecessary risk.
+If an odor is apparent during ordinary handling, record it as an incidental observation. Skip odor when recording it would require deliberate exposure. Do not taste an unidentified mushroom as an identification shortcut. Tasting is not needed for beginner oyster-like documentation and can create unnecessary risk.
 
 Texture can support observation after other features are recorded. Tough, leathery, slimy, brittle, or unusually colored tissue may signal that the specimen is not the simple edible candidate someone expected. But again, texture is a clue, not a green light.
 
@@ -114,7 +120,7 @@ Oyster mushroom common names can cover multiple species and local forms. Tree ho
 
 If you ask for help online, provide the full context: location at least to region, habitat, substrate, cap, underside, stem, base, spore print if available, odor notes, and several photos. State clearly that you are asking for learning support, not permission to eat. Remote helpers cannot inspect the specimen directly, and responsible communities usually avoid giving meal clearance from photos.
 
-Avoid posting only a plated or cooked mushroom and asking whether it is safe. Once mushrooms are cooked, many diagnostic details are gone, and the situation may already be urgent if someone ate them. If ingestion has occurred and there is uncertainty, contact emergency services or a poison center rather than waiting for comments.
+Avoid posting only a plated or cooked mushroom and asking whether it is safe. Once mushrooms are cooked, many diagnostic details are gone, and the situation may already be urgent if someone ate them. If ingestion has occurred and there is uncertainty, call a poison center immediately rather than waiting for comments.
 
 ## Why apps and image search are limited
 
@@ -124,7 +130,7 @@ Use app results as a starting list, then test each candidate against a current r
 
 ## Safety limits
 
-Never eat an oyster-like mushroom because an app, search result, or online comment matched one photograph. Remote viewers cannot check all texture, odor, microscopic, and habitat details. For suspected poisoning, contact emergency services or a poison center immediately and preserve remaining material if it is safe to do so.
+Never eat an oyster-like mushroom because an app, search result, or online comment matched one photograph. Remote viewers cannot check all texture, odor, microscopic, and habitat details. For suspected ingestion, call a poison center immediately, even without symptoms. Call emergency services if the person collapses, has a seizure, has trouble breathing, or cannot be awakened. Preserve remaining material if safe.
 
 When in doubt, leave it out of the kitchen. This is especially important when cooking for children, older adults, pregnant people, immunocompromised people, or anyone with a history of mushroom reactions.
 
@@ -156,15 +162,15 @@ Photograph a clean vertical section through one mature cap. Show flesh thickness
 
 ## Separate angel wings by substrate and body construction
 
-Angel wings, often treated as *Pleurocybella porrigens*, form pale overlapping fans and can resemble small white oysters. They are typically thinner and more delicate, with little or no stem, and are strongly associated with conifer wood in their documented range. Oyster mushrooms are generally more substantial and many familiar species favor hardwood, although host use must be checked regionally.
+Angel wings, often treated as *Pleurocybella porrigens*, form pale overlapping fans and can resemble small white oysters. The [Burke Herbarium description](https://www.burkeherbarium.org/imagecollection/taxon.php?Taxon=Pleurocybella+porrigens) records thin flesh, little or no stem, and conifer logs or stumps in the Pacific Northwest. Oyster mushrooms are generally more substantial and many familiar species favor hardwood, although host use must be checked regionally.
 
 Do not use whiteness alone. Record whether the cap is translucent or opaque, how easily it tears, flesh thickness at the attachment, gill arrangement, and the actual tree. Conifer versus hardwood is valuable only when the host was identified from defensible evidence. Barkless wet wood labeled from memory can turn a useful distinction into false confidence.
 
-Historical poisoning reports associated with angel wings make casual food clearance especially inappropriate. Taxonomy, geography, health context, and causation are complex, but the practical rule is simple: an unresolved pale fan on conifer wood should not be treated as an oyster meal.
+A [Japanese clinical case series](https://pubmed.ncbi.nlm.nih.gov/15729876/) reported encephalopathy following angel wings consumption in patients with chronic renal failure. That patient history does not establish safe consumption for anyone else. Keep an unresolved pale fan out of the kitchen.
 
 ## Distinguish jack-o'-lantern clusters
 
-Jack-o'-lantern mushrooms (*Omphalotus* species) may form dense orange clusters from stumps, roots, or buried wood. They have well-developed stems and true decurrent gills, so “gills running down a stem on wood” does not belong exclusively to oysters. Their orange pigmentation, clustered upright posture, and orange flesh point away from typical pale or gray oysters, but faded photographs can mute color.
+The [Missouri Department of Conservation field guide](https://mdc.mo.gov/discover-nature/field-guide/jack-o-lantern) describes regional jack-o’-lantern mushrooms growing in dense orange clusters from tree bases, stumps, or buried wood. They have well-developed stems and true decurrent gills, so “gills running down a stem on wood” does not belong exclusively to oysters. Their orange pigmentation, clustered upright posture, and orange flesh point away from typical pale or gray oysters, but faded photographs can mute color.
 
 Photograph the intact base and a lengthwise section. Record whether stems arise separately or from a shared base, whether cap and flesh remain orange internally, and whether the growth is upright rather than laterally shelf-like. Bioluminescence is not a safe field requirement: it may be weak, require darkness and dark adaptation, and be absent from a casual observation.
 
@@ -190,7 +196,7 @@ When macroscopic evidence leaves two plausible wood-growing candidates, assign t
 
 Prepare a clean-field control and keep caps from separate clusters on separate printing surfaces. If dark and pale spores, incompatible shapes, or two size populations occur, stop and check for a mixed cluster, contaminated tools, airborne deposits, or sampling from the wrong fruit body. Do not average two populations into a result that happens to fit *Pleurotus*.
 
-After the first pass, reveal the candidate list and compare every predicted character with the coded record. A pale deposit plus overlapping spore dimensions is support, not confirmation; host, growth form, cap surface, gill edge, attachment, flesh, odor recorded cautiously, and regional range must still agree. If calibration is missing, the sampled tissue is uncertain, or decisive structures cannot be resolved, retain the collection as unresolved. The [mushroom microscopy basics guide](/identification/mushroom-microscopy-basics/) provides a reusable calibration and measurement record.
+After the first pass, reveal the candidate list and compare every predicted character with the coded record. A pale deposit plus overlapping spore dimensions is support, not confirmation; host, growth form, cap surface, gill edge, attachment, flesh, incidentally observed odor, and regional range must still agree. If calibration is missing, the sampled tissue is uncertain, or decisive structures cannot be resolved, retain the collection as unresolved. The [mushroom microscopy basics guide](/identification/mushroom-microscopy-basics/) provides a reusable calibration and measurement record.
 
 ## References
 

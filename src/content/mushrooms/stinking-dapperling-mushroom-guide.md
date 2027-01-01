@@ -6,8 +6,8 @@ keywords: ["stinking dapperling", "Lepiota cristata", "Lepiota identification", 
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-11-06
-updatedDate: 2026-11-27
-revisionSummary: "Added margin-to-disc scale trajectories, free-gill section controls, and a risk-first small-Lepiota decision table with specimen-level evidence thresholds."
+updatedDate: 2027-01-01
+revisionSummary: "Distinguished measured toxin findings from lookalike risk and removed deliberate odor exposure."
 draft: false
 featured: false
 coverImage: "../../assets/species/stinking-dapperling-field-240767582.jpg"
@@ -20,6 +20,12 @@ imageLicense: "CC0 1.0"
 imageNote: "iNaturalist observation 140638269, 2016-01-26, research-grade community identification. The photograph shows cap scales and the central disc. It does not show the complete stem, gills or spore characters. Image resized for display. Independent specialist identification is unverified. A photograph alone cannot establish identity or edibility."
 relatedEntries: ["identification/mushroom-veils-rings-guide", "identification/mushroom-gill-types", "identification/poisonous-mushroom-warning-signs", "mushrooms/parasol-mushroom-guide"]
 sources:
+  - title: "University of British Columbia E-Flora BC — Lepiota cristata"
+    url: "https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?lifeform=14&redblue=Both&sciname=Lepiota+cristata"
+  - title: "Occurrence and chemotaxonomical analysis of amatoxins in Lepiota"
+    url: "https://pubmed.ncbi.nlm.nih.gov/34965486/"
+  - title: "National Capital Poison Center — Wild mushroom warning"
+    url: "https://www.poison.org/articles/wild-mushroom-warning"
   - title: "GBIF species search — Lepiota cristata"
     url: "https://www.gbif.org/species/search?q=Lepiota%20cristata"
   - title: "NCBI Taxonomy Browser — Lepiota cristata"
@@ -114,7 +120,7 @@ The absence of a volva supports the intended pathway only when the complete base
 
 ## Treat odor as a recorded observation
 
-Field accounts often describe *L. cristata* as rubbery, coal-gas-like, pungent, or otherwise unpleasant. Smell a fresh intact specimen and a gently bruised cap at a safe distance; do not inhale deeply or place tissue against the face. Ask observers to write their own descriptions before comparing notes.
+Field accounts often describe *L. cristata* as rubbery, coal-gas-like, pungent, or otherwise unpleasant. Record odor only when noticed during ordinary handling. Skip that field if checking it would require deliberate exposure.
 
 Odor changes with age, temperature, moisture, and individual perception. A matching smell can support a larger character set, but an absent or unfamiliar odor cannot settle the identification.
 
@@ -132,7 +138,7 @@ When microscopy is unavailable, retain the strongest defensible label. “Small 
 
 ## Compare other small Lepiota first
 
-The most important lookalikes are not dramatic large mushrooms but other small dapperlings with overlapping scales, rings, and white spores. Some may contain amatoxins. Cap color or an unpleasant odor does not safely separate every regional taxon.
+The most important lookalikes are not dramatic large mushrooms but other small dapperlings with overlapping scales, rings, and white spores. A [comparative Lepiota study](https://pubmed.ncbi.nlm.nih.gov/34965486/) detected amatoxins in several species but did not detect them in the study’s L. cristata specimens. That sample result cannot clear an unknown mushroom or rule out a toxic lookalike. Cap color and odor overlap.
 
 Use a local key and expert review. Preserve one mature voucher where lawful, keep collections from separate patches apart, and never combine an uncertain small dapperling with edible mushrooms.
 
@@ -164,7 +170,7 @@ Do not move litter or suspect fungal material between parks and gardens. Clean t
 
 This page makes no food recommendation. Small *Lepiota* can overlap visually with dangerously toxic relatives, and symptom-free early hours do not establish safety after a possible amatoxin exposure. Do not wait for a web identification if ingestion is known or plausible.
 
-Contact local emergency services or a poison center promptly. Retain uncooked specimens, cooked leftovers, photographs, collection location, number eaten, preparation, time of exposure, and symptom timing. Do not induce vomiting unless a qualified professional directs it.
+Call a poison center immediately, even without symptoms. If the person collapses, has a seizure, has trouble breathing, or cannot be awakened, call emergency services. Retain uncooked specimens, cooked leftovers, photographs, collection location, number eaten, preparation, time of exposure, and symptom timing. Do not induce vomiting unless a qualified professional directs it.
 
 ## Audit the editorial image
 
@@ -178,12 +184,6 @@ Choose a compact patch whose fruit bodies share the same litter layer, then numb
 
 The resulting grid distinguishes developmental cracking from damage. A cap with few outer scales after heavy rain cannot simply borrow the pattern of a fresh neighbor, and a dark disc partly hidden by debris should be scored obscured rather than absent. This census adds patch-specific evidence without pretending that scale counts alone separate small *Lepiota* species.
 
-## Record odor as a blinded specimen-linked observation
-
-Odor language around stinking dapperling is unusually variable: rubber, coal gas, pungent, or merely unpleasant. To make that evidence reviewable, place each lawfully collected numbered specimen in a separate ventilated container for the same short interval. Ask observers to write a description before seeing one another's answers, and record whether the tissue was intact or freshly cut, its age, temperature, and the surrounding litter odor.
-
-Agreement supports a repeatable sensory observation; disagreement is also data. Never intensify the test by tasting, heating, or prolonged close inhalation. An odor result cannot override a missing base, attached gills, colored deposit, or microscopy that points elsewhere.
-
 ## Compare litter depth without assigning cause
 
 Mark equal-area plots in shallow exposed litter, deeper accumulated litter, and a nearby apparently unoccupied control. Record litter depth, dominant material, soil contact, shade, moisture by one consistent method, and counts of young, mature, and collapsed fruit bodies. Keep footpath edges and mulched beds as separate habitat classes.
@@ -195,7 +195,7 @@ This comparison can reveal where visible fruiting occurred during the survey. It
 1. Photograph habitat and group arrangement before handling.
 2. Measure several developmental stages.
 3. Capture cap disc, scales, margin, free gills, ring, stem, and complete base.
-4. Record odor independently and never taste.
+4. Record any incidentally noticed odor and never taste.
 5. Obtain a controlled spore deposit from a mature numbered cap.
 6. Apply a current regional key and microscopy when needed.
 7. Preserve uncertainty and keep food decisions outside the workflow.
@@ -216,7 +216,7 @@ Compare two mature fruit bodies and preserve the sections with their specimen co
 
 ## Apply a risk-first small-Lepiota table
 
-Create one row per specimen and columns for measured cap width, dark disc, scale distribution, gill attachment, ring state, complete base, odor protocol, deposit, spore measurements, and regional key result. Dangerous small *Lepiota* species can overlap in field appearance, so any missing base, mixed collection, or contradictory microscopy blocks a species-level food inference.
+Create one row per specimen and columns for measured cap width, dark disc, scale distribution, gill attachment, ring state, complete base, incidental odor notes, deposit, spore measurements, and regional key result. Dangerous small *Lepiota* species can overlap in field appearance, so any missing base, mixed collection, or contradictory microscopy blocks a species-level food inference.
 
 Do not average contradictory specimens into a synthetic “typical” mushroom. Split the collection, retain uncertain rows at genus level, and keep the [poisonous-mushroom warning guide](/identification/poisonous-mushroom-warning-signs/) in its proper role: a risk screen, not a rule that clears specimens lacking a famous warning sign.
 
@@ -249,4 +249,4 @@ Use a broader label, document the complete observation, and seek a local expert.
 3. [First Nature — *Lepiota cristata*](https://www.first-nature.com/fungi/lepiota-cristata.php). European morphology, habitat, season, and odor context.
 4. [North American Mycological Association — Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Conservative poisoning-response context.
 
-*Editorial review: November 6, 2026. This page has no named mycologist, toxicologist, clinician, or food-safety expert reviewer. Corrections should identify the claim, region, specimen evidence, and source so the record can be updated transparently.*
+*Editorial review: January 1, 2027. This page has no named mycologist, toxicologist, clinician, or food-safety expert reviewer. Corrections should identify the claim, region, specimen evidence, and source so the record can be updated transparently.*

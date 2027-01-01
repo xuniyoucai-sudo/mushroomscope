@@ -5,8 +5,8 @@ keywords: ["mushroom stem features: rings, volvas, texture, and base", "mushroom
 category: identification
 author: "MushroomScope Editorial Team"
 publishDate: 2026-07-31
-updatedDate: 2026-12-21
-revisionSummary: "Added a paired longitudinal-section protocol for distinguishing natural stem interiors from damage while preserving complete-base evidence."
+updatedDate: 2027-01-01
+revisionSummary: "Matched the stem-base and veil guidance to accessible field references, and clarified emergency contact."
 draft: false
 featured: false
 relatedEntries: ["identification/mushroom-cap-shapes", "identification/mushroom-gill-types", "identification/how-to-identify-mushrooms", "identification/mushroom-cross-section-guide"]
@@ -19,8 +19,10 @@ imageNote: "Text-only documentation diagram, with no specimen appearance or iden
 sources:
   - title: "Iowa State University Extension — Tips for Collecting and Identifying Mushrooms"
     url: "https://yardandgarden.extension.iastate.edu/how-to/tips-collecting-and-identifying-mushrooms"
-  - title: "MushroomExpert — The genus Amanita"
-    url: "https://www.mushroomexpert.com/amanita.html"
+  - title: "USDA Forest Service — Mushrooms of the National Forests in Alaska"
+    url: "https://www.fs.usda.gov/media/225912#page=9"
+  - title: "National Capital Poison Center — Wild mushroom warning"
+    url: "https://www.poison.org/articles/wild-mushroom-warning"
   - title: "NCBI Taxonomy Browser"
     url: "https://www.ncbi.nlm.nih.gov/taxonomy"
   - title: "Global Biodiversity Information Facility — Species Search"
@@ -28,14 +30,14 @@ sources:
   - title: "Mushroom Observer"
     url: "https://mushroomobserver.org/"
 faq:
-  - question: "Can mushroom stem features: rings, volvas, texture, and base confirm that a mushroom is edible?"
+  - question: "Can a ring or an intact stem base confirm edibility?"
     answer: "No. This guide organizes observations only. Never eat a wild mushroom unless a qualified local expert has examined the complete specimen in person."
   - question: "Is one photograph enough for identification?"
     answer: "No. Photograph the cap, fertile surface, intact stem base, habitat, substrate, and several developmental stages, and record location and date."
   - question: "What should I do when features conflict?"
     answer: "Keep the identification unresolved. Recheck local keys and current taxonomy, preserve the original observations, and seek qualified in-person help."
 cap: { shape: ["varies by taxon and age"], color: ["record in natural light"], surface: ["dry, moist, smooth, or textured"], size: "Measure cap width in millimeters." }
-stem: { shape: ["central, lateral, tapered, or absent"], color: ["record from apex to base"], surface: ["smooth, fibrous, scaly, or reticulate"], ring: "Record presence, position, structure, and persistence.", volva: "Excavate the complete base and record any universal-veil tissue." }
+stem: { shape: ["central, lateral, tapered, or absent"], color: ["record from apex to base"], surface: ["smooth, fibrous, scaly, or reticulate"], ring: "Record presence, position, structure, and persistence.", volva: "Where collection is lawful, preserve the complete base and record any universal-veil tissue." }
 gills: { attachment: ["free, attached, notched, or decurrent"], spacing: ["crowded, close, or distant"], color: ["record young and mature specimens"], notes: "Also consider pores, teeth, folds, or a smooth fertile surface." }
 spores: { printColor: ["record on light and dark nonabsorbent surfaces"], shape: ["microscopy may be required"], size: "Use calibrated microscopy when a key requires it." }
 habitat: { summary: "Habitat and substrate are identification characters, not background decoration.", substrates: ["soil", "leaf litter", "hardwood", "conifer wood"], associatedTrees: [], regions: ["Use a current local checklist"] }
@@ -111,7 +113,7 @@ The combination of a volva and pale gills deserves particular caution, but no sh
 
 Photograph the untouched stem first. Make a small scrape or cut at a labeled location, note the starting color, and capture changes at defined intervals. Specify whether color develops on the surface, in flesh, at the base, or after pressure. A blue, yellow, red, brown, or black change can mean different things in different groups.
 
-Moisture can create dark handling marks that resemble staining. Compare an unhandled control specimen and use neutral light. Latex may emerge from gills or flesh rather than the stem alone; record its initial color and later change without tasting it. Strongly scented or irritating specimens should not be held near the face.
+Moisture can create dark handling marks that resemble staining. Compare an unhandled control specimen and use neutral light. Latex may emerge from gills or flesh rather than the stem alone; record its initial color and later change without tasting it. Record odor only if it is apparent during ordinary handling. Avoid deliberate exposure.
 
 Chemical reagents belong to trained workflows with safety documentation. They do not authenticate edibility, and treated material must be separated from anything intended for food. Record reagent, concentration, tissue location, timing, and control when a professional key calls for a test.
 
@@ -127,7 +129,7 @@ The [photo checklist](/identification/mushroom-photo-checklist/) provides the vi
 
 Remote reviewers need the unglamorous stem views: the soil-coated base, ring underside, stem apex beside the gills, longitudinal section, and timed stain. A cap-only upload cannot establish that a volva was absent or that a stem was naturally hollow. If microscopy or sequencing is pursued, retain a dried voucher linked to those views; a sequence name is only as trustworthy as the specimen and reference data behind it.
 
-If an unknown mushroom has been eaten, do not spend treatment time reconstructing a missing stem base online. Contact emergency services or a poison center promptly. Preserve complete uncooked specimens, trimmings, leftovers, photographs, collection location, and meal timing when safe; professional identifiers may need the very basal and veil characters that were omitted from a food photograph.
+If an unknown mushroom has been eaten, do not spend treatment time reconstructing a missing stem base online. Call a poison center immediately, even without symptoms. Call emergency services if the person collapses, has a seizure, has trouble breathing, or cannot be awakened. Preserve complete uncooked specimens, trimmings, leftovers, photographs, collection location, and meal timing when safe; professional identifiers may need the very basal and veil characters that were omitted from a food photograph.
 
 ## Pair the intact stem with a controlled longitudinal section
 
@@ -143,7 +145,7 @@ Carry the specimen letter into every filename and comparison row. Do not attach 
 
 Carry the numbered stem record into the [species encyclopedia](/mushrooms/) and pair it with the relevant [identification guides](/identification/). A useful comparison keeps one cap, underside, stem, base, and spore record linked; borrowing a base from a second collection creates a character combination that no real specimen possessed.
 
-[Iowa State Extension](https://yardandgarden.extension.iastate.edu/how-to/tips-collecting-and-identifying-mushrooms) describes retaining the intact base for identification. [MushroomExpert’s Amanita treatment](https://www.mushroomexpert.com/amanita.html) describes variable basal veil forms and ring absence. Stem features organize a hypothesis but cannot establish food safety. Never eat a wild mushroom based on a ring, volva, hollow stem, color change, or online image match. Seek a qualified local expert who can inspect the complete fresh collection, and keep uncertainty explicit when decisive tissue is absent.
+[Iowa State Extension](https://yardandgarden.extension.iastate.edu/how-to/tips-collecting-and-identifying-mushrooms) describes retaining the intact base for identification. The [USDA Forest Service Alaska field guide](https://www.fs.usda.gov/media/225912#page=9) shows examples of different basal veil forms and rings that are absent or fail to persist. Stem features organize a hypothesis but cannot establish food safety. Never eat a wild mushroom based on a ring, volva, hollow stem, color change, or online image match. Seek a qualified local expert who can inspect the complete fresh collection, and keep uncertainty explicit when decisive tissue is absent.
 
 ## A complete-stem case study
 

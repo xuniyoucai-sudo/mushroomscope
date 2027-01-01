@@ -1,13 +1,13 @@
 ---
-title: "Wild Mushroom Pizza with Thyme and Mozzarella"
-seoTitle: "Wild Mushroom Pizza: Crisp Crust, No Soggy Center"
-description: "Build a crisp wild mushroom pizza using verified cultivated mushrooms, pre-cooking by type, restrained cheese, high heat, and safe storage."
+title: "Mixed Mushroom Pizza with Thyme and Mozzarella"
+seoTitle: "Mixed Mushroom Pizza with a Crisp Crust"
+description: "Build a crisp pizza with cultivated cremini, oyster and maitake mushrooms, garlic oil, thyme and low-moisture mozzarella."
 keywords: ["wild mushroom pizza", "mixed mushroom pizza", "mushroom pizza recipe"]
 category: recipes
 author: "MushroomScope Editorial Team"
 publishDate: 2026-09-11
-updatedDate: 2026-11-05
-revisionSummary: "Added species-specific pre-cooking lanes, a topping moisture ledger, dough-temperature controls, and a repeatable bake-position test."
+updatedDate: 2027-01-01
+revisionSummary: "Clarified cultivated ingredients, aligned the full timing with oven preheat, and strengthened high-heat handling and leftover instructions."
 coverImage: "../../assets/recipes/wild-mushroom-pizza-method.webp"
 coverAlt: "Cooking diagram: use labeled culinary mushrooms, cook off excess moisture, bake with thyme and mozzarella."
 imageCredit: "MushroomScope Editorial Team"
@@ -36,13 +36,13 @@ faq:
   - question: "Can this pizza be made without cheese?"
     answer: "Yes. Use a thin layer of white-bean puree or olive oil and garlic, keep the mushrooms pre-cooked, and avoid adding excess moist toppings."
   - question: "How should leftover mushroom pizza be reheated?"
-    answer: "Refrigerate promptly, then reheat slices in a covered skillet followed by an uncovered minute, or on a preheated tray, until hot throughout."
+    answer: "Refrigerate promptly. Reheat slices to 165°F (74°C) throughout, then uncover the skillet briefly to crisp the base if needed."
 mushroomSpecies: ["Agaricus bisporus", "Pleurotus species", "Grifola frondosa"]
 dietaryTags: ["vegetarian"]
 recipe:
-  prepTime: "25 minutes"
-  cookTime: "18 minutes"
-  totalTime: "43 minutes"
+  prepTime: "35 minutes"
+  cookTime: "10 minutes"
+  totalTime: "47 minutes"
   recipeYield: "One 12-inch pizza, 3 servings"
   recipeCategory: "Main course"
   recipeCuisine: "Italian-inspired"
@@ -53,7 +53,7 @@ recipe:
     - "1 small garlic clove, finely grated"
     - "1 teaspoon fresh thyme leaves"
     - "3 ounces low-moisture mozzarella, shredded"
-    - "1 tablespoon finely grated Parmesan"
+    - "1 tablespoon finely grated vegetarian hard cheese"
     - "1/2 teaspoon fine salt, divided"
     - "1/4 teaspoon black pepper"
     - "1 teaspoon lemon juice"
@@ -62,8 +62,8 @@ recipe:
     - "Heat an oven with a pizza steel, stone, or inverted heavy tray to 500°F for at least 35 minutes, or use the highest safe setting for the equipment."
     - "Clean and dry the verified cultivated mushrooms. Slice cremini, tear oyster mushrooms into strips, and divide maitake along its branches."
     - "Heat a skillet over medium-high. Cook mushrooms dry in one layer for 3 minutes, add 1 tablespoon oil, salt, and pepper, then brown 4 to 6 minutes. Finish with thyme and lemon; cool on a plate."
-    - "Stretch dough to 12 inches on a floured surface. Transfer to a semolina-dusted peel or parchment, brush with remaining oil and garlic, and add mozzarella in a thin even layer."
-    - "Distribute cooled mushrooms without piling and add Parmesan. Bake 7 to 10 minutes until the rim is blistered, cheese bubbles, and the base is crisp."
+    - "Stretch dough to 12 inches on a floured surface. Transfer to a semolina-dusted peel, brush with remaining oil and garlic, and add mozzarella in a thin even layer."
+    - "Distribute cooled mushrooms without piling and add the hard cheese. Bake 7 to 10 minutes until the rim is blistered, cheese bubbles, and the base is crisp."
     - "Rest 2 minutes, cut, and serve."
 ---
 
@@ -103,7 +103,7 @@ Uniformity does not mean identical geometry. It means each shape should need rou
 
 Brush away clean cultivation substrate and trim tough bases. FDA recommends washing produce under running water rather than using soap. If rinsing is needed, work briefly and dry well. Oyster and maitake folds can retain water, so inspect between layers.
 
-Keep cutting boards and hands clean and separate produce from raw meat. The pizza is vegetarian as written, which also prevents animal-food drippings from complicating its cooking and safety requirements.
+Keep cutting boards and hands clean and separate produce from raw meat. For a vegetarian pizza, choose both cheeses labeled as made without animal rennet.
 
 ## Preheat the baking surface long enough
 
@@ -125,9 +125,9 @@ If the dough repeatedly contracts, cover it and rest ten minutes. Forcing tight 
 
 ## Assemble a restrained layer
 
-Move stretched dough to a semolina-dusted peel or parchment before topping. Brush with oil mixed with grated garlic, leaving the rim clear. Distribute shredded low-moisture mozzarella with visible gaps. Place mushrooms in one loose layer, then add a small amount of Parmesan.
+Move stretched dough to a semolina-dusted peel before topping. Brush with oil mixed with grated garlic, leaving the rim clear. Distribute shredded low-moisture mozzarella with visible gaps. Place mushrooms in one loose layer, then add the hard cheese.
 
-Shake the peel once before launching. If the dough sticks, lift an edge and blow or scatter a little semolina underneath; do not wait several minutes while moist toppings soak into it. Parchment simplifies transfer, though the exposed bottom may brown slightly less.
+Shake the peel once before launching. If the dough sticks, lift the edge with a bench scraper and scatter a little semolina underneath. Launch promptly. At the stated temperature, use a peel or a transfer method explicitly rated by its manufacturer for the oven setting.
 
 ## Bake by visible endpoints
 
@@ -153,7 +153,7 @@ For vegan pizza, replace cheese with a thin white-bean puree or a modest commerc
 
 **Burnt mushrooms before the rim:** pieces were sliced too thin or piled high where the upper element hit them. Use larger pieces and even distribution.
 
-**Pale bottom:** extend surface preheat, use a lower rack, or reduce insulating parchment time.
+**Pale bottom:** extend surface preheat, use a lower rack, or allow the baking surface to recover between pizzas.
 
 **Dough sticks to peel:** assembly took too long or flour beneath became wet. Prepare toppings first and launch promptly.
 
@@ -167,9 +167,9 @@ For a larger sheet-pan pizza, expect a thicker bread-like base and longer timing
 
 ## Storage and reheating
 
-USDA FSIS advises refrigerating cooked perishables within two hours and generally using leftovers within three to four days. Cool slices in a shallow container rather than stacking them while steaming hot, then cover once chilled enough to avoid heavy condensation.
+USDA FSIS advises refrigerating cooked perishables within two hours, or within one hour above 90°F (32°C), and using refrigerated leftovers within three to four days. Cool slices in a shallow container rather than stacking them while steaming hot, then cover once chilled enough to avoid heavy condensation.
 
-Reheat in a skillet over medium-low with a lid for the first few minutes to warm the topping, then uncover to re-crisp the base. A preheated oven or toaster oven also works. USDA recommends reheating leftovers to 165°F when temperature verification is relevant.
+Reheat in a skillet over medium-low with a lid for the first few minutes to warm the topping, then uncover to re-crisp the base. A preheated oven or toaster oven also works. USDA recommends reheating leftovers to 165°F (74°C) throughout.
 
 ## Safety and editorial boundary
 
@@ -199,8 +199,6 @@ Hot mushrooms emit steam directly onto raw dough. A brief spread on a plate shed
 
 No. This recipe is limited to the listed commercially supplied cultivated mushrooms. Do not substitute personally foraged mushrooms or morels.
 
-## References
-
 ## Build a species-specific pre-cooking lane
 
 A mixed topping should not mean mixed timing. Sort verified cultivated mushrooms by structure before heating: thin oyster-like fans, dense button or cremini slices, fibrous stem pieces, and branched clusters. Weigh each group separately and cook it in its own lane or batch so one type does not steam while another burns.
@@ -225,6 +223,8 @@ On the first run, photograph the underside, rim, and center at the same interval
 
 Change only one factor on the next pizza: rack height, broiler finish, surface preheat, or dough thickness. If the center remains soft while the underside is done, reduce topping moisture or mass instead of simply baking until the rim dries out. The result should have a set center, browned underside, melted cheese, and mushrooms with visible roasted edges.
 
+## References
+
 FDA outbreak guidance supports the strong boundary around wild-type mushrooms and undercooked morels. FDA produce guidance supports cleaning and refrigeration practices. USDA FSIS supports leftover cooling, storage, and reheating. FoodData Central is the reference for ingredient-matched nutrition work. This editorial recipe has not been independently kitchen-tested; a future test should log dough weight, surface type, mushroom raw and cooked weight, oven temperature, bake time, and bottom-crust result rather than implying a result from the cover image.
 
 1. U.S. Food and Drug Administration. [Investigation of Illnesses: Morel Mushrooms](https://www.fda.gov/food/outbreaks-foodborne-illness/investigation-illnesses-morel-mushrooms-may-2023). Supports the warning about raw or undercooked morels and the need for verified mushroom identity.
@@ -233,4 +233,4 @@ FDA outbreak guidance supports the strong boundary around wild-type mushrooms an
 4. U.S. Department of Agriculture. [FoodData Central](https://fdc.nal.usda.gov/). Reference for future ingredient-matched nutrition calculations; no nutrient claim is inferred from the cover image.
 5. Centers for Disease Control and Prevention. [Morel mushroom outbreak investigation](https://www.cdc.gov/mmwr/volumes/73/wr/mm7310a1.htm).
 
-*Editorial status: reviewed by the MushroomScope editorial team on September 11, 2026; no named chef or test kitchen independently validated this recipe.*
+*Editorial status: reviewed by the MushroomScope editorial team on January 1, 2027; no named chef or test kitchen independently validated this recipe.*

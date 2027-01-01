@@ -5,7 +5,7 @@ keywords: ["how to store homegrown mushrooms", "store mushrooms after harvest", 
 category: growing
 author: "MushroomScope Editorial Team"
 publishDate: 2026-08-09
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 draft: false
 featured: false
 coverOmissionReason: nonessential-rights-unverified
@@ -17,13 +17,13 @@ sources:
     url: "https://www.fda.gov/consumers/consumer-updates/are-you-storing-food-safely"
   - title: "North Carolina Department of Agriculture and Consumer Services — Mushroom Produce Safety Fact Sheet"
     url: "https://www.ncagr.gov/divisions/food-drug-protection/produce-safety-program/NC-Mushroom-Produce-Safety-Fact-Sheet/open"
-  - title: "Penn State Extension — Mushroom Food Safety"
-    url: "https://extension.psu.edu/forage-and-food-crops/mushrooms/food-safety"
+  - title: "FoodSafety.gov — Food Safety During Power Outage"
+    url: "https://www.foodsafety.gov/food-safety-charts/food-safety-during-power-outage"
 faq:
   - question: "Should I wash homegrown mushrooms before refrigerating them?"
     answer: "Do not use washing as a substitute for clean harvesting and handling. If mushrooms need washing before preparation, use clean running water shortly before cooking, then keep the produce and utensils away from raw meat and unclean surfaces."
   - question: "Can I store mushrooms at room temperature after harvest?"
-    answer: "Do not leave perishable harvested mushrooms at room temperature while you decide what to do with them. Refrigerate or freeze perishables promptly; the FDA's two-hour rule is shorter when the air is above 90°F / 32°C."
+    answer: "Do not leave perishable harvested mushrooms at room temperature while you decide what to do with them. Refrigerate or freeze perishables promptly; the FDA sets a two-hour maximum and reduces it to one hour when the air is above 90°F (32°C)."
   - question: "Can I cut off mold or a soft patch and keep the rest?"
     answer: "No. A suspicious, moldy, leaking, slimy, or foul-smelling homegrown crop is a discard-and-isolate situation, not a trimming decision. Appearance and odor cannot reliably rule out foodborne hazards."
 targetSpecies: ["cultivated culinary mushrooms", "oyster mushrooms", "shiitake mushrooms"]
@@ -117,7 +117,7 @@ Do not put warm cooked mushrooms into the same container as the remaining raw ha
 
 Freezing is for a crop that was handled safely first—not for resetting the clock on food left warm or showing spoilage. FDA guidance states that freezing stops bacterial growth but does not kill most bacteria, and quality can decline over time. Prepare and freeze mushrooms using a reliable, species-appropriate cooking or preservation method; then label the package with the date and method.
 
-If a refrigerator has lost power, keep the door closed as much as possible and use a thermometer or the applicable food-safety guidance to decide what to keep. Do not use smell or appearance as the deciding test. When the handling history is uncertain, the safer choice is to discard the food.
+If the refrigerator loses power, keep the door closed and check the actual temperature and outage duration. The [FoodSafety.gov outage chart](https://www.foodsafety.gov/food-safety-charts/food-safety-during-power-outage) distinguishes whole produce, cut vegetables, and cooked leftovers. Use the category that matches how the mushrooms were stored and discard them when their safe handling history is uncertain. Do not use smell or appearance as the deciding test. When the handling history is uncertain, the safer choice is to discard the food.
 
 Freeze in clean food-safe portions sized for one use, remove only the amount needed, and follow the selected preservation method for the cultivated species. Write both harvest and freezing dates on the package. Avoid thawing and refreezing as a routine storage strategy; follow authoritative food-safety guidance when a package has partly thawed or warmed.
 
@@ -148,4 +148,4 @@ A tray that moves between two shelves in the same working refrigerator can keep 
 1. [FDA — Selecting and Serving Produce Safely](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely)
 2. [FDA — Are You Storing Food Safely?](https://www.fda.gov/consumers/consumer-updates/are-you-storing-food-safely)
 3. [North Carolina Department of Agriculture and Consumer Services — Mushroom Produce Safety Fact Sheet](https://www.ncagr.gov/divisions/food-drug-protection/produce-safety-program/NC-Mushroom-Produce-Safety-Fact-Sheet/open)
-4. [Penn State Extension — Mushroom Food Safety](https://extension.psu.edu/forage-and-food-crops/mushrooms/food-safety)
+4. [FoodSafety.gov — Food Safety During Power Outage](https://www.foodsafety.gov/food-safety-charts/food-safety-during-power-outage)

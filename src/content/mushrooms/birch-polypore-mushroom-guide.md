@@ -6,16 +6,22 @@ keywords: ["birch polypore", "Fomitopsis betulina", "birch polypore identificati
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-08-18
-updatedDate: 2026-12-21
-revisionSummary: "Replaced generic templates with verified birch-host evidence, annual tube-layer measurements, brown-rot interpretation, bracket-development geometry, and a clear arboricultural boundary."
+updatedDate: 2027-01-01
+revisionSummary: "Replaced the historical cover with a documented Swedish field photograph and described the limits of the side view."
 draft: false
 featured: false
-coverImage: "../../assets/species/birch-polypore-editorial-v3.png"
-coverAlt: "Three pale Birch polypore brackets with one fine white pore surface visible on a fallen birch log"
-imageCredit: "Original MushroomScope editorial illustration (AI-generated)"
-imageNote: "Visual context only; not evidence for identifying a wild specimen."
+coverImage: "../../assets/species/birch-polypore-field-105607631.jpg"
+coverAlt: "A rounded brown birch polypore bracket growing sideways from a pale, dark-marked birch stem"
+imageCredit: "Jens Ullenius (jensu), Wikimedia Commons and iNaturalist"
+imageSource: "https://commons.wikimedia.org/w/index.php?title=File:Fomitopsis_betulina_105607631.jpg&oldid=1095512836"
+imageSourceUrl: "https://commons.wikimedia.org/w/index.php?title=File:Fomitopsis_betulina_105607631.jpg&oldid=1095512836"
+imageLicense: "CC0 1.0 Universal"
+imageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+imageNote: "Swedish field photograph from iNaturalist observation 65597015, resized for web display. The side profile and birch-like bark are visible. Pore details and the exact tree species are unresolved from this view."
 relatedEntries: ["identification/how-to-identify-mushrooms", "identification/mushroom-identification-safety-checklist", "mushrooms/chanterelle-mushroom-guide", "identification/mushroom-habitat-identification"]
 sources:
+  - title: "Royal Botanic Gardens, Kew — Birch polypore"
+    url: "https://growwild.kew.org/plants/birch-polypore"
   - title: "GBIF — Fomitopsis betulina"
     url: "https://www.gbif.org/species/9819973"
   - title: "NCBI Taxonomy Browser"
@@ -150,7 +156,7 @@ This page does not recommend eating or self-treating with collected brackets. Ol
 
 Assign one observation number to host evidence, whole-tree or whole-log context, bracket upper surface, pore surface, side profile, attachment, measurements, and section. Record whether the bracket was still flexible, whether pores were clean or bruised, and whether multiple development stages shared the same wood. Revisit photographs can establish that a bracket is annual more reliably than memory.
 
-Leave most fruit bodies in place. They produce spores, provide habitat, and document the decay process. Where collection is permitted and justified, one representative specimen with complete context is more useful than stripping a log. The cover image is an AI-generated teaching illustration and cannot substitute for these observations.
+Leave most fruit bodies in place. They produce spores, provide habitat, and document the decay process. Where collection is permitted and justified, one representative specimen with complete context is more useful than stripping a log. The Swedish cover photograph shows the side profile and attachment to a tree with birch-like bark. The view does not resolve pore structure, internal tissue, or the exact tree species.
 
 ## Preserve host evidence with the bracket record
 

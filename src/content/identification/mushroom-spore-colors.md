@@ -5,8 +5,8 @@ keywords: ["mushroom spore print colors and how to record them", "mushroom ident
 category: identification
 author: "MushroomScope Editorial Team"
 publishDate: 2026-07-31
-updatedDate: 2026-12-09
-revisionSummary: "Added a print-to-voucher chain-of-custody protocol, split-print controls, and an audit for keeping deposits, microscopy samples, images, and dried material attached to one collection."
+updatedDate: 2027-01-01
+revisionSummary: "Focused the article on reading print color, replaced inaccessible references, and clarified the emergency response."
 draft: false
 featured: false
 relatedEntries: ["identification/mushroom-gill-types", "identification/how-to-identify-mushrooms", "identification/mushroom-stem-features"]
@@ -17,12 +17,12 @@ imageNote: "Text-only diagram for recording field evidence. It depicts no specie
 sources:
   - title: "CDC — Amanita mushroom poisonings Northern California"
     url: "https://www.cdc.gov/mmwr/volumes/75/wr/mm7520a2.htm"
-  - title: "MushroomExpert — The genus Amanita"
-    url: "https://www.mushroomexpert.com/amanita.html"
+  - title: "USDA Forest Service — Mushrooms of the National Forests in Alaska"
+    url: "https://www.fs.usda.gov/media/225912#page=9"
   - title: "Iowa State University Extension — Tips for Collecting and Identifying Mushrooms"
     url: "https://yardandgarden.extension.iastate.edu/how-to/tips-collecting-and-identifying-mushrooms"
-  - title: "MushroomExpert — Making Spore Prints"
-    url: "https://www.mushroomexpert.com/spore_print.html"
+  - title: "National Capital Poison Center — Wild mushroom warning"
+    url: "https://www.poison.org/articles/wild-mushroom-warning"
   - title: "NCBI Taxonomy Browser"
     url: "https://www.ncbi.nlm.nih.gov/taxonomy"
   - title: "Global Biodiversity Information Facility — Species Search"
@@ -30,7 +30,7 @@ sources:
   - title: "Mushroom Observer"
     url: "https://mushroomobserver.org/"
 faq:
-  - question: "Can mushroom spore print colors and how to record them confirm that a mushroom is edible?"
+  - question: "Can the color of a spore print confirm edibility?"
     answer: "No. This guide organizes observations only. Never eat a wild mushroom unless a qualified local expert has examined the complete specimen in person."
   - question: "Is one photograph enough for identification?"
     answer: "No. Photograph the cap, fertile surface, intact stem base, habitat, substrate, and several developmental stages, and record location and date."
@@ -50,7 +50,7 @@ safetyNotice: "This educational guide cannot authenticate a wild mushroom or det
 
 ## What a spore print can and cannot tell you
 
-As described in [MushroomExpert’s spore-print method](https://www.mushroomexpert.com/spore_print.html), a spore print is a visible mass of microscopic spores released from a mushroom's fertile surface. Its color can separate broad groups and provide a useful checkpoint in an identification key. It does not identify a species by itself, and it never establishes edibility.
+As described by [Iowa State University Extension](https://yardandgarden.extension.iastate.edu/how-to/tips-collecting-and-identifying-mushrooms), a spore print is a visible mass of microscopic spores released from a mushroom's fertile surface. Its color can separate broad groups and provide a useful checkpoint in an identification key. It does not identify a species by itself, and it never establishes edibility.
 
 Many unrelated mushrooms produce deposits described with the same broad word—white, brown, pink, or black. Conversely, field guides may distinguish subtle shades such as rusty brown, tobacco brown, purplish brown, salmon, cream, or lilac-gray. Those distinctions are useful only when the print is dense, clean, viewed under controlled light, and interpreted within the relevant species group.
 
@@ -72,18 +72,9 @@ Aluminum foil is convenient and can be folded for storage, but its reflective su
 
 Label the surface with collection code, date, location, and specimen number before beginning. Do not rely on memory when several caps are printing at once.
 
-## Make the print step by step
+## Capture the color before moving the print
 
-1. Photograph the intact cap, fertile surface, stem, and complete base.
-2. Remove the stem close enough to let the fertile surface sit level without crushing it. Preserve the stem with the voucher.
-3. Place the cap fertile-side down so part of the expected deposit crosses both light and dark backgrounds.
-4. Cover it with a clean bowl or container to reduce drafts and rapid drying. Do not seal it airtight.
-5. Check after several hours. Leave it longer, often overnight, if the cap remains fresh and the deposit is weak.
-6. Lift the cap vertically to avoid smearing the radial pattern.
-7. Photograph the untouched deposit in diffuse daylight or neutral high-quality light with a gray or white reference card if available.
-8. Record the massed color in words before spraying, folding, or moving the print.
-
-A drop of water placed on top of a dry cap is sometimes suggested to encourage release, but excess moisture can produce condensation, bacterial growth, pigments, and misleading stains. Start with naturally fresh material rather than trying to revive a deteriorated specimen.
+Use the [spore print setup](/identification/how-to-make-spore-print/) for specimen preparation. Before moving the deposit, photograph both backgrounds together with a neutral reference if available. Compare dense, dry portions of the same deposit under diffuse light. Write down the color and where it was visible before lifting, folding, or sampling the print. If a sparse deposit looks different on the two backgrounds, keep the shade unresolved.
 
 ## Recognize a genuine deposit
 
@@ -99,7 +90,7 @@ For a woodland example, the [amethyst deceiver guide](/mushrooms/amethyst-deceiv
 
 White deposits are easiest to see over the dark half of the surface. Dense white spores may appear chalky, while a thin layer can look translucent or gray because the background shows through. Cream or pale yellow tones should be judged from a sufficiently heavy deposit, not from a few scattered particles.
 
-The [Amanita genus treatment](https://www.mushroomexpert.com/amanita.html) describes typically pale gills and white spore prints; [CDC documented serious amatoxin poisoning](https://www.cdc.gov/mmwr/volumes/75/wr/mm7520a2.htm) from some foraged Amanita species. Numerous genera produce pale prints, including both edible and toxic species. A white print cannot separate a cultivated-looking mushroom from a dangerous wild lookalike. Combine it with gill attachment, veil structures, stem base, habitat, and a regional key.
+The [USDA Forest Service Alaska guide](https://www.fs.usda.gov/media/225912#page=9) describes pale gills and white spore prints in its *Amanita* examples; [CDC documented serious amatoxin poisoning](https://www.cdc.gov/mmwr/volumes/75/wr/mm7520a2.htm) from some foraged Amanita species. Numerous genera produce pale prints, including both edible and toxic species. A white print cannot separate a cultivated-looking mushroom from a dangerous wild lookalike. Combine it with gill attachment, veil structures, stem base, habitat, and a regional key.
 
 Photograph pale prints without direct flash. Specular glare can wash out cream and make texture look like color.
 
@@ -179,7 +170,7 @@ Chemical reactions and stains should be used only with an appropriate key and sa
 
 ## Integrate the result into identification
 
-After recording the color, return to the complete character set. Compare cap profile and surface, fertile-surface type, gill or pore attachment, stem, ring or volva, complete base, flesh changes, odor observed cautiously, habitat, substrate, host association, region, and season.
+After recording the color, return to the complete character set. Compare cap profile and surface, fertile-surface type, gill or pore attachment, stem, ring or volva, complete base, flesh changes, incidentally observed odor, habitat, substrate, host association, region, and season.
 
 Use the [gill-types guide](/identification/mushroom-gill-types/) for attachment and spacing, the [stem-features guide](/identification/mushroom-stem-features/) for veil and base characters, and the [full identification workflow](/identification/how-to-identify-mushrooms/) to structure the comparison.
 
@@ -189,7 +180,7 @@ If the print conflicts with the hypothesis, keep the mushroom unidentified. Neve
 
 Keep unknown specimens and print equipment away from food areas, children, and pets. Wash hands and clean the workspace after handling. Never taste an unidentified mushroom, and never treat print color as proof that a wild specimen is edible.
 
-For suspected ingestion, contact a poison center or emergency service immediately. Preserve uncooked material, leftovers, cleaning scraps, photographs, and field notes if it is safe to do so. Do not wait for the print to finish and do not wait for social-media replies.
+For suspected ingestion, call a poison center immediately, even without symptoms. Call emergency services if the person collapses, has a seizure, has trouble breathing, or cannot be awakened. Preserve uncooked material, leftovers, cleaning scraps, photographs, and field notes if it is safe to do so. Do not wait for the print to finish and do not wait for social-media replies.
 
 The correct conclusion from a clear print is a documented color group. Species identification requires the rest of the evidence, and a food decision requires qualified local, in-person confirmation.
 

@@ -6,8 +6,8 @@ keywords: ["mushroom tacos", "vegetarian mushroom tacos", "cremini mushroom taco
 category: recipes
 author: "MushroomScope Editorial Team"
 publishDate: 2026-08-13
-updatedDate: 2026-11-10
-revisionSummary: "Added a measured pan-load test, soluble-seasoning timing, and a two-batch service protocol that preserves mushroom browning and tortilla texture."
+updatedDate: 2027-01-01
+revisionSummary: "Consistent oil and browning sequence, clear make-ahead temperature, and one storage section."
 draft: false
 featured: false
 relatedEntries: ["recipes/sauteed-mushrooms-recipe", "mushrooms/cremini-mushroom-guide", "recipes/garlic-butter-oyster-mushrooms"]
@@ -22,15 +22,15 @@ sources:
     url: "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
   - title: "USDA FSIS — Leftovers and Food Safety"
     url: "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety"
-  - title: "USDA FoodData Central — Mushrooms, brown, Italian, or Crimini, exposed to ultraviolet light"
-    url: "https://fdc.nal.usda.gov/fdc-app.html#/food-details/1999632/nutrients"
+  - title: "USDA FSIS — Safe reheating methods"
+    url: "https://ask.fsis.usda.gov/article/What-methods-of-reheating-food-are-safe"
 faq:
   - question: "Which mushrooms are best for mushroom tacos?"
     answer: "Firm cultivated cremini mushrooms are a convenient choice because their earthy flavor stands up to lime and beans. Button mushrooms work too; buy mushrooms sold for eating and never use a taco recipe to identify a wild mushroom."
   - question: "How do I keep mushroom tacos from getting watery?"
     answer: "Cook sliced mushrooms in a wide hot skillet without crowding it, then wait to add salt until they have started to brown. Serve the filling right away and keep watery toppings, such as salsa, separate until the table."
   - question: "Can I make the taco filling ahead?"
-    answer: "Yes. Cool the cooked mushroom-and-bean filling promptly in a shallow covered container, refrigerate it, and reheat only the portion needed until hot. Keep cabbage, lime, and tortillas separate for the best texture."
+    answer: "Yes. Cool the cooked mushroom-and-bean filling promptly in a shallow covered container, refrigerate it, and reheat only the portion needed to 165°F (74°C) throughout. Keep cabbage, lime, and tortillas separate for the best texture."
 mushroomSpecies: ["Agaricus bisporus (cremini mushrooms)"]
 dietaryTags: ["vegetarian", "gluten-free when served with certified gluten-free corn tortillas"]
 recipe:
@@ -139,7 +139,7 @@ For a different cultivated-mushroom taco variation, replace half the cremini mus
 
 ## Storage and reheating
 
-Cool leftover mushroom-and-bean filling promptly, place it in a shallow covered container, and refrigerate it. USDA FSIS advises refrigerating leftovers within two hours (one hour when the temperature is above 90°F / 32°C) and using cooked leftovers within three to four days. Reheat only the portion you plan to eat until hot; keep toppings and tortillas separate, then assemble fresh tacos.
+Cool leftover mushroom-and-bean filling promptly, place it in a shallow covered container, and refrigerate it. USDA FSIS advises refrigerating leftovers within two hours (one hour when the temperature is above 90°F / 32°C) and using cooked leftovers within three to four days. Keep refrigerated leftovers at or below 40°F (4°C). Reheat only the portion you plan to eat to 165°F (74°C) throughout. Keep toppings and tortillas separate, then assemble fresh tacos.
 
 Discard food that was left out too long or has mold, slime, or an off odor. Do not taste questionable leftovers to decide whether they are safe.
 
@@ -157,14 +157,6 @@ The written filling is vegan. Choose plant-based toppings and check the tortilla
 
 Freezing is possible, but the mushrooms and beans will be softer after thawing. For the best taco texture, refrigerate a short-term batch and make only the amount you expect to use within the leftover-storage window.
 
-## Store components separately for safer reheating
-
-Cool the mushroom filling promptly in a shallow covered container and refrigerate it at or below 40°F (4°C). Keep tortillas, cabbage, herbs, salsa, and creamy toppings in separate containers so the filling can be reheated thoroughly without warming ingredients intended to remain cold.
-
-Reheat only the portion needed in a skillet with a measured splash of water or in a vented microwave-safe container, stirring until no cold pockets remain. Warm fresh tortillas separately and assemble immediately. Repeatedly warming and cooling the entire batch reduces quality and adds avoidable handling.
-
-Label leftovers and follow applicable local storage guidance. Discard food with mold, slime, off odor, or unsafe time-temperature history rather than tasting it. If unexpected symptoms follow mushroom consumption, seek appropriate medical advice; possible unidentified wild-mushroom exposure requires prompt poison-control or emergency contact.
-
 ## Control filling moisture before the beans enter
 
 Brown the sliced cremini in a wide skillet until released liquid has evaporated and the contact faces show color. Only then add onion, garlic, cumin, and beans. Beans added while the mushrooms are still shedding water cool the pan and turn their starch into a wet coating. If the skillet bottom remains glossy with liquid after the beans warm through, move the filling to one side and reduce that liquid before folding everything together.
@@ -177,7 +169,7 @@ For eight small tacos, begin with a modest strip of filling down the center rath
 
 The key variable in this filling is exposed pan area per gram of mushrooms. Weigh the sliced mushrooms, spread them in one layer in a cold dry pan, and photograph the coverage before cooking. If pieces overlap across more than roughly one quarter of the surface, divide the load. This is a process checkpoint rather than a universal pan-size rule: a wide skillet, mushroom moisture, slice thickness, burner output and batch temperature all change evaporation.
 
-For each batch, record raw mass, browned mass and elapsed time. Add oil only after the first released water has largely evaporated and the pan sound changes from wet simmering to active sizzling. Salt after that transition so the seasoning dissolves into the small amount of remaining moisture without extending the steaming phase. The useful result is not maximum darkness; it is a browned edge, tender center and no puddle that will soak the tortilla.
+For each batch, record raw mass, browned mass and elapsed time. Heat a measured portion of the oil in each batch before adding the mushrooms. Wait for released water to evaporate before adding the beans. Salt after that transition so the seasoning dissolves into the small amount of remaining moisture without extending the steaming phase. The useful result is not maximum darkness; it is a browned edge, tender center and no puddle that will soak the tortilla.
 
 When scaling, keep the same mushroom mass per batch instead of doubling every ingredient in one pan. Hold the first batch on a warm uncovered tray, then combine it with the drained beans only for the final minute. This protects the browned surface while allowing the beans to pick up lime, cumin and pan fond.
 
@@ -185,10 +177,10 @@ When scaling, keep the same mushroom mass per batch instead of doubling every in
 
 Warm two tortillas, assemble them with weighed filling, cabbage and sauce, and wait three minutes before eating one. Check whether the tortilla cracks, the filling leaks, the cabbage wilts or the sauce obscures browning. Adjust one variable—filling mass, sauce mass or cabbage cut—before building the remaining tacos.
 
-For a longer service, keep tortillas wrapped and warm, filling above serving temperature, and cabbage and lime cold in separate containers. Assemble in small waves. This is safer and more texturally reliable than leaving fully built tacos at room temperature. Refrigerate leftovers promptly in shallow containers, keeping tortillas and wet toppings separate; reheat the filling until steaming and rebuild with fresh crisp components.
+For a longer service, keep tortillas wrapped and warm, filling at or above 140°F (60°C), and cabbage and lime cold in separate containers. Assemble in small waves. This is safer and more texturally reliable than leaving fully built tacos at room temperature. Refrigerate leftovers promptly in shallow containers, keeping tortillas and wet toppings separate; reheat the filling to 165°F (74°C) and rebuild with fresh crisp components.
 
 ## References
 
 1. FDA. [Selecting and Serving Produce Safely](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely). Guidance for choosing, washing, separating, and handling produce.
 2. USDA Food Safety and Inspection Service. [Leftovers and Food Safety](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety). Refrigeration and leftover time limits used in the storage section.
-3. USDA FoodData Central. [Mushrooms, brown, Italian, or Crimini](https://fdc.nal.usda.gov/fdc-app.html#/food-details/1999632/nutrients). Food description for cultivated cremini mushrooms.
+3. USDA FSIS. [Safe reheating methods](https://ask.fsis.usda.gov/article/What-methods-of-reheating-food-are-safe). Temperature for thoroughly reheating the cooked filling.

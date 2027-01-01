@@ -6,8 +6,8 @@ keywords: ["common earthball", "Scleroderma citrinum", "common earthball identif
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-10-12
-updatedDate: 2026-11-09
-revisionSummary: "Added colony transects, rind-failure mapping, host-root confidence records, and stage-specific earthball-versus-puffball decisions."
+updatedDate: 2027-01-01
+revisionSummary: "Corrected the cover description and linked earthball structure and poisoning guidance to institutional references."
 coverImage: "../../assets/species/common-earthball-fungus-guide-field-96685451.jpg"
 coverAlt: "A round ochre earthball with raised scales and a dark patch visible at the top"
 imageCredit: "iNaturalist field photo 96685451 · CC0 1.0"
@@ -28,8 +28,12 @@ sources:
     url: "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
   - title: "Poison Control — Wild Mushroom Warning"
     url: "https://www.poison.org/articles/wild-mushroom-warning"
-  - title: "USDA Forest Service — Fungi research"
-    url: "https://research.fs.usda.gov/"
+  - title: "Missouri Department of Conservation — Common Earthball"
+    url: "https://mdc.mo.gov/discover-nature/field-guide/pigskin-puffball-common-earthball"
+  - title: "Naturalis Biodiversity Center — Scleroderma citrinum"
+    url: "https://mushrooms.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/nsr_taxon.php?epi=137&id=100057"
+  - title: "Lecot et al. — Scleroderma poison-center cases in France"
+    url: "https://link.springer.com/article/10.1007/s11557-025-02116-w"
 faq:
   - question: "What separates an earthball from a puffball?"
     answer: "Common earthball has a thick coarse scaly rind and an interior that becomes dark purple-black; true puffballs differ in skin, internal organization, opening, and microscopic traits."
@@ -65,7 +69,7 @@ edibility:
   notes: "Do not eat. This page cannot clear any wild specimen for food, and cooking does not correct a mistaken identification."
 toxicity:
   level: high
-  notes: "Treat suspected ingestion seriously and contact the relevant poison center, veterinarian, or emergency service promptly."
+  notes: "Call a poison center immediately after suspected human ingestion, even without symptoms. Contact a veterinarian for a pet exposure."
 nutrition:
   summary: "No nutrition profile is provided because this species is not presented as food."
 growingDifficulty:
@@ -120,21 +124,21 @@ If any internal cap, gill, stem, chamber, or layered organization is visible, st
 
 ## Keep poisoning guidance direct
 
-Common earthball is considered poisonous and has been associated with gastrointestinal symptoms. It should not be eaten. Folk preparation, removal of the rind, cooking, or selecting only pale interiors does not make an uncertain specimen safe. Pets and children should not be encouraged to handle or kick mature fruit bodies where exposure is a concern.
+Common earthball is treated as poisonous. A [French poison-center review of Scleroderma cases](https://link.springer.com/article/10.1007/s11557-025-02116-w) reports gastrointestinal symptoms and some other serious effects across cases involving this genus. It should not be eaten. Folk preparation, removal of the rind, cooking, or selecting only pale interiors does not make an uncertain specimen safe. Pets and children should not be encouraged to handle or kick mature fruit bodies where exposure is a concern.
 
-After suspected ingestion, contact a poison center, veterinarian, or emergency medical service as appropriate. Retain intact specimens, cross-sections, meal remnants, photographs, site details, and timing. Do not wait for symptoms or an online identification before seeking professional advice.
+After suspected human ingestion, call a poison center immediately. Call emergency services if the person collapses, has a seizure, has trouble breathing, or cannot be awakened. Contact a veterinarian for an animal exposure. Retain intact specimens, cross-sections, meal remnants, photographs, site details, and timing. Do not wait for symptoms or an online identification before seeking professional advice.
 
 ## Use microscopy and regional records at species level
 
-Several Scleroderma species overlap in color and scaling. Spore size and ornament, wall structure, base, ecology, and region may be required to distinguish them. Mature spores are useful, but opening a fruit body releases a dense cloud; work outdoors or in controlled laboratory conditions and avoid inhalation.
+Several Scleroderma species overlap in color and scaling. Spore size and ornament, wall structure, base, ecology, and region may be required to distinguish them. Spore study belongs in an appropriately controlled lab. Leave a dry, powdering fruit body intact in the field and photograph any natural rupture without deliberately releasing spores.
 
 Occurrence databases help establish where named records exist, yet records vary in verification quality. Confirm the current name, voucher, identifier, coordinates, and geographic plausibility. If the evidence supports only Scleroderma, a careful genus-level record is better than a forced species name.
 
 ## Create a repeatable earthball field record
 
-Number each fruit body before cutting. Record maximum width and height, rind thickness, scale dimensions, internal color, odor without tasting, base form, cord thickness, soil, slope, drainage, tree evidence, weather, and maturity. Photograph an untouched group, a cleaned base, a full vertical section, and a surface macro under neutral light.
+Number each fruit body before cutting. Record maximum width and height, rind thickness, scale dimensions, internal color, incidentally noticed odor, base form, cord thickness, soil, slope, drainage, tree evidence, weather, and maturity. Photograph an untouched group, a cleaned base, a full vertical section, and a surface macro under neutral light.
 
-The AI cover is an editorial reconstruction, not a voucher or proof that the species occurs at a location. A publishable observation should connect images, notes, specimen, microscopy when needed, and a regional identification path.
+The cover is a real community-documented field image showing the scaly rind and a dark opening. It does not show a complete section, attachment or microscopic characters. A publishable observation should connect images, notes, specimen, microscopy when needed, and a regional identification path.
 
 ## Section the rind on a measured axis
 
@@ -154,11 +158,9 @@ Photograph a sheltered and exposed fruit body under the same diffuse light. Dry 
 
 If the identification will support a range record, retain a mature dried voucher with rind, gleba, base, and habitat photographs. Microscopic spore ornamentation should be measured from mature material with calibrated optics and a stated sample size. An immature white gleba will not provide the same spore evidence, so developmental stage belongs beside every measurement.
 
-## Frequently asked questions
-
 ## Measure rind and gleba development by maturity class
 
-Divide a local group into externally intact, beginning-to-crack, and openly powdering stages without assuming they are identical. For a lawful representative from each class, measure maximum width, fruit-body height, rind thickness at the top and side, scale width, base depth, and the proportion of pale versus dark gleba. Photograph every section with one color card and scale. These measurements turn “thick skinned” and “dark inside” into observations that can be compared with a regional key.
+Divide a local group into externally intact, beginning-to-crack, and openly powdering stages without assuming they are identical. Record maximum width, fruit-body height, and visible scales across all stages. Where lawful, section only intact, non-powdering representatives for rind thickness and the proportion of pale and dark gleba. Record natural openings from a distance. Photograph every section with one color card and scale. These measurements turn “thick skinned” and “dark inside” into observations that can be compared with a regional key.
 
 The sectioning knife must be cleaned between specimens if material will be retained for study; otherwise dark spores from a mature earthball can contaminate a pale section. Label halves immediately. A young fruit body that shows organized gills or a stem is removed from the earthball series and treated as an enclosed agaric, with Amanita safety precautions.
 
@@ -175,6 +177,8 @@ Laboratory examination should use appropriate containment and a small labeled sa
 Occurrence near oak, beech, birch, or pine is meaningful only when the tree and soil evidence are recorded. Note dominant trees, distance to trunks, litter, visible roots, slope, drainage, compaction, and any acidic-soil indicators available from site records. A path bank can expose mineral soil and concentrate fruit bodies without representing the wider stand evenly.
 
 Map specimens rather than reporting a vague colony. Repeated fruiting in the same root neighborhood can support an ecological association, while one earthball transported in mulch cannot. Public distribution maps are shaped by observer effort, access, and taxonomic revision; absence of a dot is not proof of biological absence, and presence of a dot is not confirmation of a new specimen.
+
+## Frequently asked questions
 
 ### What separates an earthball from a puffball?
 
@@ -222,6 +226,7 @@ For an outer wall that opens into star-like rays around a separate central spore
 2. National Center for Biotechnology Information. [Taxonomy record for *Scleroderma citrinum*](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Scleroderma+citrinum). Taxonomic placement and linked sequence context.
 3. North American Mycological Association. [Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Poisoning patterns and response context.
 4. Poison Control. [Wild mushroom warning](https://www.poison.org/articles/wild-mushroom-warning). Immediate response principles after a suspected ingestion.
-5. USDA Forest Service. [Fungi research](https://research.fs.usda.gov/). Forest ecology and wood- or soil-fungus research context.
+5. Missouri Department of Conservation. [Common Earthball](https://mdc.mo.gov/discover-nature/field-guide/pigskin-puffball-common-earthball). Rind, interior changes, and woodland occurrence.
+6. Naturalis Biodiversity Center. [Scleroderma citrinum](https://mushrooms.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/nsr_taxon.php?epi=137&id=100057). Morphology and habitat.
 
 *Editorial status: MushroomScope editorial review only; no named mycologist or clinician reviewed this page. Corrections are welcomed and material changes are recorded in the page history.*

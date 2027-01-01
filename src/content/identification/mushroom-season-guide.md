@@ -6,8 +6,8 @@ keywords: ["mushroom season guide", "when do mushrooms grow", "mushroom fruiting
 category: identification
 author: "MushroomScope Editorial Team"
 publishDate: 2026-08-04
-updatedDate: 2026-12-24
-revisionSummary: "Added comparable revisit rules, detection denominators, and a worked phenology summary that keeps weather and search effort separate."
+updatedDate: 2027-01-01
+revisionSummary: "Replaced inaccessible regional references and clarified the early poison-response step."
 draft: false
 featured: false
 relatedEntries: ["identification/mushroom-habitat-identification", "identification/mushroom-photo-checklist", "identification/how-to-identify-mushrooms"]
@@ -18,10 +18,10 @@ imageNote: "Original text-only documentation diagram. It depicts no species and 
 sources:
   - title: "US Forest Service Research — Collecting and Describing Macrofungi"
     url: "https://research.fs.usda.gov/treesearch/7111"
-  - title: "Penn State Extension — Forest Mycology 101"
-    url: "https://extension.psu.edu/forest-mycology-101"
-  - title: "Penn State Extension — Fall Fungus Among Us"
-    url: "https://extension.psu.edu/fall-fungus-among-us"
+  - title: "University of Illinois Extension — Spring morel timing"
+    url: "https://extension.illinois.edu/news-releases/edible-wild-mushrooms-are-more-just-your-next-meal"
+  - title: "National Capital Poison Center — Wild mushroom warning"
+    url: "https://www.poison.org/articles/wild-mushroom-warning"
   - title: "University of Minnesota Extension — Gathering Wild-Grown Plants and Fungi"
     url: "https://extension.umn.edu/natural-resources/goods-your-woods"
 faq:
@@ -66,7 +66,7 @@ This is a way to plan repeated observations in temperate North America, not a sp
 
 For a concrete example, the [morel guide](/mushrooms/morel-mushroom-guide/) shows why spring timing must be recorded alongside cap structure, interior anatomy, habitat, region and false-morel exclusions rather than used as an identification shortcut.
 
-As soil thaws and leaf litter becomes moist, some fungi may fruit. Look for the context: fallen wood, last year's leaf layer, particular trees, ground disturbance, and the sequence of warm and cool days. Penn State's forest-mycology material gives morels in central Pennsylvania as a local spring example, while also tying their appearance to particular trees. That is a regional observation, not a rule to export elsewhere.
+As soil thaws and leaf litter becomes moist, some fungi may fruit. Look for the context: fallen wood, last year's leaf layer, particular trees, ground disturbance, and the sequence of warm and cool days. University of Illinois Extension reports that spring morel observations can start earlier in southern Illinois and move north as the weather changes. That is a regional observation, not a rule to export elsewhere.
 
 Spring is a good time to begin a site log because the vegetation and weather changes are obvious. Photograph the intact specimen from above, below, and at the base, then photograph the surrounding substrate and nearby plants. Do not infer a name from a spring date or a honeycomb-like cap.
 
@@ -78,7 +78,7 @@ The same site can produce different-looking fruiting bodies as they age, dry, or
 
 ### Autumn: abundance does not reduce the identification burden
 
-In many temperate forests, cooler weather and renewed moisture make autumn a visibly busy time. That does not make autumn mushrooms easier to identify. Penn State Extension emphasizes that the chance of misidentification is high enough that its Master Gardener program does not identify mushrooms, and it recommends experienced local guidance and reliable references instead.
+In many temperate forests, cooler weather and renewed moisture make autumn a visibly busy time. That does not make autumn mushrooms easier to identify. The same autumn walk can reveal multiple similar-looking species. Treat each observation as a separate identification question.
 
 When several mushrooms appear together, record each distinct kind separately. Similar-looking mushrooms can share a log, lawn, or leaf litter. Keep a number with every photo set; do not combine features from two specimens into one imagined identification.
 
@@ -163,15 +163,15 @@ Validate the final visit table with the [observation data validation checklist](
 
 ## Safety and next steps
 
-Never eat a wild mushroom based on season, habitat, photographs, a single feature, or an online match. Penn State Extension's safety guidance is direct: online identification is not a sound route to deciding what is edible, and experience distinguishing dangerous species matters. Keep complete photos and notes, use a current regional field guide, and seek qualified local, in-person identification before any consumption.
+Never eat a wild mushroom based on season, habitat, photographs, a single feature, or an online match. The National Capital Poison Center advises against eating wild mushrooms unless a qualified expert identifies them. Keep complete photos and notes, use a current regional field guide, and seek qualified local, in-person identification before any consumption.
 
-If a person may have eaten an unidentified wild mushroom, seek urgent local medical or poison-control advice. Do not wait for a seasonal prediction, social-media response, or web-page comparison. Retain uncooked material, leftovers, and photographs if it is safe to do so for professionals.
+If a person may have eaten an unidentified wild mushroom, call a poison center immediately, even without symptoms. Do not wait for a seasonal prediction, social-media response, or web-page comparison. Retain uncooked material, leftovers, and photographs if it is safe to do so for professionals.
 
 Season labels should remain tied to region and host ecology. The [Matsutake guide](/mushrooms/matsutake-mushroom-guide/) shows how repeated transects, rainfall context and fruiting-arc records are more useful than treating “autumn” as a universal date window.
 
 ## References
 
 1. [US Forest Service Research — Collecting and describing macrofungi](https://research.fs.usda.gov/treesearch/7111)
-2. [Penn State Extension — Forest Mycology 101](https://extension.psu.edu/forest-mycology-101)
-3. [Penn State Extension — Fall Fungus Among Us](https://extension.psu.edu/fall-fungus-among-us)
+2. [University of Illinois Extension — Spring morel timing](https://extension.illinois.edu/news-releases/edible-wild-mushrooms-are-more-just-your-next-meal)
+3. [National Capital Poison Center — Wild mushroom warning](https://www.poison.org/articles/wild-mushroom-warning)
 4. [University of Minnesota Extension — Gathering wild-grown plants and fungi](https://extension.umn.edu/natural-resources/goods-your-woods)

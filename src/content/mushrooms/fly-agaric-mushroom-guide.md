@@ -6,8 +6,8 @@ keywords: ["fly agaric", "Amanita muscaria", "fly agaric identification", "red m
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-10-15
-updatedDate: 2026-11-22
-revisionSummary: "Added a cap-to-bulb vertical section ledger, regional color-form conflict table, and fixed-camera rain-wash series while preserving specimen-linked toxicology boundaries."
+updatedDate: 2027-01-01
+revisionSummary: "Bounded regional fly agaric traits to field and phylogenetic references and linked the emergency advice to clinical evidence."
 coverImage: "../../assets/species/fly-agaric-field-439733397.jpg"
 coverAlt: "A group of red, white-spotted caps with pale stems on a woodland floor"
 imageCredit: "iNaturalist field photo 439733397 · CC0 1.0"
@@ -20,8 +20,12 @@ draft: false
 featured: false
 relatedEntries: ["identification/amanita-identification-guide", "identification/mushroom-veils-rings-guide", "identification/poisonous-mushroom-warning-signs", "identification/mushroom-identification-safety-checklist"]
 sources:
-  - title: "USDA Forest Service — Amanita muscaria ecology"
-    url: "https://www.fs.usda.gov/wildflowers/beauty/mushrooms/amanita_muscaria.shtml"
+  - title: "USDA Forest Service — Eastern forest macrofungi field guide"
+    url: "https://www.nrs.fs.usda.gov/pubs/gtr/gtr_nrs79r.pdf#page=14"
+  - title: "Geml et al. — Fly agaric lineages and overlapping traits"
+    url: "https://pubmed.ncbi.nlm.nih.gov/16367842/"
+  - title: "New Phytologist — European fly agaric in introduced range"
+    url: "https://nph.onlinelibrary.wiley.com/doi/full/10.1111/nph.71064"
   - title: "NCBI Taxonomy Browser — Amanita muscaria"
     url: "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Amanita+muscaria"
   - title: "NAMA — Mushroom Poisoning Syndromes"
@@ -40,7 +44,7 @@ faq:
   - question: "Does fly agaric contain the deadly amatoxins of death caps?"
     answer: "Its characteristic syndrome is different from amatoxin poisoning, but that distinction does not make it safe. Mixed collections and mistaken Amanita identifications create additional danger."
   - question: "What should I do after a suspected fly agaric ingestion?"
-    answer: "After suspected human ingestion, contact a local poison center immediately, even without symptoms. Call emergency services for severe symptoms. For a pet, contact a veterinarian. Keep specimens, photographs, packaging, and timing details if safe."
+    answer: "After suspected human ingestion, contact a local poison center immediately, even without symptoms. Call emergency services if the person collapses, has a seizure, has trouble breathing, or cannot be awakened. For a pet, contact a veterinarian. Keep specimens, photographs, packaging, and timing details if safe."
 scientificName: "Amanita muscaria"
 commonNames: ["Fly agaric", "Fly amanita"]
 taxonomy: { kingdom: Fungi, phylum: Basidiomycota, class: Agaricomycetes, order: Agaricales, family: Amanitaceae, genus: Amanita }
@@ -48,7 +52,7 @@ identification:
   summary: "A red- to orange-capped Amanita with pale universal-veil patches, free white gills, a skirtlike ring, white spores, and a bulbous base marked by concentric veil zones, usually near ectomycorrhizal trees."
   keyFeatures: ["Red to orange cap", "Pale removable veil warts", "Free white gills", "White skirtlike ring", "Bulb with concentric veil zones", "White spore deposit"]
 appearance:
-  cap: "Often 8–20 cm wide, initially globose to convex and later broadly convex or flat, red to orange or yellowish in regional forms, commonly carrying irregular white to cream veil remnants."
+  cap: "Initially globose to convex and later broadly convex or flat. Document cap color and veil remnants against a key for the local muscarioid group."
   hymenium: "Crowded white to cream gills that are free or nearly free from the stem, with shorter gills between full-length plates."
   stem: "White, ringed, usually with a swollen base encircled by shaggy or concentric universal-veil zones rather than a clean free sac."
   flesh: "White and relatively firm when fresh; cap skin pigment generally does not extend deeply through the flesh."
@@ -104,7 +108,7 @@ The [veil and ring guide](/identification/mushroom-veils-rings-guide/) explains 
 
 ## Excavate the complete bulb before naming an Amanita
 
-Never snap an Amanita at ground level when identification matters. Loosen soil around the stem and lift the whole base. Fly agaric commonly has a bulb with shaggy shelves or concentric rings of universal-veil tissue. That differs from the distinct free, saclike volva expected in destroying-angel and death-cap groups, although soil and damage can obscure both patterns.
+Where collection is lawful, loosen soil around the stem and lift the intact base for documentation. Fly agaric commonly has a bulb with shaggy shelves or concentric rings of universal-veil tissue. That differs from the distinct free, saclike volva expected in destroying-angel and death-cap groups, although soil and damage can obscure both patterns.
 
 Photograph the uncleaned base first, then brush only enough soil away to show its architecture. Measure bulb width and stem width above it. Cut one specimen lengthwise to reveal the bulb outline, solid or hollow regions, insect channels, and whether cap pigment penetrates the flesh. Label every image to the same specimen; a cap from one mushroom and base from another cannot make a reliable composite record.
 
@@ -114,13 +118,13 @@ Our [Amanita identification guide](/identification/amanita-identification-guide/
 
 Fly agaric is ectomycorrhizal: its mycelium exchanges resources with living tree roots. Record nearby birch, pine, spruce, fir, and other plausible hosts, including planted trees in parks and roadsides. Measure distance to trunks and note whether roots may extend under lawns or paths. Fruiting from soil near buried roots is not the same as growing from dead wood.
 
-Host context explains broad distribution and introductions. The fungus can travel with compatible nursery trees, so a record outside a familiar native range should not be dismissed. At the same time, the name *A. muscaria* has been applied broadly to color forms and related lineages. Use a current regional key and treat a location pin in a global database as occurrence context, not proof of identity.
+Host context matters outside the native range as well. A [South African field and phylogenetic study](https://nph.onlinelibrary.wiley.com/doi/full/10.1111/nph.71064) documents an introduced lineage associated with planted trees. At the same time, the name *A. muscaria* has been applied broadly to color forms and related lineages. Use a current regional key and treat a location pin in a global database as occurrence context, not proof of identity.
 
 ## Separate regional muscarioid taxa and lookalikes
 
 Start with falsifying characters. Yellow gills and a yellow stem shift attention toward Caesar-type Amanitas rather than fly agaric. A complete free sac at the base demands a different Amanita comparison. A red Russula lacks ring and volva and breaks with a brittle, chalklike texture. A ringless, smaller warted Amanita may fit another regional species.
 
-Within the muscarioid group, cap color alone is poor resolution. Peach, orange, yellow, and red material can belong to regional taxa whose limits have changed with molecular work. Compare veil-remnant color and form, bulb zones, ring, cap-margin striation, spores, host, and geography. A responsible conclusion may be “*Amanita muscaria* group” pending microscopy or sequencing.
+Within the muscarioid group, cap color alone is poor resolution. A [fly agaric phylogenetic study](https://pubmed.ncbi.nlm.nih.gov/16367842/) found lineages that overlap in geography and share cap and wart colors in Alaska. Use current names from a regional key. Compare veil-remnant color and form, bulb zones, ring, cap-margin striation, spores, host, and geography. A responsible conclusion may be “*Amanita muscaria* group” pending microscopy or sequencing.
 
 Do not use a taste test. Do not infer safety because wildlife has fed on a cap. Animal physiology, dose, and behavior do not validate a human food decision.
 
@@ -132,7 +136,7 @@ If no deposit appears, report “no deposit obtained.” Cold, dry, immature, wa
 
 ## Understand the toxicology without turning it into folklore
 
-Fly agaric poisoning is associated chiefly with ibotenic acid and muscimol. Reported effects can include nausea, vomiting, confusion, agitation, drowsiness, impaired coordination, hallucinations, and altered consciousness. Onset, mixture of effects, and severity vary with material, amount, preparation, and patient. Children and pets face particular risk because a small amount can represent a larger dose per body weight.
+Fly agaric poisoning is associated chiefly with ibotenic acid and muscimol. The [CDC Minnesota case investigation](https://www.cdc.gov/mmwr/volumes/68/wr/mm6821a4.htm) describes illness after ingestion in a specific episode. Reported effects can include nausea, vomiting, confusion, agitation, drowsiness, impaired coordination, hallucinations, and altered consciousness. Onset, mixture of effects, and severity vary with material, amount, preparation, and patient. Children and pets face particular risk because a small amount can represent a larger dose per body weight.
 
 This is not the classic delayed amatoxin syndrome associated with death caps and some destroying angels. That toxicologic distinction is important for clinicians, but it is not a safety endorsement. A mixed basket can contain more than one Amanita, a common name can be wrong, and home processing is too variable to serve as a medical guarantee.
 
@@ -173,7 +177,7 @@ The analysis should report association strength, not a proved root connection. A
 
 If exposure occurs, keep the clinical timeline separate from the field identification hypothesis. Record who was exposed, approximate time, amount if known, symptoms, preparation, and whether the meal may contain several species. Link photographs, raw remnants, cooked leftovers, and each numbered field specimen without trying to diagnose the syndrome from the page.
 
-Contact poison control or emergency services promptly and follow their instructions. The value of the field packet is traceability: responders can see whether the red cap, white gills, ring, complete bulb, and retained material came from the same mushroom. It must never delay care or imply that *A. muscaria* excludes a more dangerous mixed collection.
+Call a poison center immediately and follow its instructions. Use emergency services for collapse, seizures, difficulty breathing or inability to awaken. The value of the field packet is traceability: responders can see whether the red cap, white gills, ring, complete bulb, and retained material came from the same mushroom. It must never delay care or imply that *A. muscaria* excludes a more dangerous mixed collection.
 
 ## Build a cap-to-bulb vertical section ledger
 
@@ -197,10 +201,10 @@ The series can demonstrate veil-patch movement or loss on that specimen. It cann
 
 For veil evidence, map each cap patch and basal fragment to a numbered specimen before handling. Rain can remove cap warts while soil hides volval zones, so a mixed patch should not be reconstructed from the best cap on one mushroom and the best base on another. Whole-specimen linkage is more informative than a composite portrait.
 
-1. USDA Forest Service. [Fly agaric ecology and morphology](https://www.fs.usda.gov/wildflowers/beauty/mushrooms/amanita_muscaria.shtml). Host and field context.
+1. USDA Forest Service. [Eastern forest macrofungi field guide](https://www.nrs.fs.usda.gov/pubs/gtr/gtr_nrs79r.pdf#page=14). Regional morphology and host context.
 2. NCBI. [Taxonomy Browser: *Amanita muscaria*](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Amanita+muscaria). Nomenclatural checkpoint.
 3. North American Mycological Association. [Mushroom poisoning syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Syndrome overview and response context.
 4. CDC. [Acute intoxications from Amanita muscaria mushrooms](https://www.cdc.gov/mmwr/volumes/68/wr/mm6821a4.htm). Confirmed ingestion and clinical effects.
 5. GBIF. [*Amanita muscaria* species record](https://www.gbif.org/species/8168319). Distribution context with record-quality limits.
 
-*Editorial review: October 15, 2026. This page has no named expert or clinical reviewer and should be checked against current regional taxonomy and poison-control guidance.*
+*Editorial review: January 1, 2027. This page has no named expert or clinical reviewer and should be checked against current regional taxonomy and poison-control guidance.*
