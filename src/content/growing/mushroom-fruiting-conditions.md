@@ -6,13 +6,15 @@ keywords: ["mushroom fruiting conditions", "mushroom humidity and fresh air", "m
 category: growing
 author: "MushroomScope Editorial Team"
 publishDate: 2026-07-31
-updatedDate: 2026-12-25
+updatedDate: 2027-01-01
 revisionSummary: "Separate crop-zone readings from room moisture and record refill or drainage events."
 draft: false
 coverOmissionReason: nonessential-rights-unverified
 featured: false
 relatedEntries: ["growing/grow-oyster-mushrooms-home", "growing/mushroom-growing-temperature", "growing/mushroom-growing-troubleshooting", "growing/when-to-harvest-mushrooms"]
 sources:
+  - title: "Cornell Small Farms — Indoor Production"
+    url: "https://smallfarms.cornell.edu/resources/indoor-production/"
   - title: "US EPA — A Brief Guide to Mold, Moisture and Your Home"
     url: "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home"
   - title: "Cornell Small Farms — Specialty Mushroom Cultivation"
@@ -89,7 +91,7 @@ Use a hygrometer to track change over time, not to chase a number copied from an
 
 ### Fresh air: exchange is not the same as a fan pointed at the crop
 
-Growing cultures need a supplier-appropriate exchange of air. A fan that dries one side of a block is a different intervention from a room that trades stale air for fresh air more evenly. When a healthy crop appears stretched, cramped, or slow, do not diagnose the cause from one feature alone. Check the named culture’s instructions, review the room’s airflow pattern, and make a single documented adjustment.
+Use the supplier’s exchange guidance. [Cornell’s indoor production overview](https://smallfarms.cornell.edu/resources/indoor-production/) explains why ventilation and humidification need to work together. A fan that dries one side of a block is a different intervention from a room that trades stale air for fresh air more evenly. When a healthy crop appears stretched, cramped, or slow, do not diagnose the cause from one feature alone. Check the named culture’s instructions, review the room’s airflow pattern, and make a single documented adjustment.
 
 More misting cannot compensate for inadequate exchange, and sealing a grow space to retain moisture can make the air problem worse. Balance is the target: enough exchange for the culture’s stage without creating an avoidable drying draft.
 
@@ -109,7 +111,7 @@ Avoid rapid swings as a casual troubleshooting tactic. For a healthy batch, chan
 
 A room sensor and a chamber sensor answer different questions. At the beginning and end of one normal cycle, record both temperatures and humidity readings with timestamps. Write down where water is visible: lid, catch tray, fruiting face, or outside wall. A wet wall and a dry-looking crop face can occur together because they occupy different locations. A wet sensor is a reason to flag its reading and follow the device instructions before interpreting the next measurement.
 
-Treat the room as a separate constraint. If condensation appears on a window or water escapes the chamber, record the affected surface, stop the trial and address the source of dampness. Do not compensate for a damp room by sealing the fruiting chamber. If the room stays dry but the crop reading drifts when a vent or door opens, record that event and compare the next undisturbed cycle under the same supplier-supported settings. The [fruiting chamber water log](/growing/mushroom-fruiting-chamber-water-log/) distinguishes refill and drainage events from a change in the crop's environment.
+Treat surrounding room moisture as a separate constraint. The [EPA household moisture guide](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home) applies to the building; the crop settings come from the supplier. If condensation appears on a window or water escapes the chamber, record the affected surface, stop the trial and address the source of dampness. Do not compensate for a damp room by sealing the fruiting chamber. If the room stays dry but the crop reading drifts when a vent or door opens, record that event and compare the next undisturbed cycle under the same supplier-supported settings. The [fruiting chamber water log](/growing/mushroom-fruiting-chamber-water-log/) distinguishes refill and drainage events from a change in the crop's environment.
 
 ## A conservative adjustment sequence
 
@@ -161,7 +163,7 @@ After adjusting air, humidity, light, or temperature, define when the crop will 
 
 ## Compare the chamber with an empty-system test
 
-Before loading a valuable block, run the clean empty chamber through a normal cycle. Map minimum and maximum temperature and humidity at several shelf positions, inspect condensation and drainage, verify timers after a power interruption, and confirm air does not blow directly on the fruiting opening. Correct unsafe water or electrical behavior before cultivation.
+Before loading a valuable block, run the clean empty chamber through a normal cycle. Map minimum and maximum temperature and humidity at several shelf positions, inspect condensation and drainage, check the manufacturer-documented restart behavior before relying on a timer, and confirm air does not blow directly on the fruiting opening. Correct unsafe water or electrical behavior before cultivation.
 
 ## References
 

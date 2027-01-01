@@ -6,7 +6,7 @@ keywords: ["mushroom growing temperatures", "mushroom incubation temperature", "
 category: growing
 author: "MushroomScope Editorial Team"
 publishDate: 2026-08-07
-updatedDate: 2026-12-27
+updatedDate: 2027-01-01
 revisionSummary: "Added a post-change comparison method that preserves probe location, stage and observation duration."
 draft: false
 featured: false
@@ -65,7 +65,7 @@ Cornell’s cultivation material, for example, describes shiitake blocks as unus
 
 Put the source of every number in the log. A room thermometer describes the air where the block sits. A clean probe used according to its instructions can describe the material at a documented location. Neither reading is automatically the “real” temperature for every part of a grow.
 
-During active colonization, microbial and fungal activity, block size, shelving, and airflow can make a substrate reading differ from the room. Penn State explains the same monitoring logic for commercial *Agaricus*: growers use multiple substrate measurements and make air-management decisions from both the average and warmer locations. A home setup does not need commercial controls, but it benefits from the same distinction: do not guess that air temperature equals block temperature.
+During active colonization, microbial and fungal activity, block size, shelving, and airflow can make a substrate reading differ from the room. [Penn State’s commercial *Agaricus* guide](https://extension.psu.edu/seeding-substrate-and-management-of-growing-agaricus-bisporus) describes the same monitoring distinction during the spawn run: growers use multiple substrate measurements and make air-management decisions from both the average and warmer locations. Keep home observations labeled as air or substrate readings. For an intact purchased block, record air conditions and use a substrate measurement only if the supplier specifies a supported method.
 
 A compact log can look like this:
 
@@ -118,7 +118,7 @@ If a batch becomes suspect, keep it away from clean cultures, avoid tasting or h
 
 ## Calibrate decisions to the sensor, not just the display
 
-Compare the working sensor with a trusted reference at relevant temperatures and record its offset, placement, and check date. Air, substrate core, shelf, and room readings answer different questions. If a value is implausible, verify the instrument before changing heaters or cooling and risking a large uncontrolled swing.
+Compare the working sensor and a checked reference side by side after both stabilize. Record the observed difference, placement and date without treating a one-point comparison as a calibration across the full range. Air, substrate core, shelf, and room readings answer different questions. If a value is implausible, verify the instrument before changing heaters or cooling and risking a large uncontrolled swing.
 
 ## Map response time before interpreting a spike
 

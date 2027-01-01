@@ -5,7 +5,7 @@ keywords: ["mushroom grow room sensors","humidity sensor calibration","mushroom 
 category: growing
 author: "MushroomScope Editorial Team"
 publishDate: 2026-09-17
-updatedDate: 2026-10-28
+updatedDate: 2027-01-01
 revisionSummary: "Added response-time testing, condensation recovery, cable-and-wireless fault separation, and a sensor replacement decision protocol."
 draft: false
 featured: false
@@ -19,15 +19,15 @@ sources:
   - title: "Cornell controlled-environment cultivation"
     url: "https://smallfarms.cornell.edu/resources/methods-of-commercial-mushroom-cultivation-in-the-northeastern-united-states/2-seven-stages-of-cultivation/"
 faq:
-  - question: "Measure the crop zone, not the room average?"
+  - question: "Why measure at the crop?"
     answer: "A sensor reports conditions at its own sensing element, not everywhere in a grow room. Shelves, crop blocks, fog outlets, doors, lights, fans, and exhaust paths create gradients."
-  - question: "Map gradients before choosing locations?"
+  - question: "How should I map the room before placing sensors?"
     answer: "Begin with a temporary mapping survey. Place checked loggers at upper, middle, and lower shelves; near supply and return air; and at the center and edges of loaded racks."
-  - question: "Humidity sensors need protection and verification?"
+  - question: "Where should I place a humidity probe?"
     answer: "Relative-humidity probes can drift or respond slowly after condensation. Keep them out of direct fog and droplets, allow air around the housing, and follow the manufacturer’s operating range."
-  - question: "Carbon-dioxide readings depend on airflow?"
+  - question: "Where should a crop-control carbon dioxide sensor go?"
     answer: "Carbon-dioxide concentration can differ sharply between a breathing cluster, a stagnant corner, and exhaust air. Mount a crop-control sensor where representative air moves past it without receiving a direct jet."
-  - question: "Temperature needs air and substrate context?"
+  - question: "Do air and substrate temperatures tell me the same thing?"
     answer: "Air temperature does not equal substrate core temperature. Colonizing blocks generate metabolic heat, and wet-bulb effects near fog can cool a probe."
 targetSpecies: ["cultivated gourmet mushroom crops", "oyster mushroom fruiting blocks", "shiitake production blocks"]
 difficulty: moderate
@@ -84,7 +84,7 @@ If core temperature is part of the decision, sample a predefined representative 
 
 ## Calibration, adjustment, and verification differ
 
-Calibration compares an instrument with a traceable reference and may produce a correction; adjustment changes the instrument; verification confirms performance afterward. A two-meter agreement is not traceability when both may share the same bias. Retain certificates, reference uncertainty, date, technician or method, as-found and as-left results, and the acceptable tolerance for the cultivation decision.
+A formal calibration establishes how readings relate to a reference with documented uncertainty; adjustment changes the instrument; verification confirms performance afterward. Agreement between two meters is a field comparison. NIST traceability requires a documented calibration chain and associated uncertainties. Retain certificates, reference uncertainty, date, technician or method, as-found and as-left results, and the acceptable tolerance for the cultivation decision.
 
 ### Set tolerance from the decision being made
 
@@ -132,33 +132,31 @@ Define acceptance before testing: allowed offset, repeatability, response time, 
 
 Replacement is appropriate when the probe cannot meet the acceptance band, shows unstable output, has compromised housing, or lacks traceable service information for a critical control. Keep the retired serial number in the batch record so later crop deviations can be traced to the actual instrument.
 
-## Frequently asked questions
-
 ## Commission sensors before trusting automation
 
 Before a controller is allowed to switch fog, heat, cooling, or exhaust, observe the room with the controller in manual mode and compare each control sensor with a checked independent logger. Test normal set points, recovery after a door opening, humidifier shutdown, exhaust response, and alarm delivery. Confirm that a failed or disconnected probe produces a safe state rather than continuous heating or fogging.
 
 Document controller deadband, minimum run time, sensor offset, alarm delay, and the physical output each relay controls. Photograph the installed probe location and label the record—not the public image—with its identifier. Recommission after moving racks, changing airflow, replacing fog equipment, updating firmware, or discovering a material drift. Automation can repeat a measurement error with exceptional consistency; commissioning is what connects the reading to the crop zone.
 
-### Measure the crop zone, not the room average?
+## Frequently asked questions
+
+### Why measure at the crop?
 
 A sensor reports conditions at its own sensing element, not everywhere in a grow room. Shelves, crop blocks, fog outlets, doors, lights, fans, and exhaust paths create gradients.
 
-### Map gradients before choosing locations?
+### How should I map the room before placing sensors?
 
 Begin with a temporary mapping survey. Place checked loggers at upper, middle, and lower shelves; near supply and return air; and at the center and edges of loaded racks.
 
-### Humidity sensors need protection and verification?
+### Where should I place a humidity probe?
 
 Relative-humidity probes can drift or respond slowly after condensation. Keep them out of direct fog and droplets, allow air around the housing, and follow the manufacturer’s operating range.
 
-### Carbon-dioxide readings depend on airflow?
+### Where should a crop-control carbon dioxide sensor go?
 
 Carbon-dioxide concentration can differ sharply between a breathing cluster, a stagnant corner, and exhaust air. Mount a crop-control sensor where representative air moves past it without receiving a direct jet.
 
-#The [OSHA carbon dioxide reference](https://www.osha.gov/chemicaldata/183) lists occupational limits, which concern worker exposure rather than a mushroom crop's fruiting target. A crop-control sensor and a crop-quality reading cannot establish safe occupancy. Commercial settings need appropriate workplace assessment and ventilation design; leave an area if a hazardous atmosphere is suspected.
-
-## Temperature needs air and substrate context?
+### Do air and substrate temperatures tell me the same thing?
 
 Air temperature does not equal substrate core temperature. Colonizing blocks generate metabolic heat, and wet-bulb effects near fog can cool a probe.
 
