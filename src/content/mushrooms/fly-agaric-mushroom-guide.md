@@ -26,8 +26,8 @@ sources:
     url: "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Amanita+muscaria"
   - title: "NAMA — Mushroom Poisoning Syndromes"
     url: "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
-  - title: "Poison Control — Amanita muscaria poisoning"
-    url: "https://www.poison.org/articles/amanita-muscaria-mushrooms-226"
+  - title: "CDC — Acute Intoxications from Amanita muscaria Mushrooms"
+    url: "https://www.cdc.gov/mmwr/volumes/68/wr/mm6821a4.htm"
   - title: "GBIF — Amanita muscaria"
     url: "https://www.gbif.org/species/8168319"
 faq:
@@ -40,7 +40,7 @@ faq:
   - question: "Does fly agaric contain the deadly amatoxins of death caps?"
     answer: "Its characteristic syndrome is different from amatoxin poisoning, but that distinction does not make it safe. Mixed collections and mistaken Amanita identifications create additional danger."
   - question: "What should I do after a suspected fly agaric ingestion?"
-    answer: "Contact local poison-control or emergency medical services promptly, especially for a child, pet, severe symptoms, or an uncertain species. Keep specimens, photographs, packaging, and timing details; do not wait for an online identification."
+    answer: "After suspected human ingestion, contact a local poison center immediately, even without symptoms. Call emergency services for severe symptoms. For a pet, contact a veterinarian. Keep specimens, photographs, packaging, and timing details if safe."
 scientificName: "Amanita muscaria"
 commonNames: ["Fly agaric", "Fly amanita"]
 taxonomy: { kingdom: Fungi, phylum: Basidiomycota, class: Agaricomycetes, order: Agaricales, family: Amanitaceae, genus: Amanita }
@@ -136,7 +136,7 @@ Fly agaric poisoning is associated chiefly with ibotenic acid and muscimol. Repo
 
 This is not the classic delayed amatoxin syndrome associated with death caps and some destroying angels. That toxicologic distinction is important for clinicians, but it is not a safety endorsement. A mixed basket can contain more than one Amanita, a common name can be wrong, and home processing is too variable to serve as a medical guarantee.
 
-If ingestion is suspected, contact local poison control or emergency services promptly. Preserve uncooked pieces, vomited material if safely available, photographs, meal leftovers, and a timeline. Do not induce vomiting or give a home remedy unless a qualified professional directs it. The [poisonous mushroom warning guide](/identification/poisonous-mushroom-warning-signs/) summarizes the information responders need.
+For suspected human ingestion, call a poison center immediately. If the person collapses, has a seizure, has trouble breathing, or cannot be awakened, call emergency services. Do not wait for symptoms or an identification. For a pet exposure, call a veterinarian. After contacting help, preserve uncooked pieces, photographs, meal leftovers, and a timeline if safe. Do not induce vomiting or give a home remedy unless a qualified professional directs it. The [poisonous mushroom warning guide](/identification/poisonous-mushroom-warning-signs/) summarizes the information responders need.
 
 ## Build a specimen-level evidence record
 
@@ -200,7 +200,7 @@ For veil evidence, map each cap patch and basal fragment to a numbered specimen 
 1. USDA Forest Service. [Fly agaric ecology and morphology](https://www.fs.usda.gov/wildflowers/beauty/mushrooms/amanita_muscaria.shtml). Host and field context.
 2. NCBI. [Taxonomy Browser: *Amanita muscaria*](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Amanita+muscaria). Nomenclatural checkpoint.
 3. North American Mycological Association. [Mushroom poisoning syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Syndrome overview and response context.
-4. Poison Control. [Amanita muscaria mushroom poisoning](https://www.poison.org/articles/amanita-muscaria-mushrooms-226). Exposure guidance.
+4. CDC. [Acute intoxications from Amanita muscaria mushrooms](https://www.cdc.gov/mmwr/volumes/68/wr/mm6821a4.htm). Confirmed ingestion and clinical effects.
 5. GBIF. [*Amanita muscaria* species record](https://www.gbif.org/species/8168319). Distribution context with record-quality limits.
 
 *Editorial review: October 15, 2026. This page has no named expert or clinical reviewer and should be checked against current regional taxonomy and poison-control guidance.*

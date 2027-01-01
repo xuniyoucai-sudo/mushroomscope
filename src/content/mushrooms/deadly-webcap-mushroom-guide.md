@@ -25,10 +25,10 @@ sources:
     url: "https://www.first-nature.com/fungi/cortinarius-rubellus.php"
   - title: "NCBI Taxonomy — Cortinarius rubellus"
     url: "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=326983"
-  - title: "Diaz — Nephrotoxic Mushroom Poisoning: Global Epidemiology, Clinical Manifestations, and Management"
-    url: "https://pubmed.ncbi.nlm.nih.gov/34629291/"
-  - title: "Québec Poison Control Centre — severe Cortinarius rubellus poisoning case"
-    url: "https://www.ciusss-capitalenationale.gouv.qc.ca/antipoison/sites/d8/files/Microsites/CAPQ/intoxication_grave_par_un_cortinaire.pdf"
+  - title: "Flament et al. — Human Poisoning from Poisonous Higher Fungi"
+    url: "https://www.mdpi.com/1424-8247/13/12/454"
+  - title: "Hedman et al. — Long-term clinical outcome of orellanine poisoning"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5379567/"
   - title: "NAMA — Mushroom Poisoning Syndromes"
     url: "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
 faq:
@@ -146,7 +146,7 @@ Edible chanterelles do not have true blade-like rusty gills, rusty spore deposit
 
 ## Understand the delayed kidney-injury pattern
 
-[NAMA describes a delayed orellanine syndrome](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/), and a [2020 Québec Poison Control Centre case](https://www.ciusss-capitalenationale.gouv.qc.ca/antipoison/sites/d8/files/Microsites/CAPQ/intoxication_grave_par_un_cortinaire.pdf) documents a confirmed C. rubellus ingestion. Orellanine toxicity can have a long latent period. Gastrointestinal discomfort, thirst, headache, weakness, flank pain, and changes in urination may be delayed for days, and the presentation varies. By the time symptoms are obvious, kidney injury may already be substantial. Published case series report acute and chronic renal injury, with some patients requiring dialysis or transplantation.
+[NAMA describes a delayed orellanine syndrome](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/), including a reported exposure in Québec. A [follow-up study of patients with deadly webcap poisoning](https://pmc.ncbi.nlm.nih.gov/articles/PMC5379567/) documents long-term kidney injury in some patients. Orellanine toxicity can have a long latent period. Gastrointestinal discomfort, thirst, headache, weakness, flank pain, and changes in urination may be delayed for days, and the presentation varies. By the time symptoms are obvious, kidney injury may already be substantial. Published case series report acute and chronic renal injury, with some patients requiring dialysis or transplantation.
 
 The absence of early vomiting does not rule out a dangerous exposure. That differs from several rapid gastrointestinal mushroom syndromes and explains why clinicians need the meal history even when the patient initially appears well. Dose, species, preparation, patient factors, and time to assessment influence the course; a website cannot calculate individual risk.
 
@@ -173,8 +173,8 @@ For a non-gilled conifer-floor comparison, the [bleeding tooth fungus guide](/mu
 ## References
 
 1. National Center for Biotechnology Information. [*Cortinarius rubellus* taxonomy record](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=326983). Name and lineage context.
-2. Diaz. [Nephrotoxic Mushroom Poisoning: Global Epidemiology, Clinical Manifestations, and Management](https://pubmed.ncbi.nlm.nih.gov/34629291/). Orellanine mechanism and delayed renal syndrome.
-3. Reumaux et al. [Orellanine toxicity after *Cortinarius rubellus* ingestion](https://www.ciusss-capitalenationale.gouv.qc.ca/antipoison/sites/d8/files/Microsites/CAPQ/intoxication_grave_par_un_cortinaire.pdf). Clinical case series reporting acute and chronic renal injury.
+2. Flament et al. [Human Poisoning from Poisonous Higher Fungi](https://www.mdpi.com/1424-8247/13/12/454). Orellanine mechanism and delayed renal syndrome.
+3. Hedman et al. [Long-term clinical outcome of orellanine poisoning](https://pmc.ncbi.nlm.nih.gov/articles/PMC5379567/). Long-term clinical follow-up after orellanine-related kidney injury.
 4. North American Mycological Association. [Mushroom poisoning syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Poison-response context and syndrome overview.
 
 ## Frequently asked questions

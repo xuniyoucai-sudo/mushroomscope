@@ -22,8 +22,8 @@ safetyNotice: "Survey records and photographs cannot establish edibility. Seek q
 sources:
   - title: "US Forest Service Research — Collecting and describing macrofungi"
     url: "https://research.fs.usda.gov/treesearch/7111"
-  - title: "USGS — Estimating site occupancy rates when detection probabilities are less than one"
-    url: "https://pubs.usgs.gov/publication/5224176"
+  - title: "MacKenzie et al. — Estimating site occupancy rates when detection probabilities are less than one"
+    url: "https://webhome.auburn.edu/~grandjb/wildpop/readings/Occupancy/MacKenzie_et_al_2002.pdf"
   - title: "iNaturalist Help — Geoprivacy"
     url: "https://help.inaturalist.org/en/support/solutions/articles/151000169938-what-is-geoprivacy-what-does-it-mean-for-an-observation-to-be-obscured-"
 faq:
@@ -77,7 +77,7 @@ Use **detected**, **searched with no detections**, or **unsearched** for each se
 
 For example, suppose you checked three logs and found nothing on Monday. On Friday you checked those same three plus a fourth and found one cluster on the fourth. Record three comparable logs with no detections on both visits and a Friday-only detection on the fourth. The first date you detect a cluster is a documented sighting date. Establishing when that cluster actually emerged would require narrower observation intervals and adequate visibility.
 
-The USGS study on imperfect detection illustrates why a missed observation cannot establish absence. Its statistical model was developed for formal wildlife surveys. For a personal fungi log, apply the narrower principle by keeping search coverage and visibility attached to every result.
+MacKenzie and colleagues’ study on imperfect detection illustrates why a missed observation cannot establish absence. Its statistical model was developed for formal wildlife surveys. For a personal fungi log, apply the narrower principle by keeping search coverage and visibility attached to every result.
 
 ## Link repeat sightings without guessing
 
@@ -115,5 +115,5 @@ Keep corrections append-only where practical: old value, new value, reason, edit
 ## References
 
 1. [US Forest Service Research: Collecting and describing macrofungi](https://research.fs.usda.gov/treesearch/7111)
-2. [USGS: Estimating site occupancy rates when detection probabilities are less than one](https://pubs.usgs.gov/publication/5224176)
+2. [MacKenzie et al.: Estimating site occupancy rates when detection probabilities are less than one](https://webhome.auburn.edu/~grandjb/wildpop/readings/Occupancy/MacKenzie_et_al_2002.pdf)
 3. [iNaturalist Help: Geoprivacy](https://help.inaturalist.org/en/support/solutions/articles/151000169938-what-is-geoprivacy-what-does-it-mean-for-an-observation-to-be-obscured-)
