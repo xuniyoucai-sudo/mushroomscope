@@ -6,18 +6,22 @@ keywords: ["hairy bracket fungus", "Trametes hirsuta", "hairy bracket identifica
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-11-18
-updatedDate: 2026-12-12
+updatedDate: 2027-01-01
 revisionSummary: "Added a blinded repeat-count protocol for cap hairs and pores, with explicit rules for unusable image zones."
 draft: false
 featured: false
-coverImage: "../../assets/species/hairy-bracket-fungus-editorial.png"
-coverAlt: "Original AI editorial image of gray-white hairy bracket fungi with zoned velvety caps and pale pore surfaces on a fallen hardwood log"
-imageCredit: "Original MushroomScope AI editorial image"
-imageSource: "OpenAI image generation, directed and reviewed by MushroomScope"
-imageLicense: "Original editorial asset; all rights reserved"
-imageNote: "AI-generated editorial context, not a voucher photograph, decay survey, or identification proof."
+coverImage: "../../assets/species/hairy-bracket-fungus-guide-field-77414785.jpg"
+coverAlt: "Pale hairy semicircular brackets attached along the upper edge of a log"
+imageCredit: "Tomas P."
+imageSource: "https://commons.wikimedia.org/w/index.php?title=File:Trametes_hirsuta_77414785.jpg&oldid=1312173266"
+imageSourceUrl: "https://commons.wikimedia.org/w/index.php?title=File:Trametes_hirsuta_77414785.jpg&oldid=1312173266"
+imageLicense: "CC0 1.0 Universal"
+imageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+imageNote: "iNaturalist observation 48778612, Lithuania, 6 June 2020. The pale hairy cap surfaces and wood attachment are visible. This angle cannot resolve pore density or the exact wood species."
 relatedEntries: ["mushrooms/smoky-bracket-fungus-guide", "mushrooms/turkey-tail-mushroom-guide", "identification/mushroom-pore-surface-guide"]
 sources:
+  - title: "Iowa State University Herbarium — Trametes hirsuta"
+    url: "https://www.herbarium.iastate.edu/files/fungi/Trametes%20hirsuta%20%28Wulf.-Fr.%29%20Pila%CC%81t.pdf"
   - title: "NCBI Taxonomy Browser — Trametes hirsuta"
     url: "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Trametes+hirsuta"
   - title: "GBIF species search — Trametes hirsuta"
@@ -162,13 +166,11 @@ New pale tissue extending beyond the earlier outline is stronger evidence of cur
 
 Hairy bracket is tough and nonculinary. Do not infer edibility from the genus name, animal feeding, tea traditions involving another species, or a phone identification. Contaminated roadside or treated wood introduces risks that a field character cannot detect.
 
-Wash hands after handling decayed material and avoid inhaling dust from dry fruit bodies or rotten wood. If an unknown fungus was swallowed, preserve samples and photographs and contact local poison-control, veterinary, or medical services as appropriate. A web page should not delay professional advice.
+Wash hands after handling decayed material and avoid inhaling dust from dry fruit bodies or rotten wood. If someone may have swallowed an unidentified fungus, [contact the local poison center promptly](https://www.poison.org/articles/wild-mushroom-warning); call emergency services for a medical emergency. For a pet, contact a veterinarian promptly. Preserve samples and photographs only if this does not delay care. A web page should not delay professional advice.
 
-## Audit the editorial image against bracket baselines
+## What the field photograph can show
 
-The 1536 × 1024 cover is an original AI-assisted editorial image. It was compared directly with Hairy Curtain Crust and Smoky Bracket baselines. It matches their diffuse woodland light, subdued color, damp hardwood, complete attachment, realistic leaf litter, and visible pore surfaces. The coarse hairs are intentionally prominent to teach which structure needs real documentation; no text, watermark, logo, collage seam, stretch, or banding was found.
-
-The image remains illustrative. It cannot prove pore density, hair dimensions, microscopic anatomy, host, decay extent, or safety, and it must never be used as a visual matching test.
+The Lithuanian community observation shows pale, hairy caps attached to wood. The [Iowa State herbarium record](https://www.herbarium.iastate.edu/files/fungi/Trametes%20hirsuta%20%28Wulf.-Fr.%29%20Pila%CC%81t.pdf) shows why a separate underside image is needed to evaluate pores. The cover does not identify the wood or assess tree safety.
 
 ## Build a reviewable hairy bracket record
 

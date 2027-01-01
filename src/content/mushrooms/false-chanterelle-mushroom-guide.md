@@ -6,19 +6,25 @@ keywords: ["false chanterelle", "Hygrophoropsis aurantiaca", "false chanterelle 
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-10-17
-updatedDate: 2026-10-17
+updatedDate: 2027-01-01
 reviewStatus: editorial
 revisionSummary: "Original field guide with gill-branch mapping, substrate evidence, regional lookalike separation, and conservative edibility boundaries."
 draft: false
 featured: false
-coverImage: "../../assets/species/false-chanterelle-editorial.png"
-coverAlt: "Orange false chanterelles on conifer litter, including a mature cap showing crowded forked true gills"
-imageCredit: "Original AI-generated MushroomScope editorial image"
-imageNote: "AI-generated editorial context showing intended structural features; not a specimen record or identification evidence."
-imageSource: "MushroomScope editorial production"
-imageLicense: "Original work; all rights reserved"
+coverImage: "../../assets/species/false-chanterelle-mushroom-guide-field-105977130.jpg"
+coverAlt: "Orange forked gills running down the stem of a partly broken fruit body"
+imageCredit: "mangoblatt"
+imageSource: "https://commons.wikimedia.org/w/index.php?title=File:Hygrophoropsis_aurantiaca_105977130.jpg&oldid=1305976163"
+imageSourceUrl: "https://commons.wikimedia.org/w/index.php?title=File:Hygrophoropsis_aurantiaca_105977130.jpg&oldid=1305976163"
+imageLicense: "CC0 1.0 Universal"
+imageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+imageNote: "iNaturalist observation 65804405, Germany, 29 November 2020. This close view shows forked gills running down the stem. The complete cap profile and original growth substrate are not shown."
 relatedEntries: ["mushrooms/chanterelle-mushroom-guide", "identification/chanterelle-vs-jack-o-lantern", "identification/mushroom-gill-types"]
 sources:
+  - title: "National Park Service — Mushrooms and Other Fungi"
+    url: "https://www.nps.gov/gate/learn/nature/mushrooms.htm"
+  - title: "Naturalis Biodiversity Center — False Chanterelle"
+    url: "https://mushrooms.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/nsr_taxon.php?cat=TAB_DESCRIPTION&id=100351"
   - title: "GBIF — Hygrophoropsis aurantiaca"
     url: "https://www.gbif.org/species/2525710"
   - title: "First Nature — Hygrophoropsis aurantiaca"
@@ -134,9 +140,9 @@ Other orange-gilled fungi can also intrude, including regional *Hygrophoropsis* 
 
 ## Food safety and poisoning response
 
-Sources disagree about whether false chanterelle has ever been eaten without effect, but scattered tolerance does not establish safety. Gastrointestinal symptoms have been reported, and the identification problem itself is material. MushroomScope classifies this guide conservatively as inedible. Cooking, soaking, or discarding water cannot transform a mistaken identification into a safe meal.
+The [National Park Service](https://www.nps.gov/gate/learn/nature/mushrooms.htm) advises against eating false chanterelles. Gastrointestinal symptoms have been reported, and the identification problem itself is material. MushroomScope classifies this guide conservatively as inedible. Cooking, soaking, or discarding water cannot transform a mistaken identification into a safe meal.
 
-Do not use an editorial image, artificial-intelligence suggestion, cap color, or one gill photograph to approve a collection. Children, pets, pregnant people, and people with medical conditions add no margin for experiments. If anyone develops vomiting, diarrhea, abdominal pain, confusion, weakness, jaundice, or breathing difficulty after eating a wild mushroom, contact local emergency services or a poison center promptly.
+Do not use an editorial image, artificial-intelligence suggestion, cap color, or one gill photograph to approve a collection. Children, pets, pregnant people, and people with medical conditions add no margin for experiments. If someone may have eaten a poisonous or unidentified wild mushroom, [contact the local poison center promptly](https://www.poison.org/articles/wild-mushroom-warning). For a medical emergency, call emergency services.
 
 Keep uncooked mushrooms, trimmings, photographs, packaging, and meal details. Note the time eaten, amount, preparation, number of diners, and onset of symptoms. Do not induce vomiting unless a medical professional directs it. Online discussion can help document morphology but must not delay care.
 

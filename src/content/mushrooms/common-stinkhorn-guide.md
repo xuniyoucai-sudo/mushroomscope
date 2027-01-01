@@ -6,24 +6,26 @@ keywords: ["common stinkhorn", "Phallus impudicus", "stinkhorn egg", "stinkhorn 
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-11-01
-updatedDate: 2026-12-12
+updatedDate: 2027-01-01
 revisionSummary: "Added a timed fly-contact and gleba-loss record that separates observed removal from assumed spore transport."
 draft: false
 featured: false
-coverImage: "../../assets/species/common-stinkhorn-editorial.png"
-coverAlt: "Common stinkhorn with an olive gleba-coated honeycombed cap, porous white stem, ruptured basal volva, and a nearby unopened egg"
-imageCredit: "Original AI-generated MushroomScope editorial image"
-imageSource: "MushroomScope editorial production"
-imageLicense: "Original work; all rights reserved"
-imageNote: "Original AI editorial habitat image; not a specimen record or identification evidence."
+coverImage: "../../assets/species/common-stinkhorn-guide-field-95175765.jpg"
+coverAlt: "Pale pitted stinkhorn cap and white stem with torn basal cup in woodland litter"
+imageCredit: "Tomas P."
+imageSource: "https://commons.wikimedia.org/w/index.php?title=File:Phallus_impudicus_95175765.jpg&oldid=1312173311"
+imageSourceUrl: "https://commons.wikimedia.org/w/index.php?title=File:Phallus_impudicus_95175765.jpg&oldid=1312173311"
+imageLicense: "CC0 1.0 Universal"
+imageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+imageNote: "iNaturalist observation 59560491, Lithuania, 14 September 2020. This emerged specimen shows the cap pits and basal cup. It does not show the egg interior or a fresh coating of spore slime."
 relatedEntries: ["mushrooms/dog-stinkhorn-guide", "identification/mushroom-odor-identification", "identification/mushroom-habitat-identification", "identification/mushroom-identification-safety-checklist"]
 sources:
+  - title: "Woodland Trust — Common Stinkhorn"
+    url: "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/fungi-and-lichens/stinkhorn"
   - title: "GBIF — Phallus impudicus"
     url: "https://www.gbif.org/species/3314876"
   - title: "First Nature — Phallus impudicus"
     url: "https://www.first-nature.com/fungi/phallus-impudicus.php"
-  - title: "Royal Botanic Gardens, Kew — Stinkhorns"
-    url: "https://www.kew.org/read-and-watch/fungi-stinkhorns"
   - title: "NAMA — Mushroom Poisoning Syndromes"
     url: "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
 faq:
@@ -102,7 +104,7 @@ Record whether a pale perforated disc or opening is visible at the apex, but do 
 
 ## Treat odor and insects as ecological evidence
 
-The gleba's strong carrion-like odor attracts flies and other insects. They walk over the sticky spore mass, feed, and transport spores away. This is an active dispersal system rather than incidental decay. Record the first time odor is detected at a stated distance and wind direction, then list observed visitors without claiming they are identified beyond the available photograph.
+The gleba's strong carrion-like odor attracts flies and other insects. They walk over the sticky spore mass, feed, and transport spores away. This is an active dispersal system rather than incidental decay. Record odor only when noticed incidentally, with approximate distance and wind direction, then list observed visitors without claiming they are identified beyond the available photograph.
 
 Odor is subjective and changes with temperature, wind, rain, age, and gleba removal. The [odor documentation guide](/identification/mushroom-odor-identification/) recommends neutral language, separate observers, and no close inhalation of unknown material. “Carrion-like at one meter downwind” is more reviewable than “unmistakably disgusting.”
 
@@ -144,7 +146,7 @@ Some sources discuss consumption of very young stinkhorn eggs. That cultural fac
 
 Never sample a wild egg to test its identity. Cooking cannot correct an *Amanita* mistake, and odor absence in an unopened egg is not reassuring evidence. Specimens from treated mulch, roadsides, pet areas, or polluted soil have additional site hazards independent of taxonomy.
 
-If illness follows any wild mushroom ingestion, contact the relevant poison center or medical service. Save uncooked material, leftovers, photographs of the intact site and sections, preparation details, quantities, and symptom timing. Do not induce vomiting unless directed by a medical professional.
+If someone may have eaten an unidentified wild mushroom or egg, [contact the local poison center promptly](https://www.poison.org/articles/wild-mushroom-warning) even without symptoms. For a medical emergency, call emergency services. Save uncooked material, leftovers, photographs of the intact site and sections, preparation details, quantities, and symptom timing. Do not induce vomiting unless directed by a medical professional.
 
 ## Build a reviewable common stinkhorn record
 
