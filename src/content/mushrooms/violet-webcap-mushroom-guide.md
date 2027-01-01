@@ -6,8 +6,8 @@ keywords: ["violet webcap", "Cortinarius violaceus", "purple mushroom identifica
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-11-27
-updatedDate: 2026-11-27
-revisionSummary: "Initial publication with developmental records, host-zone mapping, cortina and spore protocols, regional limits, and conservative safety guidance."
+updatedDate: 2027-01-01
+revisionSummary: "Linked regional morphology to herbarium evidence and aligned the poison-response text."
 draft: false
 featured: false
 coverImage: "../../assets/species/violet-webcap-field-326510957.jpg"
@@ -20,8 +20,10 @@ imageLicense: "CC0 1.0"
 imageNote: "iNaturalist observation 186793046, 2023-10-08, research-grade community identification. The photograph records cap color and overall shape. It does not show mature spore color, gill attachment or the complete bases. Image resized for display. Independent specialist identification is unverified. A photograph alone cannot establish identity or edibility."
 relatedEntries: ["mushrooms/blewit-mushroom-guide", "mushrooms/blue-roundhead-mushroom-guide", "identification/mushroom-spore-colors"]
 sources:
-  - title: "Index Fungorum — Cortinarius violaceus name record"
-    url: "https://www.indexfungorum.org/names/NamesRecord.asp?RecordID=239546"
+  - title: "GBIF — Cortinarius violaceus"
+    url: "https://www.gbif.org/species/2529040"
+  - title: "Burke Herbarium — Cortinarius violaceus"
+    url: "https://www.burkeherbarium.org/imagecollection/taxon.php?Taxon=Cortinarius+violaceus"
   - title: "NCBI Taxonomy — Cortinarius violaceus"
     url: "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=47334"
   - title: "MycoKeys — Cortinarius section taxonomy, ecology, and distribution"
@@ -63,7 +65,7 @@ edibility:
   notes: "No food recommendation is made; the genus contains dangerous species and a webpage cannot authenticate a collection."
 toxicity:
   level: unknown
-  notes: "Treat every uncertain Cortinarius collection as inedible and seek poison or medical guidance promptly after suspected ingestion."
+  notes: "Treat every uncertain Cortinarius collection as inedible and call a poison center immediately after suspected ingestion."
 nutrition:
   summary: "No species-specific nutrient values are asserted without authenticated material and a defined analytical and preparation basis."
 growingDifficulty:
@@ -92,7 +94,7 @@ Do not diagnose the species by saturation. Measure cap width, stem length, and s
 
 ## Read the dry velvety cap surface
 
-The cap should be dry, with fine radial fibers or a suede-like texture visible under raking light. Make one image perpendicular to the surface and another at a low angle. Rain can add droplets without making the underlying surface viscid. Allow an untouched cap to drain under shelter and note whether the sheen disappears.
+The [Burke Herbarium description](https://www.burkeherbarium.org/imagecollection/taxon.php?Taxon=Cortinarius+violaceus) describes a dry dark-violet cap with a finely scaly or velvety surface. Side light helps document that texture. Make one image perpendicular to the surface and another at a low angle. Rain can add droplets without making the underlying surface viscid. Allow an untouched cap to drain under shelter and note whether the sheen disappears.
 
 Compare this texture with the slimy, often pale-scaled surface in the [blue roundhead guide](/mushrooms/blue-roundhead-mushroom-guide/). A wet blue-green roundhead can look violet after camera processing, but surface structure, veil remnants, and spore color describe a different organism. Never wipe a cap before its first texture record.
 
@@ -132,7 +134,7 @@ Wood blewits can be lilac, especially when young, but lack a cortina and normall
 
 Blue roundheads may carry violet-blue or green-blue caps, a ring zone, and darkening gills. Their cap is normally slimy rather than dry-velvety, and pale veil fragments can remain on the margin. Dark purple *Entoloma* species follow another route: pink spores, different veil evidence, and angular spores under microscopy.
 
-Other violet webcaps are the hardest comparison because they share rusty spores and a cortina. Record cap viscosity, odor without tasting, veil color, flesh changes, spore ornament, host zone, and region. When those data do not resolve the group, “violet *Cortinarius*” is a stronger record than a species name chosen from color.
+Other violet webcaps are the hardest comparison because they share rusty spores and a cortina. Record cap viscosity, incidentally noticed odor, veil color, flesh changes, spore ornament, host zone, and region. When those data do not resolve the group, “violet *Cortinarius*” is a stronger record than a species name chosen from color.
 
 ## Build a repeatable colony record
 
@@ -144,7 +146,7 @@ Link each photograph, section, deposit, and microscope slide to one specimen cod
 
 No purple color, field photograph, app result, or webpage clears a wild *Cortinarius* for food. The genus contains species associated with serious delayed poisoning, and delayed symptoms make casual experimentation especially unsafe. Do not taste an unknown webcap as a field test.
 
-After suspected ingestion, contact local poison or emergency services promptly rather than waiting for symptoms. Preserve uncooked material, trimmings, photographs, meal timing, and the estimated amount when safe. The task for a webpage is to preserve evidence, not to diagnose or direct treatment.
+After suspected ingestion, call a poison center immediately, even without symptoms. Call emergency services if the person collapses, has a seizure, has trouble breathing, or cannot be awakened. Preserve uncooked material, trimmings, photographs, meal timing, and the estimated amount when safe. The task for a webpage is to preserve evidence, not to diagnose or direct treatment.
 
 ## Audit a mixed purple collection specimen by specimen
 
@@ -176,9 +178,9 @@ No. Record nearby trees and fruiting geometry without damaging roots. Direct hos
 
 ## References
 
-1. Index Fungorum. [*Cortinarius violaceus* name record](https://www.indexfungorum.org/names/NamesRecord.asp?RecordID=239546). Current-name and nomenclatural context.
+1. GBIF. [*Cortinarius violaceus*](https://www.gbif.org/species/2529040). Accepted name and occurrence context.
 2. NCBI Taxonomy. [*Cortinarius violaceus*](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=47334). Taxon identifiers, lineage, and linked sequence context.
 3. Harrower et al. [New species in *Cortinarius* section *Cortinarius*](https://doi.org/10.3897/mycokeys.11.5409). Regional lineage, ecology, morphology, and phylogenetic boundaries.
 4. North American Mycological Association. [Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Conservative poisoning-response context.
 
-*Editorial review: November 27, 2026. This article has editorial review only and no named mycologist or clinician review. Regional taxonomy, host evidence, microscopy, and poison-response contacts should be rechecked at every substantive update.*
+*Editorial review: January 1, 2027. This article has editorial review only and no named mycologist or clinician review. Regional taxonomy, host evidence, microscopy, and poison-response contacts should be rechecked at every substantive update.*

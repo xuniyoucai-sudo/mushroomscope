@@ -6,7 +6,7 @@ keywords: ["brick cap mushroom", "Hypholoma lateritium", "brick cap identificati
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-10-11
-updatedDate: 2026-11-03
+updatedDate: 2027-01-01
 draft: false
 featured: false
 relatedEntries: ["mushrooms/honey-fungus-mushroom-guide", "mushrooms/velvet-shank-mushroom-guide", "identification/mushroom-gill-types", "identification/how-to-make-spore-print"]
@@ -25,15 +25,15 @@ sources:
     url: "https://www.gbif.org/species/search?q=Hypholoma%20lateritium"
   - title: "NCBI Taxonomy — Hypholoma lateritium"
     url: "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Hypholoma+lateritium"
-  - title: "USDA Forest Service — Wood Decay Fungi Research"
-    url: "https://research.fs.usda.gov/"
+  - title: "University of British Columbia E-Flora BC — Hypholoma lateritium"
+    url: "https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?noTransfer=0&sciname=Hypholoma+lateritium"
   - title: "NAMA — Mushroom Poisoning Syndromes"
     url: "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
   - title: "Poison Control — Wild Mushroom Warning"
     url: "https://www.poison.org/articles/wild-mushroom-warning"
 faq:
   - question: "What field combination suggests a brick cap mushroom?"
-    answer: "Look for ringless mushrooms clustered on hardwood, with brick-red cap centers, paler margins, gills that darken from pale gray to smoky purple-brown, and a purple-brown spore deposit."
+    answer: "Look for clusters on hardwood with no persistent ring, with brick-red cap centers, paler margins, gills that darken from pale gray to smoky purple-brown, and a purple-brown spore deposit."
   - question: "Does clustered growth identify Hypholoma lateritium?"
     answer: "No. Galerina, Armillaria, Pholiota, sulfur tuft, and many other fungi cluster on wood; gills, spores, veil structures, substrate, region, and microscopy must agree."
   - question: "Why should several maturity stages be photographed?"
@@ -46,7 +46,7 @@ scientificName: "Hypholoma lateritium"
 commonNames: ["Brick cap", "Brick top", "Chestnut mushroom"]
 taxonomy: { kingdom: Fungi, phylum: Basidiomycota, class: Agaricomycetes, order: Agaricales, family: Strophariaceae, genus: Hypholoma }
 identification:
-  summary: "A ringless, purple-brown-spored wood decomposer forming clusters on hardwood, with brick-red cap centers, pale margins, and gills that become smoky gray to purple-brown."
+  summary: "A wood decomposer with dark purplish spores and no persistent ring forming clusters on hardwood, with brick-red cap centers, pale margins, and gills that become smoky gray to purple-brown."
   keyFeatures: ["Brick-red cap center and paler margin", "Clustered hardwood growth", "Ringless yellow-brown stems", "Gills darkening with maturity", "Purple-brown spore deposit"]
 appearance:
   cap: "Convex to broadly convex, often brick red to reddish brown centrally and paler cream-yellow near the margin, sometimes retaining fine veil fragments when young."
@@ -74,7 +74,7 @@ growingDifficulty:
   notes: "This page treats brick cap as a wood-decay field species, not a routine cultivated food crop."
 similarSpecies:
   - name: "Sulfur tuft (Hypholoma fasciculare)"
-    differences: "Usually more sulfur-yellow or greenish, especially in young gills, and commonly bitter; color and taste are insufficient without spores and a regional key."
+    differences: "Often more sulfur-yellow or greenish, especially in young gills. Compare mature spores, morphology, and a regional key. Never taste an unresolved specimen."
   - name: "Deadly Galerina (Galerina marginata complex)"
     differences: "Typically has rusty-brown spores and often a ring or ring zone; it can share the same stump and is a critical lethal comparison."
   - name: "Honey fungus (Armillaria species)"
@@ -105,7 +105,7 @@ Do not reject a plausible group because every cap is not red. Development, expos
 
 ## Follow gills from pale to smoky purple-brown
 
-Turn caps at different stages and photograph the gill-to-stem junction. The gills are attached rather than free. Young gills may look pale gray, cream-gray, or faintly yellowish. As spores mature, they become smoky gray and eventually darken with a purplish-brown cast.
+Turn caps at different stages and photograph the gill-to-stem junction. The [University of British Columbia atlas](https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?noTransfer=0&sciname=Hypholoma+lateritium) describes attached gills and variations in their junction and spacing across regional accounts. Young gills may look pale gray, cream-gray, or faintly yellowish. As spores mature, they become smoky gray and eventually darken with a purplish-brown cast.
 
 That progression is more useful than one old underside. Greenish-yellow young gills can push the comparison toward sulfur tuft, while rusty cinnamon spores redirect it toward *Galerina* or *Pholiota*. Lighting can distort these differences, so pair photographs with a real deposit.
 
@@ -165,9 +165,7 @@ On natural logs, decomposition returns nutrients and creates habitat. At a livin
 
 Regional field guides differ in their treatment of brick cap edibility, and common names can be applied inconsistently. Even a correctly identified collection raises separate questions about freshness, pollution, mixed species, individual intolerance, legality, and preparation. This guide does not answer those questions for a real specimen.
 
-Never assume that prolonged cooking repairs uncertainty. It cannot turn *Galerina* into food, remove environmental contamination, or separate mixed caps after they have been chopped. After suspected ingestion of an unknown mushroom, contact a poison center promptly, even if you feel well. Call emergency services for severe symptoms. Preserve uncooked material, leftovers, photos and timing once help is arranged.
-
-## Field record checklist
+Never assume that prolonged cooking repairs uncertainty. It cannot turn *Galerina* into food, remove environmental contamination, or separate mixed caps after they have been chopped. After suspected ingestion of an unknown mushroom, call a poison center immediately, even without symptoms. Call emergency services if the person collapses, has a seizure, has trouble breathing, or cannot be awakened. Preserve uncooked material, leftovers, photos and timing once help is arranged.
 
 ## Build a maturity matrix before comparing color
 
@@ -183,7 +181,7 @@ Revisit after rain and again later in the season. New clusters aligned on the sa
 
 ## Use a stop-rule comparison for lethal Galerina
 
-Create a release checklist that must be complete before retaining the brick-cap hypothesis: a heavy purple-brown deposit from the exact cap, no rusty deposit in any collected neighbor, ring and veil anatomy documented across ages, attached gills shown intact, hardwood connection recorded, and microscopy consistent with a current regional key when the record matters. A missing item is not a negative character; it is a stop condition.
+Before recording a confident hypothesis for an individual fruit body, check: a heavy purple-brown deposit from the exact cap, ring and veil anatomy documented across ages, attached gills shown intact, hardwood connection recorded, and microscopy consistent with a current regional key when the record matters. A missing item is not a negative character; it is a stop condition.
 
 Do not use cap redness, cluster size, cooking, or a taste test to override the stop rule. The purpose is not to clear food use but to prevent a familiar-looking stump cluster from skipping the dangerous comparison.
 
@@ -227,6 +225,6 @@ The account under the synonym describes crowded fruiting on hardwood, brick-colo
 
 ## References
 
-The linked GBIF and NCBI resources provide taxonomic checkpoints; USDA Forest Service material supports wood-decay context; NAMA and Poison Control support conservative exposure guidance. Species-level decisions should use a current regional key and microscopy where necessary.
+The linked GBIF and NCBI resources provide taxonomic checkpoints; UBC’s species atlas supports gill, stem, and wood-attachment evidence; NAMA and Poison Control support conservative exposure guidance. Species-level decisions should use a current regional key and microscopy where necessary.
 
-*Editorial review updated November 3, 2026. No named mycologist, arborist, clinician, or toxicologist reviewed this page.*
+*Editorial review updated January 1, 2027. No named mycologist, arborist, clinician, or toxicologist reviewed this page.*

@@ -6,7 +6,7 @@ keywords: ["verdigris agaric", "Stropharia aeruginosa", "verdigris roundhead", "
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-11-03
-updatedDate: 2026-11-27
+updatedDate: 2027-01-01
 revisionSummary: "Added cap-zone pigment tracking, litter-to-wood attachment controls, and a specimen-linked blue-roundhead decision matrix for the current unindexed record."
 draft: false
 featured: false
@@ -20,6 +20,10 @@ imageLicense: "CC0 1.0"
 imageNote: "iNaturalist observation 48240247, 2018-10-06, research-grade community identification. Only the cap and scene are visible. Gill color, ring condition and substrate attachment cannot be read from this image. Image resized for display. Independent specialist identification is unverified. A photograph alone cannot establish identity or edibility."
 relatedEntries: ["mushrooms/wine-cap-mushroom-guide", "identification/mushroom-gill-types", "identification/how-to-make-spore-print", "identification/mushroom-veils-rings-guide"]
 sources:
+  - title: "Burke Herbarium — Blue-green Stropharia comparisons"
+    url: "https://www.burkeherbarium.org/imagecollection/taxon.php?Taxon=Stropharia+aeruginosa"
+  - title: "University of British Columbia E-Flora BC — Stropharia aeruginosa and lookalikes"
+    url: "https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?sciname=Stropharia+aeruginosa"
   - title: "GBIF — Stropharia aeruginosa"
     url: "https://www.gbif.org/species/2533359"
   - title: "First Nature — Stropharia aeruginosa"
@@ -61,10 +65,10 @@ season:
   months: ["July", "August", "September", "October", "November"]
 edibility:
   status: inedible
-  notes: "Published treatment is inconsistent and adverse gastrointestinal effects are a concern; this page does not support food use."
+  notes: "Published edibility assessments vary. Avoid food use."
 toxicity:
   level: unknown
-  notes: "Chemical and toxicity claims vary across sources; avoid ingestion and seek professional help after exposure symptoms."
+  notes: "Avoid ingestion. Call a poison center promptly after suspected ingestion, even without symptoms."
 nutrition:
   summary: "No food nutrient profile is relevant to this non-food field account."
 growingDifficulty:
@@ -131,7 +135,7 @@ Build a small matrix for cap viscosity, scale persistence, gill-edge color, ring
 
 The aniseed funnel can be blue-green, but it lacks the slimy scaled *Stropharia* cap and ring, produces a pale rather than purple-black deposit, and usually has a strong anise-like odor. Its mature profile becomes more funnel-shaped. The [aniseed funnel guide](/mushrooms/aniseed-funnel-mushroom-guide/) keeps that odor-and-gill intent separate.
 
-Odor is supportive, not permission to taste. Record it by wafting air near a fresh section and note observer agreement. Colds, contamination, age, and individual perception can make an absent odor weak evidence.
+Odor is supportive, not permission to taste. Record it only if apparent during ordinary handling. Colds, contamination, age, and individual perception can make an absent odor weak evidence.
 
 ## Keep large wine caps in a different scale class
 
@@ -143,13 +147,13 @@ Measure before using adjectives such as small or robust. A rain-faded wine cap a
 
 GBIF treats *Stropharia aeruginosa* as an accepted name and aggregates occurrence records. Use those records to bound a question, not answer it automatically. Note whether a point has a preserved specimen, image, coordinate uncertainty, and recent taxonomic review. Museum and citizen-science records carry different evidence.
 
-First Nature provides a detailed European comparison with *S. caerulea*. NCBI supplies a lineage checkpoint. A collection in an undersampled region needs local literature and a voucher; a global map alone cannot resolve a species pair that has changed in historical treatments.
+First Nature provides a European comparison with *S. caerulea*. The [Burke Herbarium account](https://www.burkeherbarium.org/imagecollection/taxon.php?Taxon=Stropharia+aeruginosa) documents uncertain western North American forms, so cap color or ring persistence alone cannot settle a regional determination. NCBI supplies a lineage checkpoint. A collection in an undersampled region needs local literature and a voucher; a global map alone cannot resolve a species pair that has changed in historical treatments.
 
 ## Avoid unsupported toxicity and chemistry claims
 
 Online accounts disagree about edibility and sometimes repeat chemical claims without specimen-linked analyses. This page does not state that every fruit body contains a particular psychoactive compound, nor does it translate absence of a confirmed compound into food safety. Species identity, chemistry, dose, contaminants, co-ingestants, and individual health are separate questions.
 
-Treat the mushroom as not for food. If ingestion produces symptoms, contact local emergency services or poison control promptly. Keep uncooked specimens, leftovers, photographs, location, timing, and other exposure details. Do not induce vomiting unless a clinician directs it.
+Treat the mushroom as not for food. If someone may have swallowed an unidentified wild mushroom, call a poison center immediately, even without symptoms. Keep uncooked specimens, leftovers, photographs, location, timing, and other exposure details. Do not induce vomiting unless a clinician directs it.
 
 ## Build an auditable verdigris agaric record
 
@@ -213,4 +217,4 @@ Mark every unavailable character as unobserved rather than negative. If the matr
 3. National Center for Biotechnology Information. [*Stropharia aeruginosa* Taxonomy Browser](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Stropharia+aeruginosa). Lineage checkpoint.
 4. North American Mycological Association. [Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Emergency communication context, not species clearance.
 
-*Editorial review: November 3, 2026. No named mycologist, clinician, or toxicologist reviewed this page.*
+*Editorial review: January 1, 2027. No named mycologist, clinician, or toxicologist reviewed this page.*

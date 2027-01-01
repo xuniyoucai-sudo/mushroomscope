@@ -6,6 +6,8 @@ keywords: ["clouded agaric", "Clitocybe nebularis", "clouded funnel mushroom", "
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-11-23
+updatedDate: 2027-01-01
+revisionSummary: "Aligned the edibility field with the published risk assessment and removed deliberate odor exposure."
 draft: false
 featured: false
 coverImage: "../../assets/species/clouded-agaric-field-239825599.jpg"
@@ -18,6 +20,10 @@ imageLicense: "CC0 1.0"
 imageNote: "iNaturalist observation 140132829, 2022-10-27, research-grade community identification. The angle shows cap profile and upper stem. The underside, spore deposit and complete substrate connection are not visible. Image resized for display. Independent specialist identification is unverified. A photograph alone cannot establish identity or edibility."
 relatedEntries: ["mushrooms/common-funnel-mushroom-guide", "identification/mushroom-gill-types", "identification/mushroom-odor-identification"]
 sources:
+  - title: "Nordic Council of Ministers — Clouded Funnel risk assessment"
+    url: "https://norden.diva-portal.org/smash/get/diva2%3A733528/fulltext01.pdf#page=145"
+  - title: "Joint Research Centre — Entoloma sinuatum morphology and confusion risk"
+    url: "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC65050/elements%20in%20mushrooms-24415-en%202011.pdf#page=168"
   - title: "NCBI Taxonomy Browser — Clitocybe nebularis"
     url: "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Clitocybe+nebularis"
   - title: "First Nature — Clitocybe nebularis"
@@ -57,8 +63,8 @@ season:
   summary: "Most conspicuous in cool, damp autumn conditions, sometimes continuing into early winter in mild regions."
   months: ["September", "October", "November", "December"]
 edibility:
-  status: conditional
-  notes: "Conflicting culinary history and documented gastrointestinal reactions make this unsuitable for remote food advice."
+  status: inedible
+  notes: "Avoid consumption. Nordic risk assessment documents gastrointestinal reactions even after thorough cooking."
 toxicity:
   level: moderate
   notes: "Reported reactions and identification uncertainty require a conservative no-food boundary."
@@ -112,9 +118,9 @@ Split the stem lengthwise and photograph the interior next to the cap section. R
 
 ## Treat odor as a controlled observation
 
-Clouded agaric often has a strong, distinctive odor, but published comparisons and human descriptions vary. Smell an intact cap, a fresh gill surface, and a cut section separately outdoors, then repeat after a fixed interval. Write the observer's own description before consulting a guide. “Pleasant,” “floral,” “meal-like,” or “unpleasant” are interpretations, not calibrated chemical tests.
+Clouded agaric often has a strong, distinctive odor, but published comparisons and human descriptions vary. If odor is noticeable while handling the specimen normally, write down the observation and conditions. Skip the field if it would require deliberate exposure. “Pleasant,” “floral,” “meal-like,” or “unpleasant” are interpretations, not calibrated chemical tests.
 
-Odor weakens in cold, dry, old, or waterlogged material and differs among observers. Never taste an unknown mushroom to settle the record. The [odor documentation guide](/identification/mushroom-odor-identification/) explains blind comparisons and contamination controls for field notes.
+Odor weakens in cold, dry, old, or waterlogged material and differs among observers. Never taste an unknown mushroom to settle the record. The [odor documentation guide](/identification/mushroom-odor-identification/) explains incidental observation and contamination controls for field notes.
 
 ## Make a clean two-color spore deposit
 
@@ -132,9 +138,9 @@ Wood blewits may share a robust litter habitat but often retain violet tones whe
 
 ## Keep the food boundary conservative
 
-Some older or regional sources describe clouded agaric as edible after special preparation; other evidence and poisoning records associate it with gastrointestinal illness or intolerance. Preparation history does not turn an uncertain field identification into safe food, and repeated consumption claims are not a clinical guarantee. MushroomScope does not recommend collecting it for food.
+The [Nordic Clouded Funnel risk assessment](https://norden.diva-portal.org/smash/get/diva2%3A733528/fulltext01.pdf#page=145) reports gastrointestinal distress even after thorough cooking. Preparation history does not turn an uncertain field identification into safe food, and repeated consumption claims are not a clinical guarantee. MushroomScope does not recommend collecting it for food.
 
-After possible ingestion of an unknown mushroom, contact a poison center promptly, even before symptoms appear. Call emergency services for severe symptoms. Once help is arranged, keep remaining mushrooms, packaging, photos and timing details if safe. The NAMA poisoning-syndrome resource describes why symptom timing matters, but it does not replace local care.
+After possible ingestion of an unknown mushroom, call a poison center immediately, even before symptoms appear. Call emergency services if the person collapses, has a seizure, has trouble breathing, or cannot be awakened. Once help is arranged, keep remaining mushrooms, packaging, photos and timing details if safe. The NAMA poisoning-syndrome resource describes why symptom timing matters, but it does not replace local care.
 
 ## Audit the editorial cover and its limits
 
@@ -150,8 +156,8 @@ For a repeat visit, place two unobtrusive ground markers outside the colony and 
 2. Verify a litter-and-soil connection and record nearby trees conservatively.
 3. Measure young, mature, and old cap profiles under consistent light.
 4. Photograph crowded gills and confirm attachment in vertical section.
-5. Excavate one complete ringless, volvate-free stem base.
-6. Record odor without tasting and make a clean two-color spore deposit.
+5. Where collection is lawful, photograph the intact stem and complete base before assessing veil structures.
+6. Record any incidental odor and make a clean two-color spore deposit away from food.
 7. Exclude mature pink-spored entolomas and compare common funnels and blewits.
 8. Keep the food conclusion separate from the identification hypothesis.
 
@@ -164,4 +170,4 @@ For a massive cream grassland funnel rather than a smoky litter mushroom, use th
 - [GBIF species search: *Clitocybe nebularis*](https://www.gbif.org/species/search?q=Clitocybe%20nebularis) — occurrence leads that require voucher and geography review.
 - [NAMA: mushroom poisoning syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/) — conservative response context for suspected exposures.
 
-*Editorial status: reviewed by the MushroomScope editorial team on November 23, 2026; no named mycologist, toxicologist, clinician, or food-safety expert reviewed this page.*
+*Editorial status: reviewed by the MushroomScope editorial team on January 1, 2027; no named mycologist, toxicologist, clinician, or food-safety expert reviewed this page.*

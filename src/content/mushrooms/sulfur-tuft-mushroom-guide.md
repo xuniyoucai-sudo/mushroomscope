@@ -6,8 +6,8 @@ keywords: ["sulfur tuft", "Hypholoma fasciculare", "sulfur tuft identification"]
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-10-12
-updatedDate: 2026-12-21
-revisionSummary: "Replaced synthetic imagery with a traceable community field photograph and explicit observation limitations."
+updatedDate: 2027-01-01
+revisionSummary: "Corrected the cover description, grounded gill color in the UBC atlas, and clarified emergency steps."
 coverImage: "../../assets/species/sulfur-tuft-field-175543401.jpg"
 coverAlt: "Yellowish to olive-brown gills on the underside with the stem; cap surface and cluster substrate are not visible."
 imageCredit: "Field photograph of Hypholoma fasciculare by Michel Langeveld"
@@ -32,8 +32,8 @@ sources:
     url: "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
   - title: "Poison Control — Wild Mushroom Warning"
     url: "https://www.poison.org/articles/wild-mushroom-warning"
-  - title: "USDA Forest Service — Fungi research"
-    url: "https://research.fs.usda.gov/"
+  - title: "University of British Columbia E-Flora BC — Hypholoma fasciculare"
+    url: "https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?sciname=Hypholoma+fasciculare"
 faq:
   - question: "What evidence best supports sulfur tuft?"
     answer: "Record a clustered attachment to dead wood, sulfur-yellow caps, gills changing from yellow through olive-gray, ringless stems, and a purple-brown spore deposit."
@@ -69,7 +69,7 @@ edibility:
   notes: "Do not eat. This page cannot clear any wild specimen for food, and cooking does not correct a mistaken identification."
 toxicity:
   level: high
-  notes: "Treat suspected ingestion seriously and contact the relevant poison center, veterinarian, or emergency service promptly."
+  notes: "Call a poison center immediately after suspected human ingestion. For a pet exposure, contact a veterinarian."
 nutrition:
   summary: "No nutrition profile is provided because this species is not presented as food."
 growingDifficulty:
@@ -102,7 +102,7 @@ Color is supporting evidence rather than a password. Cameras exaggerate yellow a
 
 ## Follow the gills from yellow to olive-gray
 
-The changing fertile surface is more diagnostic than a single top view. Photograph naturally visible undersides before removing a cap. Young gills may be yellow, then acquire olive or greenish-gray tones, and finally darken as purple-brown spores accumulate. Record attachment at the stem and compare several ages from the same cluster.
+The changing fertile surface is more diagnostic than a single top view. Photograph naturally visible undersides before removing a cap. The [UBC sulfur tuft description](https://explore.beatymuseum.ubc.ca/mushroomsup/H_fasciculare.html) describes yellow gills with a green cast in young specimens and dark gray-purple gills in older ones. Record attachment at the stem and compare several ages from the same cluster.
 
 The transition separates important pathways. A rusty cinnamon deposit redirects the investigation toward Galerina or Pholiota; a white deposit points away from Hypholoma toward Armillaria and others. The [gill-types guide](/identification/mushroom-gill-types/) explains attachment terms, while the [spore-print method](/identification/how-to-make-spore-print/) shows how to collect a deposit across light and dark surfaces.
 
@@ -122,21 +122,19 @@ Map variation across the group rather than selecting the most textbook cap. If o
 
 The [UBC Beaty Biodiversity Museum sulfur tuft profile](https://explore.beatymuseum.ubc.ca/mushroomsup/H_fasciculare.html) documents gastrointestinal poisoning and notes uncertainty about the role of specific compounds in humans. Do not assume a predictable dose or symptom course. Do not taste it to test bitterness, and do not assume cooking, drying, or pickling makes it safe. This page is an identification-record framework, not edible clearance.
 
-If someone may have eaten an unidentified wild mushroom, contact a poison center or emergency service promptly rather than waiting for a webpage match. Preserve uncooked material, trimmings, meal remnants, photographs, the collection location, and timing. Symptoms and urgency can vary, and internet certainty should not delay professional assessment.
+If someone may have eaten an unidentified wild mushroom, call a poison center immediately, even without symptoms. Call emergency services if the person collapses, has a seizure, has trouble breathing, or cannot be awakened. Preserve uncooked material, trimmings, meal remnants, photographs, the collection location, and timing. Symptoms and urgency can vary, and internet certainty should not delay professional assessment.
 
 ## Build a collection record that can be checked
 
 Assign a collection number and connect the habitat image, cap series, gill series, stem views, print, measurements, date, weather, and locality. A lawful dried voucher should remain tied to those notes. Microscopy may be needed to resolve regional Hypholoma species, especially when old weathered material loses its yellow and olive stages.
 
-The cover on this page is an original AI editorial scene. It is designed to show the evidence categories, not to serve as a specimen or distribution record. Use regional keys, verified occurrence data, and an experienced local identifier for an actual collection.
+The cover is Michel Langeveld’s field photograph from a community-documented observation. It shows gill color and part of the stem. The cap surface and wood attachment are outside the frame. Use regional keys, verified occurrence data, and an experienced local identifier for an actual collection.
 
 ## Interpret distribution without forcing a name
 
 Records occur broadly across temperate regions, but names, species boundaries, and reporting density are uneven. A map point proves that a record was submitted, not that every yellow stump cluster nearby is the same species. Check the accepted name, identification basis, date, geography, and whether the record includes a voucher.
 
 At the edge of a reported range, uncertainty should increase. Document first and name later. Ecology, developmental anatomy, spores, microscopy, and local expertise must converge before a confident determination.
-
-## Frequently asked questions
 
 ## Use microscopy to test a Hypholoma hypothesis
 
@@ -157,6 +155,8 @@ For each stage, record cap width, margin remnants, gill color, stem apex and bas
 Sulfur tuft can be conspicuous and numerous on suitable wood, but abundance does not make a visual match safer. One stump may fruit different species in separate flushes or simultaneously. Revisit photographs should use the same stump reference, date, rainfall interval, and fruiting position so a later cluster is not silently treated as the original organism.
 
 Where collecting is restricted, a non-destructive record can still be valuable: substrate overview, measured photographs, gill views available without damage, and an explicit unresolved identification. Never damage protected habitat merely to obtain a spore print. Legal and conservation limits belong in the record alongside taxonomic uncertainty.
+
+## Frequently asked questions
 
 ### What evidence best supports sulfur tuft?
 
@@ -204,6 +204,6 @@ This measured sequence adds user value without changing the conservative boundar
 2. National Center for Biotechnology Information. [Taxonomy record for *Hypholoma fasciculare*](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Hypholoma+fasciculare). Taxonomic placement and linked sequence context.
 3. North American Mycological Association. [Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Poisoning patterns and response context.
 4. Poison Control. [Wild mushroom warning](https://www.poison.org/articles/wild-mushroom-warning). Immediate response principles after a suspected ingestion.
-5. USDA Forest Service. [Fungi research](https://research.fs.usda.gov/). Forest ecology and wood- or soil-fungus research context.
+5. University of British Columbia. [E-Flora BC account](https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?sciname=Hypholoma+fasciculare). Developmental and microscopic characters.
 
 *Editorial status: MushroomScope editorial review only; no named mycologist or clinician reviewed this page. Corrections are welcomed and material changes are recorded in the page history.*

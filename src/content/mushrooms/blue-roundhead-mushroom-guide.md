@@ -6,7 +6,7 @@ keywords: ["blue roundhead mushroom", "Stropharia caerulea", "blue green mushroo
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-11-03
-updatedDate: 2026-11-21
+updatedDate: 2027-01-01
 draft: false
 featured: false
 coverImage: "../../assets/species/blue-roundhead-field-764077702.jpg"
@@ -19,6 +19,10 @@ imageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
 imageNote: "The photograph shows cap color and part of the stem and underside. It does not show a spore deposit, calibrated scale, or diagnostic microscopy. Community identification is contextual evidence. Do not use this image for a food decision."
 relatedEntries: ["mushrooms/verdigris-agaric-mushroom-guide", "mushrooms/wine-cap-mushroom-guide", "identification/mushroom-veils-rings-guide", "identification/how-to-make-spore-print"]
 sources:
+  - title: "Burke Herbarium — Blue-green Stropharia comparisons"
+    url: "https://www.burkeherbarium.org/imagecollection/taxon.php?Taxon=Stropharia+aeruginosa"
+  - title: "University of British Columbia E-Flora BC — Stropharia aeruginosa and lookalikes"
+    url: "https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?sciname=Stropharia+aeruginosa"
   - title: "GBIF Species Search — Stropharia caerulea"
     url: "https://www.gbif.org/species/search?q=Stropharia%20caerulea"
   - title: "First Nature — Stropharia caerulea"
@@ -63,7 +67,7 @@ edibility:
   notes: "This field account does not support consumption; published chemistry and food claims must not be generalized to an unknown collection."
 toxicity:
   level: unknown
-  notes: "Avoid ingestion; misidentification and gastrointestinal effects are practical concerns."
+  notes: "Avoid ingestion; possible misidentification prevents a food assessment."
 nutrition:
   summary: "No food nutrient profile is assigned to this inedible field subject."
 growingDifficulty:
@@ -139,7 +143,7 @@ Compare young with young and mature with mature. A pristine verdigris button bes
 
 The aniseed funnel can carry blue-green color, but it lacks the sticky scaled cap and ring-zone pathway of *Stropharia*. It produces pale spores and often has a strong anise-like odor. Mature caps may become funnel-shaped. The [aniseed funnel guide](/mushrooms/aniseed-funnel-mushroom-guide/) treats that odor and gill structure as a separate intent.
 
-Record odor by wafting air from a fresh section; do not taste an unresolved mushroom. An absent odor is weak evidence when material is old, the observer has a cold, or competing environmental smells dominate.
+Record odor only if apparent during ordinary handling. Do not taste an unresolved mushroom. An absent odor is weak evidence when material is old, the observer has a cold, or competing environmental smells dominate.
 
 ## Keep wine caps in the correct scale and habitat
 
@@ -151,13 +155,13 @@ Measure cap width, stem thickness, and ring structure rather than relying on col
 
 GBIF search records can show where the name has been reported, but map points differ in precision and identification support. Note whether a record links to a preserved specimen, an image, or only an observation; record coordinate uncertainty and the date the database was checked.
 
-First Nature provides a practical European account and comparison with verdigris agaric. NCBI is a lineage checkpoint. Outside a well-documented range, preserve a dried voucher and consult regional specialists rather than transferring a European photo key unchanged.
+First Nature provides a European field comparison. The [Burke Herbarium account](https://www.burkeherbarium.org/imagecollection/taxon.php?Taxon=Stropharia+aeruginosa) records overlap between western North American collections, so one difference in scale persistence cannot resolve them. NCBI is a lineage checkpoint. Outside a well-documented range, preserve a dried voucher and consult regional specialists rather than transferring a European photo key unchanged.
 
 ## Keep chemistry separate from appearance
 
 Claims about compounds in blue-green *Stropharia* are inconsistent across popular sources and cannot be generalized to every specimen. A photograph cannot establish identity, concentration, dose, contaminants, or individual risk. This page therefore does not claim psychoactive content and does not interpret the absence of a verified compound as safety.
 
-Treat the mushroom as inedible. If symptoms follow ingestion, contact emergency services or poison control promptly. Preserve uncooked material, leftovers, photographs, location, timing, and other exposure details, and do not induce vomiting unless a clinician directs it.
+Treat the mushroom as inedible. If someone may have swallowed an unidentified wild mushroom, call a poison center immediately, even without symptoms. Preserve uncooked material, leftovers, photographs, location, timing, and other exposure details, and do not induce vomiting unless a clinician directs it.
 
 ## Blue roundhead field checklist
 
@@ -180,7 +184,7 @@ The cover is a field photograph linked to a community-reviewed iNaturalist obser
 
 Divide each photographed cap into center, mid-radius, and margin sectors. Count visible pale veil flecks in equal-area frames and repeat after rainfall or controlled air drying, without rubbing the surface. Blue roundhead often carries fewer persistent pale scales than verdigris agaric, but weather can erase the difference. Record the protected underside of an inrolled young margin as well as the exposed top.
 
-Map veil remnants on the stem separately. A fleeting fibrillose zone, rusty-purple spore deposit, torn cap tissue, and a true membranous ring are not interchangeable. Photograph all sides of the upper stem before handling, then section it to show tissue continuity. The sector record makes “sparsely scaly” reproducible and prevents one clean rain-washed cap from becoming false proof.
+Map veil remnants on the stem separately. A fleeting fibrillose zone, purple-brown spore deposit, torn cap tissue, and a true membranous ring are not interchangeable. Photograph all sides of the upper stem before handling, then section it to show tissue continuity. The sector record makes “sparsely scaly” reproducible and prevents one clean rain-washed cap from becoming false proof.
 
 ## Link gill maturation to the deposit
 
@@ -195,4 +199,4 @@ Compare the sequence with the [spore-color guide](/identification/mushroom-spore
 3. National Center for Biotechnology Information. [*Stropharia caerulea* Taxonomy Browser](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Stropharia+caerulea). Lineage checkpoint.
 4. North American Mycological Association. [Mushroom Poisoning Syndromes](https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/). Emergency communication context, not identification.
 
-*Editorial review: November 21, 2026. No named mycologist, clinician, or toxicologist reviewed this page.*
+*Editorial review: January 1, 2027. No named mycologist, clinician, or toxicologist reviewed this page.*
