@@ -6,7 +6,7 @@ keywords: ["mushroom pinning conditions","mushroom primordia","initiate mushroom
 category: growing
 author: "MushroomScope Editorial Team"
 publishDate: 2026-09-18
-updatedDate: 2026-12-30
+updatedDate: 2027-01-01
 revisionSummary: "Count accessible fruiting faces before comparing shelves."
 draft: false
 featured: false
@@ -67,7 +67,7 @@ A wall controller may miss a stagnant pocket inside a rack. Place a checked inst
 
 ## Humidity protects surfaces, not puddles
 
-High relative humidity reduces evaporation from tiny primordia, which have little reserve against drying. It does not mean spraying pins until water stands on them. Persistent wetness can encourage blotch and malformed surfaces, while direct fog can chill or bruise tissue. Watch the surface and condensation pattern; place sensors away from fog outlets and calibrate them.
+High relative humidity reduces evaporation from tiny primordia, which have little reserve against drying. It does not mean spraying pins until water stands on them. Persistent wetness can encourage blotch and malformed surfaces, while direct fog can leave droplets on developing tissue. Watch the surface and condensation pattern; place sensors away from fog outlets and calibrate them.
 
 ### Pair the sensor reading with a surface observation
 
@@ -75,7 +75,7 @@ At each reading, note whether the cut edge is matte, glistening, beaded, pooled,
 
 ## Temperature shifts are tools, not rules
 
-Some strains respond to a temperature change, but cold shock is not universal. Shiitake blocks may be chilled or soaked under a validated production method, while many oyster strains initiate within a suitable seasonal range without an extreme shock. Avoid copying a set point from another species. Substrate temperature can lag or exceed room air because living mycelium produces heat.
+Some strains respond to a temperature change, but cold shock is not universal. [Cornell’s stage-by-stage guide](https://smallfarms.cornell.edu/resources/methods-of-commercial-mushroom-cultivation-in-the-northeastern-united-states/2-seven-stages-of-cultivation/) describes deliberate triggers for particular shiitake methods and different openings for oysters and lion’s mane. Use the supplier’s instructions for the exact strain and block. Avoid copying a set point from another species. Substrate temperature can lag or exceed room air because living mycelium produces heat.
 
 ### Compare room air with the block core
 
@@ -87,7 +87,7 @@ Many cultivated mushrooms use light as a developmental cue and for orientation; 
 
 ### Record the schedule and the shadows
 
-Document fixture type, on-off times, shelf orientation, and obvious shading rather than reporting “some light.” Compare primordia on the rack face and rear before increasing intensity. If a fixture warms nearby blocks, light and temperature have changed together; move or shield the fixture before drawing a conclusion about the developmental cue.
+Document fixture type, on-off times, shelf orientation, and obvious shading rather than reporting “some light.” Compare primordia on the rack face and rear before increasing intensity. If a fixture warms nearby blocks, light and temperature have changed together; move it only within the equipment manufacturer’s instructions before drawing a conclusion about the developmental cue.
 
 ## Bag cuts define the fruiting surface
 
@@ -169,7 +169,7 @@ A healthy initiation surface is moist without standing water. Persistent droplet
 
 ## Gate pinning changes on biological readiness
 
-Before adjusting climate, confirm that the block has reached the strain and production method's readiness criteria: expected colonization coverage, consolidation time, sound odor, stable bag integrity, and absence of unexplained colored growth or wet breakdown. Record the gate as pass, fail, or uncertain. An unready or contaminated block cannot be rescued reliably by copying a lower temperature or higher humidity from a chart.
+Before adjusting climate, confirm that the block has reached the strain and production method's readiness criteria: expected colonization coverage, consolidation time, intact bag or filter, traceable culture identity, and absence of unexplained colored growth or wet breakdown. Record the gate as pass, fail, or uncertain. An unready or contaminated block cannot be rescued reliably by copying a lower temperature or higher humidity from a chart.
 
 If only one block lags, isolate it and investigate inoculum distribution, compaction, hydration, filter obstruction, and contamination. If an entire matched cohort lags, review inoculum age, substrate treatment, and room history. This order prevents a room-wide adjustment from masking a batch-specific failure.
 

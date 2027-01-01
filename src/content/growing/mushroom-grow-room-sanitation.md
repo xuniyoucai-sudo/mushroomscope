@@ -5,13 +5,15 @@ keywords: ["mushroom grow room sanitation","clean mushroom grow room","mushroom 
 category: growing
 author: "MushroomScope Editorial Team"
 publishDate: 2026-09-18
-updatedDate: 2026-12-27
+updatedDate: 2027-01-01
 revisionSummary: "Added a location-specific reinspection checklist and room handover criteria for wet cleaning."
 draft: false
 featured: false
 coverOmissionReason: nonessential-rights-unverified
 relatedEntries: ["growing/mushroom-contamination-guide", "growing/mushroom-batch-records", "growing/mushroom-grow-room-sensors", "growing/mushroom-grain-spawn-guide"]
 sources:
+  - title: "Penn State Extension — Where Can I Use What Disinfectants in Mushroom Production?"
+    url: "https://extension.psu.edu/where-can-i-use-what-disinfectants-in-mushroom-production"
   - title: "Penn State post-crop sanitation"
     url: "https://extension.psu.edu/best-practices-for-mushroom-post-crop-sanitation-steam-off-post-crop-pasteurization"
   - title: "Penn State Listeria control"
@@ -66,7 +68,7 @@ Bag or bin spent substrate beside the rack rather than carrying loose material a
 
 ## Select products by label and contact surface
 
-Only use a chemical on the surfaces and in the manner allowed by its label. Food-contact and general-sanitation registrations are not interchangeable, and more concentrate is not automatically more effective or safer. Never mix chemicals unless the label explicitly directs it. Provide ventilation, personal protective equipment, secure storage, measuring tools, training, and access to safety information.
+Only use a chemical on the surfaces and in the manner allowed by its label. [Penn State Extension’s food-contact guidance](https://extension.psu.edu/where-can-i-use-what-disinfectants-in-mushroom-production) explains how mushroom harvesting and packing equipment differ from floors and other general surfaces. Follow the registered label for the specific surface, intended food-contact use and required rinsing. Never mix cleaning products. Provide ventilation, personal protective equipment, secure storage, measuring tools, training, and access to safety information.
 
 ### Build a product-use table from the current label
 
@@ -90,7 +92,7 @@ Where a commercial post-crop heat process is used, the relevant evidence is the 
 
 ## Verification closes the sanitation loop
 
-Verification can include pre-operational visual inspection, concentration checks, contact-time records, ATP or indicator testing used within a validated program, and trend review. One negative swab does not prove an entire room is clean. Define sampling locations, frequency, limits, corrective actions, resampling, and release authority before a failure occurs.
+Verification can include pre-operational visual inspection, concentration checks, contact-time records, ATP or indicator testing used within a validated program, and trend review. A negative swab applies to the sampled site, method and collection time. ATP is a residue indicator and does not identify a pathogen. Define sampling locations, frequency, limits, corrective actions, resampling, and release authority before a failure occurs.
 
 ### Distinguish monitoring, verification, and environmental testing
 

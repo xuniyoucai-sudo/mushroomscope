@@ -6,7 +6,7 @@ keywords: ["mushroom second flush", "mushroom flush management", "when to retire
 category: growing
 author: "MushroomScope Editorial Team"
 publishDate: 2026-09-16
-updatedDate: 2026-12-29
+updatedDate: 2027-01-01
 revisionSummary: "Added an early-closure reporting method for censored second-flush trials."
 draft: false
 featured: false
@@ -47,7 +47,7 @@ Flush management is a resource-allocation decision as well as a biological obser
 
 ## Define a flush consistently
 
-Choose a rule that fits the production system: a harvest wave separated by a stated rest interval, or all picks associated with one initiation event. Record individual harvest dates even when they are summarized into a flush. Do not move a late cluster between flushes simply to improve a comparison. A consistent boundary makes yield, labor, and room-day calculations interpretable.
+Penn State describes harvest waves in commercial button mushrooms. Before comparing specialty blocks, choose a rule that fits the named supplier and production system: a harvest wave separated by a stated rest interval, or all picks associated with one initiation event. Record individual harvest dates even when they are summarized into a flush. Do not move a late cluster between flushes simply to improve a comparison. A consistent boundary makes yield, labor, and room-day calculations interpretable.
 
 Species with continuous or irregular production may not fit tidy waves. In that case, report the actual harvest schedule and use defined time windows. The word “flush” should clarify records, not force biology into a pattern the crop did not show.
 
@@ -65,13 +65,13 @@ Use a predetermined disposition rule. A damaged but otherwise normal block may r
 
 ## Treat water replacement as a method-specific decision
 
-Fruit bodies remove substantial water, so later production depends partly on water balance. That does not mean every block should be soaked, injected, or heavily misted. Water method, duration, temperature, cleanliness, drainage, bag design, block integrity, species, and strain interact. Follow the ready-to-fruit block supplier or a tested production protocol for the exact format.
+Fruit bodies remove substantial water, so later production depends partly on water balance. That does not mean every block should be soaked, injected, or heavily misted. Water method, duration, temperature, cleanliness, drainage, bag design, block integrity, species, and strain interact. Use the ready-to-fruit block supplier’s exact water procedure. [Cornell’s indoor production guide](https://smallfarms.cornell.edu/resources/indoor-production/) gives system context, while the bag format and supplier determine whether and how to rehydrate.
 
 Record block mass before and after any approved rehydration step when practical, plus water source, container, time, and drainage. Avoid adding unmeasured water to a nutrient-rich damaged block. Standing water and saturated surfaces are not substitutes for internal moisture.
 
 ## Use a rest period with observable entry criteria
 
-A rest period is not simply neglect. Set the location, temperature range, airflow, light, humidity approach, inspection frequency, and maximum duration from the chosen method. Keep blocks off dirty floors and protect them from splash. Record when they leave the first production stage and what observation will qualify them for re-initiation.
+A rest period is not simply neglect. Set the location, temperature range, airflow, light, humidity approach, inspection frequency, and maximum duration from the chosen method. Keep blocks off dirty floors, protect them from splash and label each lot so a rest area cannot mix cleaned, active and suspect units. Record when they leave the first production stage and what observation will qualify them for re-initiation.
 
 Do not copy a fixed number of days from another species or bag size. Some blocks show renewed surface growth or primordia; others remain inactive. The decision should combine supplier guidance, block condition, environment, and the operation’s capacity rather than waiting for an internet countdown.
 

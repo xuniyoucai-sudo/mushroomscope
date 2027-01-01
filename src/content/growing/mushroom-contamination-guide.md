@@ -6,12 +6,14 @@ keywords: ["mushroom contamination", "mushroom contamination prevention", "mushr
 category: growing
 author: "MushroomScope Editorial Team"
 publishDate: 2026-07-31
-updatedDate: 2026-08-24
+updatedDate: 2027-01-01
 revisionSummary: "Expanded isolation logistics, exposure boundaries, cleaning and disposal records, repeated-failure analysis, and the distinction between production symptoms and food-safety decisions."
 draft: false
 featured: false
 relatedEntries: ["growing/sterilize-mushroom-substrate", "growing/mushroom-growing-troubleshooting", "growing/mushroom-grow-bag-guide"]
 sources:
+  - title: "CDC — When and How to Clean and Disinfect Your Home"
+    url: "https://www.cdc.gov/hygiene/about/when-and-how-to-clean-and-disinfect-your-home.html"
   - title: "NCAT — Mushroom Cultivation"
     url: "https://www.ncat.org/publication/mushroom-cultivation/"
   - title: "University of Maryland Extension — Takeaways from the Mushroom Growers Symposium"
@@ -60,7 +62,7 @@ None of these clues is a home laboratory diagnosis. White growth can have more t
 1. **Stop handling the batch near clean cultures.** Label it with the date and “suspect.” Keep the container closed where that is part of the system; do not shake, scrape, or sniff it closely.
 2. **Separate it calmly.** Move it away from clean spawn, colonizing blocks, fruiting crops, and food-preparation areas. Avoid creating a trail of loose substrate or opening the bag for a better picture.
 3. **Take a record, not a diagnosis.** Note the culture and supplier, substrate and treatment, inoculation date, container, first observation, growing conditions, and recent handling. Add a photo only if you can do so without opening or disturbing the batch.
-4. **Protect food decisions.** Do not taste, trim around, wash, or harvest from material you have designated as suspect. FDA produce guidance reinforces that damaged or unsafe food should not be used as if surface cleaning resolves the underlying issue.
+4. **Protect food decisions.** Do not taste, trim around, wash, or harvest from material you have designated as suspect. Discard the suspect crop. Washing instructions for sound produce do not establish the safety of mushrooms grown in a compromised batch.
 5. **Reset before returning to healthy batches.** Follow the instructions for cleaning reusable surfaces and tools, wash hands, and use supplier or local disposal guidance. Do not reuse questionable spawn, substrate, or packaging in the next batch.
 
 ## Plan the isolation route before moving the container
@@ -75,7 +77,7 @@ Keep the isolation area separate from food storage and living spaces. Mark the b
 
 A stalled or misshapen crop may be a production problem, while slime, unexpected growth, leakage, heavy sporulation, or persistent foul odor may trigger a suspect-batch response. Neither branch can diagnose a person's symptoms. Headache, respiratory irritation, rash, gastrointestinal illness, or other reactions require appropriate medical advice based on severity and circumstances, not a grow-room photograph.
 
-If someone ate mushrooms from a suspect or unidentified batch, contact local emergency or poison-control services promptly. Preserve labels, uncooked material, leftovers, and photographs only when safe, and do not delay care while trying to name a mold or mushroom online. Do not induce vomiting unless a medical professional directs it.
+If someone ate mushrooms from a suspect or unidentified batch, call the local poison center promptly. Contact emergency services for a medical emergency. Preserve labels, uncooked material, leftovers, and photographs only when safe, and do not delay care while trying to name a mold or mushroom online. Do not induce vomiting unless a medical professional directs it.
 
 For occupational or repeated household exposure, document the dates, tasks, materials, ventilation conditions, and symptoms without claiming causation. Share that record with the appropriate clinician, workplace-safety resource, extension service, or public-health authority.
 
@@ -101,7 +103,7 @@ This does not require pretending a home grow room is a commercial clean room. It
 
 ## Reset the area without creating a chemical hazard
 
-Remove disposable debris according to local guidance before cleaning reusable surfaces. Use products only on materials and food-contact areas allowed by their labels, at the stated concentration and contact procedure. Never mix cleaning chemicals, transfer them into beverage containers, or apply them directly to a living culture as a rescue treatment.
+Remove disposable debris according to local guidance before cleaning reusable surfaces. [CDC household guidance](https://www.cdc.gov/hygiene/about/when-and-how-to-clean-and-disinfect-your-home.html) explains why cleaning comes before sanitizing or disinfecting. Use products only on materials and food-contact areas allowed by their labels, at the stated concentration and contact procedure. Never mix cleaning chemicals, transfer them into beverage containers, or apply them directly to a living culture as a rescue treatment.
 
 Work from cleaner areas toward the location used for suspect handling, using fresh cleaning materials as needed so residue is not spread back across the room. Pay attention to handles, shelves, trays, tools, and other touched surfaces identified in the batch record. Clean harvest equipment separately from cultivation waste and allow food-contact items to return to their required usable condition before storage.
 

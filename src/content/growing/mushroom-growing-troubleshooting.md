@@ -6,7 +6,7 @@ keywords: ["mushroom growing troubleshooting", "mushroom grow logbook", "oyster 
 category: growing
 author: "MushroomScope Editorial Team"
 publishDate: 2026-07-31
-updatedDate: 2026-12-26
+updatedDate: 2027-01-01
 revisionSummary: "Separate an equipment observation from a sensor reading."
 draft: false
 coverOmissionReason: nonessential-rights-unverified
@@ -20,7 +20,7 @@ sources:
   - title: "North Carolina Department of Agriculture — Mushroom Produce Safety Fact Sheet"
     url: "https://www.ncagr.gov/divisions/food-drug-protection/produce-safety-program/NC-Mushroom-Produce-Safety-Fact-Sheet/open"
   - title: "FDA — Are You Storing Food Safely?"
-    url: "https://www.fda.gov/consumers/consumer-updates/are-you-storing-food-safely"
+    url: "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
 faq:
   - question: "What is the first thing to change when a grow block fruits poorly?"
     answer: "First verify the culture identity and the supplier's target conditions, then compare a dated record with the current setup. Change one controllable factor at a time so you can tell whether the response followed humidity, fresh air, temperature, light, or handling."
@@ -61,7 +61,7 @@ The most useful home-growing tool is therefore a dated log. Cornell's small-farm
 
 This guide is for legally obtained, authenticated cultures. It does not advise cloning, fruiting, or eating an unidentified wild mushroom.
 
-## First sort: food-safety concern or production concern?
+## Start with the signs that require isolation
 
 Pause before trying to “fix” a batch. The North Carolina mushroom produce-safety fact sheet notes that humid grow rooms can support food-safety hazards and highlights clean water, clean food-contact surfaces, and the prevention of standing water and condensation. Those are reasons to separate a suspect batch—not reasons to trim a problem area and continue eating it.
 
@@ -155,7 +155,7 @@ Contact the culture supplier when the batch label, documented target range, or e
 
 For repeated failures, begin the next batch with a cleanable, easier-to-monitor setup and a ready-to-fruit block or authenticated spawn. Keep the old record. A failed batch with a clear timeline is more useful than a successful batch whose conditions cannot be reproduced.
 
-## Separate a monitoring outage from a growing problem
+## Verify monitoring recovery before restarting trend comparisons
 
 When a dashboard goes blank, inspect the evidence available for each channel before choosing a fix. A controller demand for ventilation, a physical observation of the fan, and a crop-zone reading each describe a different part of the system. If only the logger stopped reporting, a setting change introduces another variable while leaving the original gap unresolved.
 
@@ -166,4 +166,4 @@ Compare independent observations of the same shelf and stage. If the available r
 1. [Cornell Small Farms — Specialty Mushroom Cultivation](https://smallfarms.cornell.edu/projects/mushrooms/)
 2. [University of California Agriculture and Natural Resources — Mushrooms](https://ucanr.edu/statewide-program/uc-anr-small-farms-network/mushrooms-small-scale-agriculture-alternative)
 3. [North Carolina Department of Agriculture — Mushroom Produce Safety Fact Sheet](https://www.ncagr.gov/divisions/food-drug-protection/produce-safety-program/NC-Mushroom-Produce-Safety-Fact-Sheet/open)
-4. [FDA — Are You Storing Food Safely?](https://www.fda.gov/consumers/consumer-updates/are-you-storing-food-safely)
+4. [FDA — Are You Storing Food Safely?](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely)
