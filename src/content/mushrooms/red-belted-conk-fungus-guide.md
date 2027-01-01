@@ -8,14 +8,18 @@ author: "MushroomScope Editorial Team"
 publishDate: 2026-11-19
 draft: false
 featured: false
-coverImage: "../../assets/species/red-belted-conk-editorial.png"
-coverAlt: "Original AI editorial image of red-belted conks with dark perennial caps, muted red-orange belts, and pale pore surfaces on a fallen conifer log"
-imageCredit: "Original MushroomScope AI editorial image"
-imageSource: "OpenAI image generation, directed and reviewed by MushroomScope"
-imageLicense: "Original editorial asset; all rights reserved"
-imageNote: "AI-generated editorial context, not a voucher photograph, decay diagnosis, or identification evidence."
+coverImage: "../../assets/species/red-belted-conk-fungus-guide-field-601486998.jpg"
+coverAlt: "Tiered brown orange and pale bands along the margin of a bracket attached to wood"
+imageCredit: "Roland Godon"
+imageSource: "https://www.inaturalist.org/photos/601486998"
+imageSourceUrl: "https://www.inaturalist.org/photos/601486998"
+imageLicense: "CC BY 4.0"
+imageLicenseUrl: "https://creativecommons.org/licenses/by/4.0/"
+imageNote: "iNaturalist observation 331548896, France, 21 December 2025. The cover records the upper bands and attachment. The same observation includes an underside view. Neither image determines internal decay, exact host or the species of a bracket from another region."
 relatedEntries: ["mushrooms/tinder-fungus-mushroom-guide", "mushrooms/artists-conk-mushroom-guide", "identification/mushroom-pore-surface-guide"]
 sources:
+  - title: "USDA Forest Service — Fomitopsis pinicola Species Complex"
+    url: "https://research.fs.usda.gov/treesearch/57795"
   - title: "NCBI Taxonomy Browser — Fomitopsis pinicola"
     url: "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Fomitopsis+pinicola"
   - title: "GBIF species search — Fomitopsis pinicola"
@@ -104,7 +108,7 @@ Keep a slice that includes the wood interface. Record whether attachment tissue 
 
 ## Keep the species-complex boundary visible
 
-The name *F. pinicola* has been applied broadly across the Northern Hemisphere. Regional lineages and revised names mean a photograph from one continent should not be used as a universal reference. Record country, coordinates at an appropriate privacy level, elevation, host evidence, collection date, and voucher repository.
+The name *F. pinicola* has been applied broadly across the Northern Hemisphere. The [USDA Forest Service taxonomic study](https://research.fs.usda.gov/treesearch/57795) distinguishes several North American relatives from Eurasian *F. pinicola* in the strict sense. Use a current regional key before transferring a Eurasian name to another region. Record country, coordinates at an appropriate privacy level, elevation, host evidence, collection date, and voucher repository.
 
 Microscopy should include spores and the tissue system required by the current regional key. Sequence evidence is useful only with a traceable voucher, suitable loci, quality control, and comparison to curated material. A search-engine image match cannot resolve a complex.
 
@@ -148,13 +152,11 @@ This prevents a single bright photograph from turning any red-edged bracket into
 
 Laboratory studies of fungal compounds do not establish that a wild conk, tea, powder, or supplement treats disease. Identity, extraction method, dose, contaminants, pharmacokinetics, interactions, and clinical endpoints are different evidence layers. This field guide provides no therapeutic recommendation.
 
-Do not ingest a roadside, treated-timber, or uncertain bracket. If an unknown preparation was consumed and symptoms occur, contact local poison control or medical services and preserve the product, packaging, remnants, timing, and amount. Do not delay care while researching a common name.
+Do not ingest a roadside, treated-timber, or uncertain bracket. If someone may have eaten an unidentified bracket or its preparation, [contact the local poison center promptly](https://www.poison.org/articles/wild-mushroom-warning) and preserve the product, packaging, remnants, timing, and amount. Do not delay care while researching a common name.
 
-## Audit the editorial image against bracket baselines
+## What the field photograph documents
 
-The 1536 × 1024 cover is an original AI-assisted editorial image. It was compared beside the site's Smoky Bracket and Hairy Bracket photographs. The accepted frame uses diffuse forest light, realistic wet conifer wood, restrained red-orange belts, dark old zones, pale margins, intact attachments, and a readable fine pore surface. It has no text, watermark, logo, collage seam, stretching, or obvious duplicated bracket.
-
-It is not a voucher or decay diagnosis. Belt saturation, pore geometry, host identity, internal layers, and regional lineage require real evidence. The image is explicitly an editorial prompt for complete documentation.
+This French observation records bands on the upper surface of a bracket attached to wood. The companion photograph documents a pale pore surface. A current regional key, collection context and any missing microscopic details still matter. Photographs cannot measure the extent of decay.
 
 ## Build a reviewable red-belted conk record
 

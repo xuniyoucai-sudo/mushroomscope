@@ -6,18 +6,22 @@ keywords: ["horse mushroom", "Agaricus arvensis", "horse mushroom identification
 category: mushrooms
 author: "MushroomScope Editorial Team"
 publishDate: 2026-08-21
-updatedDate: 2026-10-08
+updatedDate: 2027-01-01
 revisionSummary: "Added developmental gill staging, ring-section anatomy, odor controls, and a contamination-aware pasture transect protocol."
 draft: false
 featured: false
-coverImage: "../../assets/species/horse-mushroom-editorial-v2.png"
-coverAlt: "White horse mushrooms in short pasture grass, including an upturned cap with mature brown free gills and a substantial ring"
-imageCredit: "Original MushroomScope editorial illustration (AI-generated)"
-imageSource: "MushroomScope editorial production"
-imageLicense: "Original work; all rights reserved"
-imageNote: "Visual context only; not evidence for identifying a wild specimen."
+coverImage: "../../assets/species/horse-mushroom-guide-field-308549981.jpg"
+coverAlt: "Cream cap, pale brown gills and white stem of a collection laid on grass"
+imageCredit: "Morten Heegaard"
+imageSource: "https://www.inaturalist.org/photos/308549981"
+imageSourceUrl: "https://www.inaturalist.org/photos/308549981"
+imageLicense: "CC0 1.0 Universal"
+imageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+imageNote: "iNaturalist observation 177322413, Denmark, 8 August 2023. The view shows the cap edge, opening partial veil, gills and the recovered stem base. The underside of the mature ring and bruising sequence need separate documentation."
 relatedEntries: ["identification/how-to-identify-mushrooms", "identification/mushroom-identification-safety-checklist", "mushrooms/chanterelle-mushroom-guide", "identification/mushroom-spore-colors"]
 sources:
+  - title: "Naturalis Biodiversity Center — Agaricus arvensis"
+    url: "https://mushrooms.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/nsr_taxon.php?id=100070"
   - title: "GBIF — Agaricus arvensis"
     url: "https://www.gbif.org/species/5243403"
   - title: "NCBI Taxonomy Browser"
@@ -137,7 +141,7 @@ Fruiting is commonly reported from late summer through autumn in temperate regio
 
 ## Separate horse mushroom from the yellow-stainer group
 
-The toxic yellow stainer, *Agaricus xanthodermus*, is the comparison that deserves an explicit exclusion record. Its fruit bodies can also be pale, ringed, free-gilled, and brown-spored. The most useful field warnings are rapid intense yellowing at the stem base and a phenolic or inky odor. NAMA describes section Xanthodermatei as a globally distributed group characterized generally by phenolic odors, transient yellow discoloration in parts of the fruit body, and mild to substantial toxicity.
+The toxic yellow stainer, *Agaricus xanthodermus*, is an important comparison. The [UC Irvine natural history account](https://nathistoc.bio.uci.edu/Fungi/Agaricus%20xanthodermus.htm) describes rapid bright yellow staining at its cut stem base. A specimen with a weak or absent reaction still needs complete identification. Its fruit bodies can also be pale, ringed, free-gilled, and brown-spored. The most useful field warnings are rapid intense yellowing at the stem base and a phenolic or inky odor. NAMA describes section Xanthodermatei as a globally distributed group characterized generally by phenolic odors, transient yellow discoloration in parts of the fruit body, and mild to substantial toxicity.
 
 Variation prevents a two-box test from becoming a verdict. Staining may fade, odor may be weak, and other yellow-staining *Agaricus* occur. Photograph the reaction sequence, preserve an uncooked specimen, and use a current regional key. If a phenolic odor or rapid chrome-yellow base reaction is present, remove the collection from any food workflow and seek local expertise.
 
@@ -166,9 +170,9 @@ The [spore-color guide](/identification/mushroom-spore-colors/) can help standar
 
 Horse mushroom has a history of food use, but an edibility label describes a correctly identified organism in suitable condition. It does not transfer through a photograph, app result, common name, or one matching trait. Wild material requires in-person confirmation by a qualified local identifier who can examine the complete collection and apply a regional key.
 
-If confirmed material is used, exclude polluted sites, damaged tissue, insect-heavy or waterlogged specimens, and any collection with uncertain storage. Cook it and try no large serving of an unfamiliar food. Individual allergy or gastrointestinal intolerance remains possible. General produce hygiene applies, but washing and cooking cannot neutralize a poisonous lookalike or remove every environmental contaminant.
+If confirmed material is used, exclude polluted sites, damaged tissue, insect-heavy or waterlogged specimens, and any collection with uncertain storage. No portion size can resolve the risk of a poisonous lookalike or individual intolerance. General produce hygiene applies, but washing and cooking cannot neutralize a poisonous lookalike or remove every environmental contaminant.
 
-If symptoms occur after a wild-mushroom meal, contact local emergency services or a poison center promptly. Preserve uncooked material, cooked leftovers, trimmings, photographs, meal timing, and information about everyone who ate it. Do not wait for an online vote, and do not induce vomiting unless a medical professional directs it.
+If someone may have eaten a poisonous or unidentified wild mushroom, [contact the local poison center promptly](https://www.poison.org/articles/wild-mushroom-warning) even before symptoms. For a medical emergency, call emergency services. Preserve uncooked material, cooked leftovers, trimmings, photographs, meal timing, and information about everyone who ate it. Do not wait for an online vote, and do not induce vomiting unless a medical professional directs it.
 
 ## Why this is not a beginner cultivation target
 
@@ -204,7 +208,7 @@ Pair the ring section with a stem-base section. Apply identical pressure to cap 
 
 ## Run odor observations with controls
 
-Odor is subjective and easily contaminated by soil, storage bags, cut grass or disinfectant. Smell an intact cap, a freshly cut stem base and a clean-air control separately; record “not detected” rather than “absent.” Ask observers to write a description before discussing it. Anise, almond, ink and phenol labels can otherwise converge through suggestion.
+Odor is subjective and easily contaminated by soil, storage bags, cut grass or disinfectant. Record odors noticed during ordinary handling. Note the tissue, approximate distance and conditions, without sniffing an unknown specimen directly. Ask observers to write a description before discussing it. Anise, almond, ink and phenol labels can otherwise converge through suggestion.
 
 For grassland transects, record road distance, manure, irrigation, pet traffic, turf treatment and the position of each arc. This distinguishes useful ecological evidence from site-safety evidence: a convincing *A. arvensis* record beside a treated verge still does not create suitable food material.
 
