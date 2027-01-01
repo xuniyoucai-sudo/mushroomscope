@@ -10,12 +10,14 @@ updatedDate: 2026-11-27
 revisionSummary: "Added margin-to-disc scale trajectories, free-gill section controls, and a risk-first small-Lepiota decision table with specimen-level evidence thresholds."
 draft: false
 featured: false
-coverImage: "../../assets/species/stinking-dapperling-editorial.png"
-coverAlt: "Original AI editorial image of three small stinking dapperlings with brown-scaled pale caps, free white gills, and ringed stems in damp leaf litter"
-imageCredit: "Original MushroomScope AI editorial image"
-imageSource: "OpenAI image generation, directed and reviewed by MushroomScope"
-imageLicense: "Original editorial asset; all rights reserved"
-imageNote: "AI-generated editorial context, not a voucher photograph or identification evidence."
+coverImage: "../../assets/species/stinking-dapperling-field-240767582.jpg"
+coverAlt: "Close view of a pale cap with a brown central disc held for a field photograph"
+imageCredit: "iNaturalist field photo 240767582 · CC0 1.0"
+imageSource: "https://www.inaturalist.org/photos/240767582"
+imageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+imageSourceUrl: "https://www.inaturalist.org/photos/240767582"
+imageLicense: "CC0 1.0"
+imageNote: "iNaturalist observation 140638269, 2016-01-26, research-grade community identification. The photograph shows cap scales and the central disc. It does not show the complete stem, gills or spore characters. Image resized for display. Independent specialist identification is unverified. A photograph alone cannot establish identity or edibility."
 relatedEntries: ["identification/mushroom-veils-rings-guide", "identification/mushroom-gill-types", "identification/poisonous-mushroom-warning-signs", "mushrooms/parasol-mushroom-guide"]
 sources:
   - title: "GBIF species search — Lepiota cristata"
@@ -166,9 +168,9 @@ Contact local emergency services or a poison center promptly. Retain uncooked sp
 
 ## Audit the editorial image
 
-The cover is an original AI editorial image, not a field photograph. It was checked against natural-light MushroomScope species imagery for restrained color, leaf-litter texture, readable complete stems, cap scales, a dark disc, free pale gills, and the absence of text or watermarks. Its rings are deliberately visible to teach which structure to document.
+The cover is a licensed field photograph from a community-reviewed observation. The photograph shows cap scales and the central disc. It does not show the complete stem, gills or spore characters.
 
-Generated anatomy cannot establish a specimen identity. Do not use its exact scale count, ring size, or stem proportions as a diagnostic standard.
+A cap photograph does not establish species identity or food clearance. Do not use the scale count or cap proportions as a diagnostic standard.
 
 ## Census scale loss across one developmental patch
 

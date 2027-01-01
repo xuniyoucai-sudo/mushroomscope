@@ -8,10 +8,10 @@ author: "MushroomScope Editorial Team"
 publishDate: 2026-10-04
 updatedDate: 2026-10-22
 revisionSummary: "Added lamella-edge aperture measurements, wet-dry movement controls, wood-surface microclimate mapping, and exposure-aware specimen handling."
-coverImage: "../../assets/species/split-gill-fungus-editorial-v2.png"
-coverAlt: "AI editorial image of small gray-white split gill fans showing radiating folded gills on a fallen hardwood branch"
-imageCredit: "Original MushroomScope AI editorial image"
-imageNote: "Source: MushroomScope editorial production. Original work; all rights reserved. AI-generated habitat context, not a field photograph or diagnostic underside plate."
+coverImage: "../../assets/species/split-gill-fungus-guide-field-561542875.jpg"
+coverAlt: "Pale fan-shaped fungi attached to wood, with a visible underside"
+imageCredit: "iNaturalist field photo 561542875 · CC0 1.0"
+imageNote: "iNaturalist observation 311091821, 2025-09-02, research-grade community identification. The angle records fan shape and folded underside. It does not resolve all fine structures or microscopic characters. Resized for web. Independent specialist determination is unverified. Never use a photograph alone for identification or food clearance."
 draft: false
 featured: false
 relatedEntries: ["mushrooms/oyster-mushroom-guide", "identification/mushroom-gill-types", "identification/mushroom-habitat-identification", "identification/oyster-mushroom-lookalikes"]
@@ -197,7 +197,7 @@ Record bark temperature and relative humidity only with sensor location and inst
 
 GBIF and NCBI support name and lineage checkpoints. CDC supports the boundary between environmental fungi and fungal disease, not a diagnosis from exposure. NAMA supports conservative poisoning response.
 
-The cover is an original AI editorial image checked for small hairy fans, lateral hardwood attachment, visible radiating split folds, realistic scale, forest light, clarity, and no text or watermark. It is not a diagnostic underside plate or medical evidence. No named mycologist, pulmonologist, or occupational hygienist reviewed this draft.
+The cover is a licensed field photograph from a community-reviewed observation. The angle records fan shape and folded underside. It does not resolve all fine structures or microscopic characters.
 
 ## Quantify the fold response instead of describing it vaguely
 

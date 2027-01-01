@@ -8,12 +8,14 @@ author: "MushroomScope Editorial Team"
 publishDate: 2026-11-23
 draft: false
 featured: false
-coverImage: "../../assets/species/clouded-agaric-editorial.png"
-coverAlt: "Original AI editorial image of gray clouded agaric mushrooms in damp beech leaf litter, including one specimen showing crowded decurrent gills"
-imageCredit: "Original MushroomScope AI editorial image"
-imageSource: "OpenAI image generation, directed and reviewed by MushroomScope"
-imageLicense: "Original editorial asset; all rights reserved"
-imageNote: "AI-generated editorial context, not a voucher photograph, food clearance, or identification proof."
+coverImage: "../../assets/species/clouded-agaric-field-239825599.jpg"
+coverAlt: "A pale gray cap and stout stem standing among fallen leaves"
+imageCredit: "iNaturalist field photo 239825599 · CC0 1.0"
+imageSource: "https://www.inaturalist.org/photos/239825599"
+imageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+imageSourceUrl: "https://www.inaturalist.org/photos/239825599"
+imageLicense: "CC0 1.0"
+imageNote: "iNaturalist observation 140132829, 2022-10-27, research-grade community identification. The angle shows cap profile and upper stem. The underside, spore deposit and complete substrate connection are not visible. Image resized for display. Independent specialist identification is unverified. A photograph alone cannot establish identity or edibility."
 relatedEntries: ["mushrooms/common-funnel-mushroom-guide", "identification/mushroom-gill-types", "identification/mushroom-odor-identification"]
 sources:
   - title: "NCBI Taxonomy Browser — Clitocybe nebularis"
@@ -136,9 +138,9 @@ If anyone becomes ill after mushroom ingestion, preserve uncooked and cooked mat
 
 ## Audit the editorial cover and its limits
 
-The cover is an original 1536 × 1024 RGB AI editorial image. It was compared side by side with MushroomScope's Smoky Bracket and Hairy Bracket baselines for diffuse woodland light, restrained color, realistic wet leaves and moss, complete attachment, controlled depth of field, and the absence of text, watermarks, logos, collage seams, banding, stretching, or obvious fused anatomy. Its source file and hash are unique within the public image set.
+The cover is a licensed field photograph from a community-reviewed observation. The angle shows cap profile and upper stem. The underside, spore deposit and complete substrate connection are not visible.
 
-The image shows a plausible gray colony and a readable decurrent-gill view, but it is not a voucher. Exact cap bloom, gill spacing, odor, spore color, substrate connection, microscopy, and regional occurrence remain unverified. Use it to understand the article's evidence categories, never as a matching test.
+Compare the observation with additional underside and habitat views. The cover cannot establish species identity or food clearance.
 
 For a repeat visit, place two unobtrusive ground markers outside the colony and photograph from the same height and compass bearing. Record which numbered caps expanded, collapsed, or disappeared and whether new pins arose along the mapped arc. This distinguishes a real developmental sequence from a collection of unrelated ages and makes weather-driven changes in cap color easier to interpret. Remove any temporary marker before leaving the site.
 

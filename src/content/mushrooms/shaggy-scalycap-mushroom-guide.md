@@ -11,12 +11,14 @@ reviewStatus: editorial
 revisionSummary: "Original field guide emphasizing scale architecture, host records, spore evidence, regional Pholiota boundaries, and conservative food safety."
 draft: false
 featured: false
-coverImage: "../../assets/species/shaggy-scalycap-editorial.png"
-coverAlt: "Cluster of ochre shaggy scalycaps with raised brown cap scales, scaly stems, ring zones, and rusty-brown mature gills at a tree base"
-imageCredit: "Original AI-generated MushroomScope editorial image"
-imageNote: "AI-generated editorial context showing intended structural features; not a specimen record or identification evidence."
-imageSource: "MushroomScope editorial production"
-imageLicense: "Original work; all rights reserved"
+coverImage: "../../assets/species/shaggy-scalycap-mushroom-guide-field-335689950.jpg"
+coverAlt: "A cluster of pale scaled caps against dark wood"
+imageCredit: "iNaturalist field photo 335689950 · CC0 1.0"
+imageNote: "iNaturalist observation 191362663, 2023-11-18, research-grade community identification. The image shows the cluster and the cap scales from above. Gills, stem bases and mature spore color are outside this view. Resized for web. Independent specialist determination is unverified. Never use a photograph alone for identification or food clearance."
+imageSource: "https://www.inaturalist.org/photos/335689950"
+imageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+imageSourceUrl: "https://www.inaturalist.org/photos/335689950"
+imageLicense: "CC0 1.0"
 relatedEntries: ["mushrooms/nameko-mushroom-guide", "mushrooms/sulfur-tuft-mushroom-guide", "identification/how-to-make-spore-print"]
 sources:
   - title: "Natural History Museum — Pholiota squarrosa"

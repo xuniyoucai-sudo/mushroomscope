@@ -10,12 +10,14 @@ updatedDate: 2026-11-27
 revisionSummary: "Initial publication with developmental records, host-zone mapping, cortina and spore protocols, regional limits, and conservative safety guidance."
 draft: false
 featured: false
-coverImage: "../../assets/species/violet-webcap-editorial.png"
-coverAlt: "AI editorial image of three deep-violet webcaps in deciduous litter, showing velvety caps, swollen bases, cortina remnants, and rusty mature gills"
-imageCredit: "Original MushroomScope editorial image (AI-generated)"
-imageSource: "MushroomScope editorial production"
-imageLicense: "Original work; all rights reserved"
-imageNote: "AI-generated editorial image; not a voucher photograph, locality record, or evidence sufficient for identification or edibility."
+coverImage: "../../assets/species/violet-webcap-field-326510957.jpg"
+coverAlt: "Three deep violet caps and stems on a woodland floor"
+imageCredit: "iNaturalist field photo 326510957 · CC0 1.0"
+imageSource: "https://www.inaturalist.org/photos/326510957"
+imageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+imageSourceUrl: "https://www.inaturalist.org/photos/326510957"
+imageLicense: "CC0 1.0"
+imageNote: "iNaturalist observation 186793046, 2023-10-08, research-grade community identification. The photograph records cap color and overall shape. It does not show mature spore color, gill attachment or the complete bases. Image resized for display. Independent specialist identification is unverified. A photograph alone cannot establish identity or edibility."
 relatedEntries: ["mushrooms/blewit-mushroom-guide", "mushrooms/blue-roundhead-mushroom-guide", "identification/mushroom-spore-colors"]
 sources:
   - title: "Index Fungorum — Cortinarius violaceus name record"

@@ -10,12 +10,14 @@ updatedDate: 2026-11-27
 revisionSummary: "Added cap-zone pigment tracking, litter-to-wood attachment controls, and a specimen-linked blue-roundhead decision matrix for the current unindexed record."
 draft: false
 featured: false
-coverImage: "../../assets/species/verdigris-agaric-editorial.png"
-coverAlt: "Original AI editorial image of blue-green verdigris agarics in damp woodland litter, showing white veil scales, rings, and mature dark gills"
-imageCredit: "Original MushroomScope AI editorial image"
-imageSource: "OpenAI image generation, directed and reviewed by MushroomScope"
-imageLicense: "Original editorial asset; all rights reserved"
-imageNote: "AI-generated habitat context, not a field photograph, specimen record, or identification proof."
+coverImage: "../../assets/species/verdigris-agaric-field-76532494.jpg"
+coverAlt: "Blue-green cap partially covered by leaves on a woodland floor"
+imageCredit: "iNaturalist field photo 76532494 · CC0 1.0"
+imageSource: "https://www.inaturalist.org/photos/76532494"
+imageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+imageSourceUrl: "https://www.inaturalist.org/photos/76532494"
+imageLicense: "CC0 1.0"
+imageNote: "iNaturalist observation 48240247, 2018-10-06, research-grade community identification. Only the cap and scene are visible. Gill color, ring condition and substrate attachment cannot be read from this image. Image resized for display. Independent specialist identification is unverified. A photograph alone cannot establish identity or edibility."
 relatedEntries: ["mushrooms/wine-cap-mushroom-guide", "identification/mushroom-gill-types", "identification/how-to-make-spore-print", "identification/mushroom-veils-rings-guide"]
 sources:
   - title: "GBIF — Stropharia aeruginosa"
@@ -166,7 +168,7 @@ Archive raw photographs as well as edited copies so later reviewers can inspect 
 
 ## Image and evidence limits
 
-The 1536 × 1024 cover is an original AI editorial image. It was reviewed beside the site's purple brittlegill and scarlet waxcap natural-light covers for restrained woodland color, visible dark gills, coherent veil scales, complete bases, realistic damp texture, clear crop, sharpness, and absence of text, watermark, logo, or obvious fused anatomy. The generated rings are intentionally visible for teaching context but are not a substitute for real veil evidence.
+The cover is a licensed field photograph from a community-reviewed observation. Only the cap and scene are visible. Gill color, ring condition and substrate attachment cannot be read from this image.
 
 ## Build a scale-loss series after rain
 

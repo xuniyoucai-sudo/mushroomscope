@@ -8,12 +8,14 @@ author: "MushroomScope Editorial Team"
 publishDate: 2026-10-12
 updatedDate: 2026-11-09
 revisionSummary: "Added colony transects, rind-failure mapping, host-root confidence records, and stage-specific earthball-versus-puffball decisions."
-coverImage: "../../assets/species/common-earthball-editorial.png"
-coverAlt: "Original AI editorial image showing common earthball fruit bodies and the field structures discussed in this guide"
-imageCredit: "Original MushroomScope AI editorial image"
-imageSource: "OpenAI image generation, directed and reviewed by MushroomScope"
-imageLicense: "Original editorial asset; all rights reserved"
-imageNote: "AI-generated habitat context, not a field photograph, specimen record, or identification proof."
+coverImage: "../../assets/species/common-earthball-fungus-guide-field-96685451.jpg"
+coverAlt: "A round ochre earthball with raised scales and a dark patch visible at the top"
+imageCredit: "iNaturalist field photo 96685451 · CC0 1.0"
+imageSource: "https://www.inaturalist.org/photos/96685451"
+imageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+imageSourceUrl: "https://www.inaturalist.org/photos/96685451"
+imageLicense: "CC0 1.0"
+imageNote: "iNaturalist observation 60466972, 2020-09-22, research-grade community identification. The photo shows the outer texture and a small exposed dark area. A controlled longitudinal section and microscopic characters are not shown. Resized for web. Independent specialist determination is unverified. Never use a photograph alone for identification or food clearance."
 draft: false
 featured: false
 relatedEntries: ["identification/how-to-identify-mushrooms", "identification/mushroom-identification-safety-checklist", "identification/mushroom-habitat-identification"]

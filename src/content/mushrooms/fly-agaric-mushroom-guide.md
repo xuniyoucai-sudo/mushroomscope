@@ -8,12 +8,14 @@ author: "MushroomScope Editorial Team"
 publishDate: 2026-10-15
 updatedDate: 2026-11-22
 revisionSummary: "Added a cap-to-bulb vertical section ledger, regional color-form conflict table, and fixed-camera rain-wash series while preserving specimen-linked toxicology boundaries."
-coverImage: "../../assets/species/fly-agaric-editorial.png"
-coverAlt: "Original AI editorial image of fly agarics showing red caps with pale veil warts, white gills, rings, and bulbous stem bases in birch-conifer woodland"
-imageCredit: "Original MushroomScope AI editorial image"
-imageSource: "MushroomScope editorial production"
-imageLicense: "Original work; all rights reserved"
-imageNote: "AI-generated habitat context, not a field photograph, specimen record, or identification proof."
+coverImage: "../../assets/species/fly-agaric-field-439733397.jpg"
+coverAlt: "A group of red, white-spotted caps with pale stems on a woodland floor"
+imageCredit: "iNaturalist field photo 439733397 · CC0 1.0"
+imageSource: "https://www.inaturalist.org/photos/439733397"
+imageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+imageSourceUrl: "https://www.inaturalist.org/photos/439733397"
+imageLicense: "CC0 1.0"
+imageNote: "iNaturalist observation 246329501, 2024-10-08, research-grade community identification. The photograph shows the distribution of veil patches across several caps. It does not show each complete bulb or underside. Image resized for display. Independent specialist identification is unverified. A photograph alone cannot establish identity or edibility."
 draft: false
 featured: false
 relatedEntries: ["identification/amanita-identification-guide", "identification/mushroom-veils-rings-guide", "identification/poisonous-mushroom-warning-signs", "identification/mushroom-identification-safety-checklist"]
@@ -90,7 +92,7 @@ Young fly agarics develop inside a universal veil. As the mushroom expands, that
 
 On the cap, record diameter, profile, surface moisture, color zones, and the size, color, thickness, and distribution of every patch. Universal-veil remnants usually sit on the surface and may be rubbed or washed away; they are not scales grown from the cap skin. Do not add missing spots mentally. A nearly bare orange-red cap still needs the same underside and base work.
 
-Use diffuse daylight. Wet red pigment can clip on a phone camera, while shade can push orange toward crimson. Include a neutral color reference and an uncropped habitat frame. The generated cover on this page is editorial context, not a substitute for those observations.
+Use diffuse daylight. Wet red pigment can clip on a phone camera, while shade can push orange toward crimson. Include a neutral color reference and an uncropped habitat frame. The cover is a community-reviewed field photograph. Each pictured specimen would still need its own complete evidence record.
 
 ## Confirm free white gills and the partial veil
 

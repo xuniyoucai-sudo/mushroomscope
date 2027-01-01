@@ -10,12 +10,14 @@ updatedDate: 2026-11-27
 revisionSummary: "Added rib-continuity measurements, lobe-contact reconstruction, and a hydration-controlled pale-Helvella comparison that preserves regional taxonomic uncertainty."
 draft: false
 featured: false
-coverImage: "../../assets/species/white-saddle-fungus-editorial.png"
-coverAlt: "Original AI editorial image of three pale white saddle fungi with irregular lobed caps and deeply fluted stems in broadleaf litter"
-imageCredit: "Original MushroomScope AI editorial image"
-imageSource: "OpenAI image generation, directed and reviewed by MushroomScope"
-imageLicense: "Original editorial asset; all rights reserved"
-imageNote: "AI-generated editorial context, not a photograph of a collected specimen or identification evidence."
+coverImage: "../../assets/species/white-saddle-fungus-guide-field-348162626.jpg"
+coverAlt: "Several pale saddle-shaped fruit bodies with grooved stems among leaves"
+imageCredit: "iNaturalist field photo 348162626 · CC0 1.0"
+imageSource: "https://www.inaturalist.org/photos/348162626"
+imageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+imageSourceUrl: "https://www.inaturalist.org/photos/348162626"
+imageLicense: "CC0 1.0"
+imageNote: "iNaturalist observation 197646415, 2024-01-26, research-grade community identification. The view records the above-ground shape. The base, microscopy and matching regional characters are not visible. Resized for web. Independent specialist determination is unverified. Never use a photograph alone for identification or food clearance."
 relatedEntries: ["mushrooms/black-elfin-saddle-guide", "mushrooms/hares-ear-fungus-guide", "identification/mushroom-habitat-identification", "identification/mushroom-identification-safety-checklist"]
 sources:
   - title: "GBIF species search — Helvella crispa"
@@ -142,7 +144,7 @@ Do not taste a saddle fungus as an identification test. If ingestion has occurre
 
 ## Audit the generated cover image correctly
 
-The cover is an original AI editorial image. It was compared with MushroomScope’s natural-light Scarlet Waxcap and Purple Brittlegill baselines for woodland texture, restrained color, depth of field, complete bases, and absence of text or watermarks. It depicts pale folded caps and deeply fluted stems clearly, but it is not a photographed voucher.
+The cover is a licensed field photograph from a community-reviewed observation. The view records the above-ground shape. The base, microscopy and matching regional characters are not visible.
 
 Use the image to understand which views a field record should include. Do not use its exact lobe count, rib pattern, scale, or color as a species standard. Real fruit bodies vary, and generated imagery cannot supply microscopic or regional evidence.
 
